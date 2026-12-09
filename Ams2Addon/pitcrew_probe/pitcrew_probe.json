@@ -1,0 +1,11 @@
+// Addon version. Used only as informational value.
+version : [ 1, 0 ]
+
+// Addon description.
+description : "PitCrew probe: logs what this server's Lua can do, for one test evening (not for normal use)"
+
+// Required API version - major and minor number.
+apiVersion : [ 3, 0 ]
+
+// Lua files to load.
+files : [ "pitcrew_probe.lua" ]

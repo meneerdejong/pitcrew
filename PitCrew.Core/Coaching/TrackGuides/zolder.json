@@ -1,0 +1,28 @@
+{
+  "track": "Circuit Zolder",
+  "games": {"acc": ["zolder"], "ams2": ["Zolder"], "ac": [], "lmu": []},
+  "length_km": 4.0,
+  "character": "Dynamic chicanes and a balance of fast and slow sections; the lap is decided by how much kerb you dare to cut. The biggest mistake is not testing the limits: try cutting every corner as far as the car allows - it can be worth seconds. Every car differs in how much kerb it takes, so experiment (a forgiving car like the Mercedes is a good place to learn).",
+  "learning": ["Go round trying to cut every corner as much as possible to find what you can get away with."],
+  "corners": [
+    {"n": 1, "name": "Earste Links (Turn 1)", "kind": "right", "gear": "3",
+     "brake": "stay right, brake just before passing under the overhead banner", "apex": "turn in reasonably early, over the striped apex kerb (a little extra inside kerb if the setup allows)", "exit": "power just after the apex, all the exit kerb"},
+    {"n": 2, "name": "Turn 2", "kind": "right", "gear": "2",
+     "brake": "run left; start braking as the circuit kicks back right", "apex": "reasonably late, trail braking; inside wheels on the straight kerb section",
+     "exit": "power earlier than feels right - it looks like understeer off the track but the car carries the speed to the exit kerb; keep the lock and take the next corner flat"},
+    {"n": 4, "name": "Turn 4", "kind": "right", "gear": "3",
+     "brake": "stay left, brake just after crossing the first tarmac access road on the left", "apex": "late apex, add lock, all of the inside kerb including the section beyond it", "exit": "power at the apex, all the (narrow) exit kerb"},
+    {"n": 5, "name": "First chicane", "kind": "left-right chicane", "gear": "2",
+     "brake": "halfway between the 100 m board and the red-white wall", "apex": "turn in early, cut much of the first kerb with two wheels well up on it; straighten, power, cut the second the same way - straight-line the chicane",
+     "exit": "the second kerb can throw the car up: an awkward angle makes the landing unpredictable; correct and keep it straight"},
+    {"n": 7, "name": "Second chicane (Bianchi)", "kind": "right-left then fast right", "gear": "2",
+     "brake": "keep left downhill, brake straight; turn in while still braking",
+     "apex": "cut about 80% of the red sausage kerbs on both parts; ease on the power, right wheels over the striped kerb", "exit": "full power, aim for the striped kerb mid-way through the next right; a slightly wrong line = understeer onto the grass"},
+    {"n": 9, "name": "Hairpin (Sterrewachtbocht)", "kind": "hairpin", "brake": "stay left, just before the 100 m board",
+     "apex": "car fully on top of the striped apex kerb - lots of grip, it pulls the car round; running wide is a massive time loss", "exit": "early power, exit kerb, straight-line the kinks after"},
+    {"n": 11, "name": "Final chicane (Jacky Ickx)", "kind": "slow right-left onto the pit straight", "gear": "1 then 2",
+     "brake": "halfway between the 100 m board and the overhead sign, down to first", "apex": "turn in at the end of the right-hand edge kerb, cut ALL of the inside kerb (green and red); switch direction",
+     "exit": "short-shift to second, drag the car straight over the kerbing, all the exit kerb onto the straight"}
+  ],
+  "summary": "Cut the kerbs as far as your car allows, especially both chicanes (about 80% of the sausages at the second); power earlier than feels right at 2; sit on the hairpin's apex kerb; straight-line the last chicane."
+}

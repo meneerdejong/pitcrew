@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Guards the language of the interface. It checks that the six language files (en, nl, de, fr, es, it) hold
+       the same keys with the same {n} placeholders and are really translated, that every key the code and the XAML
+       ask for exists, that no window text is typed in a language instead of coming from a key, and that the
+       interface follows a language change (the XAML binding) and the coach keeps its built-in text when a
+       server language pack is loaded.
+       Run from App: dotnet run, with the project tools\loc-test\LocTest
+       A failing line names the key or the file and line, so it can be fixed without hunting. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\PitCrew.Core\PitCrew.Core.csproj" />
+    <ProjectReference Include="..\..\..\PitCrew.Services\PitCrew.Services.csproj" />
+    <ProjectReference Include="..\..\..\PitCrew.App\PitCrew.App.csproj" />
+  </ItemGroup>
+</Project>

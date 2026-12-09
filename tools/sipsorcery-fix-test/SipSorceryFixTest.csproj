@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- PitCrew's fixes in vendor/SIPSorcery (6.2.4) against the two advisories: malformed packets are dropped, the session
+       and the SCTP association stay up. No network beyond 127.0.0.1. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../vendor/SIPSorcery/SIPSorcery.csproj" />
+  </ItemGroup>
+</Project>

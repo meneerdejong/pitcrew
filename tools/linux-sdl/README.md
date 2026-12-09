@@ -1,0 +1,15 @@
+# Private SDL2 runtime for Linux audio and controllers
+
+PitCrew packages the unmodified official **SDL2 2.32.10** source as a private Linux x86_64 shared library beside the managed executable. System libraries and the Windows app are unchanged. SDL2 2.32.2 fixed the infinite PulseAudio capture-flush loop observed with Ubuntu's SDL2 2.30.0 during capture on a continuously active source ([upstream fix](https://github.com/libsdl-org/SDL/pull/12378)). The official 2.32.10 stable release includes that correction.
+
+The source archive is pinned to SHA256 `5f5993c530f084535c65a6879e9b26ad441169b3e25d789d83287040a9ca5165` and commit `5d249570393f7a37e037abf22cd6012a4cc56a71`. This build variant enables shared audio, joystick, HIDAPI, udev and haptic support; video, render, SDL test libraries and dummy/disk audio are disabled because Avalonia owns the desktop window. PulseAudio, PipeWire and ALSA are loaded dynamically when available. No SDL source is patched. The complete upstream zlib notice ships as `PitCrew.Linux/Licenses/SDL2.txt`, alongside HIDAPI's chosen BSD notice in `SDL2-HIDAPI-BSD.txt`.
+
+On Megatron, with Docker Desktop available, run in Windows PowerShell 5.1 from `App`:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File tools/linux-sdl/build.ps1
+```
+
+The script downloads and verifies the pinned public source, creates a separate minimal C builder from official `ubuntu:22.04`, and compiles with two workers in a private **2 GiB / 2 CPU** container with networking disabled. Dependency installation runs in another bounded container before compilation. Both owned containers are removed after label verification. No global cleanup runs. Evidence, source, image identity, configure flags, compiler/dependency versions, ELF requirements and artifact/license hashes remain under workspace `.review-evidence/linux/sdl-build-*`, outside TEMP. The committed `runtime.sha256` binds the binary to `build-provenance.json` and is checked by packaging. `-SkipImageBuild` reuses the prepared builder; `-EvidenceDirectory` chooses an explicit evidence directory.
+
+Only the verified `bin/linux-x64/libSDL2-2.0.so.0` and upstream notices are copied into the repository. Services copies the library transitively to Linux tools and the desktop; Linux packaging rejects a missing runtime or license. Building on Ubuntu22.04 avoids imposing Ubuntu24.04's newer glibc symbols on Debian12/Ubuntu22.04; the generated ELF report records actual requirements. The build rejects DT_NEEDED dependencies outside libc/libm and legacy glibc support libraries, and requires dynamically loaded PulseAudio/PipeWire/ALSA. The platform test records the actual loaded version and `/proc/self/maps` path, then exercises live Pulse capture, reopening, playback, MP3/WAV decoding, PTT and native joystick buttons. Building on another distribution or compiler can change the binary hash; preserve its generated provenance and repeat runtime tests. Physical microphones, wheels and individual distributions still require hardware validation.

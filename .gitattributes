@@ -1,0 +1,6 @@
+# Preserve upstream notices verbatim, including their original whitespace.
+PitCrew.Linux/Licenses/SDL2.txt whitespace=-blank-at-eol,-blank-at-eof
+PitCrew.Services/Localization/Strings/*.json text eol=lf
+tools/linux-license-inventory/upstream/*.txt -text
+tools/linux-license-inventory/upstream/Common.Logging-3.4.1.txt whitespace=cr-at-eol
+tools/linux-license-inventory/spdx-templates/*.txt -text whitespace=-blank-at-eol,-blank-at-eof

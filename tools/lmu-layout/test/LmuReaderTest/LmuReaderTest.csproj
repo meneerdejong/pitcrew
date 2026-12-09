@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Offline test van LMUSharedMemoryReader tegen fake_lmu.exe. Draaien via ..\run_test.bat. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>$(PitCrewToolFramework)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\..\PitCrew.Core\PitCrew.Core.csproj" />
+    <!-- Test the internal parser directly without widening the production API. -->
+    <Compile Include="..\..\..\..\PitCrew.Core\SharedMemory\Lmu\LmuFrameParser.cs" Link="ParserSource\LmuFrameParser.cs" />
+    <Compile Include="..\..\..\..\PitCrew.Core\SharedMemory\Lmu\LmuLayout.g.cs" Link="ParserSource\LmuLayout.g.cs" />
+  </ItemGroup>
+</Project>

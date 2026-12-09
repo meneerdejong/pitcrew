@@ -1,0 +1,244 @@
+{
+  "1": {
+    "brake": {
+      "nl": "zo ver mogelijk rechts, met de rechterwielen over de lijn van de pituitgang; een korte tik op zo'n 70 meter om de neus te belasten",
+      "de": "so weit rechts wie möglich, mit den rechten Rädern über der Linie der Boxenausfahrt; ein kurzer Tritt bei etwa 70 Metern, um die Front zu belasten",
+      "fr": "le plus à droite possible, roues droites sur la ligne de sortie des stands ; un coup de frein bref vers 70 mètres pour charger l'avant",
+      "es": "lo más a la derecha posible, con las ruedas derechas sobre la línea de salida de boxes; un toque corto a unos 70 metros para cargar el morro",
+      "it": "il più a destra possibile, con le ruote destre sulla linea dell'uscita box; un colpo breve verso i 70 metri per caricare l'anteriore",
+      "pl": "jak najbardziej w prawo, prawymi kołami na linii wyjazdu z alei serwisowej; krótkie dotknięcie hamulca około 70 metrów, żeby dociążyć przód",
+      "ko": "최대한 오른쪽으로, 오른쪽 바퀴를 피트 출구 라인 위에 두고; 약 70미터에서 짧게 밟아 앞쪽에 하중을 실어요",
+      "ru": "как можно правее, правыми колёсами за линией выезда с пит-лейна; короткое нажатие примерно на 70 метрах, чтобы нагрузить перед",
+      "pt": "o mais à direita possível, com as rodas direitas sobre a linha da saída dos boxes; um toque curto por volta dos 70 metros para carregar a dianteira",
+      "ja": "できるだけ右に寄り、右輪をピット出口線の外へ。約70 mで軽くブレーキしてフロントに荷重をかけます"
+    },
+    "apex": {
+      "nl": "mik op de eerste apex en stuur daar echt naar links; dan heb je meer ruimte bij het uitkomen, en wie hem overslaat krijgt straf van de game",
+      "de": "zieh auf den ersten Scheitelpunkt und lenk dort wirklich nach links; dann hast du am Ausgang mehr Platz, und wer ihn auslässt, wird vom Spiel bestraft",
+      "fr": "vise la première corde et tourne vraiment à gauche là ; tu auras plus de place en sortie, et si tu la sautes le jeu te pénalise",
+      "es": "apunta al primer vértice y gira de verdad a la izquierda ahí; así tienes más espacio a la salida, y si te lo saltas el juego te penaliza",
+      "it": "punta alla prima corda e gira davvero a sinistra lì; così hai più spazio in uscita, e se la salti il gioco ti penalizza",
+      "pl": "celuj w pierwszy wierzchołek i naprawdę skręć tam w lewo; wtedy masz więcej miejsca na wyjściu, a jeśli go ominiesz, gra cię ukarze",
+      "ko": "첫 번째 에이펙스를 노리고 거기서 확실히 왼쪽으로 꺾어요; 그러면 탈출할 때 공간이 더 생기고, 건너뛰면 게임에서 페널티를 받아요",
+      "ru": "целься в первый апекс и действительно поверни там налево; так на выходе больше места, а если срежешь, игра накажет",
+      "pt": "mire no primeiro ápice e vire de verdade para a esquerda ali; assim sobra mais espaço na saída, e se pular, o jogo penaliza",
+      "ja": "最初のエイペックスを狙い、そこでしっかり左へ曲がります。出口の余裕が増え、通らないとゲームでペナルティになります"
+    }
+  },
+  "3": {
+    "brake": {
+      "nl": "bij de portaalbrug, net voorbij de schaduw ervan; lang remmen tot net voorbij de apex en de druk afbouwen van 20 naar 10 procent",
+      "de": "an der Brücke, knapp hinter ihrem Schatten; lang bremsen bis knapp hinter den Scheitelpunkt und den Druck von 20 auf 10 Prozent abbauen",
+      "fr": "au portique, juste après son ombre ; un long freinage jusqu'un peu après la corde, en relâchant de 20 à 10 pour cent",
+      "es": "en el pórtico, justo pasada su sombra; frenada larga hasta un poco después del vértice, bajando la presión del 20 al 10 por ciento",
+      "it": "al portale, appena oltre la sua ombra; frenata lunga fino a poco dopo la corda, scalando la pressione dal 20 al 10 per cento",
+      "pl": "przy bramownicy, tuż za jej cieniem; długie hamowanie aż za wierzchołek, zmniejszając nacisk z 20 do 10 procent",
+      "ko": "갠트리에서, 그림자를 막 지난 지점; 에이펙스를 조금 지날 때까지 길게 브레이킹하며 압력을 20에서 10퍼센트로 줄여요",
+      "ru": "у арки, сразу за её тенью; долгое торможение до точки чуть дальше апекса, снижая давление с 20 до 10 процентов",
+      "pt": "no pórtico, logo depois da sombra dele; frenagem longa até um pouco depois do ápice, aliviando de 20 para 10 por cento",
+      "ja": "ガントリーの影を少し過ぎた位置。エイペックス直後まで長くブレーキし、圧力を20%から10%に減らします"
+    },
+    "apex": {
+      "nl": "laat de rem los zodra de auto recht staat",
+      "de": "lös die Bremse, sobald das Auto gerade steht",
+      "fr": "relâche le frein dès que la voiture est droite",
+      "es": "suelta el freno en cuanto el coche queda recto",
+      "it": "rilascia il freno appena la macchina è dritta",
+      "pl": "puść hamulec, gdy tylko auto się wyprostuje",
+      "ko": "차가 똑바로 서는 순간 브레이크를 풀어요",
+      "ru": "отпусти тормоз, как только машина выровнялась",
+      "pt": "solte o freio assim que o carro ficar reto",
+      "ja": "車がまっすぐになったらブレーキを離します"
+    },
+    "exit": {
+      "nl": "gas erop; dit hele stuk is in de tweede versnelling",
+      "de": "Gas geben; der ganze Abschnitt ist im zweiten Gang",
+      "fr": "remets les gaz ; toute cette section se fait en deuxième",
+      "es": "acelera; toda esta sección va en segunda",
+      "it": "gas; tutta questa sezione è in seconda",
+      "pl": "gaz; cały ten odcinek jedziesz na dwójce",
+      "ko": "가속하세요; 이 구간은 전부 2단이에요",
+      "ru": "газ; весь этот участок на второй передаче",
+      "pt": "acelere; todo esse trecho é em segunda",
+      "ja": "アクセルを開けます。この区間全体は2速です"
+    }
+  },
+  "5": {
+    "brake": {
+      "nl": "een tikje bij het 50-meterbord; voor de volgende een kleine tik achter de marshalpost",
+      "de": "ein kurzer Tritt am 50-Meter-Schild; für die nächste ein kleiner Tritt hinter dem Streckenposten",
+      "fr": "une touche au panneau des 50 mètres ; pour le suivant, une petite touche derrière le poste de commissaire",
+      "es": "un toque en el cartel de 50 metros; para la siguiente, un toque pequeño detrás del puesto de comisarios",
+      "it": "un tocco al cartello dei 50 metri; per la successiva un piccolo tocco dietro la postazione dei commissari",
+      "pl": "dotknięcie hamulca przy tablicy 50 metrów; przed następnym małe dotknięcie za posterunkiem sędziów",
+      "ko": "50미터 표지에서 살짝; 다음 코너는 마셜 포스트 뒤에서 살짝 밟아요",
+      "ru": "лёгкое нажатие у таблички 50 метров; перед следующим небольшое нажатие за постом маршала",
+      "pt": "um toque na placa de 50 metros; para a próxima, um toque leve atrás do posto dos fiscais",
+      "ja": "50 m看板で軽くブレーキ。次のコーナーではマーシャルポストの先で再び軽く踏みます"
+    },
+    "apex": {
+      "nl": "neus licht, weinig sturen over de apex, laat hem naar de rand van de rumble strip drijven",
+      "de": "Front leicht, wenig lenken über den Scheitelpunkt, lass das Auto an den Rand des Curbs treiben",
+      "fr": "avant léger, peu de braquage à la corde, laisse-la glisser jusqu'au bord du vibreur",
+      "es": "morro ligero, poco volante en el vértice, déjala ir hasta el borde del piano",
+      "it": "anteriore leggero, poco sterzo in corda, lasciala scivolare fino al bordo del cordolo",
+      "pl": "lekki przód, mało skrętu na wierzchołku, pozwól autu zjechać do krawędzi tarki",
+      "ko": "앞을 가볍게, 에이펙스에서 조향은 적게, 럼블 스트립 가장자리까지 흘러가게 두세요",
+      "ru": "лёгкий перед, мало руля в апексе, дай машине съехать к краю поребрика",
+      "pt": "dianteira leve, pouco volante no ápice, deixe o carro escorregar até a borda da zebra",
+      "ja": "フロントが軽い状態でエイペックス上の舵を少なくし、ランブルストリップの端へ流します"
+    },
+    "exit": {
+      "nl": "pak niet te veel van de agressievere kerb",
+      "de": "nimm nicht zu viel von dem aggressiveren Curb",
+      "fr": "ne prends pas trop du vibreur plus agressif",
+      "es": "no pises demasiado el piano más agresivo",
+      "it": "non prendere troppo del cordolo più aggressivo",
+      "pl": "nie bierz za dużo z tej ostrzejszej tarki",
+      "ko": "더 거친 연석은 너무 많이 타지 마세요",
+      "ru": "не бери слишком много более агрессивного поребрика",
+      "pt": "não pegue demais da zebra mais agressiva",
+      "ja": "より高く荒い縁石は使いすぎないように"
+    }
+  },
+  "8": {
+    "brake": {
+      "nl": "een laatste tik vanaf zo'n 220 kilometer per uur, bij de 60-meterstreep, als het hek op je afkomt",
+      "de": "ein letzter Tritt aus etwa 220 km/h, an der 60-Meter-Marke, wenn der Zaun auf dich zukommt",
+      "fr": "une dernière touche vers 220 km/h, au repère des 60 mètres, quand le grillage arrive sur toi",
+      "es": "un último toque desde unos 220 km/h, en la marca de 60 metros, cuando la valla se te echa encima",
+      "it": "un ultimo tocco da circa 220 km/h, al segno dei 60 metri, quando la recinzione ti viene incontro",
+      "pl": "ostatnie dotknięcie z około 220 km/h, przy znaczniku 60 metrów, gdy płot zbliża się do ciebie",
+      "ko": "시속 약 220킬로미터에서 마지막으로 살짝, 펜스가 다가오는 60미터 표시에서",
+      "ru": "последнее нажатие с примерно 220 км/ч, у отметки 60 метров, когда забор надвигается на тебя",
+      "pt": "um último toque a uns 220 km/h, na marca de 60 metros, quando a grade vem para cima de você",
+      "ja": "約220 km/hから最後に軽くブレーキ。フェンスが迫ってくる60 mの線が目印"
+    },
+    "apex": {
+      "nl": "mik over de apex heen",
+      "de": "zieh quer über den Scheitelpunkt",
+      "fr": "vise à travers la corde",
+      "es": "apunta cruzando el vértice",
+      "it": "punta attraverso la corda",
+      "pl": "celuj przez wierzchołek",
+      "ko": "에이펙스를 가로지르듯 노려요",
+      "ru": "целься через апекс",
+      "pt": "mire atravessando o ápice",
+      "ja": "エイペックスの向こうを狙います"
+    },
+    "exit": {
+      "nl": "laat de auto naar de muur uitlopen",
+      "de": "lass das Auto Richtung Mauer auslaufen",
+      "fr": "laisse la voiture s'écarter vers le mur",
+      "es": "deja que el coche se abra hacia el muro",
+      "it": "lascia che la macchina si allarghi verso il muro",
+      "pl": "pozwól autu wyjechać w stronę muru",
+      "ko": "차가 벽 쪽으로 흘러나가게 두세요",
+      "ru": "дай машине уйти к стене",
+      "pt": "deixe o carro abrir em direção ao muro",
+      "ja": "車を壁へ向けて流します"
+    }
+  },
+  "9": {
+    "brake": {
+      "nl": "het zwaarste rempunt: zo'n 150 meter vanuit de vijfde; rustig terugschakelen, 4-3-2 en de eerste net voor de apex, want te snel schakelen blokkeert de achterkant in de kom",
+      "de": "der härteste Bremspunkt: etwa 150 Meter aus dem fünften Gang; ruhig runterschalten, 4-3-2 und den ersten kurz vor dem Scheitelpunkt, denn hastiges Schalten blockiert hinten in der Senke",
+      "fr": "le plus gros freinage : environ 150 mètres depuis la cinquième ; rétrograde en douceur, 4-3-2 et la première juste avant la corde, sinon l'arrière bloque dans la compression",
+      "es": "la frenada más fuerte: unos 150 metros desde quinta; reduce con calma, 4-3-2 y la primera justo antes del vértice, porque reducir de golpe bloquea la trasera en la compresión",
+      "it": "la frenata più forte: circa 150 metri dalla quinta; scala con calma, 4-3-2 e la prima poco prima della corda, perché scalare di colpo blocca il posteriore nella compressione",
+      "pl": "najmocniejsze hamowanie: około 150 metrów z piątki; redukuj spokojnie, 4-3-2, a jedynkę tuż przed wierzchołkiem, bo szarpana redukcja blokuje tył na ściśnięciu",
+      "ko": "가장 강한 브레이킹: 5단에서 약 150미터; 4-3-2로 부드럽게 내리고 1단은 에이펙스 직전에, 급하게 내리면 압축 구간에서 뒤가 잠겨요",
+      "ru": "самое сильное торможение: около 150 метров с пятой; переключайся вниз плавно, 4-3-2, а первую перед самым апексом, иначе в компрессии блокируется зад",
+      "pt": "a frenagem mais forte: uns 150 metros desde a quinta; reduza com calma, 4-3-2 e a primeira logo antes do ápice, porque reduzir de uma vez trava a traseira na compressão",
+      "ja": "最も強いブレーキ地点。5速から約150 mで踏み、4、3、2と落ち着いてシフトダウンし、エイペックス直前に1速。急ぎすぎるとくぼみでリアがロックします"
+    },
+    "apex": {
+      "nl": "raak de apex",
+      "de": "triff den Scheitelpunkt",
+      "fr": "touche la corde",
+      "es": "toca el vértice",
+      "it": "prendi la corda",
+      "pl": "trafiaj w wierzchołek",
+      "ko": "에이펙스를 찍어요",
+      "ru": "попади в апекс",
+      "pt": "acerte o ápice",
+      "ja": "エイペックスに触れます"
+    },
+    "exit": {
+      "nl": "meteen vroeg naar de tweede schakelen; geen wielspin, dan door naar de derde",
+      "de": "sofort früh in den zweiten Gang; kein Durchdrehen, dann weiter in den dritten",
+      "fr": "passe tout de suite la deuxième tôt ; pas de patinage, puis la troisième",
+      "es": "cambia pronto a segunda enseguida; sin patinar, luego a tercera",
+      "it": "metti subito la seconda in anticipo; niente pattinamento, poi la terza",
+      "pl": "od razu wcześnie wrzuć dwójkę; bez buksowania, potem trójka",
+      "ko": "바로 일찍 2단으로 올려요; 휠스핀 없이, 그다음 3단",
+      "ru": "сразу рано включай вторую; без пробуксовки, потом третью",
+      "pt": "engate logo a segunda cedo; sem patinar, depois a terceira",
+      "ja": "すぐ早めに2速へ。ホイールスピンを避けて3速へ"
+    }
+  },
+  "10": {
+    "brake": {
+      "nl": "net binnen de 50-meterstreep, snel terugschakelen",
+      "de": "knapp innerhalb der 50-Meter-Marke, schnell runterschalten",
+      "fr": "juste en deçà du repère des 50 mètres, rétrograde vite",
+      "es": "justo dentro de la marca de 50 metros, reduce rápido",
+      "it": "appena dentro il segno dei 50 metri, scala in fretta",
+      "pl": "tuż przed znacznikiem 50 metrów, szybka redukcja",
+      "ko": "50미터 표시 바로 안쪽에서, 빠르게 기어를 내려요",
+      "ru": "чуть раньше отметки 50 метров, быстро вниз по передачам",
+      "pt": "logo antes da marca de 50 metros, reduza rápido",
+      "ja": "50 mの線の少し内側でブレーキし、素早くシフトダウン"
+    },
+    "apex": {
+      "nl": "vrij agressief over de kerb",
+      "de": "ziemlich aggressiv über den Curb",
+      "fr": "assez agressif sur le vibreur",
+      "es": "bastante agresivo sobre el piano",
+      "it": "abbastanza aggressivo sul cordolo",
+      "pl": "dość agresywnie po tarce",
+      "ko": "연석을 꽤 과감하게 타요",
+      "ru": "довольно агрессивно по поребрику",
+      "pt": "bem agressivo na zebra",
+      "ja": "かなり積極的に縁石を越えます"
+    },
+    "exit": {
+      "nl": "gebruik de buitenkerb als extra breedte, zonder de auto onrustig te maken",
+      "de": "nutz den äußeren Curb als zusätzliche Breite, ohne das Auto unruhig zu machen",
+      "fr": "utilise le vibreur extérieur comme largeur en plus, sans déstabiliser la voiture",
+      "es": "usa el piano exterior como ancho extra sin desestabilizar el coche",
+      "it": "usa il cordolo esterno come larghezza in più senza scomporre la macchina",
+      "pl": "użyj zewnętrznej tarki jako dodatkowej szerokości, nie wytrącając auta z równowagi",
+      "ko": "바깥 연석을 폭으로 쓰되 차가 흔들리지 않게 해요",
+      "ru": "используй внешний поребрик как ширину, не раскачивая машину",
+      "pt": "use a zebra externa como largura extra sem desequilibrar o carro",
+      "ja": "車を不安定にしない範囲で外側縁石を使い、幅を広げます"
+    }
+  },
+  "13": {
+    "brake": {
+      "nl": "het snelle deel: alleen gas los om het gewicht te verplaatsen en strak langs de apex; voor de laatste haarspeld rem je zodra de pitstraatingang in beeld komt",
+      "de": "der schnelle Teil: nur kurz vom Gas, um das Gewicht zu verlagern, eng an den Scheitelpunkt; für die letzte Haarnadel bremst du, sobald die Boxeneinfahrt in Sicht kommt",
+      "fr": "la partie rapide : juste un lever pour transférer le poids, colle à la corde ; pour la dernière épingle, freine quand l'entrée des stands apparaît",
+      "es": "la parte rápida: solo levantar para pasar el peso y pegarse al vértice; para la última horquilla frena cuando aparece la entrada a boxes",
+      "it": "la parte veloce: solo un rilascio per spostare il peso, attaccato alla corda; per l'ultimo tornante frena quando compare l'ingresso box",
+      "pl": "szybka część: tylko odjęcie gazu, żeby przenieść ciężar, blisko wierzchołka; przed ostatnią nawrotką hamuj, gdy pojawi się wjazd do alei serwisowej",
+      "ko": "빠른 구간: 하중을 옮기려고 가속만 잠깐 풀고 에이펙스에 붙어요; 마지막 헤어핀은 피트 입구가 보이면 브레이킹해요",
+      "ru": "быстрая часть: только сброс газа, чтобы перенести вес, плотно к апексу; перед последней шпилькой тормози, когда видишь въезд на пит-лейн",
+      "pt": "a parte rápida: só tirar o pé para passar o peso e colar no ápice; no último grampo, freie quando a entrada dos boxes aparecer",
+      "ja": "高速区間は荷重移動のためアクセルを戻すだけで、エイペックスの近くを通ります。最後のヘアピンはピット入口が見えたらブレーキ"
+    },
+    "apex": {
+      "nl": "met een lichte neus de haarspeld in",
+      "de": "mit leichter Front in die Haarnadel",
+      "fr": "avant léger dans l'épingle",
+      "es": "morro ligero al entrar en la horquilla",
+      "it": "anteriore leggero nel tornante",
+      "pl": "z lekkim przodem w nawrotkę",
+      "ko": "앞을 가볍게 해서 헤어핀으로",
+      "ru": "с лёгким передом в шпильку",
+      "pt": "dianteira leve no grampo",
+      "ja": "フロントが軽い状態でヘアピンへ"
+    }
+  }
+}

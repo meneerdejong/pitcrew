@@ -1,0 +1,11 @@
+// Addon version. Used only as informational value.
+version : [ 1, 0 ]
+
+// Addon description.
+description : "PitCrew: race director, chat commands, track vote, welcome; settings from the PitCrew admin page"
+
+// Required API version - major and minor number.
+apiVersion : [ 3, 0 ]
+
+// Lua files to load.
+files : [ "pitcrew_json.lua", "pitcrew_logic.lua", "pitcrew.lua" ]

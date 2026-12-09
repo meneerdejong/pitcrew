@@ -1,0 +1,2 @@
+# Coach texts that are the same as the English one and are right that way (a cue like 'Box, box, box!').
+# Format: lang<TAB>Coach|trigger|variant. Rewritten by: dotnet run --project tools/loc-test/LocTest -- --accept-identical

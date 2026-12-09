@@ -1,0 +1,39 @@
+# Build output
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+publish/
+
+# User settings
+*.user
+*.suo
+*.userprefs
+
+# VS
+.vs/
+*.rsuser
+launchSettings.json
+
+# NuGet
+packages/
+*.nupkg
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Credentials
+*.key
+*.pem
+
+# Debug/test data
+debug_telemetry_sample.json
+
+# Python caches and the painter source's build output
+__pycache__/
+*.pyc
+tools/PaintBoothHelper/source/node_modules/
+tools/PaintBoothHelper/source/dist/
+tools/PaintBoothHelper/web-public/

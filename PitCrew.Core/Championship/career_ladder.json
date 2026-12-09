@@ -1,0 +1,17 @@
+{
+  "_notes": "Career mode ladder (AMS2). One step = one season in one of its classes (picked at random among those with liveries). kart = the calendar uses kart tracks only. base_level = the AI level of the step (DifficultyMapper 1-10); the field stays at it all season (ChampionshipEngine.FixedLevel), it does not follow the player. promote = championship positions that move up a step.",
+  "promote": 3,
+  "steps": [
+    { "key": "rental_karts",   "base_level": 1, "rounds": 6, "kart": true,  "classes": ["KartRental"] },
+    { "key": "club_karts",     "base_level": 1, "rounds": 6, "kart": true,  "classes": ["KartGX390"] },
+    { "key": "125cc_karts",    "base_level": 2, "rounds": 6, "kart": true,  "classes": ["Kart125cc"] },
+    { "key": "shifter_karts",  "base_level": 2, "rounds": 6, "kart": true,  "classes": ["KartShifter"] },
+    { "key": "first_cars",     "base_level": 2, "rounds": 8, "kart": false, "classes": ["F-Vee", "CopaFusca", "Cat_Academy"] },
+    { "key": "junior_series",  "base_level": 3, "rounds": 8, "kart": false, "classes": ["F-Trainer", "G40Cup", "CopaUno", "MiniChallenge"] },
+    { "key": "national",       "base_level": 3, "rounds": 8, "kart": false, "classes": ["F-Inter", "F-Junior", "Cat_Supersport", "TSICup"] },
+    { "key": "feeder",         "base_level": 4, "rounds": 8, "kart": false, "classes": ["F-3", "GT4", "G55Supercup", "LancerCup"] },
+    { "key": "professional",   "base_level": 5, "rounds": 10, "kart": false, "classes": ["F-Reiza", "Carrera Cup", "Super Trofeo", "GT3"] },
+    { "key": "top_series",     "base_level": 6, "rounds": 10, "kart": false, "classes": ["GT3_Gen2", "StockCarV8_2024", "LMP2"] },
+    { "key": "world_class",    "base_level": 7, "rounds": 10, "kart": false, "classes": ["F-Ultimate_Gen2", "GTE", "LMDh"] }
+  ]
+}

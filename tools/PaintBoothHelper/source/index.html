@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PaintBooth</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <canvas id="gl"></canvas>
+
+  <button id="toggleSide" title="Show / hide the tool panel (Tab)">&#9776;</button>
+  <aside id="sidebar">
+    <div id="sideHead">
+      <a id="siteBack" href="../paintbooth.html" hidden title="Back to the PitCrew website">&larr; PitCrew website</a>
+      <h1>PaintBooth <small id="gameTag">AMS2</small> <small id="build"></small></h1>
+
+      <div id="carSection" hidden>
+        <div class="row" id="gameRow" hidden><select id="gameSelect" title="Game"></select></div>
+        <div class="row"><select id="carSelect" title="Car"></select></div>
+        <div class="row" id="acTexRow" hidden><label>Texture to paint <select id="acTexture" title="The texture that holds this car's livery. A skin replaces it by file name."></select></label></div>
+        <div class="hint" id="acTexHint" hidden></div>
+        <div id="carNote" class="hint"></div>
+        <div class="row" id="helperRow" hidden><button id="connectHelper" title="Connect to the PaintBooth Helper (or the PitCrew app) running on this PC, to paint your own cars from Automobilista 2, Assetto Corsa or BeamNG.drive">Connect to helper (your own cars)</button></div>
+        <div class="row"><button id="openGallery" title="Browse liveries other PitCrew users shared">🖼️ Community gallery</button></div>
+        <div class="hint" id="helperHelp" hidden>No helper yet? <a href="https://pit.pitcrewdrive.nl/gate/main/paintbooth.html#get" target="_blank" rel="noopener">Get the small PaintBooth Helper or PitCrew</a>.</div>
+        <div class="row" id="keysRow" hidden><button id="setupKeys" title="Downloads the archive key table from the open-source PCarsTools project onto this PC (once)">Set up game access (once)</button></div>
+        <div class="row" id="dirRow" hidden><input type="text" id="ams2Dir" placeholder="C:\...\Automobilista 2" /><button id="setDir">Set</button></div>
+      </div>
+
+      <div id="colorBox">
+        <canvas id="hueWheel" width="240" height="240" title="Colour wheel: click or drag"></canvas>
+        <div id="wheelSide">
+          <div id="chips"></div>
+          <div class="row"><span id="swatchBig"></span><input type="text" id="hexIn" maxlength="7" spellcheck="false" title="hex colour" /><button id="pipette" title="Pipette: click the car (3D or UV view) to take that colour (I)">&#128167;</button></div>
+          <label class="row">Bright <input type="range" id="valSlider" min="0" max="100" value="100" /></label>
+          <label class="row check"><input type="checkbox" id="mirrorQuick" checked /> Mirror left / right (M)</label>
+        </div>
+      </div>
+
+      <nav id="tabs">
+        <button data-tab="paint" class="on">Paint</button>
+        <button data-tab="decal">Decal &amp; text</button>
+        <button data-tab="wheels" class="ams2-only">Wheels</button>
+        <button data-tab="more" title="Less used settings: finish, picture import, views, cockpit banner">More</button>
+      </nav>
+    </div>
+
+    <div id="sideBody">
+      <!-- ============================================================ PAINT -->
+      <div class="tab" data-tab="paint">
+        <details class="lmu-only" open>
+          <summary>Template layers</summary>
+          <label class="row check"><input type="checkbox" id="lmuGuide" checked /> Wireframe guide</label>
+          <label class="row check"><input type="checkbox" id="lmuFixed" checked /> Fixed layers: number plates, stickers, carbon</label>
+          <label class="row check"><input type="checkbox" id="lmuMask" checked /> Dim the area outside the car</label>
+          <label class="row check"><input type="checkbox" id="lmuRegion" /> Region map (materials)</label>
+          <div class="hint">Le Mans Ultimate is painted flat, on the game's own template. Paint goes underneath the carbon shapes, number plates and stickers, exactly like the Photoshop template. The region map decides the finish: black = your paint, red = carbon, green / blue = other finishes, white = logos and plates. It is exported unchanged.</div>
+        </details>
+        <details open>
+          <summary>Paint</summary>
+          <div class="hint" id="paintHint">Click a panel to fill it with the colour. To paint just a part of a panel, switch on the spray can below. Pick the colours with the wheel above (Paint, 2nd colour, Base, Windows).</div>
+          <label class="row">Paint style <select id="paintStyle">
+            <option value="normal">Normal paint</option>
+            <option value="shift">Colour shift</option>
+            <option value="pearl">Pearl</option>
+            <option value="chrome">Chrome</option>
+            <option value="weave">Carbon look (painted weave)</option>
+            <option value="gamecarbon">Game carbon (transparent: shows the game's own paint / carbon)</option>
+          </select></label>
+          <label class="row">Opacity <input type="range" id="opacity" min="5" max="100" value="100" /><output id="opOut"></output></label>
+          <div class="hint" id="styleHint"></div>
+          <div class="row"><button id="colorAll" title="Fill every panel with the paint colour and style">Colour all panels</button></div>
+          <div class="row"><button id="loadBase" title="Load the default livery of the slot chosen at the bottom, then paint on top of it">Start from the game's livery</button></div>
+          <div class="hint">Your painting goes on its own layer above the Base, so changing the Base colour never repaints your panels.</div>
+        </details>
+
+        <details open>
+          <summary>Spray can</summary>
+          <label class="row check"><input type="checkbox" id="sprayOn" /> Use the spray can (paint just a part, click or drag)</label>
+          <label class="row check"><input type="checkbox" id="sprayErase" /> Erase with the spray can</label>
+          <label class="row">Size <input type="range" id="size" min="1" max="100" value="55" /><output id="sizeOut"></output></label>
+          <label class="row">Softness <input type="range" id="hardness" min="0" max="100" value="35" /><output id="hardOut"></output></label>
+          <label class="row">Effect <select id="sprayEffect">
+            <option value="0">Soft brush</option>
+            <option value="1">Grainy spray</option>
+            <option value="2">Speckle dots</option>
+            <option value="3">Splatter</option>
+            <option value="4">Stripes</option>
+          </select></label>
+          <label class="row">Shape <select id="sprayShape">
+            <option value="0">Round</option>
+            <option value="1">Square</option>
+            <option value="2">Diamond</option>
+            <option value="3">Wide bar</option>
+            <option value="4">Tall bar</option>
+            <option value="5">Star</option>
+            <option value="6">Cross</option>
+            <option value="7">Hexagon</option>
+          </select></label>
+          <label class="row">Amount <input type="range" id="sprayAmount" min="5" max="100" value="60" /><output id="sprayAmountOut"></output></label>
+        </details>
+
+        <details open>
+          <summary>Options</summary>
+          <label class="row check"><input type="checkbox" id="panelLock" checked /> Keep paint inside the panel</label>
+          <label class="row check"><input type="checkbox" id="mirror" checked /> Mirror left / right (M)</label>
+          <label class="row check"><input type="checkbox" id="paintWindows" /> Paint windows (colour: Windows, under the wheel)</label>
+          <label class="row">Window opacity <input type="range" id="windowOpacity" min="10" max="100" value="100" title="100% = opaque paint on the glass, lower = tinted see-through glass" /><output id="windowOpacityOut">100%</output></label>
+          <div class="hint" id="windowNote"></div>
+        </details>
+
+        <details class="ams2-only">
+          <summary>Game paint / carbon (transparency)</summary>
+          <label class="row check"><input type="radio" name="carbonMode" value="reveal" checked /> Transparent: show the game's own paint / carbon</label>
+          <label class="row check"><input type="radio" name="carbonMode" value="cover" /> Opaque: show my paint again</label>
+          <label class="row">Method <select id="carbonMethod"><option value="brush">Brush</option><option value="fill">Fill a panel (click)</option></select></label>
+          <div class="row"><button id="makeOpaque" title="No game paint or carbon shows through anywhere">Make everything opaque</button></div>
+          <div class="row"><button id="carbonAll">Carbon on all carbon parts</button><button id="carbonNone">Remove all carbon</button></div>
+          <div class="hint">Choose the paint style <b>Game carbon</b> to paint this. AMS2 reads the alpha channel of the body texture: where it is transparent the game shows its own paint (the finish colour, or carbon fibre on carbon parts) instead of your picture. Painting a colour over an area makes it opaque again. Starting from the game's livery is mostly transparent, only its decals are opaque. Use <b>Make everything opaque</b> if your own paint should cover everything. Exporting uses DXT5 automatically.</div>
+        </details>
+      </div>
+
+      <!-- ============================================================ DECAL -->
+      <div class="tab" data-tab="decal" hidden>
+        <details open>
+          <summary>Decal</summary>
+          <div id="shapeGrid"></div>
+          <input type="file" id="decalFile" accept="image/*" hidden />
+          <label class="row check"><input type="checkbox" id="decalMirror" checked /> Mirror decals to the other side of the car (M): the copy is flipped so text and pictures read correctly. Separate from the paint mirror.</label>
+          <div class="hint" id="decalSourceHint"></div>
+        </details>
+
+        <details open>
+          <summary>Text</summary>
+          <label class="row">Text <input type="text" id="decalText" placeholder="type here to use text as the decal" /></label>
+          <label class="row">Font <select id="decalFont"></select></label>
+          <div class="row"><button id="moreFonts" title="Add every font installed on this computer (Chrome / Edge will ask permission)">Add all my installed fonts&hellip;</button></div>
+          <div class="row"><label class="check"><input type="checkbox" id="decalBold" checked /> Bold</label><label class="check"><input type="checkbox" id="decalItalic" /> Italic</label></div>
+          <label class="row">Outline <input type="range" id="textStrokeW" min="0" max="40" value="10" /></label>
+          <div class="hint">Pick Fill and Outline with the colour wheel above; they also colour the shapes.</div>
+        </details>
+
+        <details open>
+          <summary>Decal shape</summary>
+          <label class="row">Width <input type="range" id="textStretchX" min="30" max="300" value="100" /><output id="textStretchXOut"></output></label>
+          <label class="row">Height <input type="range" id="textStretchY" min="30" max="300" value="100" /><output id="textStretchYOut"></output></label>
+          <label class="row">Slant <input type="range" id="textSlant" min="-60" max="60" value="0" /><output id="textSlantOut"></output></label>
+          <label class="row">Bend <input type="range" id="textBend" min="-100" max="100" value="0" title="Bends the decal along an arc: positive = rainbow, negative = smile" /><output id="textBendOut"></output></label>
+          <label class="row">Letter spacing <input type="range" id="textSpacing" min="-20" max="120" value="0" title="Text only" /><output id="textSpacingOut"></output></label>
+          <label class="row">Rotate <input type="range" id="rot" min="-180" max="180" value="0" /><output id="rotOut"></output></label>
+          <div class="row"><label class="check"><input type="checkbox" id="decalFlipX" /> Mirror (left / right)</label><label class="check"><input type="checkbox" id="decalFlipY" /> Invert (upside down)</label></div>
+          <div class="row"><button id="textShapeReset">Reset shape</button></div>
+        </details>
+
+        <details open>
+          <summary>Preview &amp; stamp</summary>
+          <canvas id="textPreview" width="320" height="60"></canvas>
+          <label class="row">Size <input type="range" id="decalSize" min="1" max="100" value="55" /><output id="decalSizeOut"></output></label>
+          <label class="row">Opacity <input type="range" id="decalOpacity" min="5" max="100" value="100" /><output id="decalOpOut"></output></label>
+          <div class="hint">Click on the car (or in the UV view) to stamp it.</div>
+        </details>
+      </div>
+
+      <!-- ============================================================ WHEELS -->
+      <div class="tab ams2-only" data-tab="wheels" hidden>
+        <details open>
+          <summary>Wheel colours</summary>
+          <div id="wheelNote" class="hint">Pick a colour with the wheel above (Rims / Tire text) to recolour the game's rims or tire lettering. The default textures load from your game when this tab opens.</div>
+          <div class="row"><button id="loadWheels">Reload the game's wheel &amp; tire textures</button></div>
+        </details>
+        <details open>
+          <summary>Preview (left: the game's, right: yours)</summary>
+          <div id="wheelPreview" class="hint">The previews appear here once the wheel textures are loaded.</div>
+        </details>
+        <details open>
+          <summary>Fine tuning</summary>
+          <div id="wheelGroups"></div>
+        </details>
+      </div>
+
+      <!-- ============================================================ MORE -->
+      <div class="tab" data-tab="more" hidden>
+        <details open>
+          <summary>Finish &amp; pictures</summary>
+          <label class="row">Detail
+            <select id="res">
+              <option value="1024">Draft (1024)</option>
+              <option value="2048" selected>Normal (2048)</option>
+              <option value="4096">Full (4096, sharpest)</option>
+            </select>
+          </label>
+          <label class="row ams2-only">Finish <select id="finish"></select></label>
+          <div class="row"><button id="newLivery" title="Start again on a clean car: removes the paint and the auto-save of this car">New livery</button></div>
+          <div class="row"><button id="savePng">Save PNG</button><button id="openPng" title="Add a picture (transparency is kept) as a new layer">Add PNG as layer&hellip;</button><input type="file" id="pngFile" accept="image/png,image/jpeg" hidden /></div>
+          <div class="hint">Your work is also auto-saved in this browser.</div>
+        </details>
+
+        <details>
+          <summary>View &amp; templates</summary>
+          <label class="row check"><input type="checkbox" id="wire" checked /> UV wireframe in 2D view</label>
+          <label class="row check"><input type="checkbox" id="showTemplate" /> Template underlay <input type="file" id="templateFile" accept="image/*" /></label>
+          <div id="uvRow" hidden><label class="row">UV layout <select id="uvSet"></select></label>
+            <div class="hint">If paint (or an imported picture) lands on the wrong side of a panel, try another layout.</div></div>
+          <div class="row"><button id="saveTemplate" title="A picture of the UV layout for AI image tools or an image editor">Save UV template (PNG)</button></div>
+          <div class="row"><button id="loadCar">Load car (.glb)&hellip;</button><input type="file" id="carFile" accept=".glb" hidden /></div>
+        </details>
+
+        <details class="ams2-only">
+          <summary>Cockpit banner (BANNER file)</summary>
+          <label class="row check"><input type="checkbox" id="bannerOn" /> Include banner in export</label>
+          <label class="row">Text <input type="text" id="bannerText" value="MY NAME" /></label>
+          <label class="row">Font <select id="bannerFont"></select></label>
+          <div class="row">Text <input type="color" id="bannerFg" value="#ffffff" /> Back <input type="color" id="bannerBg" value="#111111" /></div>
+          <label class="row">Size
+            <select id="bannerSize"><option value="1024x256">1024 &times; 256</option><option value="1024x128">1024 &times; 128</option><option value="2048x256">2048 &times; 256</option></select>
+          </label>
+          <div class="row"><button id="loadBanner" title="Read this car's own banner texture: its size and picture">Use the game's banner (size + picture)</button></div>
+          <label class="row check"><input type="checkbox" id="bannerKeep" checked /> Keep the game's banner picture</label>
+          <label class="row">Text left / right <input type="range" id="bannerX" min="0" max="100" value="50" /></label>
+          <label class="row">Text up / down <input type="range" id="bannerY" min="0" max="100" value="52" /></label>
+          <label class="row">Text size <input type="range" id="bannerScale" min="20" max="200" value="100" /></label>
+          <canvas id="bannerCanvas" width="1024" height="256"></canvas>
+          <div id="bannerNote" class="hint"></div>
+          <div class="hint">The banner as seen from inside the cockpit (a separate texture, not on the outside model). Its size differs per car: use the button above to take the car's real size. Some livery slots load their own banner file and then ignore this one; the Livery slot list marks them.</div>
+        </details>
+
+        <details class="ams2-only">
+          <summary>Windscreen strip (experimental)</summary>
+          <div class="row"><button id="windscreenBanner" title="Wraps the decal text on a dark strip along the top edge of the windscreen">Stamp text as windscreen banner</button></div>
+          <label class="row" title="How far back the dark strip reaches from the top of the windscreen.">Strip depth <input type="range" id="bannerDepth" min="4" max="30" value="11" /><output id="bannerDepthOut">11 cm</output></label>
+          <label class="row">Strip colour <input type="color" id="stripColor" value="#0d0d0f" /></label>
+          <div class="hint">Uses the text from the Decal &amp; text tab. You can also stamp a text decal by hand on the strip.</div>
+        </details>
+
+        <details>
+          <summary>Controls</summary>
+          <div class="hint">
+            <b>3D view</b>: left-drag paints &middot; right-drag orbits &middot; middle-drag pans &middot; wheel zooms<br/>
+            <b>2D view</b>: left-drag paints &middot; right/middle-drag pans &middot; wheel zooms &middot; double-click fits<br/>
+            <b>Keys</b>: B spray can &middot; E erase &middot; F fill panels &middot; C game carbon &middot; D decal &middot; M mirror &middot; [ ] size &middot; Tab hides this panel &middot; Ctrl+Z / Ctrl+Y undo / redo<br/>
+            <b>Layout</b>: drag the panel edge and the divider between the views; the 3D / UV buttons (top right) show or hide a view.
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <div id="sideFoot">
+      <div id="layersBox">
+        <div class="boxhead"><span>Layers</span>
+          <span class="mini"><button id="addLayer" title="New layer">+ New</button><button id="mergeDown" title="Merge the selected layer into the one below">Merge</button>
+            <button id="undo" title="Undo (Ctrl+Z)">&#8630;</button><button id="redo" title="Redo (Ctrl+Y)">&#8631;</button>
+            <button id="clear" title="Empty the selected layer (the Base returns to its flat colour)">Clear</button></span></div>
+        <div id="layerList"></div>
+      </div>
+
+      <label class="row">Livery name <input type="text" id="liveryName" value="My Livery" /></label>
+      <label class="row ams2-only">Livery slot <select id="liverySlot" hidden></select><input type="number" id="liveryId" value="51" min="1" max="999" title="the game's livery ID (start AMS2 with -showLiveryIDs to see them)" /></label>
+      <div class="row"><button id="exportBtn" class="primary">Export to AMS2&hellip;</button></div>
+      <details>
+        <summary>Export options</summary>
+        <div id="slotInfo" class="hint"></div>
+        <label class="row">Format
+          <select id="ddsFormat"><option value="dxt1">DXT1 (opaque)</option><option value="dxt5">DXT5 (with alpha)</option></select>
+        </label>
+        <label class="row">Send to
+          <select id="exportMode">
+            <option value="helper">Install into AMS2 (recommended)</option>
+            <option value="folder">Save to a folder I choose&hellip;</option>
+            <option value="download">Download the files</option>
+          </select>
+        </label>
+        <div id="exportPlan" class="hint"></div>
+        <label class="row check"><input type="checkbox" id="withPreview" checked /> Include menu preview image</label>
+        <label class="row">Preview from
+          <select id="previewSource">
+            <option value="render">3D render (transparent)</option>
+            <option value="shot">My own screenshot</option>
+          </select>
+        </label>
+        <div id="shotRow" hidden>
+          <label class="row">Screenshot <input type="file" id="shotFile" accept="image/*" /></label>
+          <label class="row">Zoom <input type="range" id="shotZoom" min="40" max="300" value="100" /></label>
+          <label class="row">Left / right <input type="range" id="shotX" min="0" max="100" value="50" /></label>
+          <label class="row">Up / down <input type="range" id="shotY" min="0" max="100" value="50" /></label>
+        </div>
+        <div class="row"><button id="previewBtn">Show preview image</button></div>
+        <canvas id="previewCanvas" hidden></canvas>
+      </details>
+      <details>
+        <summary>Share to PitCrew gallery</summary>
+        <div id="galleryAccount">
+          <form id="galleryLogin">
+            <div class="hint">Sign in here to share from the standalone helper. Your login lasts only while this page is open.</div>
+            <label class="row">Account name <input id="galleryUsername" type="text" autocomplete="username" required /></label>
+            <label class="row">Password <input id="galleryPassword" type="password" autocomplete="current-password" required /></label>
+            <div class="row"><button id="gallerySignIn" type="submit">Sign in</button></div>
+          </form>
+          <div class="row" id="gallerySignedIn" hidden><span id="galleryAccountName"></span><button id="gallerySignOut" type="button">Sign out</button></div>
+          <div class="hint" id="galleryLoginStatus" role="status"></div>
+        </div>
+        <div class="hint">Only your paint work is shared, never the car model itself (same rule as the demo car).</div>
+        <label class="row">Description <textarea id="shareDescription" rows="2" placeholder="Optional"></textarea></label>
+        <label class="row check"><input type="checkbox" id="sharePublic" checked /> Visible to everyone (uncheck to keep it just in your account)</label>
+        <div class="row"><button id="shareBtn">Share this livery</button></div>
+        <div id="shareStatus" class="hint"></div>
+      </details>
+    </div>
+    <div id="colorInputs" hidden>
+      <input type="color" id="color" value="#d0202a" />
+      <input type="color" id="color2" value="#2a3fd0" />
+      <input type="color" id="base" value="#ffffff" />
+      <input type="color" id="windowColor" value="#1a4fd0" />
+      <input type="color" id="textFill" value="#ffffff" />
+      <input type="color" id="textStroke" value="#000000" />
+      <input type="color" id="wheelRimColor" value="#d4af37" />
+      <input type="color" id="wheelTireColor" value="#ffffff" />
+    </div>
+    <div id="sideResize" title="Drag to resize the panel"></div>
+  </aside>
+
+  <div id="view3d" class="panel"><div class="label">3D</div></div>
+  <div id="view2d" class="panel"><div class="label">UV layout</div></div>
+  <div id="splitter"></div>
+  <div id="viewbar">
+    <button id="btn3d" class="on" title="Show / hide the 3D view">3D</button>
+    <button id="btn2d" class="on" title="Show / hide the UV (2D) view">UV</button>
+    <button id="btnStack" title="Put the views side by side or on top of each other">&#8646;</button>
+  </div>
+  <div id="statusbar" title="Click to show / hide the full message"><span id="status"></span></div>
+  <div id="loading">Loading car&hellip;</div>
+
+  <div id="galleryOverlay" class="hidden">
+    <div id="galleryPanel">
+      <div id="galleryHead"><h2>Community gallery</h2><button id="closeGallery" title="Close">&times;</button></div>
+      <div id="galleryStatus" class="hint"></div>
+      <div id="galleryGrid"></div>
+      <div class="row" id="galleryPager"><button id="galleryPrev">&larr; Newer</button><span id="galleryPage"></span><button id="galleryNext">Older &rarr;</button></div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

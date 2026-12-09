@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <DefineConstants>$(DefineConstants);PITCREW_AVALONIA_DRAWING</DefineConstants>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>PitCrew.Linux</AssemblyName>
+    <RootNamespace>PitCrewSharp.LinuxApp</RootNamespace>
+    <AvaloniaUseCompiledBindingsByDefault>false</AvaloniaUseCompiledBindingsByDefault>
+    <PublishSingleFile>false</PublishSingleFile>
+    <PublishTrimmed>false</PublishTrimmed>
+    <!-- The VR pointer is a windowing input source. Avalonia's supported opt-in exposes its real input pipeline;
+         keep every Avalonia package at this exact version and verify pointer routing in the native smoke suite. -->
+    <AvaloniaAccessUnstablePrivateApis>true</AvaloniaAccessUnstablePrivateApis>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../PitCrew.App/CircuitTopViewRenderer.cs" Link="Graphics/CircuitTopViewRenderer.cs" />
+    <Compile Include="../PitCrew.App/TelemetryPanelRenderer.cs" Link="Graphics/TelemetryPanelRenderer.cs" />
+    <Compile Include="../PitCrew.App/TelemetryChartRenderer.cs" Link="Graphics/TelemetryChartRenderer.cs" />
+    <Compile Include="../PitCrew.App/SetupCapabilityText.cs" Link="SetupCapabilityText.cs" />
+    <EmbeddedResource Include="../PitCrew.App/MainWindow.xaml" LogicalName="PitCrew.Windows.MainWindow.xaml" />
+    <ProjectReference Include="../PitCrew.Services/PitCrew.Services.csproj" />
+    <PackageReference Include="Avalonia.Desktop" Version="[12.1.4]" />
+    <PackageReference Include="Avalonia.Wayland" Version="[12.1.4]" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="[12.1.4]" />
+    <PackageReference Include="Avalonia.Controls.WebView" Version="[12.1.1]" />
+  </ItemGroup>
+  <ItemGroup>
+    <AvaloniaResource Include="Assets/Fonts/**/*.ttf" />
+    <EmbeddedResource Include="../tools/PaintBoothHelper/web/**/*" LogicalName="web/%(RecursiveDir)%(Filename)%(Extension)" />
+    <Content Include="../tools/proton-shm-bridge/bin/pitcrew-proton-bridge.exe" Link="bridge/pitcrew-proton-bridge.exe" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../tools/proton-shm-bridge/bin/pitcrew-proton-bridge.exe')" />
+    <Content Include="../tools/proton-shm-bridge/pitcrew-proton-bridge" Link="bridge/pitcrew-proton-bridge" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="Licenses/**/*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Target Name="VerifyProtonBridgeForPackage" BeforeTargets="Publish" Condition="$([System.String]::Copy('$(RuntimeIdentifier)').StartsWith('linux'))">
+    <Error Condition="!Exists('../tools/proton-shm-bridge/bin/pitcrew-proton-bridge.exe')" Text="Build the native Proton shared-memory bridge with tools/proton-shm-bridge/build.sh before packaging Linux." />
+    <Error Condition="!Exists('../tools/linux-sdl/bin/linux-x64/libSDL2-2.0.so.0')" Text="Build the pinned native SDL2 runtime with tools/linux-sdl/build.ps1 before packaging Linux." />
+    <Error Condition="!Exists('Licenses/SDL2.txt')" Text="The packaged SDL2 runtime requires its complete upstream license notice." />
+    <Error Condition="!Exists('Licenses/three-js-r170-MIT.txt')" Text="The bundled PaintBooth three.js code requires its original MIT license notice." />
+    <Error Condition="!Exists('../tools/linux-vr/bin/linux-x64/pitcrew-vr-host') or !Exists('../tools/linux-vr/bin/linux-x64/libopenvr_api.so')" Text="Build the pinned native OpenVR host with tools/linux-vr/build.ps1 before packaging Linux." />
+    <Error Condition="!Exists('../tools/linux-vr/vendor/OpenVR-LICENSE.txt')" Text="The packaged OpenVR client requires its complete Valve BSD-3-Clause notice." />
+  </Target>
+</Project>

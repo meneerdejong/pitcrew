@@ -1,0 +1,24 @@
+PASS owned_site_and_csp
+PASS helper_api_unavailable
+libEGL warning: DRI3 error: Could not get DRI3 device
+libEGL warning: Ensure your X server supports DRI3 to get accelerated rendering
+PASS foreign_host_rejected
+PAGE={"status":"Example car loaded (Alpine A110 GT4 Evo). Paint and try everything; exporting needs your own game files (connect the helper).","webgl":true,"helper":"none","account":"none"}
+PASS real_painter_demo_webgl_and_disabled_account_helper
+PASS demo_paint_action_works
+PASS native_snapshot_supported_at_small_window
+HIDE_SHOW_RED_BEFORE=27693 AFTER=27693 STATUS=Coloured all panels of the selected layer.
+PASS hidden_visible_preserves_paint
+PASS failed_native_signal_registration_releases_gc_handles
+PASS csp_blocks_other_local_origin
+PASS csp_blocks_fixed_helper_port
+PASS native_guard_blocks_other_top_navigation
+REATTACH_STATUS=Example car loaded (Alpine A110 GT4 Evo). Paint and try everything; exporting needs your own game files (connect the helper).
+PASS dashboard_detach_and_reattach_reloads_demo
+PASS native_guard_active_when_adapter_destroyed
+PASS native_guard_cleaned_after_widget_destroy
+PASS restrictions_remain_after_dashboard_reattach
+PASS closed_window_keeps_owned_server_while_native_reference_exists
+PASS owned_server_remains_alive_until_process_exit
+ORIGIN_PORT=37853
+FAILURES=0

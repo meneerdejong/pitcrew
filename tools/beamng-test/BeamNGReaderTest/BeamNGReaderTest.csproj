@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Offline test van de BeamNG-koppeling: pakketindeling uit pitcrew.lua + BeamNGUdpReader.
+       Draaien vanuit App: dotnet run project tools\beamng-test\BeamNGReaderTest -->
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>$(PitCrewToolFramework)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\PitCrew.Core\PitCrew.Core.csproj" />
+  </ItemGroup>
+</Project>

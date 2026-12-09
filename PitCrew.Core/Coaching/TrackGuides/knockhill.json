@@ -1,0 +1,24 @@
+{
+  "track": "Knockhill",
+  "games": {"ams2": ["Knockhill"], "ac": [], "acc": [], "lmu": []},
+  "length_km": 2.1,
+  "character": "Short and extremely hilly: downhill from the start to the lowest point at the Dip, then steeply up through a blind chicane, a cresting right and down to the final hairpin. The first corners link into each other: mess up one and the next ones go wrong too. The short straight after them is the 'reset button'. Source is a motorcycle (BSB) track walk, so lines are for bikes but the corner logic holds.",
+  "corners": [
+    {"n": 1, "name": "Duffus Dip (Turns 1-3)", "kind": "linked downhill corners", "gear": "5",
+     "apex": "follow the dark (rubbered) line and flick left; patient but fast, everything links - a bad first corner ruins the next ones",
+     "exit": "onto the short straight, the 'reset' if it went wrong"},
+    {"n": 4, "name": "Turn 4 (bottom of the dip)", "kind": "downhill corner at the lowest point",
+     "overtaking": "one of the two or three main passing places (into it)"},
+    {"n": 5, "name": "Chicane", "kind": "blind uphill left-right", "gear": "3",
+     "apex": "fully blind: a few laps to learn where the inside kerb is; run over the inside kerb",
+     "exit": "every inch of track on the exit; the fastest riders make most of their time here"},
+    {"n": 6, "name": "Clark's", "kind": "tight uphill right onto the back straight",
+     "brake": "positive camber uphill loads the front a lot on entry (front can wash out, it's slightly off-camber)",
+     "apex": "the track crests and goes flat at the apex: the rear goes light", "exit": "very patient on the throttle over the crest - greed here causes big moments; crucial: it slingshots you to the last braking zone"},
+    {"n": 7, "name": "Hairpin (final)", "kind": "heavy-braking hairpin with a steep uphill exit", "gear": "1",
+     "brake": "the heaviest braking zone, downhill into an uphill: front lock-ups when you ask for too much at the base of the hill",
+     "apex": "hug it tight, straighten as it crests", "exit": "use all the track for the best drive up the hill - the line comes early, little slipstream after",
+     "overtaking": "the main passing place; if the pass fails here, the race is decided"}
+  ],
+  "summary": "Link the downhill first sequence; learn the blind uphill chicane; be patient on throttle over Clark's crest for the back straight; brake hard but not greedy into the hairpin and drive out up the hill."
+}

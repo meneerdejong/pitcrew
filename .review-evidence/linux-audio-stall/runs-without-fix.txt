@@ -1,0 +1,12 @@
+HANG run 1 pid 173911: PASS delta_reference_loads_when_length_arrives
+run 1: hung, killed
+run 2: exit 0 after 28s checks 405 pass 405 failures [] 
+run 3: exit 0 after 27s checks 405 pass 405 failures [] 
+run 4: exit 0 after 28s checks 405 pass 405 failures [] 
+run 5: exit 0 after 27s checks 405 pass 405 failures [] 
+run 6: exit 0 after 28s checks 405 pass 405 failures [] 
+HANG run 7 pid 176754: PASS route_vr
+run 7: hung, killed
+HANG run 8 pid 177004: PASS delta_reference_long_read_can_be_cancelled
+run 8: hung, killed
+DONE

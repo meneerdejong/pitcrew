@@ -1,0 +1,23 @@
+{
+  "track": "Brno (Masaryk Circuit)",
+  "games": {"ams2": ["Brno"], "ac": [], "acc": [], "lmu": [], "r3e": ["Brno"]},
+  "length_km": 5.4,
+  "character": "A wide, hilly track with a two-minute lap; the width catches you, so most brake points are late. Many numbered marshal posts make good brake markers. Several blind braking zones over crests where you brake on faith. No corner is especially difficult; most are hug-the-inside, power-down-late corners in third gear.",
+  "corners": [
+    {"n": 1, "name": "Turn 1", "kind": "long right after the main straight", "gear": "3",
+     "brake": "hard when the front bumper reaches marshal post 1", "apex": "hug the inside kerb the whole way", "exit": "power down a little late, let the car walk out"},
+    {"n": 2, "name": "Turn 2", "kind": "flat left", "apex": "nothing to it"},
+    {"n": 3, "name": "Turns 3-4", "kind": "uphill left then right", "gear": "3",
+     "brake": "at the 100 m board on the right, as the bumper passes it", "apex": "hug the inside to set up the right; a lift or quick stab for the right"},
+    {"n": 5, "name": "Turn 5", "kind": "tighter corner", "gear": "3", "brake": "at the 100 m board on the left", "apex": "tighter than others: go in a bit slower"},
+    {"n": 6, "name": "Turns 6-7", "kind": "blind tight corner then a long tight left", "gear": "2",
+     "brake": "at marshal post 8 (you can't see the corner yet); then at the kerb for the left", "apex": "keep left through the long left", "exit": "finally power down, out to the outside"},
+    {"n": 8, "name": "Turns 8-9", "kind": "tight pair in quick succession", "brake": "at the marshal post just passed (on the other side of the track); a lift or stab for the second", "apex": "inside", "exit": "walk it to the outside for the straight"},
+    {"n": 10, "name": "Turn 10", "kind": "medium corner", "gear": "3", "brake": "halfway between the 100 m board and where the kerb starts", "apex": "hug the inside, wait for it to open"},
+    {"n": 11, "name": "Turns 11-12", "kind": "uphill left then right over a crest", "brake": "right where the kerb starts, keep left over the crest", "apex": "a lift or small stab for the right"},
+    {"n": 13, "name": "Turn 13", "kind": "blind uphill braking zone", "gear": "3",
+     "brake": "late: halfway between the 100 m board and the marshal post; uphill, so the braking zone is shorter", "apex": "hug the inside"},
+    {"n": 14, "name": "Final corner", "kind": "final right onto the main straight", "apex": "just a lift, no brake unless too fast or wide", "exit": "power down late enough, out to the outside"}
+  ],
+  "summary": "Late brake points (the wide track catches you), marshal posts as markers, hug the inside and power down late; trust the blind braking zones over the crests."
+}

@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The offline league on paper: every player races the AI plus the others as AI, built from profiles measured from their
+       laps, and the standings are set against the same drives raced together. How accurate must a profile be, and what
+       makes it so. Run from App: dotnet run, project tools/league-sim/LeagueSim -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>$(PitCrewToolFramework)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\PitCrew.Core\PitCrew.Core.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Plays recorded sessions from the local database through RaceAwareness (Core/Coaching): the flags, race control and
+       the player's offs and spins, and what Carlo and Jack say about them, with the time and place. Run from App:
+       dotnet run, project tools\awareness-sim\AwarenessSim, session ids after it; -lang nl for the lines in a language. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>$(PitCrewToolFramework)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\PitCrew.Core\PitCrew.Core.csproj" />
+    <ProjectReference Include="..\..\..\PitCrew.Services\PitCrew.Services.csproj" />
+  </ItemGroup>
+</Project>

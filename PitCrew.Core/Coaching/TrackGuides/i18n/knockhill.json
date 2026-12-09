@@ -1,0 +1,108 @@
+{
+  "1": {
+    "apex": {
+      "nl": "volg de donkere, ingereden lijn en gooi hem naar links; geduldig maar snel, alles hangt aan elkaar en een slechte eerste bocht verpest de volgende",
+      "de": "folg der dunklen, eingefahrenen Linie und wirf es nach links; geduldig, aber schnell, alles hängt zusammen, und eine schlechte erste Kurve ruiniert die nächsten",
+      "fr": "suis la trajectoire sombre, gommée, et jette la voiture à gauche ; patient mais rapide, tout s'enchaîne et un mauvais premier virage gâche les suivants",
+      "es": "sigue la línea oscura con goma y lanza el coche a la izquierda; paciente pero rápido, todo va enlazado y una mala primera curva arruina las siguientes",
+      "it": "segui la linea scura gommata e butta la macchina a sinistra; paziente ma veloce, tutto è collegato e una brutta prima curva rovina le successive",
+      "pl": "jedź ciemną, nagumowaną linią i rzuć auto w lewo; cierpliwie, ale szybko, wszystko się łączy, a zły pierwszy zakręt psuje następne",
+      "ko": "고무가 깔린 어두운 라인을 따라가다 왼쪽으로 확 꺾어요; 침착하지만 빠르게, 모두 이어져 있어서 첫 코너를 망치면 다음도 망쳐요",
+      "ru": "держись тёмной, накатанной линии и бросай машину влево; терпеливо, но быстро, всё связано, и плохой первый поворот портит следующие",
+      "pt": "siga a linha escura emborrachada e jogue o carro para a esquerda; paciente mas rápido, tudo é ligado e uma primeira curva ruim estraga as seguintes",
+      "ja": "黒く走り込まれたラインに沿い、車を左へ向けます。落ち着きつつ素早く。すべてがつながっており、最初の失敗は次にも響きます"
+    },
+    "exit": {
+      "nl": "het korte rechte stuk op, je kans om je te herpakken als het misging", "de": "auf die kurze Gerade, deine Chance zum Neusortieren, wenn es schiefging",
+      "fr": "sur la courte ligne droite, l'endroit pour te reprendre si ça a mal tourné", "es": "a la recta corta, donde te recompones si salió mal",
+      "it": "sul rettilineo corto, il momento per ricomporti se è andata male", "pl": "na krótką prostą, gdzie możesz się pozbierać, jeśli coś poszło nie tak",
+      "ko": "짧은 직선으로, 잘못됐다면 거기서 다시 정리해요", "ru": "на короткую прямую, где можно собраться, если что-то пошло не так",
+      "pt": "para a reta curta, onde você se recompõe se deu errado",
+      "ja": "短いストレートへ。失敗した場合は立て直すチャンスです"
+    }
+  },
+  "5": {
+    "apex": {
+      "nl": "helemaal blind: een paar ronden om te leren waar de binnenkerb ligt; ga over de binnenkerb", "de": "völlig blind: ein paar Runden, um zu lernen, wo der innere Curb liegt; fahr über den inneren Curb",
+      "fr": "totalement aveugle : quelques tours pour apprendre où est le vibreur intérieur ; passe dessus", "es": "totalmente ciega: unas vueltas para aprender dónde está el piano interior; pasa por encima",
+      "it": "completamente cieca: qualche giro per imparare dov'è il cordolo interno; passaci sopra", "pl": "całkiem na ślepo: kilka okrążeń, żeby nauczyć się, gdzie jest wewnętrzna tarka; jedź po niej",
+      "ko": "완전히 블라인드: 안쪽 연석 위치를 익히는 데 몇 랩 걸려요; 안쪽 연석을 넘어가세요", "ru": "полностью слепой: несколько кругов, чтобы запомнить, где внутренний поребрик; езжай по нему",
+      "pt": "totalmente cega: algumas voltas para aprender onde fica a zebra interna; passe por cima dela",
+      "ja": "完全なブラインドです。内側縁石の位置を数周かけて覚え、縁石を越えます"
+    },
+    "exit": {
+      "nl": "elke centimeter baan bij het uitkomen; de snelsten halen hier het meeste tijd", "de": "jeden Zentimeter Strecke am Ausgang; die Schnellsten holen hier die meiste Zeit",
+      "fr": "chaque centimètre de piste en sortie ; les plus rapides gagnent ici le plus de temps", "es": "cada centímetro de pista a la salida; los más rápidos ganan aquí la mayor parte del tiempo",
+      "it": "ogni centimetro di pista in uscita; i più veloci guadagnano qui gran parte del tempo", "pl": "każdy centymetr toru na wyjściu; najszybsi zyskują tu najwięcej czasu",
+      "ko": "탈출에서 트랙을 한 뼘도 남기지 말고 써요; 가장 빠른 사람들이 여기서 시간을 가장 많이 벌어요", "ru": "каждый сантиметр трассы на выходе; самые быстрые выигрывают здесь больше всего",
+      "pt": "cada centímetro de pista na saída; os mais rápidos ganham aqui a maior parte do tempo",
+      "ja": "出口でコースを隅々まで使います。速いドライバーはここで最も時間を稼ぎます"
+    }
+  },
+  "6": {
+    "brake": {
+      "nl": "de bergop-kanteling belast de voorkant flink bij het insturen, maar de voorkant kan wegglijden want hij helt licht af",
+      "de": "die Überhöhung bergauf belastet die Front beim Einlenken stark, aber die Front kann wegschieben, weil es leicht hängend ist",
+      "fr": "le dévers positif en montée charge beaucoup l'avant à l'entrée, mais l'avant peut glisser car c'est légèrement en dévers",
+      "es": "el peralte cuesta arriba carga mucho el morro al entrar, pero puede irse de delante porque tiene algo de contraperalte",
+      "it": "la pendenza in salita carica molto l'anteriore in ingresso, ma l'anteriore può scivolare perché è leggermente in contropendenza",
+      "pl": "przechył pod górę mocno dociąża przód na wejściu, ale przód może uciec, bo jest lekko odwrotne nachylenie",
+      "ko": "오르막 뱅크가 진입에서 앞을 많이 눌러주지만, 살짝 역뱅크라 앞이 밀릴 수 있어요",
+      "ru": "подъём с виражом сильно грузит перед на входе, но перед может уйти, потому что там лёгкий обратный уклон",
+      "pt": "a inclinação em subida carrega bastante a frente na entrada, mas a frente pode escorregar porque é levemente em contra-inclinação",
+      "ja": "上りの傾斜でターンイン時にフロントへ大きな荷重がかかりますが、少し外に傾いているためフロントが滑ることがあります"
+    },
+    "apex": {
+      "nl": "de baan gaat over een top en wordt vlak bij de apex: de achterkant wordt licht", "de": "die Strecke kuppt und wird am Scheitelpunkt flach: das Heck wird leicht",
+      "fr": "la piste passe une bosse et devient plate à la corde : l'arrière s'allège", "es": "la pista hace cresta y se aplana en el vértice: la trasera se aligera",
+      "it": "la pista scollina e diventa piatta in corda: il posteriore si alleggerisce", "pl": "tor przechodzi przez szczyt i spłaszcza się na wierzchołku: tył robi się lekki",
+      "ko": "에이펙스에서 트랙이 언덕을 넘어 평평해져요: 뒤가 가벼워져요", "ru": "трасса переваливает гребень и становится ровной в апексе: зад становится лёгким",
+      "pt": "a pista passa por uma lombada e fica plana no ápice: a traseira fica leve",
+      "ja": "コースが頂上を越えてエイペックス付近で平らになり、リアが軽くなります"
+    },
+    "exit": {
+      "nl": "heel geduldig met gas over de top, gretigheid geeft hier grote schrikmomenten; cruciaal, want het lanceert je naar het laatste rempunt",
+      "de": "sehr geduldig mit dem Gas über die Kuppe, Gier sorgt hier für große Schreckmomente; entscheidend, denn es katapultiert dich zur letzten Bremszone",
+      "fr": "très patient à l'accélérateur sur la bosse, la gourmandise ici donne de grosses frayeurs ; crucial, car ça te propulse vers le dernier freinage",
+      "es": "muy paciente con el gas sobre la cresta, la avaricia aquí da grandes sustos; clave, porque te lanza hacia la última frenada",
+      "it": "molto paziente col gas sul dosso, l'avidità qui causa grossi spaventi; cruciale, perché ti lancia verso l'ultima frenata",
+      "pl": "bardzo cierpliwie z gazem na szczycie, chciwość daje tu duże strachy; kluczowe, bo wystrzeliwuje cię do ostatniego hamowania",
+      "ko": "언덕 위에서는 아주 참을성 있게 가속해요, 욕심내면 크게 놀라요; 마지막 브레이킹 구간으로 쏘아주니 아주 중요해요",
+      "ru": "очень терпеливо с газом на гребне, жадность здесь даёт большие испуги; это ключевое место, оно выстреливает тебя к последнему торможению",
+      "pt": "muita paciência no acelerador sobre a lombada, a ganância aqui dá grandes sustos; crucial, porque te lança para a última frenagem",
+      "ja": "頂上ではアクセルを十分我慢。急ぐと大きなヒヤリにつながります。最後のブレーキ地点へ加速する重要な出口です"
+    }
+  },
+  "7": {
+    "brake": {
+      "nl": "het zwaarste rempunt, bergaf naar bergop: de voorwielen blokkeren als je onderaan de heuvel te veel vraagt",
+      "de": "die härteste Bremszone, bergab in eine Steigung: die Vorderräder blockieren, wenn du unten am Hang zu viel verlangst",
+      "fr": "le plus gros freinage, en descente vers une montée : les roues avant bloquent si tu en demandes trop au pied de la côte",
+      "es": "la frenada más fuerte, de bajada hacia una subida: las delanteras se bloquean si pides demasiado al pie de la cuesta",
+      "it": "la frenata più forte, in discesa verso una salita: le anteriori si bloccano se chiedi troppo ai piedi della salita",
+      "pl": "najmocniejsze hamowanie, z góry pod górę: przednie koła blokują, gdy żądasz za dużo u podnóża wzniesienia",
+      "ko": "가장 강한 브레이킹, 내리막에서 오르막으로: 언덕 아래에서 너무 많이 요구하면 앞바퀴가 잠겨요",
+      "ru": "самое сильное торможение, со спуска в подъём: передние колёса блокируются, если требуешь слишком много внизу холма",
+      "pt": "a frenagem mais forte, de descida para subida: as dianteiras travam se você pedir demais no pé da subida",
+      "ja": "最も強いブレーキ地点。下りから上りになり、坂の底で要求しすぎると前輪がロックします"
+    },
+    "apex": {
+      "nl": "strak binnendoor, recht maken als de baan over de top gaat", "de": "eng innen, gerade machen, wenn es kuppt", "fr": "colle à l'intérieur, redresse quand ça passe la bosse",
+      "es": "pegado por dentro, endereza al pasar la cresta", "it": "attaccato all'interno, raddrizza quando scollina", "pl": "ciasno wewnątrz, prostuj na szczycie",
+      "ko": "안쪽에 바짝 붙었다가 언덕을 넘을 때 펴요", "ru": "плотно внутри, выпрямляй на гребне", "pt": "colado por dentro, endireite quando passar a lombada",
+      "ja": "内側をタイトに通り、頂上を越える際に車をまっすぐにします"
+    },
+    "exit": {
+      "nl": "gebruik alle baan voor de beste uitkomst de heuvel op; de lijn komt vroeg, daarna weinig slipstroom",
+      "de": "nutz die ganze Strecke für den besten Schwung den Hügel hinauf; die Linie kommt früh, danach wenig Windschatten",
+      "fr": "utilise toute la piste pour la meilleure relance dans la montée ; la ligne arrive tôt, peu d'aspiration ensuite",
+      "es": "usa toda la pista para la mejor salida cuesta arriba; la línea llega pronto y luego hay poco rebufo",
+      "it": "usa tutta la pista per la migliore uscita in salita; il traguardo arriva presto, poca scia dopo",
+      "pl": "wykorzystaj cały tor, by najlepiej wyjechać pod górę; linia mety jest blisko, potem mało cienia aerodynamicznego",
+      "ko": "언덕을 오르는 최고의 탈출을 위해 트랙을 전부 써요; 결승선이 금방 나오고 그 뒤로는 슬립스트림이 적어요",
+      "ru": "используй всю трассу, чтобы лучше выйти в подъём; линия близко, слипстрима после мало",
+      "pt": "use toda a pista para a melhor saída na subida; a linha chega logo e depois há pouco vácuo",
+      "ja": "上りで最高の出口を得るためコースをすべて使います。ラインはすぐそこにあり、その後のスリップストリームはわずかです"
+    }
+  }
+}

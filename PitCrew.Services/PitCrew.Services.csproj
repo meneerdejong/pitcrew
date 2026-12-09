@@ -1,0 +1,84 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Windows: the whole app. net10.0: the same coaching for Linux (Docs/LINUX-SUPPORT.md), without the parts that need
+         Windows; building the solution builds both, so the Linux build can't quietly break. -->
+    <TargetFrameworks>net10.0-windows;net10.0</TargetFrameworks>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <!-- Outside Windows a Windows-only call must sit behind OperatingSystem.IsWindows(), or it's a build error. -->
+  <PropertyGroup Condition="'$(TargetFramework)' == 'net10.0'">
+    <WarningsAsErrors>$(WarningsAsErrors);CA1416</WarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PitCrew.Core\PitCrew.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Localization\Strings\*.json" />
+    <EmbeddedResource Include="Resources\coaching_responses.json" />
+    <!-- The coaches' knowledge for their session reports (KnowledgeBase, OfflineCoachingService). In the assembly, not next
+         to the exe: the installer only takes the files at the top of the publish folder. -->
+    <EmbeddedResource Include="Resources\knowledge\*.json" LogicalName="PitCrew.Knowledge.%(Filename)%(Extension)" />
+    <!-- The Voice Lab's training scripts (VoiceLabService.WriteKit writes them to %LOCALAPPDATA%\PitCrew\VoiceLab\kit). -->
+    <EmbeddedResource Include="Resources\VoiceLab\*.py" LogicalName="PitCrew.VoiceLab.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Integrations\BeamNG\pitcrew.lua" LogicalName="PitCrew.BeamNG.pitcrew.lua" />
+    <EmbeddedResource Include="Integrations\BeamNG\pitcrew_driftai.lua" LogicalName="PitCrew.BeamNG.pitcrew_driftai.lua" />
+    <EmbeddedResource Include="Integrations\BeamNG\pitcrew_game.lua" LogicalName="PitCrew.BeamNG.pitcrew_game.lua" />
+    <EmbeddedResource Include="Integrations\BeamNG\pitcrew_modscript.lua" LogicalName="PitCrew.BeamNG.pitcrew_modscript.lua" />
+    <EmbeddedResource Include="Integrations\AssettoCorsa\pitcrew.lua" LogicalName="PitCrew.AssettoCorsa.pitcrew.lua" />
+    <EmbeddedResource Include="Integrations\AssettoCorsa\manifest.ini" LogicalName="PitCrew.AssettoCorsa.manifest.ini" />
+    <EmbeddedResource Include="Integrations\AssettoCorsa\icon.png" LogicalName="PitCrew.AssettoCorsa.icon.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.4" />
+    <!-- Microsoft.Data.Sqlite 10.0.4 trekt bundle_e_sqlite3 2.1.11 mee, dat een
+         kwetsbare SQLite bevat (GHSA-2m69-gcr7-jv3q, geldt voor <= 2.1.11).
+         Hier opgetrokken naar 2.1.13; 3.x is een hoofdversie verder en niet nodig. -->
+    <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="2.1.13" />
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0" />
+    <!-- Spraak in het proces: Supertonic 3 voor elke taal, Piper-stemmen ernaast (SpeechEngine.cs). Apache 2.0. -->
+    <PackageReference Include="org.k2fsa.sherpa.onnx" Version="1.13.8" />
+    <PackageReference Include="System.Data.SQLite.Core" Version="1.0.118" />
+    <PackageReference Include="System.Drawing.Common" Version="8.0.0" />
+    <!-- Voice chat (WebRTC): SIPSorcery 6.2.4 as source with PitCrew's own fixes (vendor/SIPSorcery/README-PitCrew.md).
+         10.x carries a use restriction that GPL-3.0 does not allow on top of it. -->
+    <ProjectReference Include="..\vendor\SIPSorcery\SIPSorcery.csproj" />
+    <PackageReference Include="Concentus" Version="2.2.2" />
+    <PackageReference Include="SocketIOClient" Version="3.1.1" />
+  </ItemGroup>
+
+  <!-- Windows only: the sound card (WinMM/WASAPI, behind AudioDevices), wheel and keyboard push-to-talk (DirectInput, a
+       keyboard hook) and the VR overlay (OpenVR with a D3D11 texture). -->
+  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0-windows'">
+    <PackageReference Include="NAudio" Version="2.2.1" />
+    <PackageReference Include="System.Windows.Extensions" Version="8.0.0" />
+    <PackageReference Include="SharpDX.DirectInput" Version="4.2.0" />
+    <PackageReference Include="OVRSharp" Version="1.2.0" />
+  </ItemGroup>
+
+  <!-- Elsewhere: NAudio's managed formats/mixers and the native audio/controller implementation in Platforms/Linux.
+       PushToTalkService.NoInput.cs provides the shared partial declaration; Linux VR uses its isolated native OpenVR host. -->
+  <ItemGroup Condition="'$(TargetFramework)' != 'net10.0-windows'">
+    <!-- SDL2 2.32.10 fixes the PulseAudio live-capture flush loop in older system SDL2 builds.
+         Keep it private beside the executable; no system library or Windows behavior changes. -->
+    <Content Include="../tools/linux-sdl/bin/linux-x64/libSDL2-2.0.so.0" Link="libSDL2-2.0.so.0" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Condition="Exists('../tools/linux-sdl/bin/linux-x64/libSDL2-2.0.so.0')" />
+    <Content Include="../tools/linux-vr/bin/linux-x64/pitcrew-vr-host" Link="vr/pitcrew-vr-host" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Condition="Exists('../tools/linux-vr/bin/linux-x64/pitcrew-vr-host')" />
+    <Content Include="../tools/linux-vr/bin/linux-x64/libopenvr_api.so" Link="vr/libopenvr_api.so" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Condition="Exists('../tools/linux-vr/bin/linux-x64/libopenvr_api.so')" />
+    <Content Include="../tools/linux-vr/vendor/OpenVR-LICENSE.txt" Link="Licenses/OpenVR-BSD-3-Clause.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <PackageReference Include="NAudio.Core" Version="2.2.1" />
+    <PackageReference Include="NLayer.NAudioSupport" Version="2.0.1" />
+    <Compile Remove="PushToTalkService.cs" />
+    <Compile Remove="VrOverlayService.cs" />
+    <Compile Remove="VrD3D11Texture.cs" />
+    <Compile Remove="VrDetectionService.cs" />
+    <!-- The Voice Lab records with WaveIn and trains with CUDA on Windows. -->
+    <Compile Remove="VoiceLab\VoiceLabRecorder.cs" />
+  </ItemGroup>
+
+</Project>

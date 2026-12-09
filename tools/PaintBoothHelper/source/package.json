@@ -1,0 +1,25 @@
+{
+  "name": "paintbooth",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "dev:https": "vite --host --mode https",
+    "make-keys": "node server/make-keys.mjs",
+    "inspect-banner": "node server/inspect-banner.mjs",
+    "inspect-meshes": "node server/inspect-meshes.mjs",
+    "make-demo-car": "node tools/make-demo-car.mjs",
+    "publish-web": "node tools/publish-web.mjs"
+  },
+  "dependencies": {
+    "ag-psd": "^31.0.2",
+    "three": "^0.170.0",
+    "three-mesh-bvh": "^0.8.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-basic-ssl": "2.1.4",
+    "vite": "6.4.4"
+  }
+}

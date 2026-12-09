@@ -1,0 +1,17 @@
+{
+  "track": "Croft",
+  "games": {"ams2": ["Croft"], "ac": [], "acc": [], "lmu": []},
+  "length_km": 3.4,
+  "character": "Fast and flowing with big bumps, several of them in braking zones and at turn-in points. Late apexes and constant throttle carry speed; a wide entry and a very late apex at the final hairpin. Source is a motorcycle guide (no gears or brake pressures for cars).",
+  "corners": [
+    {"n": 1, "name": "Clervaux (Turn 1)", "brake": "the marshal post as marker; only a light brake", "apex": "it opens up on exit, so carry more speed"},
+    {"n": 2, "name": "Hawthorn chicane", "kind": "chicane", "apex": "over the kerb, brake while on it so you catch the first part of the next kerb, then a really late apex", "exit": "constant throttle in and through carries speed onto the back straight"},
+    {"n": 4, "name": "Tower", "kind": "corner after the back straight", "brake": "around the 150 sign; a big bump in the braking zone and at turn-in, over a rolling crest", "apex": "late apex, smooth", "exit": "another big bump just after - then full throttle"},
+    {"n": 5, "name": "Jim Clark Esses", "kind": "fast esses", "brake": "brake and turn in by the Armco slip road", "apex": "throttle as soon as you kiss the kerb; a small dab before the next fast right"},
+    {"n": 7, "name": "Sunny In / Sunny Out", "kind": "long double corner", "brake": "hard, back down; miss the big bump on entry (about a bike width off the kerb)",
+     "apex": "smooth constant throttle, let it drift to the outside, then pull it back down for Sunny Out", "exit": "make this one big corner work and the lap is nearly there"},
+    {"n": 9, "name": "Barcroft / the Complex", "kind": "kerb-to-kerb complex", "brake": "boards on the left (the 100 board)", "apex": "catch the first kerb while picking up smooth throttle, let it run out, catch the second"},
+    {"n": 11, "name": "Final hairpin", "kind": "hairpin onto the main straight", "brake": "hard after a quick squeeze of throttle", "apex": "don't turn in early: a wide entry and a very late apex where the white line meets the kerb", "exit": "drive to the line"}
+  ],
+  "summary": "Late apexes, constant throttle through the chicane and Sunny, avoid the bumps in the braking zones, wide in and very late at the final hairpin."
+}

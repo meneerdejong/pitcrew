@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Recorded sessions through the whole app (its replay mode) in a throwaway profile, and a trace of what it saved and
+       what the coaches said, to compare two builds. Run from App: dotnet run, project tools\session-replay\SessionReplay. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>$(PitCrewToolFramework)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\PitCrew.Services\PitCrew.Services.csproj" />
+  </ItemGroup>
+</Project>

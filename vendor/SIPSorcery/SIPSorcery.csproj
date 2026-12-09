@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    SIPSorcery 6.2.4 as source (9 December 2026), see README-PitCrew.md: the last release under the plain BSD-3-Clause
+    licence, with PitCrew's own fixes for the two denial-of-service advisories that upstream fixed only in versions that
+    carry an extra use restriction (incompatible with PitCrew's GPL-3.0). Built for net8.0, which the net10.0 projects use.
+    The sample music and test-pattern files of the upstream package are left out (not used by PitCrew).
+  -->
+
+  <ItemGroup>
+    <Compile Remove="net\RTSP\RTSPClient.cs" />
+    <Compile Remove="net\RTSP\RTSPConnection.cs" />
+    <Compile Remove="net\RTSP\RTSPServer.cs" />
+    <None Remove="core\SIPEvents\Dialog\EventDialogSchema.xsd" />
+    <None Remove="core\SIPEvents\Presence\PIDFSchema.xsd" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Portable.BouncyCastle" Version="1.9.0" />
+    <PackageReference Include="DnsClient" Version="1.7.0" />
+    <PackageReference Include="SIPSorcery.WebSocketSharp" Version="0.0.1" />
+    <PackageReference Include="SIPSorceryMedia.Abstractions" Version="1.2.1" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>SIPSorcery</RootNamespace>
+    <AssemblyName>SIPSorcery</AssemblyName>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>12</LangVersion>
+    <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <!-- Upstream code as it is: its own warnings are not PitCrew's to fix here -->
+    <NoWarn>$(NoWarn);SYSLIB0050;SYSLIB0014;SYSLIB0039;SYSLIB0057;CS0618;CS0612;CS1591;CS1573;CS1587;CS8632;CS0168;CS0219;CS0414;CS0649;CS0169;CS0067;CA1416</NoWarn>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <Version>6.2.4.1</Version>
+    <AssemblyVersion>6.2.4.1</AssemblyVersion>
+    <FileVersion>6.2.4.1</FileVersion>
+    <Authors>Aaron Clauson, Christophe Irles, Rafael Soares &amp; Contributors; fixes by PitCrew</Authors>
+    <Copyright>Copyright © 2010-2024 Aaron Clauson</Copyright>
+    <Product>SIPSorcery</Product>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+</Project>

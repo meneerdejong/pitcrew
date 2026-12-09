@@ -1,0 +1,231 @@
+# AMS2 baancatalogus -- gegenereerd uit enum-gg/ams2-server-docs tracks.json (publieke dump
+# van de "Unofficial AMS2 Server Docs", zelf gebaseerd op Reiza's eigen dedicated-serverdata).
+#   bron: https://github.com/enum-gg/ams2-server-docs
+#   raw:  https://raw.githubusercontent.com/enum-gg/ams2-server-docs/HEAD/docs/dumps/tracks.json
+# Kolommen: key|display|grid_size
+#   key        = interne baannaam zoals AMS2 die intern gebruikt (bijv. voor de -track startparameter)
+#   display    = leesbare naam voor de UI (afgeleid van key, geen aparte bron)
+#   grid_size  = standaard startgrid-grootte voor deze baanlay-out (referentie-informatie)
+key|display|grid_size
+Adelaide_Historic|Adelaide Historic|26
+Adelaide_Modern|Adelaide Modern|32
+Adelaide_Modern_STT|Adelaide Modern STT|20
+Ascurra_DIRT|Ascurra DIRT|16
+Ascurra_RX|Ascurra RX|8
+Azure_Circuit_2021|Azure Circuit 2021|26
+Barcelona_1991|Barcelona 1991|32
+Bathurst_1983|Bathurst 1983|32
+Bathurst_2020|Bathurst 2020|32
+BrandsHatch_GP|Brands Hatch GP|32
+BrandsHatch_Indy|Brands Hatch Indy|32
+Brasilia_Full|Brasilia Full|30
+Brasilia_Outer|Brasilia Outer|30
+Buenos_Aires_Circuito_12|Buenos Aires Circuito 12|32
+Buenos_Aires_Circuito_15|Buenos Aires Circuito 15|32
+Buenos_Aires_Circuito_6|Buenos Aires Circuito 6|32
+Buenos_Aires_Circuito_6T|Buenos Aires Circuito 6 T|32
+Buenos_Aires_Circuito_7|Buenos Aires Circuito 7|32
+Buenos_Aires_Circuito_8|Buenos Aires Circuito 8|32
+Buenos_Aires_Circuito_9|Buenos Aires Circuito 9|32
+Buskerud_Long|Buskerud Long|24
+Buskerud_Short|Buskerud Short|24
+CadwellPark|Cadwell Park|26
+CampoGrande1|Campo Grande1|32
+Cascais|Cascais|32
+Cascais_1988|Cascais 1988|30
+Cascais_Alternate|Cascais Alternate|32
+Cascavel2|Cascavel2|32
+Circuit_de_Catalunya_GP|Circuit de Catalunya GP|32
+Circuit_de_Catalunya_GP_NC|Circuit de Catalunya GP NC|32
+Circuit_de_Catalunya_NATL_NC|Circuit de Catalunya NATL NC|32
+Circuit_de_Catalunya_RX|Circuit de Catalunya RX|8
+Cleveland_GP|Cleveland GP|32
+Cleveland_STT|Cleveland STT|20
+CopaSaoPauloStage2|Copa Sao Paulo Stage2|28
+Cordoba_GP|Cordoba GP|26
+Cordoba_International|Cordoba International|26
+Cordoba_NATL|Cordoba NATL|26
+CuritibaInternacional|Curitiba Internacional|30
+Curitiba_outer|Curitiba outer|30
+CurveloLong|Curvelo Long|32
+CurveloShort|Curvelo Short|32
+Daytona_Nascar_Road_Course|Daytona Nascar Road Course|32
+Daytona_Road_Course|Daytona Road Course|32
+Daytona_Speedway_Tri_Oval|Daytona Speedway Tri Oval|32
+Donington_GP|Donington GP|32
+Donington_Nat|Donington Nat|32
+Fontana_OVAL|Fontana OVAL|32
+Fontana_OVAL_Historic|Fontana OVAL Historic|32
+Fontana_SCC|Fontana SCC|30
+Foz_RX|Foz RX|8
+Galeao_Airport|Galeao Airport|32
+Gateway_OVAL|Gateway OVAL|32
+Gateway_RC1|Gateway RC1|32
+Gateway_RC2|Gateway RC2|32
+GoianiaMixed|Goiania Mixed|32
+GoianiaOuter|Goiania Outer|32
+GoianiaShort|Goiania Short|32
+GranjaVianaKart101|Granja Viana Kart101|28
+GranjaVianaKart102|Granja Viana Kart102|28
+GranjaVianaKart121|Granja Viana Kart121|28
+Guapore|Guapore|32
+Guapore_STT|Guapore STT|20
+Hockenheim_1977|Hockenheim 1977|32
+Hockenheim_1988|Hockenheim 1988|32
+Hockenheim_1988_short|Hockenheim 1988 short|32
+Hockenheim_2001|Hockenheim 2001|30
+Hockenheim_GP|Hockenheim GP|32
+Hockenheim_National|Hockenheim National|30
+Hockenheim_RX|Hockenheim RX|8
+Hockenheim_ShortA|Hockenheim Short A|30
+Hockenheim_ShortB|Hockenheim Short B|30
+Hockenheim_STT|Hockenheim STT|20
+Ibarra_Reverse|Ibarra Reverse|30
+Ibarra_STT|Ibarra STT|20
+Ibarra2|Ibarra2|30
+Imola_GP_1972|Imola GP 1972|32
+Imola_GP_1988|Imola GP 1988|26
+Imola_GP_2001|Imola GP 2001|26
+Imola_GP_2018|Imola GP 2018|32
+Indianapolis_2022_Oval|Indianapolis 2022 Oval|32
+Indianapolis_2022_RC|Indianapolis 2022 RC|32
+Interlagos_1991|Interlagos 1991|32
+Interlagos_1993|Interlagos 1993|32
+Interlagos_GP|Interlagos GP|32
+Interlagos_Historic|Interlagos Historic|32
+Interlagos_Historic_Outer|Interlagos Historic Outer|32
+InterlagosKart1|Interlagos Kart1|32
+InterlagosKart2|Interlagos Kart2|32
+InterlagosKart3|Interlagos Kart3|32
+Interlagos_SCB|Interlagos SCB|32
+Jacarepagua_2005|Jacarepagua 2005|32
+Jacarepagua_Historic|Jacarepagua Historic|32
+Jacarepagua_OVAL|Jacarepagua OVAL|32
+Jacarepagua_SCB|Jacarepagua SCB|32
+Jacarepagua_SHORT|Jacarepagua SHORT|32
+Jerez_GP1988|Jerez GP1988|32
+Jerez_GP2019|Jerez GP2019|32
+Jerez_Standard|Jerez Standard|32
+Kansai_Classic|Kansai Classic|32
+Kansai_East|Kansai East|32
+Kansai_GP|Kansai GP|32
+Kansai_West|Kansai West|26
+Kyalami_2019|Kyalami 2019|32
+Kyalami_Historic|Kyalami Historic|32
+Laguna_Seca_2020|Laguna Seca 2020|32
+Le_Mans_24h|Le Mans 24h|32
+Le_Mans_24h_2005|Le Mans 24h 2005|32
+Le_Mans_Circuit_Bugatti|Le Mans Circuit Bugatti|32
+LondrinaKart1|Londrina Kart1|28
+LondrinaKart2|Londrina Kart2|28
+Londrina_long|Londrina long|32
+Londrina_short|Londrina short|32
+Long_Beach|Long Beach|32
+Long_Beach_STT|Long Beach STT|20
+Montreal_Historic|Montreal Historic|32
+Montreal_Historic_1991|Montreal Historic 1991|32
+Montreal_Modern|Montreal Modern|32
+Monza_1971|Monza 1971|26
+Monza_1971_10k|Monza 1971 10k|26
+Monza_1971_10knc|Monza 1971 10knc|26
+Monza_1971_Junior|Monza 1971 Junior|26
+Monza_1991|Monza 1991|32
+Monza_2020|Monza 2020|32
+Monza_2020_Junior|Monza 2020 Junior|32
+Monza_2020_STT|Monza 2020 STT|20
+Mosport|Mosport|32
+Nordschleife_2020|Nordschleife 2020|28
+Nordschleife_2020_24hr|Nordschleife 2020 24hr|32
+Nordschleife_2025|Nordschleife 2025|28
+Nordschleife_2025_24hr|Nordschleife 2025 24hr|32
+Nordschleife_2025_tourist|Nordschleife 2025 tourist|32
+Nurb_1971_Beton|Nurb 1971 Beton|32
+Nurb_1971_Gesamt|Nurb 1971 Gesamt|32
+Nurb_1971_Nords|Nurb 1971 Nords|32
+Nurb_1971_Suds|Nurb 1971 Suds|32
+Nurb_2020_RX|Nurb 2020 RX|8
+Nurb_GP_2020|Nurb GP 2020|32
+Nurb_GP_2020_Sprint|Nurb GP 2020 Sprint|30
+Nurb_GP_2020_Sprint_S|Nurb GP 2020 Sprint S|30
+Nurb_GP_2020_Veedol|Nurb GP 2020 Veedol|32
+Nurb_GP_2025|Nurb GP 2025|32
+Ortona1|Ortona1|30
+Ortona2|Ortona2|30
+Ortona3|Ortona3|30
+Ortona4|Ortona4|30
+OultonPark_Classic|Oulton Park Classic|32
+OultonPark_Fosters|Oulton Park Fosters|32
+OultonPark_International|Oulton Park International|32
+OultonPark_Island|Oulton Park Island|32
+Pocono_OVAL|Pocono OVAL|32
+Pocono_RC1|Pocono RC1|32
+Pocono_RC2|Pocono RC2|32
+Pocono_RC3|Pocono RC3|32
+Pocono_RC4|Pocono RC4|32
+Pocono_RC5|Pocono RC5|32
+Pocono_RC6|Pocono RC6|32
+Road_America_RC|Road America RC|32
+Road_America_RCB|Road America RCB|32
+Road_America_STT|Road America STT|20
+Road_Atlanta|Road Atlanta|32
+Road_Atlanta_2005|Road Atlanta 2005|32
+Road_Atlanta_2005_short|Road Atlanta 2005 short|32
+Road_Atlanta_Moto|Road Atlanta Moto|32
+Salvador_Street_Circuit|Salvador Street Circuit|32
+SantaCruzDoSul|Santa Cruz Do Sul|32
+Sebring|Sebring|32
+Sebring_Club|Sebring Club|32
+Sebring_School|Sebring School|32
+Sebring_STT|Sebring STT|20
+Silverstone_1975|Silverstone 1975|32
+Silverstone_1975_No_Chicane|Silverstone 1975 No Chicane|32
+Silverstone_1991|Silverstone 1991|32
+Silverstone_2001|Silverstone 2001|32
+Silverstone_2001_International|Silverstone 2001 International|32
+Silverstone_2001_National|Silverstone 2001 National|32
+Silverstone_GP|Silverstone GP|32
+Silverstone_Intl_2019|Silverstone Intl 2019|32
+Silverstone_Natl_2019|Silverstone Natl 2019|32
+Snetterton_100|Snetterton 100|26
+Snetterton_200|Snetterton 200|26
+Snetterton_300|Snetterton 300|26
+Spa_Francorchamps_1970|Spa Francorchamps 1970|32
+Spa_Francorchamps_1970_1000km|Spa Francorchamps 1970 1000km|32
+Spa_Francorchamps_1993|Spa Francorchamps 1993|30
+Spa_Francorchamps_2005|Spa Francorchamps 2005|32
+Spa_Francorchamps_2005_EC|Spa Francorchamps 2005 EC|32
+Spa_Francorchamps_2020|Spa Francorchamps 2020|32
+Spa_Francorchamps_2022|Spa Francorchamps 2022|32
+Spa_Francorchamps_2022_RX|Spa Francorchamps 2022 RX|8
+Speedland1|Speedland1|14
+Speedland2|Speedland2|14
+Speedland3|Speedland3|14
+Speedland4|Speedland4|14
+Spielberg_Historic|Spielberg Historic|32
+Spielberg_Modern|Spielberg Modern|32
+Spielberg_Short|Spielberg Short|32
+Spielberg_STT|Spielberg STT|20
+Spielberg_Vintage|Spielberg Vintage|32
+Taruma_Chicane|Taruma Chicane|32
+Taruma_Internacional|Taruma Internacional|32
+Termas_Rio_Hondo|Termas Rio Hondo|32
+Tykki_DIRT1|Tykki DIRT1|16
+Tykki_DIRT2|Tykki DIRT2|16
+Tykki_RX|Tykki RX|8
+Tykki_Tarmac|Tykki Tarmac|16
+VeloCittaClubDay|Velo Citta Club Day|32
+VeloCittaTD|Velo Citta TD|32
+VeloCitta1|Velo Citta1|32
+Velopark_2010|Velopark 2010|32
+Velopark_2017|Velopark 2017|32
+Velopark_2017_STT|Velopark 2017 STT|20
+Virginia_Full|Virginia Full|32
+Virginia_Grand|Virginia Grand|32
+Virginia_North|Virginia North|32
+Virginia_Patriot|Virginia Patriot|20
+Virginia_South|Virginia South|28
+Watkins_Glen_GP|Watkins Glen GP|32
+Watkins_Glen_GPIL|Watkins Glen GPIL|32
+Watkins_Glen_S|Watkins Glen S|32
+Watkins_Glen_SIL|Watkins Glen SIL|32
+Watkins_Glen_STT|Watkins Glen STT|20

@@ -1,0 +1,155 @@
+{
+  "1": {
+    "brake": {
+      "nl": "precies op de lijn over de baan bij het 100-meterbord", "de": "genau an der Linie quer über die Strecke beim 100-Meter-Schild",
+      "fr": "pile sur la ligne en travers de la piste au panneau des 100 mètres", "es": "justo en la línea que cruza la pista en el cartel de 100 metros",
+      "it": "esattamente sulla linea trasversale al cartello dei 100 metri", "pl": "dokładnie na linii w poprzek toru przy tablicy 100 metrów",
+      "ko": "100미터 표지판의 트랙을 가로지르는 선에서 정확히", "ru": "точно на поперечной линии у таблички 100 метров", "pt": "exatamente na linha que cruza a pista na placa de 100 metros",
+      "ja": "100 m看板の位置でコースを横切る線の上"
+    },
+    "apex": {
+      "nl": "langs de worstkerb, houd de auto er binnen, dan wijd en terug voor een tweede apex langs de volgende worst",
+      "de": "neben dem Wurstcurb, halt das Auto innerhalb, dann weit raus und zurück für einen zweiten Scheitelpunkt an der nächsten Wurst",
+      "fr": "le long du vibreur saucisse, garde la voiture à l'intérieur, puis large et retour pour une deuxième corde le long de la saucisse suivante",
+      "es": "junto al piano tipo salchicha, con el coche por dentro, luego abierto y de vuelta para un segundo vértice junto al siguiente",
+      "it": "lungo il cordolo a salsicciotto, tieni la macchina dentro, poi largo e di nuovo dentro per una seconda corda lungo il salsicciotto successivo",
+      "pl": "wzdłuż kiełbaski, z autem po wewnętrznej, potem szeroko i z powrotem na drugi wierzchołek przy następnej kiełbasce",
+      "ko": "소시지 연석 옆으로, 차를 그 안쪽에 두고, 그다음 넓게 나갔다가 다음 소시지 옆 두 번째 에이펙스로",
+      "ru": "вдоль «колбасы», держа машину внутри, потом широко и обратно ко второму апексу у следующей «колбасы»",
+      "pt": "ao lado da zebra salsicha, com o carro por dentro, depois aberto e de volta para um segundo ápice junto à próxima",
+      "ja": "ソーセージ縁石に沿い、その内側に車を保ち、外へ出て次のソーセージ縁石沿いの2つ目のエイペックスへ戻ります"
+    },
+    "exit": {
+      "nl": "vol gas", "de": "voll", "fr": "à fond", "es": "a fondo", "it": "in pieno", "pl": "pełny gaz", "ko": "풀 스로틀", "ru": "в пол", "pt": "de pé embaixo",
+      "ja": "全開"
+    }
+  },
+  "2": {
+    "brake": {
+      "nl": "halverwege tussen het 100-meterbord en de kerb", "de": "auf halbem Weg zwischen dem 100-Meter-Schild und dem Curb", "fr": "à mi-chemin entre le panneau des 100 mètres et le vibreur",
+      "es": "a medio camino entre el cartel de 100 metros y el piano", "it": "a metà strada tra il cartello dei 100 metri e il cordolo", "pl": "w połowie drogi między tablicą 100 metrów a tarką",
+      "ko": "100미터 표지판과 연석의 중간", "ru": "посередине между табличкой 100 метров и поребриком", "pt": "no meio do caminho entre a placa de 100 metros e a zebra",
+      "ja": "100 m看板と縁石の中間"
+    },
+    "apex": {
+      "nl": "ga wijd, raak de eerste apex niet; een late apex bij de worstkerb", "de": "weit fahren, den ersten Scheitelpunkt nicht treffen; ein später Scheitelpunkt am Wurstcurb",
+      "fr": "va large, ne touche pas la première corde ; une corde tardive au vibreur saucisse", "es": "abre, no toques el primer vértice; un vértice tardío en el piano salchicha",
+      "it": "vai largo, non prendere la prima corda; una corda ritardata al salsicciotto", "pl": "jedź szeroko, nie bierz pierwszego wierzchołka; późny wierzchołek przy kiełbasce",
+      "ko": "넓게 가고 첫 에이펙스는 찍지 마세요; 소시지 연석에서 늦은 에이펙스", "ru": "иди широко, не бери первый апекс; поздний апекс у «колбасы»",
+      "pt": "abra, não pegue o primeiro ápice; um ápice tardio na zebra salsicha",
+      "ja": "外から入り、最初のエイペックスには触れず、ソーセージ縁石で遅いエイペックス"
+    }
+  },
+  "3": {
+    "brake": {
+      "nl": "geen duidelijk punt: zo'n twee derde van de laatste witte streep richting de kerb", "de": "kein klarer Punkt: etwa zwei Drittel vom letzten weißen Streifen Richtung Curb",
+      "fr": "pas de repère net : environ aux deux tiers entre la dernière bande blanche et le vibreur", "es": "sin referencia clara: a unos dos tercios desde la última franja blanca hacia el piano",
+      "it": "nessun riferimento chiaro: circa due terzi dopo l'ultima striscia bianca verso il cordolo", "pl": "bez wyraźnego punktu: około dwóch trzecich od ostatniego białego pasa w stronę tarki",
+      "ko": "뚜렷한 기준이 없어요: 마지막 흰 줄에서 연석 쪽으로 약 3분의 2 지점", "ru": "чёткого ориентира нет: примерно две трети от последней белой полосы к поребрику",
+      "pt": "sem referência clara: uns dois terços depois da última faixa branca em direção à zebra",
+      "ja": "明確な目印はありません。最後の白線から縁石へ向かう距離の約3分の2"
+    },
+    "apex": {
+      "nl": "vlak langs de worstkerb", "de": "direkt neben dem Wurstcurb", "fr": "juste le long du vibreur saucisse", "es": "justo al lado del piano salchicha",
+      "it": "proprio lungo il salsicciotto", "pl": "tuż przy kiełbasce", "ko": "소시지 연석 바로 옆", "ru": "вплотную к «колбасе»", "pt": "bem ao lado da zebra salsicha",
+      "ja": "ソーセージ縁石のすぐ横"
+    }
+  },
+  "4": {
+    "brake": {
+      "nl": "precies waar de korte baan op de hoofdbaan aansluit", "de": "genau da, wo die kurze Strecke auf die Hauptstrecke trifft", "fr": "pile là où le petit circuit rejoint le grand",
+      "es": "justo donde el trazado corto se une al principal", "it": "proprio dove il tracciato corto si unisce a quello principale", "pl": "dokładnie tam, gdzie krótka pętla łączy się z głównym torem",
+      "ko": "짧은 코스가 메인 코스와 만나는 바로 그 지점", "ru": "ровно там, где короткая трасса сходится с основной", "pt": "exatamente onde o traçado curto encontra o principal",
+      "ja": "ショートコースが本コースに合流する場所"
+    },
+    "apex": {
+      "nl": "mis de eerste apex, ga wijd en raak de tweede; houd de rem vast tijdens het sturen tot je de bocht kunt afmaken",
+      "de": "den ersten Scheitelpunkt auslassen, weit fahren und den zweiten treffen; die Bremse beim Lenken halten, bis du die Kurve abschließen kannst",
+      "fr": "rate la première corde, va large et prends la deuxième ; garde le frein en braquant jusqu'à pouvoir finir le virage",
+      "es": "sáltate el primer vértice, abre y toca el segundo; mantén el freno girando hasta poder cerrar la curva",
+      "it": "salta la prima corda, vai largo e prendi la seconda; tieni il freno sterzando finché puoi chiudere la curva",
+      "pl": "odpuść pierwszy wierzchołek, jedź szeroko i trafiaj drugi; trzymaj hamulec przy skręcaniu, aż będziesz gotów domknąć zakręt",
+      "ko": "첫 에이펙스는 놓치고 넓게 가서 두 번째를 찍어요; 코너를 마무리할 준비가 될 때까지 조향하면서 브레이크를 유지해요",
+      "ru": "пропусти первый апекс, иди широко и бери второй; держи тормоз в повороте, пока не сможешь его завершить",
+      "pt": "pule o primeiro ápice, abra e pegue o segundo; segure o freio virando até poder fechar a curva",
+      "ja": "最初のエイペックスを外し、外へ行って2つ目に触れます。旋回を終えられるまで舵を切りながらブレーキを残します"
+    },
+    "exit": {
+      "nl": "vol op het gas eruit en terug naar rechts", "de": "mit Leistung raus und zurück nach rechts", "fr": "accélère en sortie et reviens à droite",
+      "es": "acelera a la salida y vuelve a la derecha", "it": "gas in uscita e torna a destra", "pl": "z gazem na wyjściu i z powrotem w prawo",
+      "ko": "가속하면서 빠져나와 다시 오른쪽으로", "ru": "газом на выходе и обратно вправо", "pt": "acelere na saída e volte para a direita",
+      "ja": "全開で脱出し、右へ戻ります"
+    }
+  },
+  "5": {
+    "brake": {
+      "nl": "geen exact punt: net na het kleine oranje vat, op gevoel", "de": "kein genauer Punkt: kurz nach dem kleinen orangen Fass, nach Gefühl",
+      "fr": "pas de repère exact : juste après le petit baril orange, au feeling", "es": "sin referencia exacta: justo después del bidón naranja pequeño, a ojo",
+      "it": "nessun riferimento esatto: subito dopo il piccolo barile arancione, a sensazione", "pl": "bez dokładnego punktu: tuż za małą pomarańczową beczką, na wyczucie",
+      "ko": "정확한 기준 없음: 작은 주황색 통을 막 지나서 감으로", "ru": "точного ориентира нет: сразу за маленькой оранжевой бочкой, на ощущениях",
+      "pt": "sem referência exata: logo depois do barrilzinho laranja, no feeling",
+      "ja": "正確な目印はなく、小さなオレンジ色の樽のすぐ後を感覚で"
+    },
+    "apex": {
+      "nl": "trail braking naar de apex toe", "de": "Trail-Braking bis zum Scheitelpunkt", "fr": "freinage dégressif jusqu'à la corde", "es": "trail braking hacia el vértice",
+      "it": "trail braking fino alla corda", "pl": "trail braking do wierzchołka", "ko": "에이펙스까지 트레일 브레이킹", "ru": "трейл-брейкинг к апексу", "pt": "trail braking até o ápice",
+      "ja": "エイペックスまでトレイルブレーキング"
+    },
+    "exit": {
+      "nl": "loop niet wijd het gras in", "de": "nicht weit ins Gras", "fr": "ne pars pas large dans l'herbe", "es": "no te abras a la hierba",
+      "it": "non andare largo sull'erba", "pl": "nie wyjeżdżaj szeroko na trawę", "ko": "잔디로 밀려나지 마세요", "ru": "не уходи широко на траву", "pt": "não abra para a grama",
+      "ja": "外の草へ膨らまないように"
+    }
+  },
+  "6": {
+    "brake": {
+      "nl": "begin al te sturen voor het remmen, richt de auto op de bocht en vertraag terwijl je dichterbij komt",
+      "de": "schon vor dem Bremsen einlenken, das Auto auf die Kurve richten und beim Annähern verzögern",
+      "fr": "commence à tourner avant de freiner, pointe la voiture vers le virage et ralentis en approchant",
+      "es": "empieza a girar antes de frenar, apunta el coche a la curva y reduce al acercarte",
+      "it": "inizia a sterzare prima di frenare, punta la macchina verso la curva e rallenta avvicinandoti",
+      "pl": "zacznij skręcać przed hamowaniem, wyceluj autem w zakręt i zwalniaj, zbliżając się",
+      "ko": "브레이킹 전에 조향을 시작해서 차를 코너로 향하게 하고, 다가가며 감속해요",
+      "ru": "начни поворачивать до торможения, направь машину в поворот и сбрасывай скорость по мере приближения",
+      "pt": "comece a virar antes de frear, aponte o carro para a curva e reduza ao se aproximar",
+      "ja": "ブレーキ前から曲がり始め、車をコーナーへ向け、近づきながら減速します"
+    },
+    "apex": {
+      "nl": "blijf links voor een betere uitgang; de tweede worstkerb is de apex, en wie hem mist schiet wijd het zand in",
+      "de": "links bleiben für einen besseren Ausgang; der zweite Wurstcurb ist der Scheitelpunkt, wer ihn verpasst, fliegt weit ins Kiesbett",
+      "fr": "reste à gauche pour une meilleure sortie ; le deuxième vibreur saucisse est la corde, le rater t'envoie large dans le bac",
+      "es": "quédate a la izquierda para salir mejor; el segundo piano salchicha es el vértice, y si lo fallas acabas en la arena",
+      "it": "resta a sinistra per un'uscita migliore; il secondo salsicciotto è la corda, mancarlo ti manda largo nella sabbia",
+      "pl": "trzymaj się lewej dla lepszego wyjścia; druga kiełbaska to wierzchołek, a jeśli ją ominiesz, wylecisz w piach",
+      "ko": "더 좋은 탈출을 위해 왼쪽에 머물러요; 두 번째 소시지 연석이 에이펙스이고, 놓치면 모래로 밀려나요",
+      "ru": "держись левее для лучшего выхода; вторая «колбаса» и есть апекс, промахнёшься и улетишь в песок",
+      "pt": "fique à esquerda para sair melhor; a segunda zebra salsicha é o ápice, e errar leva você para a areia",
+      "ja": "より良い出口のため左に残ります。2つ目のソーセージ縁石がエイペックスで、外すと砂利へ膨らみます"
+    }
+  },
+  "7": {
+    "brake": {
+      "nl": "zo'n autolengte voorbij de witte lijn: eerst de auto richten, dan remmen met trail braking",
+      "de": "etwa eine Wagenlänge nach der weißen Linie: erst das Auto ausrichten, dann bremsen mit Trail-Braking",
+      "fr": "environ une longueur de voiture après la ligne blanche : pointe la voiture, puis freine en dégressif",
+      "es": "un coche de largo pasada la línea blanca: apunta el coche y luego frena con trail braking",
+      "it": "circa una macchina dopo la linea bianca: punta la macchina, poi frena in trail braking",
+      "pl": "około długości auta za białą linią: najpierw wyceluj, potem hamuj z trail brakingiem",
+      "ko": "흰 선을 차 한 대 길이쯤 지나서: 차를 먼저 향하게 한 뒤 트레일 브레이킹",
+      "ru": "примерно на корпус машины после белой линии: сначала направь машину, потом тормози с трейл-брейкингом",
+      "pt": "cerca de um carro depois da linha branca: aponte o carro e depois freie com trail braking",
+      "ja": "白線を車1台分ほど過ぎた位置。まず車を向け、それからブレーキを残して進入"
+    },
+    "apex": {
+      "nl": "de worstkerb", "de": "der Wurstcurb", "fr": "le vibreur saucisse", "es": "el piano salchicha", "it": "il salsicciotto",
+      "pl": "kiełbaska", "ko": "소시지 연석", "ru": "«колбаса»", "pt": "a zebra salsicha",
+      "ja": "ソーセージ縁石"
+    },
+    "exit": {
+      "nl": "een schone uitgang telt: er volgt een lang recht stuk", "de": "ein sauberer Ausgang zählt: eine lange Gerade folgt", "fr": "une sortie propre compte : une longue ligne droite suit",
+      "es": "una salida limpia importa: sigue una recta larga", "it": "un'uscita pulita conta: segue un lungo rettilineo", "pl": "czyste wyjście się liczy: dalej długa prosta",
+      "ko": "깔끔한 탈출이 중요해요: 긴 직선이 이어져요", "ru": "важен чистый выход: дальше длинная прямая", "pt": "uma saída limpa importa: vem uma reta longa",
+      "ja": "クリーンな出口が重要。長いストレートが続きます"
+    }
+  }
+}

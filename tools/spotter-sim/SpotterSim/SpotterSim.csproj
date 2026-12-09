@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Drives a simulated field round a 2D circuit through RaceSpotter (Core/Coaching), Max's spotter: who is alongside, slow
+       and stopped cars and accidents ahead, the cars around you in the pits. Recordings have no other cars, so the field is
+       made up here, with lanes, overtakes, pit stops, a stopped car and an accident; the frames go in at the app's 20 Hz with
+       jitter, and the exact positions give the truth to measure the latency against. Run from App: dotnet run, project
+       tools\spotter-sim\SpotterSim; -lang nl for Max's lines in a language. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>$(PitCrewToolFramework)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\PitCrew.Core\PitCrew.Core.csproj" />
+    <ProjectReference Include="..\..\..\PitCrew.Services\PitCrew.Services.csproj" />
+  </ItemGroup>
+</Project>

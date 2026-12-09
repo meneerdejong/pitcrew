@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../PitCrew.Services/Desktop/LinuxDurability.cs" Link="LinuxDurability.cs" /><Compile Include="../../PitCrew.Services/Desktop/LinuxSignedRelease.cs" Link="LinuxSignedRelease.cs" /><Compile Include="../../PitCrew.Services/Desktop/LinuxReleaseArchivePolicy.cs" Link="LinuxReleaseArchivePolicy.cs" /><Compile Include="../../PitCrew.Services/Desktop/LinuxStrictGzipStream.cs" Link="LinuxStrictGzipStream.cs" /></ItemGroup>
+</Project>

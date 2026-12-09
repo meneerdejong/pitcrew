@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- A stand-in for the Codex CLI, for tests without Codex installed or a ChatGPT login: it answers "login status",
+       refuses to run without PitCrew's safety flags, and talks MCP to PitCrew.Mcp exactly as Codex starts it.
+       Used by tools\ai-provider-test (AiChatService.CodexPath). -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+</Project>

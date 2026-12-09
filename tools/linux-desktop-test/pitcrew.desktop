@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=PitCrew
+Comment=Race engineer, telemetry and coaching
+Exec=pitcrew
+Icon=applications-games
+Terminal=false
+Categories=Game;Sports;
+StartupWMClass=PitCrew.Linux

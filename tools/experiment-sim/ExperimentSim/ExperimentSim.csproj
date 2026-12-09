@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Fase 0 van de proef van de week (Docs/PROEF-VAN-DE-WEEK.md): speelt opgenomen sessies af alsof het proeven waren
+       en meet of een verschil boven de ruis uitkomt. Draaien vanuit App:
+       dotnet run project tools\experiment-sim\ExperimentSim, met (optioneel) de opties erachter -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>$(PitCrewToolFramework)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\PitCrew.Core\PitCrew.Core.csproj" />
+    <ProjectReference Include="..\..\..\PitCrew.Services\PitCrew.Services.csproj" />
+  </ItemGroup>
+</Project>

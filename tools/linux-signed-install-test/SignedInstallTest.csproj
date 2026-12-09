@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>PitCrew.Linux</AssemblyName><Version>0.0.2</Version><AssemblyVersion>0.0.2.0</AssemblyVersion>
+    <ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Baseline/**/*.cs" />
+    <Compile Remove="Future/**/*.cs" />
+    <Compile Include="../../PitCrew.Services/Desktop/LinuxSignedRelease.cs" Link="LinuxSignedRelease.cs" />
+    <Compile Include="../linux-managed-install-test/ManagedInstallPrototype.cs" Link="ManagedInstallPrototype.cs" />
+    <ProjectReference Include="Baseline/Baseline.csproj" ReferenceOutputAssembly="false" />
+    <ProjectReference Include="Future/Future.csproj" ReferenceOutputAssembly="false" />
+  </ItemGroup>
+  <Target Name="CopySyntheticBaseline" AfterTargets="Build">
+    <Copy SourceFiles="$(MSBuildThisFileDirectory)Baseline/bin/$(Configuration)/net10.0/PitCrew.Linux.dll" DestinationFiles="$(OutDir)baseline-fixture.dll" />
+    <Copy SourceFiles="$(MSBuildThisFileDirectory)Future/bin/$(Configuration)/net10.0/PitCrew.Linux.dll" DestinationFiles="$(OutDir)future-fixture.dll" />
+  </Target>
+</Project>

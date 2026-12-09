@@ -1,0 +1,11 @@
+// Config version
+version : 1
+
+// Default configuration. The real settings (race director, chat, vote, welcome) come from the PitCrew admin page:
+// the PitCrew DS agent on this PC fetches them and writes <output_dir>/settings.json, which the addon reads.
+config : {
+
+	// Folder (relative to the server folder) for settings.json (from the agent) and state.json (for the PitCrew app).
+	// It must exist: the server's Lua cannot create folders. The installer makes it.
+	"output_dir" : "lua_output/pitcrew",
+}

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Runs the real championship and career code (PitCrew.Core.Championship) without the app and without AMS2: seasons and
+       careers with made-up players of a known level, many times over, and checks what must always hold. With the ai-laps
+       option it reads the AI laps the app logged (table ai_laps) instead. Run from App: dotnet run, project
+       tools/champ-sim/ChampSim -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>$(PitCrewToolFramework)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\PitCrew.Core\PitCrew.Core.csproj" />
+    <ProjectReference Include="..\..\..\PitCrew.Services\PitCrew.Services.csproj" />
+  </ItemGroup>
+</Project>

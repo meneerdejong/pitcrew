@@ -1,0 +1,32 @@
+{
+  "track": "Donington Park (National)",
+  "games": {"ams2": ["Donington_Nat", "Donington_GP"], "ac": []},
+  "length_km": 3.2,
+  "character": "Flowing, undulating, flat kerbs almost everywhere; three exits decide the lap: Redgate (onto flat Hollywood/Craner), Coppice (longest straight) and Goddards (start-finish). Offline the track is dirty and slippery.",
+  "corners": [
+    {"n": 1, "name": "Redgate", "kind": "slowest corner, more than 90 degrees right", "gear": "2",
+     "brake": "end of the pit wall and the armco on the left; light cars use the hatching of the pit exit (Radical just after its triangle point)",
+     "apex": "stay left, turn in just after the end of the pit lane, build steering gradually; apex where the emergency access road meets the kerb; flat inside kerb",
+     "exit": "critical: Hollywood is flat, so straighten early, power, all of the flat exit kerb"},
+    {"n": 2, "name": "Hollywood / Craner Curves", "kind": "flat left, then a very fast downhill right-left", "gear": "5",
+     "brake": "aero cars flat; saloon and GT cars a very light brake or lift, never a stab",
+     "apex": "Hollywood apex just after the kerb (worn grass gives it away); run parallel to the straight right-hand white line; Craner apex later than you'd expect",
+     "exit": "let the car move only to about the middle of the road: further right ruins the Old Hairpin (and offline is dirty)"},
+    {"n": 3, "name": "Old Hairpin", "kind": "quick right", "gear": "3",
+     "brake": "drive diagonally across the track with a straight wheel, turn in quite early just before the end of the left kerb",
+     "apex": "inside kerb, as much as legal; a little rotation is fine",
+     "exit": "don't take the first part of the exit kerb (the track comes back sharply and you'd run onto grass); meet the kerb a long way along"},
+    {"n": 4, "name": "Schwantz Curve / McLeans", "kind": "flat left used as a braking area, then a right", "gear": "3",
+     "brake": "straight-line Schwantz; keep right on the kerb and leave it 10-15 m before its end; drive to the centre/left quarter (not the left white line) and brake hard",
+     "apex": "don't be drawn to the first part of the kerb: the kerb kinks out again, the real apex is the second part",
+     "exit": "a dip in the surface on exit kicks the rear out under power: be ready", "mistakes": ["turning into Schwantz too early leaves you too far right for McLeans"]},
+    {"n": 5, "name": "Coppice", "kind": "uphill blind right onto the longest straight", "gear": "3",
+     "brake": "the left kerb is the best reference; uphill braking lets you brake later; ease off over the brow",
+     "apex": "turn in as the left kerb ends and the apex comes into view; all the blue-white kerb, not the newer green kerb (lump at its start)",
+     "exit": "the most important exit: let the car out only three quarters of the way across at first (too wide runs out of road and forces a lift)"},
+    {"n": 6, "name": "Goddards", "kind": "right-left chicane onto start-finish", "gear": "2",
+     "brake": "references are far away: the start of the GP chicane's outside kerb (early), then the end of the building on the right",
+     "apex": "all the blue-white kerb, not the 20 cm sausage kerb; middle of the road between the two parts",
+     "exit": "the chicane throws you out early; nasty bump at the start of the exit kerb; no concrete beyond the kerb: straight onto grass, pit wall close"}
+  ]
+}

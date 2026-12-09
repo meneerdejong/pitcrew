@@ -1,0 +1,68 @@
+{
+  "os": "Ubuntu 26.04.1 LTS",
+  "architecture": "X64",
+  "passed": 12,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Start samples are durably saved before finishing",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A completed round retains both raw start samples and exact before/after snapshots",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A replacement season preserves the original immutable round and event identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "After process restart even the same session ID cannot reattach unverified start evidence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Joining after the observed start does not manufacture start evidence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Other games and frames inconsistent with the active game never produce AMS2 evidence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Unknown starters are retained and never described as a matched field",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A different recording session never inherits an older start observation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A failed observation write keeps the local result without inventing evidence",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A failed replacement after a race restart cannot revive the earlier observation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Failed deletion and replacement cannot revive old evidence after a same-ID restart",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A changed field across the transition remains visible and is not marked as matching",
+      "passed": true,
+      "detail": null
+    }
+  ]
+}

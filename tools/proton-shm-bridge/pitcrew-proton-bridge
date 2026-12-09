@@ -1,0 +1,99 @@
+#!/usr/bin/env bash
+set -euo pipefail
+umask 077
+
+fail() { printf '%s\n' "$*" >&2; exit 2; }
+usage() {
+  printf '%s\n' 'Usage: pitcrew-proton-bridge --proton /path/to/Proton/proton --compat-data /path/to/steamapps/compatdata/APPID --steam-root /path/to/Steam [--group all|ams2|ac|acr|acevo|lmu|rr]'
+  printf '%s\n' 'Run alongside the game using its exact existing compatibility data and Proton build. No game is launched.'
+}
+proton= compat_data=${STEAM_COMPAT_DATA_PATH:-} steam_root=${STEAM_COMPAT_CLIENT_INSTALL_PATH:-} group=all
+while [[ $# -gt 0 ]]; do
+  case "$1" in
+    --proton|--compat-data|--steam-root|--group)
+      [[ $# -ge 2 ]] || fail "Missing value for $1"
+      case "$1" in --proton) proton=$2 ;; --compat-data) compat_data=$2 ;; --steam-root) steam_root=$2 ;; --group) group=$2 ;; esac
+      shift 2 ;;
+    --help|-h) usage; exit 0 ;;
+    *) fail "Unknown argument: $1" ;;
+  esac
+done
+case "$group" in all|ams2|ac|acr|acevo|lmu|rr) ;; *) fail 'Unknown game group.' ;; esac
+[[ -n "$compat_data" && -d "$compat_data/pfx" ]] || fail 'Choose the existing compatibility-data directory of the running game (containing pfx).'
+[[ -n "$steam_root" && -d "$steam_root" ]] || fail 'The Steam client installation path is required.'
+compat_data=$(realpath -e -- "$compat_data")
+steam_root=$(realpath -e -- "$steam_root")
+prefix=$(realpath -e -- "$compat_data/pfx")
+if [[ -n "${WINEPREFIX:-}" ]]; then
+  [[ -d "$WINEPREFIX" ]] || fail 'WINEPREFIX does not exist.'
+  [[ "$(realpath -e -- "$WINEPREFIX")" == "$prefix" ]] || fail 'WINEPREFIX points to another game; refusing to start in the wrong prefix.'
+fi
+if [[ -z "$proton" ]]; then
+  IFS=: read -r -a tool_paths <<< "${STEAM_COMPAT_TOOL_PATHS:-}"
+  for tool in "${tool_paths[@]}"; do
+    if [[ -f "$tool/proton" ]]; then
+      [[ -z "$proton" ]] || fail 'Multiple Proton tools were found; choose --proton explicitly.'
+      proton=$tool/proton
+    fi
+  done
+fi
+[[ -n "$proton" && -f "$proton" && -x "$proton" ]] || fail 'Choose the exact Proton executable used by this game.'
+proton=$(realpath -e -- "$proton")
+base=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd -P)
+helper=$base/pitcrew-proton-bridge.exe
+if [[ ! -f "$helper" ]]; then helper=$base/bin/pitcrew-proton-bridge.exe; fi
+[[ -f "$helper" ]] || fail 'The bundled Windows bridge executable is missing; run build.sh before packaging.'
+[[ -d /dev/shm && -w /dev/shm ]] || fail '/dev/shm is not writable.'
+command -v flock >/dev/null || fail 'The flock utility is required.'
+command -v timeout >/dev/null || fail 'The coreutils timeout utility is required.'
+# State belongs to the Linux user, just like the exclusive publisher lock. This
+# lets a different game prefix recover our proven stale inodes after SIGKILL.
+owner=$(printf 'PitCrew Linux bridge user %s' "$(id -u)" | sha256sum)
+owner=${owner%% *}
+state=/dev/shm/.pitcrew-bridge-$owner
+[[ ! -L "$state" ]] || fail 'The bridge state directory must not be a symlink.'
+mkdir -m 700 -p -- "$state"
+[[ -O "$state" && ! -L "$state" ]] || fail 'The bridge state directory is not owned by this user.'
+chmod 700 -- "$state"
+# One publisher per Linux user: different Wine prefixes must not overwrite the same raw map names.
+lock=/dev/shm/.pitcrew-bridge-lock-$(id -u)
+[[ ! -L "$lock" ]] || fail 'The bridge lock must not be a symlink.'
+exec 9>"$lock"
+[[ -O "$lock" ]] || fail 'The bridge lock is not owned by this user.'
+flock -n 9 || fail 'Another PitCrew telemetry bridge is already active for this user.'
+run_dir=$(mktemp -d "$state/run-XXXXXXXX")
+stop_file=$run_dir/stop
+windows_stop="Z:${stop_file//\//\\}"
+child=
+cleanup() {
+  trap - EXIT INT TERM
+  if [[ -n "$child" ]]; then
+    : > "$stop_file"
+    for _ in {1..50}; do kill -0 "$child" 2>/dev/null || break; sleep .1; done
+    if kill -0 "$child" 2>/dev/null; then
+      kill -TERM "$child" 2>/dev/null || true
+      for _ in {1..10}; do kill -0 "$child" 2>/dev/null || break; sleep .1; done
+      if kill -0 "$child" 2>/dev/null; then kill -KILL "$child" 2>/dev/null || true; fi
+    fi
+    wait "$child" 2>/dev/null || true
+  fi
+  if timeout 8 "$proton" run "$helper" --owner "$owner" --cleanup-only >/dev/null 2>&1; then
+    rm -f -- "$stop_file"
+    rmdir -- "$run_dir" 2>/dev/null || true
+    rmdir -- "$state" 2>/dev/null || true
+  fi
+}
+trap cleanup EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+export STEAM_COMPAT_DATA_PATH="$compat_data"
+export STEAM_COMPAT_CLIENT_INSTALL_PATH="$steam_root"
+export WINEPREFIX="$prefix"
+"$proton" run "$helper" --group "$group" --owner "$owner" --stop-file "$windows_stop" &
+child=$!
+set +e
+wait "$child"
+status=$?
+set -e
+child=
+exit "$status"

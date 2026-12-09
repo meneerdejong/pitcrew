@@ -1,0 +1,30 @@
+{
+  "track": "Mugello",
+  "games": {"ac": ["ks_mugello"], "acc": [], "ams2": [], "lmu": []},
+  "length_km": 5.2,
+  "character": "Fast and flowing, built of linked pairs where the first corner sets up the second: be slightly under the limit in the first and keep a tight line for the exit of the second. Low-wing, front-biased aero makes the rear loose in fast corners, which helps rotation through Arrabbiata. The last corner leads onto a very long straight.",
+  "corners": [
+    {"n": 1, "name": "San Donato (Turn 1)", "kind": "heavy-braking right", "gear": "1",
+     "brake": "hard just before the 100 board", "apex": "late apex with very delicate steering",
+     "exit": "put the power down while staying tight - going wide ruins the run to turn 2"},
+    {"n": 2, "name": "Luco-Poggio Secco (Turns 2-3)", "kind": "left-right pair",
+     "brake": "just after the start of the outside kerb, a gentle squeeze to scrub speed and load the nose",
+     "apex": "patience: a tight line through 2 to set up a fast exit from 3", "exit": "doing this well makes the rest of the section easy"},
+    {"n": 4, "name": "Materassi-Borgo San Lorenzo (Turns 4-5)", "kind": "left-right pair", "brake": "at the 50 board",
+     "apex": "slightly under the limit in the left - any slide compromises the right, one of the most important corners", "exit": "treat them like 2-3"},
+    {"n": 6, "name": "Casanova-Savelli (Turns 6-7)", "kind": "fast left-right", "brake": "gently around the end of the access-road wall on the left",
+     "apex": "very gentle steering, open the line", "exit": "the rear can be loose at mid-high speed"},
+    {"n": 8, "name": "Arrabbiata 1-2 (Turns 8-9)", "kind": "very fast rights",
+     "brake": "use all the track on entry; roll off the throttle gently after turn-in for smooth extra rotation (a shorter lift for the second)",
+     "apex": "throttle as soon as you can see the exit", "exit": "aim for the outside kerbs"},
+    {"n": 10, "name": "Scarperia-Palagio (Turns 10-11)", "kind": "right-left", "gear": "2",
+     "brake": "never take the inside kerb on entry; brake hard in a straight line about two car lengths into the outside kerb",
+     "apex": "come off the brakes while turning in; very patient on throttle between the two - just maintain speed",
+     "exit": "save the hard acceleration for the exit of the left"},
+    {"n": 12, "name": "Correntaio (Turn 12)", "kind": "tricky right", "brake": "diagonally, as soon as the ambulance on the left disappears behind the A-pillar",
+     "apex": "very late apex with a little brake pressure held"},
+    {"n": 15, "name": "Bucine (final)", "kind": "final right onto the main straight", "brake": "diagonally, between the 100 and 50 boards",
+     "apex": "late apex as at Correntaio", "exit": "the cleanest exit of the lap - a massive straight follows; easy to understeer off under power"}
+  ],
+  "summary": "Late apex and a tight exit at San Donato; under the limit in the first of each pair; smooth lift-rotation through Arrabbiata; patience between Scarperia and Palagio; late apexes and a clean exit at Correntaio and Bucine."
+}

@@ -1,0 +1,18 @@
+{
+  "track": "Thruxton",
+  "games": {"ams2": ["Thruxton"], "ac": [], "acc": [], "lmu": []},
+  "length_km": 3.8,
+  "character": "Very fast airfield circuit where most corners are flat or near flat and bravery counts; time is lost in the few braking zones. Thin source: a 90-second BTCC onboard with rough audio.",
+  "corners": [
+    {"n": 1, "name": "Allard", "kind": "very fast right", "apex": "one of the scariest corners: a little left first, keep a bit inside, back to full throttle"},
+    {"n": 2, "name": "Complex (Campbell, Cobb, Seagrave)", "kind": "left-right sequence", "gear": "3",
+     "brake": "a lot of time here: brake really hard", "apex": "smack over the first kerb, then a little left; the kerbs hurt the tyres", "exit": "flat through the final right"},
+    {"n": 4, "name": "Noble", "kind": "fast left", "apex": "a small lift to get the nose in; the car moves around - keep it steady"},
+    {"n": 5, "name": "Goodwood", "kind": "fast right", "gear": "5", "apex": "watch the inside kerb", "exit": "straight back to full throttle"},
+    {"n": 6, "name": "Church", "kind": "very fast right", "gear": "6", "apex": "flat in sixth"},
+    {"n": 7, "name": "Brooklands", "kind": "left", "brake": "brake into the compression, then back to full throttle"},
+    {"n": 8, "name": "Club chicane", "kind": "final chicane", "gear": "3",
+     "brake": "the marshal post on the left as reference", "apex": "smack the kerb on the right, then over on the left", "exit": "as clean as you can onto the throttle"}
+  ],
+  "summary": "Commit through Allard and Church; brake hard for the Complex; small lift at Noble; a clean exit out of the Club chicane."
+}

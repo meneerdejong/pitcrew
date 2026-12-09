@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Checks the embedded track guides (Core/Coaching/TrackGuides): every guide is in the index, every game track name a guide
+       lists finds that guide (no clashes between keys), and every guide gives prompt text.
+       Run from App: dotnet run, project tools\guide-check\GuideCheck. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>$(PitCrewToolFramework)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\PitCrew.Core\PitCrew.Core.csproj" />
+  </ItemGroup>
+</Project>

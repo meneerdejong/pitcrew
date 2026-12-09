@@ -1,0 +1,126 @@
+{
+  "1": {
+    "apex": {
+      "nl": "glad, je loopt makkelijk wijd", "de": "rutschig, du wirst leicht weit getragen", "fr": "glissant, tu élargis facilement",
+      "es": "resbaladizo, es fácil abrirse", "it": "scivoloso, è facile allargare", "pl": "ślisko, łatwo wynosi cię szeroko",
+      "ko": "미끄러워서 쉽게 바깥으로 밀려요", "ru": "скользко, легко вынести наружу", "pt": "escorregadio, é fácil abrir demais",
+      "ja": "滑りやすく、簡単に膨らみます"
+    },
+    "exit": {
+      "nl": "maximale snelheid en vaart bij het uitkomen: er volgt een heel lang recht stuk",
+      "de": "maximale Geschwindigkeit und Schwung am Ausgang: danach kommt eine sehr lange Gerade",
+      "fr": "vitesse et élan maximum en sortie : une très longue ligne droite suit",
+      "es": "máxima velocidad e inercia a la salida: sigue una recta muy larga",
+      "it": "massima velocità e slancio in uscita: segue un rettilineo lunghissimo",
+      "pl": "maksymalna prędkość i rozpęd na wyjściu: dalej jest bardzo długa prosta",
+      "ko": "탈출 속도와 탄력을 최대로: 아주 긴 직선이 이어져요",
+      "ru": "максимум скорости и разгона на выходе: дальше очень длинная прямая",
+      "pt": "velocidade e embalo máximos na saída: vem uma reta muito longa",
+      "ja": "出口の速度と勢いを最大にします。非常に長いストレートが続きます"
+    }
+  },
+  "2": {
+    "apex": {
+      "nl": "een iets latere apex; raak de binnenkerb niet", "de": "ein etwas späterer Scheitelpunkt; den inneren Curb nicht berühren",
+      "fr": "une corde un peu plus tardive ; ne touche pas le vibreur intérieur", "es": "un vértice algo más tardío; no toques el piano interior",
+      "it": "una corda un po' più ritardata; non toccare il cordolo interno", "pl": "nieco późniejszy wierzchołek; nie dotykaj wewnętrznej tarki",
+      "ko": "에이펙스를 조금 늦게; 안쪽 연석은 밟지 마세요", "ru": "чуть более поздний апекс; не задевай внутренний поребрик",
+      "pt": "um ápice um pouco mais tardio; não toque na zebra interna",
+      "ja": "少し遅いエイペックス。内側縁石には触れません"
+    },
+    "exit": {
+      "nl": "de uitloopzone vergeeft minder; niet te vroeg op het gas", "de": "die Auslaufzone verzeiht weniger; nicht zu früh aufs Gas",
+      "fr": "le dégagement pardonne moins ; pas trop tôt sur les gaz", "es": "la escapatoria perdona menos; no aceleres demasiado pronto",
+      "it": "la via di fuga perdona meno; non dare gas troppo presto", "pl": "pobocze mniej wybacza; nie wciskaj gazu za wcześnie",
+      "ko": "런오프가 덜 관대해요; 너무 일찍 가속하지 마세요", "ru": "зона вылета прощает меньше; не спеши с газом",
+      "pt": "a área de escape perdoa menos; não acelere cedo demais",
+      "ja": "ランオフには余裕がありません。アクセルを早く踏みすぎないこと"
+    }
+  },
+  "3": {
+    "brake": {
+      "nl": "laat remmen, de auto laten draaien en de natuurlijke slip van de achterkant hem rond laten duwen",
+      "de": "spät bremsen, das Auto eindrehen und den natürlichen Schlupf hinten es herumschieben lassen",
+      "fr": "freine tard, fais pivoter la voiture et laisse la glisse naturelle de l'arrière la pousser",
+      "es": "frena tarde, haz rotar el coche y deja que el deslizamiento natural de la trasera lo empuje",
+      "it": "frena tardi, fai ruotare la macchina e lascia che lo scivolamento naturale del posteriore la spinga",
+      "pl": "hamuj późno, obróć auto i pozwól naturalnemu poślizgowi tyłu je dopchnąć",
+      "ko": "늦게 브레이킹하고 차를 돌린 뒤, 뒤쪽의 자연스러운 미끄러짐이 차를 돌려주게 두세요",
+      "ru": "тормози поздно, поверни машину и дай естественному скольжению зада довернуть её",
+      "pt": "freie tarde, gire o carro e deixe o deslize natural da traseira empurrá-lo",
+      "ja": "遅くブレーキし、車を回してリアの自然な滑りで向きを変えます"
+    },
+    "exit": {
+      "nl": "maximale snelheid eruit, dat scheelt zo'n halve seconde", "de": "maximale Geschwindigkeit raus, das ist etwa eine halbe Sekunde wert",
+      "fr": "vitesse maximale en sortie, ça vaut environ une demi-seconde", "es": "máxima velocidad al salir, vale como medio segundo",
+      "it": "massima velocità in uscita, vale circa mezzo secondo", "pl": "maksymalna prędkość na wyjściu, to około pół sekundy",
+      "ko": "최대 속도로 빠져나와요, 약 0.5초 차이예요", "ru": "максимум скорости на выходе, это около полсекунды",
+      "pt": "velocidade máxima na saída, vale cerca de meio segundo",
+      "ja": "出口速度を最大にすると約0.5秒の差になります"
+    }
+  },
+  "4": {
+    "brake": {
+      "nl": "rem zodra je over de top bent", "de": "brems, sobald du über die Kuppe bist", "fr": "freine dès que tu passes la bosse",
+      "es": "frena en cuanto pasas el cambio de rasante", "it": "frena appena superato il dosso", "pl": "hamuj, gdy tylko przejedziesz szczyt",
+      "ko": "언덕을 넘자마자 브레이킹해요", "ru": "тормози, как только перевалил гребень", "pt": "freie assim que passar a lombada",
+      "ja": "頂上を越えたらすぐブレーキ"
+    },
+    "apex": {
+      "nl": "raak de binnenkerb NIET, anders loop je wijd en is de ronde weg", "de": "den inneren Curb NICHT berühren, sonst wirst du weit getragen und die Runde ist weg",
+      "fr": "ne touche SURTOUT PAS le vibreur intérieur, sinon tu élargis et le tour est perdu", "es": "NO toques el piano interior, o te abres y pierdes la vuelta",
+      "it": "NON toccare il cordolo interno, altrimenti allarghi e il giro è perso", "pl": "NIE dotykaj wewnętrznej tarki, bo wyniesie cię i okrążenie przepadnie",
+      "ko": "안쪽 연석은 절대 밟지 마세요, 밀려나서 랩을 잃어요", "ru": "НЕ задевай внутренний поребрик, иначе вынесет и круг потерян",
+      "pt": "NÃO toque na zebra interna, ou você abre e perde a volta",
+      "ja": "内側縁石には絶対に触れません。触れると膨らんでラップを失います"
+    }
+  },
+  "5": {
+    "apex": {
+      "nl": "hetzelfde: geen binnenkerb; iets langer, en de uitgang is glad, dus blijf van de uitgangskerbs af",
+      "de": "dasselbe: kein innerer Curb; etwas länger, und der Ausgang ist rutschig, also bleib von den Ausgangscurbs weg",
+      "fr": "pareil : pas de vibreur intérieur ; un peu plus long, sortie glissante, reste loin des vibreurs de sortie",
+      "es": "igual: nada de piano interior; algo más larga y con salida resbaladiza, aléjate de los pianos de salida",
+      "it": "uguale: niente cordolo interno; un po' più lunga e con uscita scivolosa, stai lontano dai cordoli in uscita",
+      "pl": "to samo: bez wewnętrznej tarki; trochę dłuższy, śliskie wyjście, trzymaj się z dala od tarek na wyjściu",
+      "ko": "마찬가지로 안쪽 연석은 안 돼요; 조금 더 길고 탈출이 미끄러우니 탈출 연석도 피하세요",
+      "ru": "то же самое: без внутреннего поребрика; чуть длиннее, выход скользкий, держись подальше от поребриков на выходе",
+      "pt": "o mesmo: nada de zebra interna; um pouco mais longa e com saída escorregadia, fique longe das zebras de saída",
+      "ja": "同様に内側縁石は使いません。少し長いコーナーで、出口は滑るため出口縁石も避けます"
+    }
+  },
+  "6": {
+    "exit": {
+      "nl": "een snellere uitgang dan je denkt: op tijd op het gas, maar te vroeg brengt je wijd in het gras",
+      "de": "ein schnellerer Ausgang, als es aussieht: rechtzeitig aufs Gas, aber zu früh trägt dich weit ins Gras",
+      "fr": "une sortie plus rapide qu'il n'y paraît : remets les gaz assez tôt, mais trop tôt t'envoie dans l'herbe",
+      "es": "una salida más rápida de lo que parece: acelera a tiempo, pero demasiado pronto te lleva a la hierba",
+      "it": "un'uscita più veloce di quanto sembri: gas in tempo, ma troppo presto ti porta largo sull'erba",
+      "pl": "szybsze wyjście, niż się wydaje: gaz w porę, ale za wcześnie wyniesie cię na trawę",
+      "ko": "보기보다 빠른 탈출: 충분히 일찍 가속하되, 너무 이르면 잔디로 밀려나요",
+      "ru": "выход быстрее, чем кажется: газ вовремя, но слишком рано вынесет на траву",
+      "pt": "uma saída mais rápida do que parece: acelere a tempo, mas cedo demais leva você para a grama",
+      "ja": "思うより速く脱出できます。適切なタイミングでアクセルを開けますが、早すぎると外の草へ膨らみます"
+    }
+  },
+  "7": {
+    "brake": {
+      "nl": "verlies niet te veel snelheid in de rechter ervoor; vrij laat remmen", "de": "verlier in der Rechtskurve davor nicht zu viel Tempo; ziemlich spät bremsen",
+      "fr": "ne perds pas trop de vitesse dans le droite d'avant ; freine assez tard", "es": "no pierdas demasiada velocidad en la derecha anterior; frena bastante tarde",
+      "it": "non perdere troppa velocità nella destra prima; frena piuttosto tardi", "pl": "nie trać za dużo prędkości w prawym zakręcie przed nim; hamuj dość późno",
+      "ko": "그 앞 오른쪽 코너에서 속도를 너무 잃지 말고; 꽤 늦게 브레이킹해요", "ru": "не теряй много скорости в правом перед ним; тормози довольно поздно",
+      "pt": "não perca muita velocidade na direita antes; freie bem tarde",
+      "ja": "手前の右で速度を失いすぎず、かなり遅くブレーキ"
+    },
+    "apex": {
+      "nl": "late apex", "de": "später Scheitelpunkt", "fr": "corde tardive", "es": "vértice tardío", "it": "corda ritardata",
+      "pl": "późny wierzchołek", "ko": "늦은 에이펙스", "ru": "поздний апекс", "pt": "ápice tardio",
+      "ja": "遅いエイペックス"
+    },
+    "exit": {
+      "nl": "zo het rechte stuk op", "de": "auf die Start-Ziel-Gerade", "fr": "vers la ligne droite principale", "es": "hacia la recta principal",
+      "it": "sul rettilineo principale", "pl": "na prostą startową", "ko": "메인 직선으로", "ru": "на главную прямую", "pt": "para a reta principal",
+      "ja": "そのままストレートへ"
+    }
+  }
+}

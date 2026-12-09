@@ -1,0 +1,1863 @@
+{
+  "_notes": "AI championship drivers per language. Entry N belongs to archetype N in SeedData.cs (same skills in every language, so every field is equally strong); only name, role and story differ. Names are fictional and in Latin letters (AMS2 shows and reports them; ko/ru romanised), roles and stories in the language itself.",
+  "nl": {
+    "country": "NLD",
+    "drivers": [
+      {
+        "name": "Lars van der Berg",
+        "role": "De Veteraan",
+        "story": "38 jaar. Buitengewoon ervaren, extreem constant onder alle omstandigheden en een rots in de branding."
+      },
+      {
+        "name": "Milan de Jong",
+        "role": "Het Ruwe Talent",
+        "story": "20 jaar. Razendsnel in de kwalificatie en agressief bij het inhalen, maar maakt onder druk af en toe een fout."
+      },
+      {
+        "name": "Sven Bakker",
+        "role": "Het Kanon",
+        "story": "Beroemd om zijn compromisloze inhaalacties. Maximale agressie, laat zich niet zomaar voorbijrijden."
+      },
+      {
+        "name": "Jasper Hoogendoorn",
+        "role": "Kwalificatie-Koning",
+        "story": "Perst er op verse banden altijd een bizarre ronde uit, maar worstelt in de race soms met zware brandstof."
+      },
+      {
+        "name": "Niek Lindeman",
+        "role": "De Tacticus",
+        "story": "Rijdt puur op verstand. Spaart banden en brandstof als geen ander en slaat genadeloos toe tijdens pitstops."
+      },
+      {
+        "name": "Bram van Leeuwen",
+        "role": "Regenspecialist",
+        "story": "Gemiddeld op een droge baan, maar verandert in een onverslaanbare meester zodra het begint te regenen."
+      },
+      {
+        "name": "Ruben 's-Gravenmade",
+        "role": "De Simracer",
+        "story": "Overgestapt uit de e-sports. Rijdt chirurgisch strakke en constante lijnen, maar zoekt nog naar vertrouwen in fysieke duels."
+      },
+      {
+        "name": "Luuk Zonneveld",
+        "role": "Rookie van het Jaar",
+        "story": "Wild en onvoorspelbaar. Kan op een goede dag zomaar naar het podium rijden, maar kent ook diepe dalen."
+      },
+      {
+        "name": "Stijn Meijer",
+        "role": "Mr. Consistency",
+        "story": "Valt zelden op in de samenvattingen, maar finisht dankzij nul fouten vrijwel elke race solide in de punten."
+      },
+      {
+        "name": "Floris van Dieren",
+        "role": "Pechvogel",
+        "story": "Snel genoeg voor de top 5, maar wordt met regelmaat achtervolgd door mechanische pech en vreemde incidenten."
+      },
+      {
+        "name": "Thijs Visser",
+        "role": "Middenveld Strijder",
+        "story": "Geeft geen millimeter ruimte op de baan. IJzersterk in verdedigen; hard tegen hard maar eerlijk."
+      },
+      {
+        "name": "Niels Kuipers",
+        "role": "Endurance Specialist",
+        "story": "Hoe langer de race duurt, hoe sneller hij wordt. Buitengewoon fysieke conditie en bliksemsnelle startreacties."
+      },
+      {
+        "name": "Joost de Ruiter",
+        "role": "Koude Kikker",
+        "story": "Laat zich door niets of niemand gek maken. Ongevoelig voor druk van achteren en behoudt altijd de rust."
+      },
+      {
+        "name": "Koen Wessels",
+        "role": "Bandenfluisteraar",
+        "story": "Rijdt extreem vloeiend. Zorgt steevast dat zijn banden 5 ronden langer meegaan dan bij de directe concurrentie."
+      },
+      {
+        "name": "Martijn Evers",
+        "role": "Street Circuit Specialist",
+        "story": "Excelleert op krappe banen waar muren dichtbij staan. Nul angst voor de opvangrail en uiterst precies."
+      },
+      {
+        "name": "Gijs van Amstel",
+        "role": "Korte Banen Specialist",
+        "story": "IJzersterk op technische, korte circuits. Hanteert een hele directe stuurstijl."
+      },
+      {
+        "name": "Bas Hendriks",
+        "role": "Clean Air Specialist",
+        "story": "Vliegt zodra hij vrije baan voor zich heeft, maar verliest veel ritme wanneer hij vastzit in het verkeer."
+      },
+      {
+        "name": "Wouter Bos",
+        "role": "Kartkampioen",
+        "story": "Oud-kartkampioen. Pakt bij de start steevast 2 of 3 posities dankzij razendsnelle reacties, maar zakt later wat weg."
+      },
+      {
+        "name": "Timon Klaassen",
+        "role": "De Analist",
+        "story": "Extreem bezig met afstellingen en data. Kent een wisselvallig seizoen omdat hij soms te veel blijft zoeken."
+      },
+      {
+        "name": "Rens Mulder",
+        "role": "Stugge Verdediger",
+        "story": "Moeilijk voorbij te steken. Neemt soms te veel risico met verdedigen en krijgt af en toe een straf."
+      },
+      {
+        "name": "Daan Schipper",
+        "role": "Omzichtige Overlever",
+        "story": "Houdt zijn auto altijd heel. Blijft bewust uit het gedrang in bocht 1 en profiteert van de uitvallers voor hem."
+      },
+      {
+        "name": "Kester de Wit",
+        "role": "Mentaal Gevoelig",
+        "story": "Enorm snel als het meezit, maar een enkele crash of tegenslag kost hem drie races aan zelfvertrouwen."
+      },
+      {
+        "name": "Olav Hermans",
+        "role": "Oude Stempel",
+        "story": "Rijdt puur op gevoel zonder al te veel data. Neiging tot verremmen bij het ingaan van de bocht."
+      },
+      {
+        "name": "Joris Veenstra",
+        "role": "Sprint Specialist",
+        "story": "Kwalificeert verrassend goed en vecht fel in de openingsronden, maar verliest gaandeweg de race tempo."
+      },
+      {
+        "name": "Pim van Schaik",
+        "role": "Behoedzame Stoïcijn",
+        "story": "Neemt geen enkel onnodig risico. Vrijwel altijd schadevrij over de finish, al mist hij daardoor soms de aansluiting."
+      },
+      {
+        "name": "Robin Groen",
+        "role": "De Pay-Driver",
+        "story": "Binnengekomen dankzij royale sponsorgelden. Wisselt verrassend snelle sectoren af met knullige spinpartijen."
+      },
+      {
+        "name": "Quint van Dijk",
+        "role": "De Benjamin",
+        "story": "18 jaar en de jongste van het veld. Buitengewoon leergierig en wordt met elke race een fractie sneller."
+      },
+      {
+        "name": "Stef Blok",
+        "role": "Dienstbare Veteraan",
+        "story": "Ervaren achterhoedrijder. Zeer hoffelijk bij blauwe vlaggen; verstoort het gevecht aan de kop van het veld nooit."
+      },
+      {
+        "name": "Maarten Kool",
+        "role": "Stille Kracht",
+        "story": "Zelden op de radar van de tv-camera's, maar pakt door crashes voor hem af en toe verrassend een puntje mee."
+      },
+      {
+        "name": "Arjan Timmermans",
+        "role": "Wildcard Hekkensluiter",
+        "story": "Hekkensluiter op een droge baan, maar toont af en toe geniale ingevingen op een kletsnatte baan."
+      }
+    ]
+  },
+  "en": {
+    "country": "GBR",
+    "drivers": [
+      {
+        "name": "Oliver Hartley",
+        "role": "The Veteran",
+        "story": "38 years old. Hugely experienced, remarkably consistent in any conditions and as solid as a rock."
+      },
+      {
+        "name": "Callum Price",
+        "role": "The Raw Talent",
+        "story": "20 years old. Blisteringly fast in qualifying and aggressive when overtaking, but makes the odd mistake under pressure."
+      },
+      {
+        "name": "Jack Thornton",
+        "role": "The Cannon",
+        "story": "Famous for his uncompromising overtakes. Maximum aggression; he does not let anyone past without a fight."
+      },
+      {
+        "name": "Harry Whitmore",
+        "role": "Qualifying King",
+        "story": "Always squeezes an outrageous lap out of fresh tyres, but sometimes struggles in the race on a heavy fuel load."
+      },
+      {
+        "name": "Thomas Ashby",
+        "role": "The Tactician",
+        "story": "Drives purely with his head. Saves tyres and fuel like nobody else and strikes ruthlessly in the pit stops."
+      },
+      {
+        "name": "George Pembury",
+        "role": "Rain Specialist",
+        "story": "Average on a dry track, but turns into an unbeatable master as soon as it starts to rain."
+      },
+      {
+        "name": "Ethan Doyle",
+        "role": "The Sim Racer",
+        "story": "Came over from esports. Drives surgically precise, consistent lines, but is still finding his confidence in wheel-to-wheel battles."
+      },
+      {
+        "name": "Alfie Bramwell",
+        "role": "Rookie of the Year",
+        "story": "Wild and unpredictable. On a good day he can drive straight onto the podium, but he has his deep lows too."
+      },
+      {
+        "name": "Samuel Reid",
+        "role": "Mr Consistency",
+        "story": "Rarely makes the highlights, but thanks to zero mistakes he finishes almost every race solidly in the points."
+      },
+      {
+        "name": "Lewis Fairburn",
+        "role": "The Unlucky One",
+        "story": "Fast enough for the top five, but regularly haunted by mechanical failures and strange incidents."
+      },
+      {
+        "name": "Daniel Crowther",
+        "role": "Midfield Fighter",
+        "story": "Never gives an inch on track. Rock solid in defence; hard but fair."
+      },
+      {
+        "name": "Ryan Holloway",
+        "role": "Endurance Specialist",
+        "story": "The longer the race, the faster he gets. Exceptional physical fitness and lightning-quick starts."
+      },
+      {
+        "name": "Matthew Selby",
+        "role": "Ice Cool",
+        "story": "Nothing and nobody gets to him. Immune to pressure from behind and always keeps his calm."
+      },
+      {
+        "name": "Joshua Kendrick",
+        "role": "Tyre Whisperer",
+        "story": "Drives extremely smoothly. Without fail, his tyres last five laps longer than those of his direct rivals."
+      },
+      {
+        "name": "Nathan Gale",
+        "role": "Street Circuit Specialist",
+        "story": "Excels on tight tracks with the walls close by. No fear of the barriers and extremely precise."
+      },
+      {
+        "name": "William Ackroyd",
+        "role": "Short Track Specialist",
+        "story": "Rock solid on short, technical circuits. Has a very direct steering style."
+      },
+      {
+        "name": "Benjamin Lowe",
+        "role": "Clean Air Specialist",
+        "story": "Flies with a clear track ahead, but loses a lot of rhythm when he is stuck in traffic."
+      },
+      {
+        "name": "Charlie Webb",
+        "role": "Karting Champion",
+        "story": "Former karting champion. Gains two or three places at the start every time thanks to lightning reactions, but fades later on."
+      },
+      {
+        "name": "Adam Pryce",
+        "role": "The Analyst",
+        "story": "Obsessed with setups and data. Has an up-and-down season because he sometimes keeps searching for too long."
+      },
+      {
+        "name": "Luke Garside",
+        "role": "Stubborn Defender",
+        "story": "Hard to get past. Sometimes takes too many risks when defending and picks up the odd penalty."
+      },
+      {
+        "name": "Owen Lockwood",
+        "role": "Careful Survivor",
+        "story": "Always brings his car home in one piece. Deliberately stays out of the turn 1 chaos and profits from the retirements ahead."
+      },
+      {
+        "name": "Toby Marsden",
+        "role": "Fragile Mind",
+        "story": "Hugely fast when things go his way, but a single crash or setback costs him three races' worth of confidence."
+      },
+      {
+        "name": "Graham Pickering",
+        "role": "Old School",
+        "story": "Drives purely on feel without much data. Tends to outbrake himself on corner entry."
+      },
+      {
+        "name": "Max Ellison",
+        "role": "Sprint Specialist",
+        "story": "Qualifies surprisingly well and fights hard in the opening laps, but loses pace as the race goes on."
+      },
+      {
+        "name": "Peter Hadley",
+        "role": "Cautious Stoic",
+        "story": "Takes no unnecessary risks at all. Almost always crosses the line without damage, though he sometimes loses touch because of it."
+      },
+      {
+        "name": "Rupert Vane",
+        "role": "The Pay Driver",
+        "story": "Got his seat thanks to generous sponsorship money. Mixes surprisingly fast sectors with clumsy spins."
+      },
+      {
+        "name": "Finley Dawes",
+        "role": "The Baby of the Grid",
+        "story": "18 years old and the youngest in the field. Eager to learn and a fraction quicker with every race."
+      },
+      {
+        "name": "Stuart Kemble",
+        "role": "Loyal Veteran",
+        "story": "Experienced backmarker. Very courteous under blue flags; he never spoils the fight at the front."
+      },
+      {
+        "name": "Martin Cobb",
+        "role": "Quiet Force",
+        "story": "Rarely on the TV cameras' radar, but now and then snatches a surprise point thanks to crashes ahead of him."
+      },
+      {
+        "name": "Andrew Tull",
+        "role": "Wildcard Backmarker",
+        "story": "Last on a dry track, but now and then shows flashes of genius on a soaking wet one."
+      }
+    ]
+  },
+  "de": {
+    "country": "DEU",
+    "drivers": [
+      {
+        "name": "Lukas Brenner",
+        "role": "Der Veteran",
+        "story": "38 Jahre alt. Außergewöhnlich erfahren, extrem konstant bei allen Bedingungen und ein Fels in der Brandung."
+      },
+      {
+        "name": "Jonas Kellermann",
+        "role": "Das Rohtalent",
+        "story": "20 Jahre alt. Rasend schnell im Qualifying und aggressiv beim Überholen, macht unter Druck aber hin und wieder einen Fehler."
+      },
+      {
+        "name": "Maximilian Rohde",
+        "role": "Die Kanone",
+        "story": "Berühmt für seine kompromisslosen Überholmanöver. Maximale Aggression, lässt sich nicht einfach vorbeischieben."
+      },
+      {
+        "name": "Felix Hagedorn",
+        "role": "Qualifying-König",
+        "story": "Holt auf frischen Reifen immer eine unglaubliche Runde heraus, kämpft im Rennen aber manchmal mit dem schweren Tank."
+      },
+      {
+        "name": "Tobias Lindner",
+        "role": "Der Taktiker",
+        "story": "Fährt mit dem Kopf. Schont Reifen und Sprit wie kein anderer und schlägt bei den Boxenstopps gnadenlos zu."
+      },
+      {
+        "name": "Niklas Brandt",
+        "role": "Regenspezialist",
+        "story": "Auf trockener Strecke Durchschnitt, aber sobald es regnet, wird er zum unschlagbaren Meister."
+      },
+      {
+        "name": "Leon Weidmann",
+        "role": "Der Simracer",
+        "story": "Aus dem E-Sport gekommen. Fährt chirurgisch saubere, konstante Linien, sucht aber noch Vertrauen in Zweikämpfen."
+      },
+      {
+        "name": "Paul Strasser",
+        "role": "Rookie des Jahres",
+        "story": "Wild und unberechenbar. An einem guten Tag fährt er einfach aufs Podium, kennt aber auch tiefe Täler."
+      },
+      {
+        "name": "Florian Mertens",
+        "role": "Herr Beständig",
+        "story": "Taucht selten in den Highlights auf, kommt dank null Fehlern aber fast jedes Rennen solide in die Punkte."
+      },
+      {
+        "name": "Tim Kowalczyk",
+        "role": "Der Pechvogel",
+        "story": "Schnell genug für die Top fünf, wird aber regelmäßig von technischen Defekten und seltsamen Zwischenfällen verfolgt."
+      },
+      {
+        "name": "Moritz Albers",
+        "role": "Mittelfeldkämpfer",
+        "story": "Gibt auf der Strecke keinen Millimeter her. Bärenstark in der Verteidigung, hart, aber fair."
+      },
+      {
+        "name": "Sebastian Vogt",
+        "role": "Langstreckenspezialist",
+        "story": "Je länger das Rennen, desto schneller wird er. Außergewöhnliche Kondition und blitzschnelle Starts."
+      },
+      {
+        "name": "Philipp Hartung",
+        "role": "Eiskalter Typ",
+        "story": "Lässt sich von nichts und niemandem verrückt machen. Unempfindlich gegen Druck von hinten, bleibt immer ruhig."
+      },
+      {
+        "name": "David Kühne",
+        "role": "Reifenflüsterer",
+        "story": "Fährt extrem flüssig. Seine Reifen halten verlässlich fünf Runden länger als bei der direkten Konkurrenz."
+      },
+      {
+        "name": "Simon Eckert",
+        "role": "Stadtkurs-Spezialist",
+        "story": "Glänzt auf engen Strecken mit Mauern dicht an der Linie. Keine Angst vor der Leitplanke und äußerst präzise."
+      },
+      {
+        "name": "Fabian Ruhland",
+        "role": "Kurzstrecken-Spezialist",
+        "story": "Bärenstark auf kurzen, technischen Kursen. Hat einen sehr direkten Lenkstil."
+      },
+      {
+        "name": "Dominik Fiedler",
+        "role": "Freie-Fahrt-Spezialist",
+        "story": "Fliegt mit freier Strecke vor sich, verliert aber viel Rhythmus, wenn er im Verkehr feststeckt."
+      },
+      {
+        "name": "Marcel Jost",
+        "role": "Kart-Meister",
+        "story": "Ehemaliger Kart-Meister. Gewinnt am Start dank blitzschneller Reaktionen fast immer zwei, drei Plätze, fällt später aber zurück."
+      },
+      {
+        "name": "Christian Wendt",
+        "role": "Der Analytiker",
+        "story": "Extrem mit Setups und Daten beschäftigt. Hat eine wechselhafte Saison, weil er manchmal zu lange sucht."
+      },
+      {
+        "name": "Patrick Seidel",
+        "role": "Sturer Verteidiger",
+        "story": "Schwer zu überholen. Geht beim Verteidigen manchmal zu viel Risiko und kassiert hin und wieder eine Strafe."
+      },
+      {
+        "name": "Stefan Hollmann",
+        "role": "Vorsichtiger Überlebender",
+        "story": "Bringt sein Auto immer heil ins Ziel. Hält sich bewusst aus dem Gedränge in Kurve eins heraus und profitiert von Ausfällen vor ihm."
+      },
+      {
+        "name": "Kevin Rademacher",
+        "role": "Mental empfindlich",
+        "story": "Enorm schnell, wenn es läuft, aber ein einziger Unfall oder Rückschlag kostet ihn drei Rennen Selbstvertrauen."
+      },
+      {
+        "name": "Uwe Bachmann",
+        "role": "Alte Schule",
+        "story": "Fährt nach Gefühl, ohne viele Daten. Neigt dazu, sich beim Anbremsen zu verbremsen."
+      },
+      {
+        "name": "Jannik Thiele",
+        "role": "Sprintspezialist",
+        "story": "Qualifiziert sich überraschend gut und kämpft in den ersten Runden verbissen, verliert im Rennverlauf aber Tempo."
+      },
+      {
+        "name": "Heiko Brandl",
+        "role": "Vorsichtiger Stoiker",
+        "story": "Geht kein unnötiges Risiko ein. Kommt fast immer ohne Schaden ins Ziel, verliert dadurch aber manchmal den Anschluss."
+      },
+      {
+        "name": "Benedikt von Arnim",
+        "role": "Der Paydriver",
+        "story": "Dank großzügiger Sponsorengelder ins Cockpit gekommen. Wechselt überraschend schnelle Sektoren mit tollpatschigen Drehern ab."
+      },
+      {
+        "name": "Luca Pfeiffer",
+        "role": "Das Küken",
+        "story": "18 Jahre alt und der Jüngste im Feld. Äußerst lernbegierig und mit jedem Rennen ein Stück schneller."
+      },
+      {
+        "name": "Rainer Krüger",
+        "role": "Dienstbarer Veteran",
+        "story": "Erfahrener Hinterbänkler. Sehr fair bei blauen Flaggen; stört den Kampf an der Spitze nie."
+      },
+      {
+        "name": "Markus Lenz",
+        "role": "Stille Kraft",
+        "story": "Selten im Bild der TV-Kameras, nimmt dank Unfällen vor ihm aber ab und zu überraschend einen Punkt mit."
+      },
+      {
+        "name": "Jürgen Pohl",
+        "role": "Wildcard-Schlusslicht",
+        "story": "Schlusslicht auf trockener Strecke, zeigt bei strömendem Regen aber ab und zu geniale Momente."
+      }
+    ]
+  },
+  "fr": {
+    "country": "FRA",
+    "drivers": [
+      {
+        "name": "Julien Marchand",
+        "role": "Le Vétéran",
+        "story": "38 ans. Extrêmement expérimenté, d'une régularité remarquable dans toutes les conditions, un roc."
+      },
+      {
+        "name": "Théo Lambert",
+        "role": "Le Talent Brut",
+        "story": "20 ans. Ultra-rapide en qualifications et agressif en dépassement, mais commet parfois une erreur sous la pression."
+      },
+      {
+        "name": "Maxime Roussel",
+        "role": "Le Canon",
+        "story": "Célèbre pour ses dépassements sans compromis. Agressivité maximale, il ne se laisse pas doubler facilement."
+      },
+      {
+        "name": "Antoine Girard",
+        "role": "Roi des Qualifs",
+        "story": "Sort toujours un tour incroyable sur pneus neufs, mais peine parfois en course avec le plein d'essence."
+      },
+      {
+        "name": "Nicolas Fabre",
+        "role": "Le Tacticien",
+        "story": "Pilote avec la tête. Ménage pneus et carburant comme personne et frappe sans pitié lors des arrêts aux stands."
+      },
+      {
+        "name": "Bastien Leclerc",
+        "role": "Spécialiste de la Pluie",
+        "story": "Moyen sur piste sèche, mais devient un maître imbattable dès qu'il commence à pleuvoir."
+      },
+      {
+        "name": "Hugo Mercier",
+        "role": "Le Simracer",
+        "story": "Venu de l'e-sport. Trace des trajectoires chirurgicales et régulières, mais cherche encore sa confiance dans les duels roue contre roue."
+      },
+      {
+        "name": "Lucas Perrin",
+        "role": "Rookie de l'Année",
+        "story": "Sauvage et imprévisible. Un bon jour, il peut filer sur le podium, mais il connaît aussi de grands creux."
+      },
+      {
+        "name": "Romain Dubois",
+        "role": "Monsieur Régularité",
+        "story": "Rarement dans les résumés, mais grâce à zéro erreur il termine presque chaque course solidement dans les points."
+      },
+      {
+        "name": "Quentin Barbier",
+        "role": "Le Malchanceux",
+        "story": "Assez rapide pour le top 5, mais régulièrement poursuivi par les pannes mécaniques et des incidents étranges."
+      },
+      {
+        "name": "Alexandre Morel",
+        "role": "Combattant du Peloton",
+        "story": "Ne cède pas un millimètre en piste. Redoutable en défense, dur mais loyal."
+      },
+      {
+        "name": "Guillaume Royer",
+        "role": "Spécialiste de l'Endurance",
+        "story": "Plus la course est longue, plus il est rapide. Condition physique exceptionnelle et départs fulgurants."
+      },
+      {
+        "name": "Mathieu Lefèvre",
+        "role": "Sang-Froid",
+        "story": "Rien ni personne ne le déstabilise. Insensible à la pression venue de derrière, il garde toujours son calme."
+      },
+      {
+        "name": "Clément Garnier",
+        "role": "Le Chuchoteur de Pneus",
+        "story": "Pilotage extrêmement fluide. Ses pneus durent toujours cinq tours de plus que ceux de ses rivaux directs."
+      },
+      {
+        "name": "Sébastien Caron",
+        "role": "Spécialiste des Circuits Urbains",
+        "story": "Excelle sur les tracés étroits bordés de murs. Aucune peur des rails et d'une grande précision."
+      },
+      {
+        "name": "Adrien Vidal",
+        "role": "Spécialiste des Circuits Courts",
+        "story": "Redoutable sur les circuits courts et techniques. Un style de pilotage très direct."
+      },
+      {
+        "name": "Pierre Lemoine",
+        "role": "Spécialiste de l'Air Pur",
+        "story": "Vole quand il a la piste libre devant lui, mais perd beaucoup de rythme coincé dans le trafic."
+      },
+      {
+        "name": "Kévin Chevalier",
+        "role": "Champion de Karting",
+        "story": "Ancien champion de karting. Gagne deux ou trois places à chaque départ grâce à des réflexes éclair, mais recule ensuite."
+      },
+      {
+        "name": "Florian Robin",
+        "role": "L'Analyste",
+        "story": "Obsédé par les réglages et les données. Connaît une saison en dents de scie parce qu'il cherche parfois trop longtemps."
+      },
+      {
+        "name": "Damien Faure",
+        "role": "Défenseur Têtu",
+        "story": "Difficile à dépasser. Prend parfois trop de risques en défense et écope de temps en temps d'une pénalité."
+      },
+      {
+        "name": "Arnaud Picard",
+        "role": "Survivant Prudent",
+        "story": "Ramène toujours sa voiture intacte. Reste volontairement à l'écart de la cohue au premier virage et profite des abandons devant lui."
+      },
+      {
+        "name": "Vincent Blanchard",
+        "role": "Fragile Mentalement",
+        "story": "Très rapide quand tout va bien, mais un seul accident ou revers lui coûte trois courses de confiance."
+      },
+      {
+        "name": "Gérard Masson",
+        "role": "Vieille École",
+        "story": "Pilote au feeling sans trop de données. A tendance à freiner trop tard à l'entrée des virages."
+      },
+      {
+        "name": "Valentin Noël",
+        "role": "Spécialiste du Sprint",
+        "story": "Se qualifie étonnamment bien et se bat âprement dans les premiers tours, mais perd du rythme au fil de la course."
+      },
+      {
+        "name": "Olivier Brun",
+        "role": "Stoïque Prudent",
+        "story": "Ne prend aucun risque inutile. Franchit presque toujours la ligne sans dégâts, quitte à perdre parfois le contact."
+      },
+      {
+        "name": "Charles de Villiers",
+        "role": "Le Pilote Payant",
+        "story": "Arrivé grâce à de généreux sponsors. Alterne des secteurs étonnamment rapides et des tête-à-queue maladroits."
+      },
+      {
+        "name": "Enzo Fournier",
+        "role": "Le Benjamin",
+        "story": "18 ans et le plus jeune du plateau. Très avide d'apprendre, il gagne un peu de vitesse à chaque course."
+      },
+      {
+        "name": "Patrick Renaud",
+        "role": "Vétéran Serviable",
+        "story": "Pilote expérimenté de fond de grille. Très courtois sous drapeau bleu, il ne gêne jamais la bataille en tête."
+      },
+      {
+        "name": "Laurent Gauthier",
+        "role": "Force Tranquille",
+        "story": "Rarement dans le viseur des caméras, mais grappille parfois un point surprise grâce aux accidents devant lui."
+      },
+      {
+        "name": "Didier Bonnet",
+        "role": "Lanterne Rouge Imprévisible",
+        "story": "Dernier sur piste sèche, mais montre parfois des éclairs de génie sur une piste détrempée."
+      }
+    ]
+  },
+  "es": {
+    "country": "ESP",
+    "drivers": [
+      {
+        "name": "Javier Montero",
+        "role": "El Veterano",
+        "story": "38 años. Muy experimentado, extremadamente constante en cualquier condición y una roca."
+      },
+      {
+        "name": "Álvaro Ruiz",
+        "role": "El Talento en Bruto",
+        "story": "20 años. Rapidísimo en clasificación y agresivo al adelantar, pero bajo presión comete algún error."
+      },
+      {
+        "name": "Sergio Navarro",
+        "role": "El Cañón",
+        "story": "Famoso por sus adelantamientos sin concesiones. Agresividad máxima; no se deja pasar así como así."
+      },
+      {
+        "name": "Pablo Castillo",
+        "role": "Rey de la Clasificación",
+        "story": "Siempre saca una vuelta increíble con neumáticos nuevos, pero en carrera a veces sufre con el depósito lleno."
+      },
+      {
+        "name": "Daniel Ortega",
+        "role": "El Estratega",
+        "story": "Pilota con la cabeza. Cuida neumáticos y combustible como nadie y golpea sin piedad en las paradas en boxes."
+      },
+      {
+        "name": "Rubén Herrera",
+        "role": "Especialista en Lluvia",
+        "story": "Normal en seco, pero en cuanto empieza a llover se convierte en un maestro imbatible."
+      },
+      {
+        "name": "Iván Delgado",
+        "role": "El Simracer",
+        "story": "Llegó desde los esports. Traza líneas quirúrgicas y constantes, pero aún busca confianza en los duelos rueda a rueda."
+      },
+      {
+        "name": "Marcos Gil",
+        "role": "Novato del Año",
+        "story": "Salvaje e impredecible. En un buen día se planta en el podio, pero también tiene bajones profundos."
+      },
+      {
+        "name": "Adrián Molina",
+        "role": "Señor Constancia",
+        "story": "Casi nunca sale en los resúmenes, pero gracias a cero errores termina casi todas las carreras en los puntos."
+      },
+      {
+        "name": "Raúl Medina",
+        "role": "El Gafado",
+        "story": "Lo bastante rápido para el top 5, pero le persiguen las averías mecánicas y los incidentes extraños."
+      },
+      {
+        "name": "Carlos Vidal",
+        "role": "Luchador de Media Tabla",
+        "story": "No cede ni un milímetro en pista. Muy sólido defendiendo; duro pero limpio."
+      },
+      {
+        "name": "Diego Fuentes",
+        "role": "Especialista en Resistencia",
+        "story": "Cuanto más dura la carrera, más rápido va. Forma física excepcional y salidas fulgurantes."
+      },
+      {
+        "name": "Hugo Serrano",
+        "role": "Sangre Fría",
+        "story": "Nada ni nadie lo altera. Inmune a la presión desde atrás, siempre mantiene la calma."
+      },
+      {
+        "name": "Andrés Romero",
+        "role": "El Susurrador de Neumáticos",
+        "story": "Pilota con muchísima suavidad. Sus neumáticos siempre duran cinco vueltas más que los de sus rivales directos."
+      },
+      {
+        "name": "Óscar Cabrera",
+        "role": "Especialista en Circuitos Urbanos",
+        "story": "Brilla en trazados estrechos con los muros cerca. Sin miedo a los guardarraíles y muy preciso."
+      },
+      {
+        "name": "Mario Pascual",
+        "role": "Especialista en Circuitos Cortos",
+        "story": "Muy fuerte en circuitos cortos y técnicos. Tiene un estilo de pilotaje muy directo."
+      },
+      {
+        "name": "Alberto Lozano",
+        "role": "Especialista en Aire Limpio",
+        "story": "Vuela con pista libre por delante, pero pierde mucho ritmo atrapado en el tráfico."
+      },
+      {
+        "name": "Víctor Rubio",
+        "role": "Campeón de Karting",
+        "story": "Excampeón de karting. Gana dos o tres puestos en cada salida gracias a sus reflejos, pero después se va diluyendo."
+      },
+      {
+        "name": "Gonzalo Prieto",
+        "role": "El Analista",
+        "story": "Obsesionado con los reglajes y los datos. Tiene una temporada irregular porque a veces busca demasiado."
+      },
+      {
+        "name": "Jorge Vega",
+        "role": "Defensor Testarudo",
+        "story": "Difícil de adelantar. A veces arriesga demasiado defendiendo y se lleva alguna sanción."
+      },
+      {
+        "name": "Luis Campos",
+        "role": "Superviviente Prudente",
+        "story": "Siempre lleva el coche entero a meta. Evita a propósito el lío de la primera curva y aprovecha los abandonos de delante."
+      },
+      {
+        "name": "Nacho Iglesias",
+        "role": "Mentalmente Frágil",
+        "story": "Rapidísimo cuando todo sale bien, pero un solo accidente o contratiempo le cuesta tres carreras de confianza."
+      },
+      {
+        "name": "Ramón Soler",
+        "role": "Vieja Escuela",
+        "story": "Pilota a puro instinto, sin muchos datos. Tiende a pasarse de frenada al entrar en las curvas."
+      },
+      {
+        "name": "Héctor Santos",
+        "role": "Especialista en Sprint",
+        "story": "Clasifica sorprendentemente bien y pelea con uñas y dientes en las primeras vueltas, pero pierde ritmo con el paso de la carrera."
+      },
+      {
+        "name": "Emilio Bravo",
+        "role": "Estoico Prudente",
+        "story": "No asume ningún riesgo innecesario. Casi siempre cruza la meta sin daños, aunque por eso a veces se descuelga."
+      },
+      {
+        "name": "Borja de Lucas",
+        "role": "El Piloto de Pago",
+        "story": "Llegó gracias a generosos patrocinadores. Alterna sectores sorprendentemente rápidos con trompos torpes."
+      },
+      {
+        "name": "Pol Marín",
+        "role": "El Benjamín",
+        "story": "18 años y el más joven de la parrilla. Con muchísimas ganas de aprender, cada carrera es un poco más rápido."
+      },
+      {
+        "name": "Fernando Calvo",
+        "role": "Veterano Servicial",
+        "story": "Piloto veterano de la cola. Muy correcto con las banderas azules; nunca estorba la lucha por la cabeza."
+      },
+      {
+        "name": "Ángel Moreno",
+        "role": "Fuerza Silenciosa",
+        "story": "Casi nunca sale en la tele, pero de vez en cuando rasca un punto sorpresa gracias a los accidentes de delante."
+      },
+      {
+        "name": "Tomás Beltrán",
+        "role": "Farolillo Rojo Imprevisible",
+        "story": "El último en seco, pero de vez en cuando tiene destellos de genio con la pista empapada."
+      }
+    ]
+  },
+  "es-AR": {
+    "country": "ARG",
+    "drivers": [
+      {
+        "name": "Martín Echeverría",
+        "role": "El Veterano",
+        "story": "38 años. Tiene una experiencia enorme, es constante en cualquier condición y una roca."
+      },
+      {
+        "name": "Facundo Ledesma",
+        "role": "El Talento en Bruto",
+        "story": "20 años. Rapidísimo en la clasificación y agresivo para pasar, pero bajo presión se le escapa algún error."
+      },
+      {
+        "name": "Matías Benítez",
+        "role": "El Cañón",
+        "story": "Famoso por sus maniobras de sobrepaso sin concesiones. Agresividad al máximo; no se deja pasar así nomás."
+      },
+      {
+        "name": "Nicolás Sosa",
+        "role": "Rey de la Clasificación",
+        "story": "Con gomas nuevas siempre saca una vuelta increíble, pero en carrera a veces sufre con el tanque lleno."
+      },
+      {
+        "name": "Gonzalo Ferreyra",
+        "role": "El Estratega",
+        "story": "Maneja con la cabeza. Cuida las gomas y el combustible como nadie y golpea sin piedad en las paradas en boxes."
+      },
+      {
+        "name": "Lautaro Giménez",
+        "role": "Especialista en Lluvia",
+        "story": "Del montón con la pista seca, pero apenas empieza a llover se convierte en un maestro imbatible."
+      },
+      {
+        "name": "Tomás Acosta",
+        "role": "El Simracer",
+        "story": "Llegó desde los esports. Traza líneas quirúrgicas y constantes, pero todavía busca confianza en el mano a mano."
+      },
+      {
+        "name": "Joaquín Pereyra",
+        "role": "Novato del Año",
+        "story": "Salvaje e impredecible. En un buen día se mete en el podio, pero también tiene bajones fuertes."
+      },
+      {
+        "name": "Santiago Romero",
+        "role": "Señor Regularidad",
+        "story": "Casi nunca aparece en los resúmenes, pero con cero errores termina casi todas las carreras en zona de puntos."
+      },
+      {
+        "name": "Emiliano Quiroga",
+        "role": "El Mufado",
+        "story": "Le da para el top 5, pero lo persiguen las roturas mecánicas y los incidentes raros."
+      },
+      {
+        "name": "Federico Molina",
+        "role": "Guerrero de Mitad de Pelotón",
+        "story": "No regala ni un milímetro en pista. Muy firme defendiendo; duro pero leal."
+      },
+      {
+        "name": "Agustín Paz",
+        "role": "Especialista en Fondo",
+        "story": "Cuanto más larga la carrera, más rápido va. Un estado físico excepcional y largadas fulminantes."
+      },
+      {
+        "name": "Ezequiel Rojas",
+        "role": "Cabeza Fría",
+        "story": "Nada ni nadie lo saca de quicio. No le afecta la presión desde atrás y siempre mantiene la calma."
+      },
+      {
+        "name": "Leandro Funes",
+        "role": "El Susurrador de Gomas",
+        "story": "Maneja con muchísima suavidad. Sus gomas siempre duran cinco vueltas más que las de sus rivales directos."
+      },
+      {
+        "name": "Ignacio Villalba",
+        "role": "Especialista en Callejeros",
+        "story": "Brilla en trazados angostos con los muros cerca. No le tiene miedo al guardarraíl y es muy preciso."
+      },
+      {
+        "name": "Bruno Cabral",
+        "role": "Especialista en Circuitos Cortos",
+        "story": "Muy fuerte en circuitos cortos y técnicos. Tiene un estilo de manejo muy directo."
+      },
+      {
+        "name": "Franco Aguirre",
+        "role": "Especialista en Aire Limpio",
+        "story": "Vuela con pista libre adelante, pero pierde mucho ritmo cuando queda trabado en el tráfico."
+      },
+      {
+        "name": "Lucas Barrionuevo",
+        "role": "Campeón de Karting",
+        "story": "Excampeón de karting. En cada largada gana dos o tres puestos gracias a sus reflejos, pero después se va apagando."
+      },
+      {
+        "name": "Damián Ríos",
+        "role": "El Analista",
+        "story": "Obsesionado con la puesta a punto y los datos. Tiene un campeonato irregular porque a veces busca de más."
+      },
+      {
+        "name": "Cristian Ojeda",
+        "role": "Defensor Cabeza Dura",
+        "story": "Difícil de pasar. A veces arriesga demasiado cuando defiende y se lleva alguna sanción."
+      },
+      {
+        "name": "Hernán Correa",
+        "role": "Sobreviviente Prudente",
+        "story": "Siempre lleva el auto entero a la meta. Se mantiene a propósito lejos del lío de la primera curva y aprovecha los abandonos de adelante."
+      },
+      {
+        "name": "Maximiliano Toledo",
+        "role": "Mentalmente Frágil",
+        "story": "Rapidísimo cuando todo le sale, pero un solo choque o golpe de mala suerte le cuesta tres carreras de confianza."
+      },
+      {
+        "name": "Rubén Bustos",
+        "role": "Vieja Escuela",
+        "story": "Maneja puro instinto, sin muchos datos. Tiende a pasarse de frenada al entrar en las curvas."
+      },
+      {
+        "name": "Juan Cruz Medina",
+        "role": "Especialista en Sprint",
+        "story": "Clasifica sorprendentemente bien y pelea con uñas y dientes en las primeras vueltas, pero pierde ritmo con el correr de la carrera."
+      },
+      {
+        "name": "Osvaldo Peralta",
+        "role": "Estoico Prudente",
+        "story": "No toma ningún riesgo innecesario. Casi siempre cruza la meta sin daños, aunque por eso a veces se queda descolgado."
+      },
+      {
+        "name": "Bautista Lacroze",
+        "role": "El Piloto con Valija",
+        "story": "Llegó gracias a sponsors generosos. Alterna sectores sorprendentemente rápidos con trompos torpes."
+      },
+      {
+        "name": "Thiago Ibarra",
+        "role": "El Benjamín",
+        "story": "18 años y el más joven del pelotón. Con muchísimas ganas de aprender, en cada carrera es un poco más rápido."
+      },
+      {
+        "name": "Héctor Vallejos",
+        "role": "Veterano Servicial",
+        "story": "Piloto experimentado del fondo. Muy correcto con las banderas azules; nunca molesta en la pelea de adelante."
+      },
+      {
+        "name": "Walter Godoy",
+        "role": "Fuerza Silenciosa",
+        "story": "Casi nunca lo enfocan las cámaras, pero de vez en cuando rasca un punto sorpresa por los choques de adelante."
+      },
+      {
+        "name": "Raúl Cejas",
+        "role": "Último Imprevisible",
+        "story": "El último con la pista seca, pero cada tanto tiene ráfagas de genio con la pista empapada."
+      }
+    ]
+  },
+  "it": {
+    "country": "ITA",
+    "drivers": [
+      {
+        "name": "Marco Bellandi",
+        "role": "Il Veterano",
+        "story": "38 anni. Esperienza enorme, costanza estrema in ogni condizione: una roccia."
+      },
+      {
+        "name": "Lorenzo Galli",
+        "role": "Il Talento Grezzo",
+        "story": "20 anni. Velocissimo in qualifica e aggressivo nei sorpassi, ma sotto pressione ogni tanto sbaglia."
+      },
+      {
+        "name": "Davide Ferraris",
+        "role": "Il Cannone",
+        "story": "Famoso per i suoi sorpassi senza compromessi. Aggressività al massimo, non si fa passare facilmente."
+      },
+      {
+        "name": "Alessandro Conti",
+        "role": "Re della Qualifica",
+        "story": "Con gomme nuove tira sempre fuori un giro incredibile, ma in gara a volte soffre con il pieno di carburante."
+      },
+      {
+        "name": "Francesco Rinaldi",
+        "role": "Il Tattico",
+        "story": "Guida con la testa. Risparmia gomme e carburante come nessuno e colpisce senza pietà ai pit stop."
+      },
+      {
+        "name": "Matteo Lombardi",
+        "role": "Specialista della Pioggia",
+        "story": "Nella media sull'asciutto, ma appena inizia a piovere diventa un maestro imbattibile."
+      },
+      {
+        "name": "Simone Fabbri",
+        "role": "Il Simracer",
+        "story": "Arrivato dagli esport. Traccia linee chirurgiche e costanti, ma cerca ancora fiducia nei corpo a corpo."
+      },
+      {
+        "name": "Andrea Moretti",
+        "role": "Rookie dell'Anno",
+        "story": "Selvaggio e imprevedibile. In una giornata buona può volare sul podio, ma conosce anche momenti bui."
+      },
+      {
+        "name": "Stefano Gentile",
+        "role": "Mister Costanza",
+        "story": "Raramente negli highlights, ma con zero errori chiude quasi ogni gara saldamente a punti."
+      },
+      {
+        "name": "Riccardo Pellegrini",
+        "role": "Lo Sfortunato",
+        "story": "Abbastanza veloce per la top 5, ma inseguito regolarmente da guasti meccanici e strani incidenti."
+      },
+      {
+        "name": "Federico Marini",
+        "role": "Lottatore di Centro Gruppo",
+        "story": "Non concede un millimetro in pista. Fortissimo in difesa: duro ma corretto."
+      },
+      {
+        "name": "Gabriele Costa",
+        "role": "Specialista dell'Endurance",
+        "story": "Più dura la gara, più va forte. Condizione fisica eccezionale e partenze fulminee."
+      },
+      {
+        "name": "Luca Vitale",
+        "role": "Sangue Freddo",
+        "story": "Niente e nessuno lo scompone. Immune alla pressione da dietro, resta sempre calmo."
+      },
+      {
+        "name": "Paolo Serra",
+        "role": "Il Sussurratore di Gomme",
+        "story": "Guida in modo estremamente fluido. Le sue gomme durano sempre cinque giri più di quelle dei rivali diretti."
+      },
+      {
+        "name": "Giorgio Testa",
+        "role": "Specialista dei Cittadini",
+        "story": "Eccelle sui tracciati stretti con i muri vicini. Nessuna paura del guard-rail ed estremamente preciso."
+      },
+      {
+        "name": "Emanuele Sartori",
+        "role": "Specialista dei Circuiti Corti",
+        "story": "Fortissimo sui circuiti corti e tecnici. Ha uno stile di guida molto diretto."
+      },
+      {
+        "name": "Nicola Barbieri",
+        "role": "Specialista dell'Aria Pulita",
+        "story": "Vola con la pista libera davanti, ma perde molto ritmo quando resta bloccato nel traffico."
+      },
+      {
+        "name": "Tommaso Ricci",
+        "role": "Campione di Kart",
+        "story": "Ex campione di kart. Alla partenza guadagna sempre due o tre posizioni grazie ai riflessi fulminei, ma poi cala."
+      },
+      {
+        "name": "Alberto Ferri",
+        "role": "L'Analista",
+        "story": "Ossessionato da assetti e dati. Vive una stagione altalenante perché a volte cerca troppo a lungo."
+      },
+      {
+        "name": "Massimo Greco",
+        "role": "Difensore Testardo",
+        "story": "Difficile da superare. A volte rischia troppo in difesa e ogni tanto si prende una penalità."
+      },
+      {
+        "name": "Claudio Bassi",
+        "role": "Sopravvissuto Prudente",
+        "story": "Porta sempre la macchina intera al traguardo. Resta di proposito fuori dalla mischia alla prima curva e approfitta dei ritiri davanti."
+      },
+      {
+        "name": "Daniele Caruso",
+        "role": "Mentalmente Fragile",
+        "story": "Velocissimo quando gira tutto bene, ma un solo incidente o una battuta d'arresto gli costano tre gare di fiducia."
+      },
+      {
+        "name": "Franco Mancini",
+        "role": "Vecchia Scuola",
+        "story": "Guida a sensazione, senza troppi dati. Tende a frenare troppo tardi in ingresso curva."
+      },
+      {
+        "name": "Edoardo Neri",
+        "role": "Specialista dello Sprint",
+        "story": "Si qualifica sorprendentemente bene e lotta con le unghie nei primi giri, ma perde ritmo col passare della gara."
+      },
+      {
+        "name": "Roberto Villa",
+        "role": "Stoico Prudente",
+        "story": "Non corre alcun rischio inutile. Arriva quasi sempre al traguardo senza danni, anche se così a volte perde il contatto."
+      },
+      {
+        "name": "Ludovico Sforzini",
+        "role": "Il Pilota Pagante",
+        "story": "Arrivato grazie a sponsor generosi. Alterna settori sorprendentemente veloci a goffi testacoda."
+      },
+      {
+        "name": "Leonardo Bruno",
+        "role": "Il Beniamino",
+        "story": "18 anni e il più giovane del gruppo. Desideroso di imparare, diventa un po' più veloce a ogni gara."
+      },
+      {
+        "name": "Sergio Fontana",
+        "role": "Veterano Disponibile",
+        "story": "Esperto pilota di fondo griglia. Correttissimo con le bandiere blu; non disturba mai la lotta per la testa."
+      },
+      {
+        "name": "Walter Colombo",
+        "role": "Forza Silenziosa",
+        "story": "Raramente inquadrato dalle telecamere, ma ogni tanto racimola un punto a sorpresa grazie agli incidenti davanti."
+      },
+      {
+        "name": "Gianni Rossetti",
+        "role": "Fanalino di Coda Imprevedibile",
+        "story": "Ultimo sull'asciutto, ma ogni tanto mostra lampi di genio sul bagnato fradicio."
+      }
+    ]
+  },
+  "pl": {
+    "country": "POL",
+    "drivers": [
+      {
+        "name": "Tomasz Wójcik",
+        "role": "Weteran",
+        "story": "38 lat. Ogromne doświadczenie, niezwykła regularność w każdych warunkach. Prawdziwa skała."
+      },
+      {
+        "name": "Kacper Lis",
+        "role": "Surowy Talent",
+        "story": "20 lat. Piekielnie szybki w kwalifikacjach i agresywny przy wyprzedzaniu, ale pod presją zdarza mu się błąd."
+      },
+      {
+        "name": "Michał Zawadzki",
+        "role": "Armata",
+        "story": "Słynie z bezkompromisowych manewrów wyprzedzania. Maksymalna agresja, nie da się go łatwo minąć."
+      },
+      {
+        "name": "Paweł Krawczyk",
+        "role": "Król Kwalifikacji",
+        "story": "Na świeżych oponach zawsze wykręca niesamowite okrążenie, ale w wyścigu z pełnym bakiem czasem się męczy."
+      },
+      {
+        "name": "Piotr Nowicki",
+        "role": "Taktyk",
+        "story": "Jeździ głową. Oszczędza opony i paliwo jak nikt inny i bezlitośnie uderza podczas pit stopów."
+      },
+      {
+        "name": "Jakub Sikora",
+        "role": "Specjalista od Deszczu",
+        "story": "Na suchym torze przeciętny, ale gdy tylko zacznie padać, staje się niepokonanym mistrzem."
+      },
+      {
+        "name": "Bartosz Mazur",
+        "role": "Simracer",
+        "story": "Przyszedł z e-sportu. Jeździ chirurgicznie czystymi, równymi liniami, ale wciąż szuka pewności w walce koło w koło."
+      },
+      {
+        "name": "Szymon Duda",
+        "role": "Debiutant Roku",
+        "story": "Dziki i nieprzewidywalny. W dobry dzień potrafi wjechać na podium, ale miewa też głębokie dołki."
+      },
+      {
+        "name": "Marcin Kaczmarek",
+        "role": "Pan Regularny",
+        "story": "Rzadko trafia do skrótów, ale dzięki zeru błędów prawie każdy wyścig kończy pewnie w punktach."
+      },
+      {
+        "name": "Łukasz Pietrzak",
+        "role": "Pechowiec",
+        "story": "Wystarczająco szybki na pierwszą piątkę, ale regularnie prześladują go awarie i dziwne incydenty."
+      },
+      {
+        "name": "Krzysztof Wróbel",
+        "role": "Wojownik Środka Stawki",
+        "story": "Nie odda na torze ani milimetra. Bardzo mocny w obronie, twardy, ale fair."
+      },
+      {
+        "name": "Adrian Stępień",
+        "role": "Specjalista od Długich Dystansów",
+        "story": "Im dłuższy wyścig, tym jest szybszy. Wyjątkowa kondycja i błyskawiczne starty."
+      },
+      {
+        "name": "Rafał Górski",
+        "role": "Zimna Krew",
+        "story": "Nic go nie wyprowadzi z równowagi. Odporny na presję z tyłu, zawsze zachowuje spokój."
+      },
+      {
+        "name": "Mateusz Jabłoński",
+        "role": "Zaklinacz Opon",
+        "story": "Jeździ niezwykle płynnie. Jego opony zawsze wytrzymują pięć okrążeń dłużej niż u bezpośrednich rywali."
+      },
+      {
+        "name": "Damian Kozłowski",
+        "role": "Specjalista od Torów Ulicznych",
+        "story": "Błyszczy na ciasnych torach ze ścianami tuż obok. Zero strachu przed bandą i ogromna precyzja."
+      },
+      {
+        "name": "Grzegorz Malinowski",
+        "role": "Specjalista od Krótkich Torów",
+        "story": "Bardzo mocny na krótkich, technicznych torach. Ma bardzo bezpośredni styl kierowania."
+      },
+      {
+        "name": "Sebastian Urban",
+        "role": "Specjalista od Czystego Powietrza",
+        "story": "Leci jak strzała z wolnym torem przed sobą, ale traci dużo rytmu, gdy utknie w ruchu."
+      },
+      {
+        "name": "Dawid Kubiak",
+        "role": "Mistrz Kartingu",
+        "story": "Były mistrz kartingu. Na starcie zawsze zyskuje dwie, trzy pozycje dzięki błyskawicznemu refleksowi, ale potem słabnie."
+      },
+      {
+        "name": "Filip Czarnecki",
+        "role": "Analityk",
+        "story": "Pochłonięty ustawieniami i danymi. Ma nierówny sezon, bo czasem za długo szuka."
+      },
+      {
+        "name": "Robert Baran",
+        "role": "Uparty Obrońca",
+        "story": "Trudny do wyprzedzenia. Czasem za bardzo ryzykuje w obronie i od czasu do czasu dostaje karę."
+      },
+      {
+        "name": "Wojciech Sowa",
+        "role": "Ostrożny Ocalały",
+        "story": "Zawsze dowozi samochód w całości. Celowo trzyma się z dala od zamieszania w pierwszym zakręcie i korzysta z awarii rywali."
+      },
+      {
+        "name": "Kamil Pawlak",
+        "role": "Wrażliwa Psychika",
+        "story": "Bardzo szybki, gdy wszystko idzie dobrze, ale jeden wypadek czy niepowodzenie kosztuje go pewność siebie na trzy wyścigi."
+      },
+      {
+        "name": "Zbigniew Wilk",
+        "role": "Stara Szkoła",
+        "story": "Jeździ na wyczucie, bez wielu danych. Ma skłonność do zbyt późnego hamowania na wejściu w zakręt."
+      },
+      {
+        "name": "Hubert Szewczyk",
+        "role": "Specjalista od Sprintów",
+        "story": "Zaskakująco dobrze się kwalifikuje i zawzięcie walczy na pierwszych okrążeniach, ale z czasem traci tempo."
+      },
+      {
+        "name": "Andrzej Kowal",
+        "role": "Ostrożny Stoik",
+        "story": "Nie podejmuje żadnego zbędnego ryzyka. Prawie zawsze kończy bez uszkodzeń, choć przez to czasem traci kontakt."
+      },
+      {
+        "name": "Maksymilian Radziwiłł-Nowak",
+        "role": "Kierowca z Walizką",
+        "story": "Dostał fotel dzięki hojnym sponsorom. Przeplata zaskakująco szybkie sektory z niezgrabnymi obrotami."
+      },
+      {
+        "name": "Oskar Zieliński",
+        "role": "Benjaminek",
+        "story": "18 lat i najmłodszy w stawce. Bardzo chętny do nauki, z każdym wyścigiem odrobinę szybszy."
+      },
+      {
+        "name": "Leszek Dąbrowski",
+        "role": "Uczynny Weteran",
+        "story": "Doświadczony kierowca z końca stawki. Bardzo uprzejmy przy niebieskich flagach, nigdy nie przeszkadza w walce o czołówkę."
+      },
+      {
+        "name": "Janusz Kurek",
+        "role": "Cicha Siła",
+        "story": "Rzadko pokazują go kamery, ale czasem niespodziewanie łapie punkt dzięki wypadkom przed nim."
+      },
+      {
+        "name": "Henryk Bielecki",
+        "role": "Nieobliczalny Maruder",
+        "story": "Ostatni na suchym torze, ale od czasu do czasu pokazuje przebłyski geniuszu na mokrym."
+      }
+    ]
+  },
+  "ko": {
+    "country": "KOR",
+    "drivers": [
+      {
+        "name": "Kim Do-hyun",
+        "role": "베테랑",
+        "story": "38세. 경험이 엄청나게 풍부하고, 어떤 조건에서도 놀라울 만큼 꾸준한 든든한 바위 같은 드라이버예요."
+      },
+      {
+        "name": "Lee Seo-jun",
+        "role": "원석 같은 재능",
+        "story": "20세. 예선에서 엄청나게 빠르고 추월할 때 공격적이지만, 압박을 받으면 가끔 실수를 해요."
+      },
+      {
+        "name": "Park Ji-hoon",
+        "role": "대포",
+        "story": "타협 없는 추월로 유명해요. 공격성 최대치라서 쉽게 자리를 내주지 않아요."
+      },
+      {
+        "name": "Choi Min-jae",
+        "role": "예선의 왕",
+        "story": "새 타이어로는 언제나 말도 안 되는 랩을 뽑아내지만, 연료가 무거운 레이스에서는 가끔 고전해요."
+      },
+      {
+        "name": "Jung Woo-jin",
+        "role": "전략가",
+        "story": "머리로 달려요. 누구보다 타이어와 연료를 아끼고, 피트 스톱에서 가차 없이 순위를 뺏어요."
+      },
+      {
+        "name": "Kang Tae-yang",
+        "role": "빗길의 달인",
+        "story": "마른 노면에서는 평범하지만, 비가 오기 시작하면 아무도 이길 수 없는 달인이 돼요."
+      },
+      {
+        "name": "Yoon Ha-neul",
+        "role": "심레이서",
+        "story": "e스포츠 출신이에요. 외과 수술처럼 정확하고 꾸준한 라인을 그리지만, 바퀴를 맞대는 몸싸움에는 아직 자신감이 부족해요."
+      },
+      {
+        "name": "Jang Hyun-woo",
+        "role": "올해의 신인",
+        "story": "거칠고 예측할 수 없어요. 잘 풀리는 날엔 포디움까지 치고 올라가지만, 깊은 슬럼프도 있어요."
+      },
+      {
+        "name": "Lim Sung-min",
+        "role": "미스터 꾸준함",
+        "story": "하이라이트에는 거의 안 나오지만, 실수가 전혀 없어서 거의 모든 레이스를 포인트권에서 마쳐요."
+      },
+      {
+        "name": "Han Jun-seo",
+        "role": "불운의 사나이",
+        "story": "톱5에 들 만큼 빠르지만, 기계 고장과 이상한 사고가 자꾸 그를 따라다녀요."
+      },
+      {
+        "name": "Oh Seung-hyun",
+        "role": "중위권 파이터",
+        "story": "트랙에서 1밀리미터도 양보하지 않아요. 방어가 철벽이고, 거칠지만 정정당당해요."
+      },
+      {
+        "name": "Seo Dong-hyuk",
+        "role": "내구 레이스 전문가",
+        "story": "레이스가 길어질수록 더 빨라져요. 체력이 뛰어나고 스타트 반응이 번개처럼 빨라요."
+      },
+      {
+        "name": "Shin Jae-won",
+        "role": "강철 멘탈",
+        "story": "무엇에도 흔들리지 않아요. 뒤에서 압박해도 끄떡없고 언제나 침착해요."
+      },
+      {
+        "name": "Kwon Hyuk",
+        "role": "타이어 위스퍼러",
+        "story": "아주 부드럽게 달려요. 직접 경쟁자보다 타이어가 언제나 다섯 랩은 더 오래가요."
+      },
+      {
+        "name": "Hwang Min-ho",
+        "role": "시가지 서킷 전문가",
+        "story": "벽이 가까운 좁은 트랙에서 빛나요. 가드레일을 전혀 두려워하지 않고 아주 정확해요."
+      },
+      {
+        "name": "Ahn Ji-sung",
+        "role": "단거리 서킷 전문가",
+        "story": "짧고 테크니컬한 서킷에서 아주 강해요. 스티어링을 아주 직선적으로 써요."
+      },
+      {
+        "name": "Song Joon-ho",
+        "role": "클린 에어 전문가",
+        "story": "앞이 트여 있으면 날아다니지만, 트래픽에 갇히면 리듬을 많이 잃어요."
+      },
+      {
+        "name": "Jeon Yu-chan",
+        "role": "카트 챔피언",
+        "story": "전직 카트 챔피언이에요. 번개 같은 반응으로 스타트마다 두세 자리를 올리지만, 그 뒤로는 조금씩 밀려나요."
+      },
+      {
+        "name": "Hong Seok-jin",
+        "role": "분석가",
+        "story": "세팅과 데이터에 푹 빠져 있어요. 가끔 너무 오래 답을 찾다 보니 시즌 기복이 있어요."
+      },
+      {
+        "name": "Moon Dae-ho",
+        "role": "고집스러운 수비수",
+        "story": "추월하기 어려워요. 방어할 때 가끔 무리하다가 페널티를 받기도 해요."
+      },
+      {
+        "name": "Yang Hee-chan",
+        "role": "신중한 생존자",
+        "story": "언제나 차를 멀쩡하게 결승선까지 가져와요. 1번 코너 혼전을 일부러 피하고, 앞차들의 리타이어로 이득을 봐요."
+      },
+      {
+        "name": "Baek Si-woo",
+        "role": "여린 멘탈",
+        "story": "잘 풀릴 땐 엄청나게 빠르지만, 사고나 좌절 한 번에 세 레이스 동안 자신감을 잃어요."
+      },
+      {
+        "name": "Noh Byung-chul",
+        "role": "올드 스쿨",
+        "story": "데이터보다 감으로 달려요. 코너 진입에서 브레이킹을 너무 늦게 하는 버릇이 있어요."
+      },
+      {
+        "name": "Cha Eun-woo",
+        "role": "스프린트 전문가",
+        "story": "예선 성적이 의외로 좋고 초반 랩에서 치열하게 싸우지만, 레이스가 흐를수록 페이스가 떨어져요."
+      },
+      {
+        "name": "Ryu Sang-hoon",
+        "role": "신중한 금욕주의자",
+        "story": "불필요한 위험은 절대 감수하지 않아요. 거의 항상 손상 없이 완주하지만, 그 때문에 가끔 앞 그룹을 놓쳐요."
+      },
+      {
+        "name": "Nam Gun-woo",
+        "role": "페이 드라이버",
+        "story": "넉넉한 스폰서 자금 덕분에 시트를 얻었어요. 놀랍게 빠른 섹터와 어설픈 스핀을 번갈아 보여줘요."
+      },
+      {
+        "name": "Go Yeon-woo",
+        "role": "막내",
+        "story": "18세로 출전자 중 가장 어려요. 배우려는 의지가 강해서 레이스마다 조금씩 빨라져요."
+      },
+      {
+        "name": "Byun Kyung-soo",
+        "role": "헌신적인 베테랑",
+        "story": "경험 많은 후미 드라이버예요. 블루 플래그 때 아주 매너가 좋아서 선두 싸움을 절대 방해하지 않아요."
+      },
+      {
+        "name": "Ma Jong-hyun",
+        "role": "조용한 힘",
+        "story": "중계 카메라에 거의 잡히지 않지만, 앞에서 사고가 나면 가끔 깜짝 포인트를 챙겨요."
+      },
+      {
+        "name": "Pyo Dong-wook",
+        "role": "예측불허 꼴찌",
+        "story": "마른 노면에서는 꼴찌지만, 흠뻑 젖은 트랙에서는 가끔 천재적인 순간을 보여줘요."
+      }
+    ]
+  },
+  "ru": {
+    "country": "RUS",
+    "drivers": [
+      {
+        "name": "Dmitri Sokolov",
+        "role": "Ветеран",
+        "story": "38 лет. Огромный опыт, поразительная стабильность в любых условиях — настоящая скала."
+      },
+      {
+        "name": "Artyom Belov",
+        "role": "Неогранённый талант",
+        "story": "20 лет. Невероятно быстр в квалификации и агрессивен при обгонах, но под давлением иногда ошибается."
+      },
+      {
+        "name": "Nikita Volkov",
+        "role": "Пушка",
+        "story": "Знаменит бескомпромиссными обгонами. Максимальная агрессия — просто так его не пройти."
+      },
+      {
+        "name": "Ivan Morozov",
+        "role": "Король квалификации",
+        "story": "На свежей резине всегда выдаёт невероятный круг, но в гонке с полным баком порой мучается."
+      },
+      {
+        "name": "Sergei Lebedev",
+        "role": "Тактик",
+        "story": "Едет головой. Бережёт резину и топливо как никто другой и беспощадно отыгрывает позиции на пит-стопах."
+      },
+      {
+        "name": "Pavel Kozlov",
+        "role": "Мастер дождя",
+        "story": "На сухой трассе середняк, но стоит пойти дождю — становится непобедимым мастером."
+      },
+      {
+        "name": "Kirill Novikov",
+        "role": "Симрейсер",
+        "story": "Пришёл из киберспорта. Держит хирургически точные, стабильные траектории, но в борьбе колесо в колесо ему ещё не хватает уверенности."
+      },
+      {
+        "name": "Maxim Zaitsev",
+        "role": "Новичок года",
+        "story": "Дерзкий и непредсказуемый. В удачный день может прорваться на подиум, но бывают и глубокие провалы."
+      },
+      {
+        "name": "Andrei Pavlov",
+        "role": "Мистер Стабильность",
+        "story": "Почти не попадает в обзоры, но благодаря нулю ошибок почти каждую гонку уверенно финиширует в очках."
+      },
+      {
+        "name": "Yegor Semyonov",
+        "role": "Невезучий",
+        "story": "Достаточно быстр для пятёрки лучших, но его постоянно преследуют поломки и странные инциденты."
+      },
+      {
+        "name": "Roman Golubev",
+        "role": "Боец середины пелотона",
+        "story": "Не уступает на трассе ни миллиметра. Железная оборона — жёстко, но честно."
+      },
+      {
+        "name": "Alexei Vinogradov",
+        "role": "Специалист по длинным гонкам",
+        "story": "Чем длиннее гонка, тем он быстрее. Исключительная физическая форма и молниеносные старты."
+      },
+      {
+        "name": "Oleg Bogdanov",
+        "role": "Хладнокровный",
+        "story": "Ничто и никто не выводит его из себя. Не реагирует на давление сзади и всегда сохраняет спокойствие."
+      },
+      {
+        "name": "Mikhail Vorobyov",
+        "role": "Заклинатель шин",
+        "story": "Едет предельно плавно. Его резина неизменно живёт на пять кругов дольше, чем у прямых соперников."
+      },
+      {
+        "name": "Viktor Fyodorov",
+        "role": "Специалист по городским трассам",
+        "story": "Блистает на узких трассах со стенами вплотную. Совсем не боится отбойников и предельно точен."
+      },
+      {
+        "name": "Denis Mikhailov",
+        "role": "Специалист по коротким трассам",
+        "story": "Очень силён на коротких технических трассах. Очень прямой стиль руления."
+      },
+      {
+        "name": "Anton Tarasov",
+        "role": "Специалист чистого воздуха",
+        "story": "Летит, когда впереди свободная трасса, но сильно теряет ритм, застряв в трафике."
+      },
+      {
+        "name": "Ilya Belyaev",
+        "role": "Чемпион по картингу",
+        "story": "Бывший чемпион по картингу. На старте почти всегда отыгрывает две-три позиции благодаря молниеносной реакции, но потом сдаёт."
+      },
+      {
+        "name": "Konstantin Orlov",
+        "role": "Аналитик",
+        "story": "Помешан на настройках и данных. Сезон у него неровный, потому что иногда он ищет слишком долго."
+      },
+      {
+        "name": "Vadim Kiselev",
+        "role": "Упрямый защитник",
+        "story": "Его трудно обогнать. Иногда слишком рискует в обороне и время от времени получает штраф."
+      },
+      {
+        "name": "Stanislav Makarov",
+        "role": "Осторожный выживший",
+        "story": "Всегда довозит машину целой. Сознательно держится подальше от толкотни в первом повороте и пользуется сходами впереди."
+      },
+      {
+        "name": "Timur Andreev",
+        "role": "Ранимая психика",
+        "story": "Очень быстр, когда всё идёт хорошо, но одна авария или неудача стоит ему уверенности на три гонки."
+      },
+      {
+        "name": "Gennady Frolov",
+        "role": "Старая школа",
+        "story": "Едет на чутьё, почти без данных. Склонен перетормаживать на входе в поворот."
+      },
+      {
+        "name": "Daniil Gusev",
+        "role": "Спринтер",
+        "story": "Удивительно хорошо квалифицируется и яростно бьётся на первых кругах, но к концу гонки теряет темп."
+      },
+      {
+        "name": "Valentin Zhukov",
+        "role": "Осторожный стоик",
+        "story": "Не идёт ни на какой лишний риск. Почти всегда финиширует без повреждений, хотя из-за этого иногда отстаёт от группы."
+      },
+      {
+        "name": "Arkady Sheremetev",
+        "role": "Пилот с бюджетом",
+        "story": "Попал в кокпит благодаря щедрым спонсорам. Чередует удивительно быстрые секторы с неуклюжими разворотами."
+      },
+      {
+        "name": "Matvei Kuznetsov",
+        "role": "Младший",
+        "story": "18 лет — самый молодой в пелотоне. Очень хочет учиться и с каждой гонкой становится чуть быстрее."
+      },
+      {
+        "name": "Boris Nikolaev",
+        "role": "Услужливый ветеран",
+        "story": "Опытный пилот из хвоста пелотона. Очень корректен при синих флагах и никогда не мешает борьбе за лидерство."
+      },
+      {
+        "name": "Leonid Yakovlev",
+        "role": "Тихая сила",
+        "story": "Редко попадает в объективы камер, но иногда неожиданно берёт очко благодаря авариям впереди."
+      },
+      {
+        "name": "Yuri Sorokin",
+        "role": "Непредсказуемый аутсайдер",
+        "story": "Последний на сухой трассе, но иногда выдаёт гениальные моменты на мокрой."
+      }
+    ]
+  },
+  "pt": {
+    "country": "BRA",
+    "drivers": [
+      {
+        "name": "Ricardo Albuquerque",
+        "role": "O Veterano",
+        "story": "38 anos. Muito experiente, de uma consistência impressionante em qualquer condição e firme como uma rocha."
+      },
+      {
+        "name": "Caio Mendonça",
+        "role": "O Talento Bruto",
+        "story": "20 anos. Rapidíssimo na classificação e agressivo nas ultrapassagens, mas comete um ou outro erro sob pressão."
+      },
+      {
+        "name": "Diego Fontoura",
+        "role": "O Canhão",
+        "story": "Famoso pelas ultrapassagens sem concessões. Agressividade máxima; não deixa ninguém passar sem briga."
+      },
+      {
+        "name": "Henrique Bastos",
+        "role": "Rei da Classificação",
+        "story": "Sempre tira uma volta absurda de pneus novos, mas às vezes sofre na corrida com o tanque cheio."
+      },
+      {
+        "name": "Fábio Teixeira",
+        "role": "O Estrategista",
+        "story": "Pilota só com a cabeça. Poupa pneus e combustível como ninguém e ataca sem piedade nas paradas."
+      },
+      {
+        "name": "Gustavo Rangel",
+        "role": "Especialista em Chuva",
+        "story": "Mediano no seco, mas vira um mestre imbatível assim que começa a chover."
+      },
+      {
+        "name": "Leonardo Prates",
+        "role": "O Sim Racer",
+        "story": "Veio dos esports. Faz traçados cirúrgicos e consistentes, mas ainda está ganhando confiança nas disputas roda a roda."
+      },
+      {
+        "name": "Arthur Siqueira",
+        "role": "Estreante do Ano",
+        "story": "Selvagem e imprevisível. Num dia bom vai direto ao pódio, mas também tem as suas quedas."
+      },
+      {
+        "name": "Samuel Coutinho",
+        "role": "Senhor Consistência",
+        "story": "Quase nunca aparece nos melhores momentos, mas com zero erros termina quase toda corrida firme na zona de pontos."
+      },
+      {
+        "name": "Luís Barreto",
+        "role": "O Azarado",
+        "story": "Rápido o bastante para o top cinco, mas sempre perseguido por quebras mecânicas e incidentes estranhos."
+      },
+      {
+        "name": "Daniel Peixoto",
+        "role": "Lutador do Pelotão",
+        "story": "Nunca cede um centímetro na pista. Firme como rocha na defesa; duro, mas leal."
+      },
+      {
+        "name": "Rafael Brandão",
+        "role": "Especialista em Endurance",
+        "story": "Quanto mais longa a corrida, mais rápido ele fica. Preparo físico excepcional e largadas relâmpago."
+      },
+      {
+        "name": "Mateus Lacerda",
+        "role": "Sangue Frio",
+        "story": "Nada nem ninguém o abala. Imune à pressão de quem vem atrás e sempre mantém a calma."
+      },
+      {
+        "name": "João Pedro Viana",
+        "role": "Encantador de Pneus",
+        "story": "Pilota de forma extremamente suave. Sem falta, os pneus dele duram cinco voltas a mais que os dos rivais diretos."
+      },
+      {
+        "name": "Natan Guedes",
+        "role": "Especialista em Circuito de Rua",
+        "story": "Brilha em pistas apertadas com os muros perto. Não tem medo das barreiras e é extremamente preciso."
+      },
+      {
+        "name": "Vinícius Aragão",
+        "role": "Especialista em Pista Curta",
+        "story": "Firme como rocha em circuitos curtos e técnicos. Tem um estilo de volante muito direto."
+      },
+      {
+        "name": "Bruno Lemos",
+        "role": "Especialista em Pista Livre",
+        "story": "Voa com a pista livre à frente, mas perde muito ritmo quando fica preso no tráfego."
+      },
+      {
+        "name": "Carlos Eduardo Pires",
+        "role": "Campeão de Kart",
+        "story": "Ex-campeão de kart. Ganha duas ou três posições na largada toda vez graças a reflexos relâmpago, mas cai depois."
+      },
+      {
+        "name": "André Furtado",
+        "role": "O Analista",
+        "story": "Obcecado por acertos e dados. Tem uma temporada irregular porque às vezes fica procurando por tempo demais."
+      },
+      {
+        "name": "Lucas Godinho",
+        "role": "Defensor Teimoso",
+        "story": "Difícil de passar. Às vezes arrisca demais ao se defender e leva uma ou outra punição."
+      },
+      {
+        "name": "Otávio Lins",
+        "role": "Sobrevivente Cuidadoso",
+        "story": "Sempre traz o carro inteiro para casa. Fica de propósito longe do caos da curva 1 e aproveita os abandonos à frente."
+      },
+      {
+        "name": "Tiago Moraes",
+        "role": "Mente Frágil",
+        "story": "Muito rápido quando tudo dá certo, mas uma única batida ou contratempo lhe custa três corridas de confiança."
+      },
+      {
+        "name": "Geraldo Pacheco",
+        "role": "Velha Guarda",
+        "story": "Pilota só no feeling, sem muitos dados. Costuma frear tarde demais na entrada das curvas."
+      },
+      {
+        "name": "Marcelo Esteves",
+        "role": "Especialista em Sprint",
+        "story": "Classifica surpreendentemente bem e briga forte nas primeiras voltas, mas perde ritmo ao longo da corrida."
+      },
+      {
+        "name": "Paulo Henrique Duarte",
+        "role": "Estoico Cauteloso",
+        "story": "Não corre nenhum risco desnecessário. Quase sempre cruza a linha sem danos, embora às vezes perca contato por isso."
+      },
+      {
+        "name": "Rodrigo Vasconcelos",
+        "role": "O Piloto Pagante",
+        "story": "Conseguiu a vaga graças a um patrocínio generoso. Mistura setores surpreendentemente rápidos com rodadas desajeitadas."
+      },
+      {
+        "name": "Felipe Dantas",
+        "role": "O Caçula do Grid",
+        "story": "18 anos e o mais novo do pelotão. Com vontade de aprender e um pouquinho mais rápido a cada corrida."
+      },
+      {
+        "name": "Sérgio Cavalcanti",
+        "role": "Veterano Leal",
+        "story": "Retardatário experiente. Muito educado sob bandeira azul; nunca atrapalha a briga lá na frente."
+      },
+      {
+        "name": "Márcio Bittencourt",
+        "role": "Força Silenciosa",
+        "story": "Quase nunca aparece nas câmeras da TV, mas de vez em quando surpreende com um ponto graças às batidas à frente."
+      },
+      {
+        "name": "Antônio Queiroz",
+        "role": "Curinga do Fundo do Grid",
+        "story": "Último no seco, mas de vez em quando mostra lampejos de genialidade numa pista encharcada."
+      }
+    ]
+  },
+  "ja": {
+    "country": "JPN",
+    "drivers": [
+      {
+        "name": "Kaito Mizuno",
+        "role": "ベテラン",
+        "story": "38歳。豊富な経験を持ち、どんな状況でも安定した走りを見せる。"
+      },
+      {
+        "name": "Ren Takase",
+        "role": "原石",
+        "story": "20歳。予選では非常に速く、追い越しも積極的だが、プレッシャーの中で時折ミスをする。"
+      },
+      {
+        "name": "Sora Himuro",
+        "role": "攻めのドライバー",
+        "story": "妥協しないオーバーテイクで知られる。簡単には相手を先に行かせない。"
+      },
+      {
+        "name": "Haruto Asano",
+        "role": "予選の名手",
+        "story": "新品タイヤで抜群のラップを引き出すが、燃料の重いレースでは苦戦することもある。"
+      },
+      {
+        "name": "Yuto Natsume",
+        "role": "戦略家",
+        "story": "頭脳的な走りが持ち味。タイヤと燃料を上手に節約し、ピット戦略で勝負する。"
+      },
+      {
+        "name": "Riku Hanabusa",
+        "role": "雨のスペシャリスト",
+        "story": "ドライでは平均的だが、雨が降り出すと驚くほど速くなる。"
+      },
+      {
+        "name": "Minato Segawa",
+        "role": "シムレーサー",
+        "story": "eスポーツから転向。正確で安定したラインを走るが、接近戦にはまだ自信をつけている途中。"
+      },
+      {
+        "name": "Taiga Mifune",
+        "role": "注目の新人",
+        "story": "大胆で予測しづらい走り。良い日には表彰台を狙える一方、波も大きい。"
+      },
+      {
+        "name": "Itsuki Kazama",
+        "role": "安定の走り",
+        "story": "派手さはないが、ミスの少ない走りでほぼ毎回ポイントを獲得する。"
+      },
+      {
+        "name": "Naoki Kisaragi",
+        "role": "不運な速さ",
+        "story": "上位5位を狙える速さがあるが、マシントラブルや予期しない事故にしばしば見舞われる。"
+      },
+      {
+        "name": "Takumi Asagiri",
+        "role": "中団の戦士",
+        "story": "コース上では一歩も譲らない。守りが堅く、激しくてもフェアに戦う。"
+      },
+      {
+        "name": "Akira Shinoda",
+        "role": "耐久の達人",
+        "story": "レースが長くなるほど速くなる。抜群の体力と素早いスタートが武器。"
+      },
+      {
+        "name": "Haru Tsukino",
+        "role": "冷静沈着",
+        "story": "後ろからのプレッシャーにも動じず、常に落ち着いて走る。"
+      },
+      {
+        "name": "Kei Nonomura",
+        "role": "タイヤ使いの名手",
+        "story": "非常に滑らかに走り、直接のライバルよりタイヤを5周長く持たせる。"
+      },
+      {
+        "name": "Shun Aizawa",
+        "role": "市街地コースの名手",
+        "story": "壁の近い狭いコースを得意とする。恐れず正確に走る。"
+      },
+      {
+        "name": "Daichi Komori",
+        "role": "短いコースの名手",
+        "story": "短くテクニカルなコースで安定した力を発揮し、直接的なステアリング操作をする。"
+      },
+      {
+        "name": "Kenta Sugisaki",
+        "role": "クリーンエアの名手",
+        "story": "前が空いていると速いが、トラフィックに巻き込まれるとリズムを失いやすい。"
+      },
+      {
+        "name": "Ryohei Nagase",
+        "role": "カート王者",
+        "story": "元カートチャンピオン。鋭い反応でスタート時に2〜3台抜くが、後半にペースを落とすことがある。"
+      },
+      {
+        "name": "Toma Harukawa",
+        "role": "分析家",
+        "story": "セットアップとデータを徹底的に調べる。探求しすぎて成績に波が出ることもある。"
+      },
+      {
+        "name": "Yuma Naruse",
+        "role": "粘り強い守り手",
+        "story": "なかなか抜かせないが、守りでリスクを取りすぎてペナルティを受けることがある。"
+      },
+      {
+        "name": "Hiroto Shinomiya",
+        "role": "慎重な完走者",
+        "story": "ターン1の混乱を避けて車を無事に持ち帰り、前方のリタイアから順位を上げる。"
+      },
+      {
+        "name": "Shota Morikawa",
+        "role": "繊細な才能",
+        "story": "調子が良いと非常に速いが、一度のクラッシュや失敗でしばらく自信を失ってしまう。"
+      },
+      {
+        "name": "Masato Fuyuki",
+        "role": "昔気質",
+        "story": "データより感覚を頼りに走る。進入でブレーキが遅くなりすぎることがある。"
+      },
+      {
+        "name": "Tsubasa Kurose",
+        "role": "スプリントの名手",
+        "story": "予選は驚くほど速く、序盤は激しく戦うが、レースが進むとペースを落とす。"
+      },
+      {
+        "name": "Naoto Shirosaki",
+        "role": "慎重な堅実派",
+        "story": "不要なリスクを避け、ほぼ毎回無傷で完走する。その慎重さで集団から離されることもある。"
+      },
+      {
+        "name": "Hayate Mikuriya",
+        "role": "支援を受けた挑戦者",
+        "story": "スポンサーの支援でシートを獲得。驚くほど速いセクターと不器用なスピンが混在する。"
+      },
+      {
+        "name": "Yuki Amamiya",
+        "role": "最年少",
+        "story": "18歳でグリッド最年少。学ぶ意欲が高く、レースごとに少しずつ速くなる。"
+      },
+      {
+        "name": "Kohei Shimizu",
+        "role": "実直なベテラン",
+        "story": "経験豊かな後方ドライバー。ブルーフラッグに丁寧に従い、先頭の争いを妨げない。"
+      },
+      {
+        "name": "Issei Tsukahara",
+        "role": "静かな実力者",
+        "story": "目立つことは少ないが、前方のクラッシュを生かして時折ポイントを獲得する。"
+      },
+      {
+        "name": "Takeru Fujisawa",
+        "role": "雨の伏兵",
+        "story": "ドライでは後方だが、豪雨では時折ひらめきに満ちた走りを見せる。"
+      }
+    ]
+  }
+}

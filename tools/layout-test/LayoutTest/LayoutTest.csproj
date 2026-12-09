@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- How wide the main window has to be. It loads MainWindow.xaml without its code-behind (as loc-test does), fills the
+       HUD with race values, and per language reports the HUD's columns, the width of both tab bars, and per tab of the
+       dashboard (above the HUD) and the settings (below) what is cut off at a given window width.
+       Run from App: dotnet run, with the project tools\layout-test\LayoutTest (the options are in Program.cs).
+       Texts and lists the code fills at run time are not in it: look at those in the app. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\PitCrew.Core\PitCrew.Core.csproj" />
+    <ProjectReference Include="..\..\..\PitCrew.Services\PitCrew.Services.csproj" />
+    <ProjectReference Include="..\..\..\PitCrew.App\PitCrew.App.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,15 @@
+{
+  "track": "Circuito do Estoril",
+  "games": {"ams2": ["Estoril"], "ac": [], "acc": [], "lmu": []},
+  "length_km": 4.2,
+  "character": "A huge main straight, then slow 180-degree corners whose exits feed long acceleration zones, a bumpy middle section and a long final corner onto the straight. Thin source: a real-car track-day vlog with only general corner notes, no braking references.",
+  "corners": [
+    {"n": 1, "name": "Turn 1", "kind": "fast right at the end of the main straight", "apex": "tighter than it looks; you can put a wheel off but stay within limits"},
+    {"n": 3, "name": "Turns 3-4", "kind": "two 180-degree hairpins", "apex": "both quite late apexes", "exit": "turn 4 is the important one: from its exit through the kink at 5 to the braking for 6 is one long acceleration zone; don't get on the power too early (oversteer)"},
+    {"n": 6, "name": "Turn 6", "kind": "slow corner", "apex": "a V line or one late apex; one late apex is the easier approach", "exit": "a long straight follows"},
+    {"n": 8, "name": "Turn 8", "kind": "medium corner after a blind approach", "brake": "easy to over-brake: it is much faster than it looks"},
+    {"n": 9, "name": "Turn 9", "kind": "bumpy corner onto a short straight", "apex": "bumpy; the inside wheel unloads", "exit": "hard to put the power down: a clean exit without using more road than needed"},
+    {"n": 13, "name": "Final corner (Parabolica)", "kind": "long final right onto the main straight", "apex": "easy to lose the line and use more track than needed", "exit": "balance the distance travelled against how early you get back on the throttle; exit speed counts for the long straight"}
+  ],
+  "summary": "Late apexes at 3-4 with 4's exit first; don't over-brake for 8; a clean exit out of the bumpy 9; balance distance and early throttle through the long last corner."
+}

@@ -1,0 +1,24 @@
+﻿{
+    "version":  "2.32.10",
+    "artifact_sha256":  "a5b237ee16e02f4f9e8d04ebda0ac458cae5a59dd7a8e3173c68c130e4bc9899",
+    "source_sha256":  "5f5993c530f084535c65a6879e9b26ad441169b3e25d789d83287040a9ca5165",
+    "source_url":  "https://github.com/libsdl-org/SDL/releases/download/release-2.32.10/SDL2-2.32.10.tar.gz",
+    "source_commit":  "5d249570393f7a37e037abf22cd6012a4cc56a71",
+    "source_modifications":  "none",
+    "build_variant":  "shared audio/joystick/haptic; video/render/tests/dummy/disk disabled; Ubuntu22.04 build baseline",
+    "builder_image_id":  "sha256:1901e57372af421189c21f903515488a448d6fa16b01ddb4ecc36e7dd0debb7d",
+    "base_image_id":  "sha256:0a9887931b0e38af2e3487ed39e29436b0535c4f3f52e57745baaf79d1898956",
+    "build_input_packages":  [
+                                 "cmake\t3.22.1-1ubuntu1.22.04.2",
+                                 "gcc\t4:11.2.0-1ubuntu1",
+                                 "libasound2-dev:amd64\t1.2.6.1-1ubuntu1.2",
+                                 "libc6-dev:amd64\t2.35-0ubuntu3.15",
+                                 "libdbus-1-dev:amd64\t1.12.20-2ubuntu4.1",
+                                 "libpipewire-0.3-dev:amd64\t0.3.48-1ubuntu3.2",
+                                 "libpulse-dev:amd64\t1:15.99.1+dfsg1-1ubuntu2.2",
+                                 "libudev-dev:amd64\t249.11-0ubuntu3.23",
+                                 "libusb-1.0-0-dev:amd64\t2:1.0.25-1ubuntu2",
+                                 "ninja-build\t1.10.1-1",
+                                 "pkg-config\t0.29.2-1ubuntu3"
+                             ]
+}

@@ -1,0 +1,105 @@
+{
+  "1": {
+    "apex": {
+      "nl": "krapper dan hij lijkt; je mag een wiel naast de baan zetten, maar blijf binnen de limieten",
+      "de": "enger, als sie aussieht; ein Rad darf neben die Strecke, aber bleib innerhalb der Limits",
+      "fr": "plus serré qu'il n'y paraît ; tu peux mettre une roue dehors mais reste dans les limites",
+      "es": "más cerrada de lo que parece; puedes sacar una rueda pero quédate dentro de los límites",
+      "it": "più stretta di quanto sembri; puoi mettere una ruota fuori ma resta nei limiti",
+      "pl": "ciaśniejszy, niż wygląda; możesz wystawić jedno koło, ale zostań w limitach",
+      "ko": "보기보다 좁아요; 바퀴 하나는 나가도 되지만 트랙 리밋 안에 있어요",
+      "ru": "круче, чем кажется; одно колесо можно вынести, но оставайся в пределах трассы",
+      "pt": "mais fechada do que parece; dá para pôr uma roda fora, mas fique dentro dos limites",
+      "ja": "見た目よりタイトです。1輪をコース外に出せますが、リミットは守ってください"
+    }
+  },
+  "3": {
+    "apex": {
+      "nl": "allebei vrij late apexen", "de": "beides ziemlich späte Scheitelpunkte", "fr": "deux cordes assez tardives", "es": "los dos vértices bastante tardíos",
+      "it": "due corde piuttosto ritardate", "pl": "oba wierzchołki dość późne", "ko": "둘 다 꽤 늦은 에이펙스", "ru": "оба апекса довольно поздние", "pt": "os dois ápices bem tardios",
+      "ja": "どちらもかなり遅いエイペックス"
+    },
+    "exit": {
+      "nl": "bocht 4 is de belangrijke: van zijn uitgang door de knik bij 5 tot het remmen voor 6 is één lange acceleratie; niet te vroeg op het gas, anders overstuur",
+      "de": "Kurve 4 ist die wichtige: von ihrem Ausgang durch den Knick bei 5 bis zum Bremsen für 6 ist alles Beschleunigung; nicht zu früh aufs Gas, sonst Übersteuern",
+      "fr": "le virage 4 est le plus important : de sa sortie jusqu'au freinage du 6, en passant par le coude du 5, c'est une longue accélération ; pas trop tôt sur les gaz, sinon survirage",
+      "es": "la curva 4 es la importante: desde su salida, por la curva rápida de la 5, hasta la frenada de la 6 es una larga aceleración; no aceleres demasiado pronto o sobrevira",
+      "it": "la curva 4 è quella importante: dalla sua uscita, passando per la piega della 5, fino alla frenata della 6 è una lunga accelerazione; non dare gas troppo presto o sovrasterza",
+      "pl": "zakręt 4 jest kluczowy: od jego wyjścia przez załamanie przy 5 do hamowania przed 6 to jedno długie przyspieszanie; nie za wcześnie gaz, bo nadsterowność",
+      "ko": "4번 코너가 중요해요: 그 탈출부터 5번 킹크를 지나 6번 브레이킹까지 긴 가속 구간이에요; 너무 일찍 가속하면 오버스티어",
+      "ru": "главный здесь поворот 4: от его выхода через излом 5 до торможения в 6 одно длинное ускорение; не спеши с газом, иначе избыточная поворачиваемость",
+      "pt": "a curva 4 é a importante: da saída dela, passando pela tomada da 5, até a frenagem da 6 é uma longa aceleração; não acelere cedo demais, senão sobresterça",
+      "ja": "重要なのはターン4です。出口から5の緩い曲がりを抜け、6のブレーキまで長い加速が続きます。早くアクセルを踏みすぎるとオーバーステアになります"
+    }
+  },
+  "6": {
+    "apex": {
+      "nl": "een V-lijn of één late apex; één late apex is de makkelijkere aanpak",
+      "de": "eine V-Linie oder ein später Scheitelpunkt; ein später Scheitelpunkt ist einfacher",
+      "fr": "une trajectoire en V ou une seule corde tardive ; la corde tardive est plus facile",
+      "es": "una trazada en V o un único vértice tardío; el vértice tardío es más fácil",
+      "it": "una traiettoria a V o un'unica corda ritardata; la corda ritardata è più facile",
+      "pl": "linia w kształcie V albo jeden późny wierzchołek; późny wierzchołek jest łatwiejszy",
+      "ko": "V자 라인이나 늦은 에이펙스 하나; 늦은 에이펙스 하나가 더 쉬워요",
+      "ru": "V-образная траектория или один поздний апекс; поздний апекс проще",
+      "pt": "um traçado em V ou um único ápice tardio; o ápice tardio é mais fácil",
+      "ja": "V字ラインか一つの遅いエイペックス。遅いエイペックス一つの方が簡単です"
+    },
+    "exit": {
+      "nl": "er volgt een lang recht stuk", "de": "es folgt eine lange Gerade", "fr": "une longue ligne droite suit", "es": "sigue una recta larga",
+      "it": "segue un lungo rettilineo", "pl": "dalej długa prosta", "ko": "긴 직선이 이어져요", "ru": "дальше длинная прямая", "pt": "vem uma reta longa",
+      "ja": "長いストレートが続きます"
+    }
+  },
+  "8": {
+    "brake": {
+      "nl": "je remt hier makkelijk te veel: hij is veel sneller dan hij lijkt", "de": "hier bremst man leicht zu viel: sie ist viel schneller, als sie aussieht",
+      "fr": "facile de trop freiner : il est bien plus rapide qu'il n'en a l'air", "es": "es fácil frenar de más: es mucho más rápida de lo que parece",
+      "it": "è facile frenare troppo: è molto più veloce di quanto sembri", "pl": "łatwo tu przyhamować za mocno: jest dużo szybszy, niż wygląda",
+      "ko": "브레이크를 과하게 밟기 쉬워요: 보기보다 훨씬 빠른 코너예요", "ru": "здесь легко перетормозить: он намного быстрее, чем кажется",
+      "pt": "é fácil frear demais: ela é bem mais rápida do que parece",
+      "ja": "見た目よりずっと速いコーナーなので、ブレーキを踏みすぎがちです"
+    }
+  },
+  "9": {
+    "apex": {
+      "nl": "hobbelig; het binnenwiel wordt licht", "de": "wellig; das innere Rad wird entlastet", "fr": "bosselé ; la roue intérieure se déleste", "es": "con baches; la rueda interior se descarga",
+      "it": "sconnessa; la ruota interna si scarica", "pl": "wyboiście; wewnętrzne koło się odciąża", "ko": "울퉁불퉁해서 안쪽 바퀴가 가벼워져요", "ru": "кочки; внутреннее колесо разгружается", "pt": "irregular; a roda interna alivia",
+      "ja": "路面が荒く、内側の車輪が軽くなります"
+    },
+    "exit": {
+      "nl": "lastig om het vermogen kwijt te kunnen: een schone uitgang zonder meer baan te gebruiken dan nodig",
+      "de": "schwer, die Leistung auf die Straße zu bringen: ein sauberer Ausgang, ohne mehr Strecke als nötig",
+      "fr": "difficile de passer la puissance : une sortie propre sans utiliser plus de piste que nécessaire",
+      "es": "cuesta poner la potencia en el suelo: una salida limpia sin usar más pista de la necesaria",
+      "it": "difficile scaricare la potenza: un'uscita pulita senza usare più pista del necessario",
+      "pl": "trudno przenieść moc: czyste wyjście bez zużywania więcej toru, niż trzeba",
+      "ko": "파워를 전달하기 어려워요: 필요 이상으로 노면을 쓰지 말고 깔끔하게 빠져나와요",
+      "ru": "мощность сложно реализовать: чистый выход, не используя больше трассы, чем нужно",
+      "pt": "difícil colocar a potência no chão: uma saída limpa sem usar mais pista do que o necessário",
+      "ja": "パワーをかけるのが難しいため、必要以上にコースを使わずクリーンに脱出します"
+    }
+  },
+  "13": {
+    "apex": {
+      "nl": "je raakt hier makkelijk de lijn kwijt en gebruikt meer baan dan nodig", "de": "hier verliert man leicht die Linie und nutzt mehr Strecke als nötig",
+      "fr": "facile de perdre la trajectoire et d'utiliser plus de piste que nécessaire", "es": "es fácil perder la trazada y usar más pista de la necesaria",
+      "it": "è facile perdere la traiettoria e usare più pista del necessario", "pl": "łatwo zgubić linię i zużyć więcej toru, niż trzeba",
+      "ko": "라인을 놓치고 필요 이상으로 노면을 쓰기 쉬워요", "ru": "легко потерять траекторию и использовать больше трассы, чем нужно",
+      "pt": "é fácil perder o traçado e usar mais pista do que o necessário",
+      "ja": "ラインを見失って必要以上にコースを使いやすい場所です"
+    },
+    "exit": {
+      "nl": "weeg de afstand af tegen hoe vroeg je weer op het gas kunt; de uitgangssnelheid telt voor het lange rechte stuk",
+      "de": "wäg den Weg gegen ab, wie früh du wieder aufs Gas kannst; die Ausgangsgeschwindigkeit zählt für die lange Gerade",
+      "fr": "équilibre la distance parcourue et le moment où tu remets les gaz ; la vitesse de sortie compte pour la longue ligne droite",
+      "es": "equilibra la distancia recorrida con lo pronto que vuelves a acelerar; la velocidad de salida cuenta para la recta larga",
+      "it": "bilancia la strada percorsa con quanto presto torni sul gas; la velocità d'uscita conta per il lungo rettilineo",
+      "pl": "wyważ przejechany dystans i to, jak wcześnie wrócisz na gaz; prędkość wyjścia liczy się na długiej prostej",
+      "ko": "달리는 거리와 얼마나 일찍 다시 가속하는지의 균형을 잡아요; 긴 직선이라 탈출 속도가 중요해요",
+      "ru": "найди баланс между пройденным путём и тем, как рано вернёшься на газ; скорость выхода важна для длинной прямой",
+      "pt": "equilibre a distância percorrida com quão cedo volta ao acelerador; a velocidade de saída conta para a reta longa",
+      "ja": "走行距離とアクセルを再び開けられる早さを比べます。出口速度は長いストレートに影響します"
+    }
+  }
+}

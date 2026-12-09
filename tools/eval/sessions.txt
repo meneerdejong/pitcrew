@@ -1,0 +1,21 @@
+# The eval set: session ids in the owner's local database, and extra replay arguments.
+286   # Donington practice, BMW M6 GT3
+288   # Donington race (two races in one session), BMW M6 GT3
+291   # Kansai race, BMW M6 GT3
+209   # Laguna Seca qualifying, Porsche 963
+210   # Laguna Seca race, Porsche 963
+205   # Imola practice, Porsche 963
+295   # Spa time attack, Valkyrie
+312   # Speedland kart race (career)
+314   # Buskerud kart race (career)
+313   # Granja Viana kart race (career)
+401   # Kansai practice, BMW M Hybrid V8 (90% stint and new corner work)
+402   # Kansai race, BMW M Hybrid V8 (calm-down and push tips)
+404   # Kansai practice, BMW M Hybrid V8 (19 laps, 15 Oct)
+411   # Sebring race, Porsche 911 GT3 R (18 Oct)
+414   # Spa race, Mercedes-AMG GT3 (18 Oct)
+415   # Brands Hatch practice, Aston Martin Vantage GTE (18 Oct)
+418   # Cascavel time attack, Stock Car 2024 (23 laps, 20 Oct)
+420   # Laguna Seca practice, McLaren 570S GT4 (20 Oct)
+421   # Laguna Seca practice, Porsche 911 GT3 R (29 laps, 21 Oct: busy server)
+422   # Laguna Seca race, Porsche 911 GT3 R (21 Oct: spins, multiclass)

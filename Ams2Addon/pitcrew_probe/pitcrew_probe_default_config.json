@@ -1,0 +1,20 @@
+// Config version
+version : 1
+
+// The probe logs to log_file. The tests below change things on the server; each one is off until set here (the
+// server copies this to lua_config/pitcrew_probe_config.json at the first start; edit that copy, then restart).
+config : {
+
+	// In the folder of the PitCrew addon: the server's Lua cannot create folders.
+	"log_file" : "lua_output/pitcrew/probe.log",
+
+	// Chat to everyone (SendChatToAll) and to one player, 15 s after a join, and to everyone 20 s into each stage.
+	"chat_test" : true,
+
+	// Name of a test player (exactly as the server shows it) to kick with a 60 s ban, 20 s after joining. "" = off.
+	"kick_test" : "",
+
+	// A TrackId to set as the next session while no session runs (at load and after the last player leaves).
+	// 0 = off. Pick one from /api/list/tracks that differs from server.cfg.
+	"idle_track" : 0,
+}

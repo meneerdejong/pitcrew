@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- De proef van de week van begin tot eind (Docs/PROEF-VAN-DE-WEEK.md, Fase 1): speelt opgenomen sessies af door Jacks
+       bochtcoach met de proef erop en laat zien wat de proef zag en zei. Draaien vanuit App:
+       dotnet run project tools\proef-run\ProefRun, met (optioneel) de opties erachter -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>$(PitCrewToolFramework)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\PitCrew.Core\PitCrew.Core.csproj" />
+    <ProjectReference Include="..\..\..\PitCrew.Services\PitCrew.Services.csproj" />
+  </ItemGroup>
+</Project>

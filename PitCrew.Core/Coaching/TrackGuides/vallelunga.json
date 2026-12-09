@@ -1,0 +1,23 @@
+{
+  "track": "Vallelunga",
+  "games": {"ac": ["ks_vallelunga"], "ams2": [], "acc": [], "lmu": []},
+  "length_km": 4.1,
+  "character": "Every apex is marked by a bright orange sausage kerb: run alongside it, don't go over it (it slows you down). Several corners are double apexes (go wide after the first, come back for a late second) and trail braking is used throughout. Two corners have no clear brake marker - learn them by feel.",
+  "corners": [
+    {"n": 1, "name": "Turn 1", "kind": "long right, double apex",
+     "brake": "exactly on the line across the track at the 100 m board", "apex": "alongside the sausage kerb (keep the car inside it), then wide and back for a second apex along the next sausage",
+     "exit": "flat out"},
+    {"n": 2, "name": "Turn 2", "kind": "medium corner", "brake": "halfway between the 100 m board and the kerb",
+     "apex": "go wide, don't hit the first apex; a late apex at the sausage kerb"},
+    {"n": 3, "name": "First hairpin", "kind": "hairpin", "brake": "no clear marker: about two thirds of the way past the last white strip toward the kerb",
+     "apex": "right alongside the sausage kerb"},
+    {"n": 4, "name": "Long corner after the hairpin", "kind": "long double-apex corner", "brake": "right where the short track meets the main track",
+     "apex": "miss the first apex, go wide and hit the second; hold the brake while turning until ready to finish the turn", "exit": "power out, come back right"},
+    {"n": 5, "name": "Blind corner", "kind": "medium corner", "brake": "no exact marker: just after the small orange barrel, by feel", "apex": "trail braking toward the apex", "exit": "don't run wide onto the grass"},
+    {"n": 6, "name": "Turn-before-braking corner", "kind": "corner where you point the car first", "brake": "start turning before braking, point the car at the corner and slow as you close in",
+     "apex": "stay left for a better exit; the second sausage kerb is the apex - missing it sends you wide into the sand"},
+    {"n": 7, "name": "Final corner", "kind": "final corner onto the long straight", "brake": "about a car length past the white line: point the car, then brake (trail braking)",
+     "apex": "the sausage kerb", "exit": "a clean exit matters: a long straight follows"}
+  ],
+  "summary": "Run beside, not over, the orange sausages; wide-then-late on the double apexes; learn the unmarked brake points by feel; a clean last corner for the straight."
+}

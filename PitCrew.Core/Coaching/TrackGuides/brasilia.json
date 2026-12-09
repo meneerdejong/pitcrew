@@ -1,0 +1,18 @@
+{
+  "track": "Autódromo Internacional de Brasília",
+  "games": {"ams2": ["Brasilia"], "ac": [], "acc": [], "lmu": []},
+  "length_km": 5.5,
+  "character": "Long, fast straights after mid-speed corners, so exit speed rules (a bad exit costs about half a second on the next straight). Golden rule: do not touch the inside kerbs - they throw the car wide. About 1200 m altitude (slightly less engine power); real weather has a wet season November-March. Corner names are only partly legible in the source.",
+  "corners": [
+    {"n": 1, "name": "Turn 1", "kind": "mid-speed right", "gear": "3-4", "apex": "slippery, easy to run wide", "exit": "maximise exit speed and momentum: a very long fast straight follows"},
+    {"n": 2, "name": "Turn 2", "kind": "similar right", "apex": "a slightly later apex; don't touch the inside kerb", "exit": "the run-off is less forgiving; don't get on the power too early"},
+    {"n": 3, "name": "Tricky corner after the flat left", "kind": "tricky corner with several lines", "brake": "brake late, rotate the car and let the rear's natural slip push it round",
+     "exit": "maximise speed out of it - worth about half a second"},
+    {"n": 4, "name": "Corner after the flat-out section", "kind": "second/third-gear corner", "brake": "as soon as you crest, brake", "apex": "do NOT touch the inside kerb (you run wide and lose the lap)"},
+    {"n": 5, "name": "Next corner", "kind": "second/third-gear corner", "apex": "same: no inside kerb; slightly longer, slippery exit - stay off the exit kerbs"},
+    {"n": 6, "name": "Sweeping right", "kind": "trail-braked sweeping right with a late apex", "exit": "a quicker exit than it looks: get on the power early enough, but too early runs wide into the grass"},
+    {"n": 7, "name": "Final corner", "kind": "final corner after a flat-out run", "gear": "4",
+     "brake": "don't scrub too much speed in the right before it; brake fairly late", "apex": "late apex", "exit": "onto the main straight"}
+  ],
+  "summary": "Exits before the long straights, late apexes, and never the inside kerbs."
+}

@@ -1,0 +1,27 @@
+# Coach triggers no code asks for any more (the old per-corner coach, old engineer texts, the quiz lines). Max's and Ed's are Jack's and Fred's since 23 October 2026.
+# They keep the translation they had and are not checked against the English. Coach|trigger.
+Jack|corner_focus
+Jack|corner_improved
+Jack|corner_braking_early
+Jack|corner_trail_braking
+Jack|corner_late_throttle
+Jack|corner_inconsistent_speed
+Jack|corner_approaching_brake_early
+Jack|corner_approaching_trail
+Jack|corner_approaching_throttle
+Jack|corner_approaching_general
+Jack|corner_gear_too_high
+Jack|corner_gear_too_low
+Jack|corner_approaching_gear
+Jack|corner_exit_speed_improving
+Jack|corner_exit_speed_vs_best
+Carlo|pit_recommendation
+Carlo|brake_temp_high
+Fred|collision_major_ed
+Fred|collision_minor_ed
+Fred|wall_contact_major_ed
+Fred|wall_contact_minor_ed
+Jack|quiz_correct
+Jack|quiz_incorrect
+Fred|position_gained_ed
+Fred|pressure_behind

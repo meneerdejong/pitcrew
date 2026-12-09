@@ -1,0 +1,184 @@
+PASS LocalTelemetryStore.Initialize loads the actual Linux native provider
+PASS Linux SQLite creates a real session
+PASS Dashboard sessions read the committed writer data
+PASS The configured reader reads the active SQLite writer on Linux
+PASS Profile switch opens an independent real SQLite database
+PASS Returning to a profile preserves its stored session
+PASS Linux SQLite safely quotes profile paths with connection-string punctuation
+PASS Writer and reader open the same quoted profile path
+PASS Linux secrets are encrypted and randomized
+PASS Linux AES-GCM round-trips
+PASS Linux AES-GCM rejects a modified ciphertext
+PASS Generated Linux key is private0600
+PASS Linux Steam discovery reads a library path containing spaces
+PASS Linux Steam discovery emits no Windows fallback paths
+PASS Linux process discovery handles truncated comm and full argv
+PASS Linux process cache releases an exited synthetic process
+PASS Bridge filename maps to /dev/shm
+PASS Linux maps bytes from an actual /dev/shm file
+PASS A live writer update is visible through the mapped file
+PASS Actual AMS2 reader opens the Linux bridge
+PASS AMS2 parses the complete bridge byte layout
+PASS AMS2 reads physical speed and pedal values from Linux shared memory
+PASS Linux shared-memory disconnect closes the reader
+PASS Missing Linux bridge is a clean disconnected result
+PASS AC opens physics/graphics/static bridges on Linux
+PASS AC decodes UTF16 names from real Linux maps
+PASS AC converts mapped speed144kmh to40mps
+PASS Truncated /dev/shm data does not produce a valid frame
+PASS A native rooted path containing NUL is rejected without throwing
+PASS A Windows drive path containing NUL is rejected without throwing
+PASS A quoted Windows path containing NUL is rejected without throwing
+PASS A relative path containing NUL remains rejected
+PASS A valid native rooted path is normalized
+PASS A valid quoted Windows path resolves inside its prefix
+PASS Windows path traversal outside the prefix remains rejected
+PASS A bridge truncated after connection cannot crash the reader process
+PASS An atomically replaced bridge is read from its current inode
+PASS A replaced bridge with a different layout disconnects and can reconnect
+PASS Linux bridge names cannot escape /dev/shm
+PASS Linux bridge access rejects symlinks without following their target
+PASS An unmarked third-party bridge keeps the compatible legacy path
+PASS A fresh matching PitCrew heartbeat accepts its live frame
+PASS A killed PitCrew bridge cannot keep driving from a stale raw frame
+PASS A delayed owned publication preserves the last matching bytes without a spurious disconnect
+PASS A new connection still refuses a mismatched publication without any accepted snapshot
+PASS An owned publication resumes as soon as its heartbeat and raw bytes match
+PASS An indefinitely interrupted publication cannot preserve an owned snapshot past the five-second timeout
+PASS Removing an owned heartbeat cannot silently turn the frame into a legacy bridge
+PASS An old exact-match ownership marker still rejects its stale owned raw file
+PASS A crash between marker and raw publication cannot reopen a hardlinked owned inode as permanent legacy data
+PASS In-place reuse of a still-owned inode requires ownership cleanup before a legacy bridge can take over
+PASS A third-party takeover cannot silently switch an existing owned connection
+PASS A new legacy bridge can recover after a killed helper left an unrelated old marker
+PASS A non-regular bridge cannot block the telemetry thread
+PASS Linux bridge allocation rejects an oversized sparse file
+PASS WAL fixture initializes
+PASS Independent reader sees the active writer
+PASS Another profile can open and close beside the writer
+PASS A fresh reader sees writes after another profile closes
+PASS Telemetry readers remain read-only
+PASS The active writer has no unlinked database or WAL handles
+PASS Another process sees the committed write while the writer stays open
+PASS The primary writer sees a separate rating/retention writer's update
+PASS Dashboard sessions preserve game and circuit variation
+PASS Native replay reads the writer's telemetry and gear
+PASS Retention preview keeps the best lap and waits for unsynced data
+PASS Retention only removes the old slower lap; replay and unsynced rows survive
+PASS Desktop drift feeds the real Core scorer
+PASS Changing mode durably closes the full drift run
+PASS Desktop destruction persists actual damage dealt and wreck score once
+PASS Desktop rally stores the real game-timed stage exactly once
+PASS Desktop Race disables all alternative scorer flags
+PASS Desktop Auto applies the established BeamNG drift default
+PASS A new profile cannot display the previous profile's mode score
+PASS A late mode upload cannot acknowledge an overlapping run in the new profile
+PASS A persisted mode upload resumes with the new profile identity
+PASS An interrupted mode upload remains durable in its original profile
+PASS API identity replacement independently blocks a late ACK with an uncancelled token
+PASS A real SQLite save failure can retry the finished score without loss or double save
+PASS Joining a rally already in progress still stores a valid start timestamp
+PASS The boundary fixture has an already-running real rally tracker
+PASS A spectator's menu result cannot finish the driver's rally stage
+PASS A rejected menu boundary cannot bypass the explicit scoring guard
+PASS A result first reported on the menu boundary is saved before session closure
+PASS Spectating another car cannot add its drift points to the driver's active run
+PASS Repeated or rejected recorder frames cannot add mode score
+PASS Resuming valid data does not charge elapsed spectator/stale time as drift
+PASS Fresh player frames resume the existing valid drift run
+PASS Extra valid duplicate polls preserve elapsed drift time and points between fresh packets
+PASS Extra valid duplicate polls preserve self-timed rally elapsed time and integrated distance
+PASS Experiment never posts without the exact safe-server capability
+PASS Experiment result survives restart and goes only to the ordered route
+PASS Experiment keeps the result after a lost answer
+PASS Experiment shows an equal-time conflict rather than claiming it was shared
+PASS Experiment never uploads a result completed without sharing consent
+PASS Experiment failed privacy save keeps all previous values and stops uploads
+PASS Experiment privacy transaction rolls back after restart
+PASS Experiment failed ACK storage retains pending state
+PASS Experiment pending result survives failed ACK storage and restart
+PASS Experiment late answer cannot change the next profile
+PASS Experiment after session expiry is saved locally without sending
+PASS Experiment malformed network week leaves the current week intact
+PASS Experiment malformed cached week cannot break profile startup
+PASS The real desktop host records a complete synthetic lap through SessionHost/SessionRecorder
+PASS The real desktop host ends its recording at the menu boundary
+PASS A host login adopts its authenticated profile and saves credentials
+PASS Delta mode is isolated between profiles
+PASS Switching host profiles cancels old work and replaces coaching/AI state
+PASS A delayed old-engine coaching event cannot appear in the new profile
+PASS Expiry of an old API cannot expire the current host identity
+PASS A late concurrent login cannot replace the newest host account
+PASS A cancelled successful login response cannot adopt or save a profile
+PASS Delta mode survives returning to its original profile
+PASS Host settings retain compatible coach-setting keys across profile reload
+PASS Host account changes cannot move an active recording to another profile
+PASS Current 401 cancels auth but keeps an ongoing race in its original profile
+PASS After expired race closure the host safely adopts the anonymous profile
+PASS Frames recorded after expiry persist in the original account database
+PASS Host logout clears credentials, cancels work and returns to anonymous storage
+PASS Cancelling during staged credential persistence preserves the previous identity and deletes only its own temporary file
+PASS Host disposal cancels profile work and waits for in-flight background work
+PASS Host disposal awaits its reader loop and work before closing SQLite
+PASS Delayed startup credential restoration cannot replace a newer requested login
+PASS Disposal waits for a blocked startup and prevents late initialization/restart
+PASS An expired practice-to-race transition finishes the old recorder stack before replacing its store
+PASS The transition records one real race in the anonymous store and only the original practice in the expired account
+PASS The expired account cannot acquire a new race while the anonymous transition is pending
+PASS A silent native reader clears stale HUD data while preserving a resumable recording
+PASS Separate SQLite reader sees a committed prompt
+PASS Linux coaching frequencies affect the real engine
+PASS Linux countdown uses the real corner coach
+PASS Coaching frequency survives a new host
+PASS Coach prompt survives a sequential host restart
+PASS Countdown preference survives a new host
+PASS Linux writes the Windows-compatible coaching keys
+PASS Linux imports a Windows coaching frequency
+PASS Unchanged session frequencies retain the Windows default
+PASS Upload completion waits for its unsent lap
+PASS A confirmed lap receipt is saved despite simultaneous caller cancellation
+PASS Resuming after lap receipt never repeats the acknowledged row
+PASS Upload completion waits for its unsent corner
+PASS A confirmed corner receipt is saved despite simultaneous caller cancellation
+PASS Resuming after corner receipt never repeats the acknowledged row
+PASS The real host sends corner data before session completion
+PASS Championship registration sends the selected season to the create-only endpoint and persists its ID
+PASS A saved championship registration is not resent
+PASS A lost response recovers the existing ID without an upsert
+PASS A late registration cannot attach the old ID to a replacement season
+PASS A late registration cannot mutate a changed profile
+PASS Offline championship starts locally without any registration request
+PASS Start samples are durably saved before finishing
+PASS A completed round retains both raw start samples and exact before/after snapshots
+PASS A replacement season preserves the original immutable round and event identity
+PASS After process restart even the same session ID cannot reattach unverified start evidence
+PASS Joining after the observed start does not manufacture start evidence
+PASS Other games and frames inconsistent with the active game never produce AMS2 evidence
+PASS Unknown starters are retained and never described as a matched field
+PASS A different recording session never inherits an older start observation
+PASS A failed observation write keeps the local result without inventing evidence
+PASS A failed replacement after a race restart cannot revive the earlier observation
+PASS Failed deletion and replacement cannot revive old evidence after a same-ID restart
+PASS A changed field across the transition remains visible and is not marked as matching
+PASS Ordinary sync fetches laps and summaries without telemetry
+PASS Background download publishes committed frame progress
+PASS A second sync reports busy instead of a false empty success
+PASS Cancelling stops only the sync and retains its partial download
+PASS Resuming completes telemetry and lap times without duplicate rows
+PASS Completion progress is available after the worker finishes
+PASS Sync progress does not leak into a different profile
+PASS A failed cloud page is reported rather than called an empty success
+PASS A failed settings-directory login keeps the previous API and SQLite writer usable
+PASS A failed settings-denied login keeps the previous API and SQLite writer usable
+PASS A failed pointer-directory login keeps the previous API and SQLite writer usable
+PASS Logout and late authentication callbacks after disposal cannot reopen API, voice or SQLite
+PASS A wake-word begin blocked in its context cannot create a fed note after disposal
+PASS Anonymous startup and return from an account restore their own AI settings and SQLite prompts
+PASS Audio call returns its result
+PASS Audio call failure keeps its own error
+PASS A stalled audio call gives its caller back within the limit
+PASS Sound is refused at once while a call is stalled
+PASS The device list stays empty and instant while a call is stalled
+PASS A device that opens late is handed back to be closed
+PASS Sound works again once the stalled call returns
+Linux runtime: 183 passed, 0 failed

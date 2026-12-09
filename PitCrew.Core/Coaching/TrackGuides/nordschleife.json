@@ -1,0 +1,160 @@
+{
+  "track": "Nürburgring Nordschleife",
+  "games": {
+    "ams2": [
+      "Nordschleife_2020",
+      "Nordschleife_2020_24hr",
+      "Nordschleife_2025",
+      "Nordschleife_2025_24hr",
+      "Nordschleife_2025_tourist",
+      "Nurb_1971_Nords",
+      "Nurb_1971_Gesamt"
+    ],
+    "ac": [
+      "ks_nordschleife"
+    ]
+  },
+  "length_km": 20.8,
+  "character": "The Green Hell: 20.8 km (25 km with the GP loop), about 75-80 real corners, blind crests and compressions, barriers right at the track edge and grass that ends a lap (or a car). Fast flowing sections end suddenly in slow corners. Braking is mostly SOFT and progressive: the car is rarely on a flat platform, so a hammer blow on the brakes makes it move around. Many braking zones are 'brake, release a little to turn, brake again'. Wet: shaded, tree-lined sections stay slippery (sap, leaves) long after the rest has dried; avoid kerbs and paint.",
+  "learning": [
+    "Learn it in chunks: a sector at a time (the way Gran Turismo unlocked fifths of the lap), not the whole lap at once.",
+    "Drive below your potential while learning: spare capacity is what lets you absorb the detail; a slower car (even a small road car) is the better teacher.",
+    "The 6th-7th lap is the most dangerous: when you think you know where it goes.",
+    "Chip away: 8 s off the pace is about 0.1 s per corner, never try to find it all in one corner.",
+    "Pick conservative, permanent braking references (wall changes, tarmac changes), never shadows, rubber marks or paint, which move or get resurfaced; reset references every year.",
+    "Look one and a half steps ahead: at the apex, look at the exit; at the exit, look at the next corner.",
+    "Over a blind crest you are unsure about, lift: next lap you can try flat. A crash here is a very long day.",
+    "Expect to crash a lot and keep going: always finish the lap after a crash (you learn the rest of the track, and it stays less monotonous) - no rage quitting (SimRacing604).",
+    "Stick to one car (around GT3 pace is ideal) and one sim while learning; forget lap times and the delta, aim for consecutive clean laps.",
+    "Rule of thumb: 10-20 laps (2-4 hours), ideally in one sitting, to know the whole lap; a break makes you forget sections.",
+    "Stay off the kerbs while learning (they are steep and throw the car); downhill braking zones need more distance, uphill ones allow later braking; crests lighten the car.",
+    "Breathe steadily and keep forearms and calves loose on the long lap; learn the passing places in AI races before racing online."
+  ],
+  "corners": [
+    {
+      "name": "Bilstein bridge kink into Tiergarten",
+      "kind": "flat kink, then compression with a bump",
+      "gear": "6 then 5",
+      "brake": "soft brake in the compression with the wheel straight; GT3 does the first part flat, then brakes (from 280 km/h)",
+      "apex": "stay off the angled inside kerb at Tiergarten (it upsets the car at full speed)"
+    },
+    {
+      "name": "Hohenrain / T13 complex",
+      "kind": "chicane onto the GP-loop junction",
+      "gear": "2",
+      "brake": "straight line once off the previous right kerb; edge of the barrier on the left is a reference; release a little to turn, then brake again",
+      "exit": "sacrifice the first parts to get the best exit of the last right: 2 km/h lost here is lost for the whole straight"
+    },
+    {
+      "name": "Hatzenbach",
+      "kind": "flowing esses",
+      "gear": "3-4",
+      "apex": "close to the kerbs but avoid the aggressive ones; on soft-sprung cars there is a 'sweet spot' riding over the top of some kerbs",
+      "note": "easy to see and builds confidence early in the lap: don't take that confidence into what follows"
+    },
+    {
+      "name": "Flugplatz",
+      "kind": "crest (reprofiled after cars took off) into a fast double-apex right",
+      "gear": "5-6",
+      "brake": "road cars: lift before the crest, brake once the car settles over it; an orange mark on the left barrier as a progression reference",
+      "apex": "stay a foot or two off the left white line before the crest; turn in late for the 'fifty-pence' double apex",
+      "mistakes": [
+        "dive-bombing here: one of the most incident-prone corners, frustration after the straight"
+      ]
+    },
+    {
+      "name": "Schwedenkreuz",
+      "kind": "very fast crest before a big braking zone",
+      "gear": "6",
+      "brake": "GT4: lift before the crest, brake again after; the hump off the racing line is bigger (airborne risk when overtaking)"
+    },
+    {
+      "name": "Aremberg",
+      "kind": "long right after a big braking zone",
+      "gear": "2-3",
+      "brake": "flat platform, wheel straight, brake before the reference you can see from far",
+      "apex": "you don't have to reach the apex: roll speed in, hold it mid-corner through the long arc",
+      "wet": "the racing line is like ice here in the wet: stay on the outside, away from the rubber",
+      "exit": "the outside kerb is aggressive; some ride up to it as a platform"
+    },
+    {
+      "name": "Fuchsröhre",
+      "kind": "flat downhill then a compression and a left",
+      "gear": "5-6",
+      "brake": "flat in GT3 (on the limit), NOT flat in a road car: check up before the compression",
+      "apex": "stay right almost to the end of the right kerb so the car carries less load at the deepest point of the compression",
+      "mistakes": [
+        "touching the outside kerb in the compression: game over"
+      ],
+      "wet": "tree-lined, very slippery"
+    },
+    {
+      "name": "Adenauer Forst",
+      "kind": "slow chicane after 3 km of nearly flat-out",
+      "gear": "2",
+      "brake": "catches most people out: brake early, especially while learning; brake, release over the kerb, brake again for the right",
+      "mistakes": [
+        "panic braking overloads the car"
+      ]
+    },
+    {
+      "name": "Metzgesfeld",
+      "kind": "cambered chicane",
+      "gear": "3-4",
+      "brake": "straight-line platform first; two gears down; then stay with the inside kerb almost to its end"
+    },
+    {
+      "name": "Kallenhard",
+      "kind": "downhill right, late apex",
+      "gear": "2-3",
+      "brake": "big downhill braking zone; the tarmac has little grip here (ABS always works)",
+      "apex": "very late apex; in the wet go all the way round the outside"
+    },
+    {
+      "name": "Miss-Hit-Miss / Wehrseifen",
+      "kind": "'miss the first apex, hit the second, miss the third', then the tightest corner on the lap",
+      "gear": "4 then 2",
+      "brake": "soft ramped brake (lots of energy in the car); balance at 30-40% throttle mid-corner",
+      "mistakes": [
+        "two wheels on the grass that suddenly appears on exit, straight into a hard braking zone"
+      ]
+    },
+    {
+      "name": "Breidscheid / Ex-Mühle",
+      "kind": "slow sequence over the bridge",
+      "gear": "2-3",
+      "exit": "sacrifice the exit of the first part so the following downhill right can be flat onto the straight"
+    },
+    {
+      "name": "Bergwerk",
+      "kind": "the corner before the long climb (Niki Lauda's 1976 crash)",
+      "gear": "2-3",
+      "brake": "very bumpy braking zone: brake in the middle of the track, early; cars without ABS need care",
+      "apex": "late apex, carry speed and slingshot up the hill; every rev counts uphill"
+    },
+    {
+      "name": "Kesselchen / Klostertal",
+      "kind": "fast uphill sweepers",
+      "gear": "5",
+      "brake": "flat in race cars, not in many road cars; lifts are soft off and soft on, never sudden",
+      "apex": "towards the end of the kerb on the dark rubber line; stay off the kerbs at this speed"
+    },
+    {
+      "name": "Caracciola-Karussell",
+      "kind": "banked concrete hairpin",
+      "gear": "2",
+      "brake": "very bumpy, big braking zone; brake in a straight line from the middle of the track",
+      "apex": "V it: brake into the first part, come out to the middle, hook back to the final apex; the radical can stay low in the concrete banking"
+    },
+    {
+      "name": "Brünnchen, Pflanzgarten, Stefan-Bellof-S, Schwalbenschwanz",
+      "kind": "jumps, crests and the small carousel",
+      "brake": "the Pflanzgarten jump: car straight and settled before take-off; brake only after landing"
+    },
+    {
+      "name": "Döttinger Höhe",
+      "kind": "the long straight to the finish",
+      "note": "exit speed from Galgenkopf is carried for 2 km: sacrifice entry for exit"
+    }
+  ]
+}

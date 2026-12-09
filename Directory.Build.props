@@ -1,0 +1,41 @@
+<Project>
+
+  <!--
+    Gedeelde eigenschappen voor PitCrew.App, PitCrew.Core en PitCrew.Services.
+
+    Het versienummer stond in elke csproj apart. Core en Services liepen
+    daardoor achter op App (0.7.3 tegen 0.7.4) zonder dat iemand dat merkte:
+    het bouwt gewoon door. Hier staat het één keer, dus dat kan niet meer.
+
+    Bij een release hoeft nog maar op twee plekken het nummer aangepast:
+    hier, en in Installer/Package.wxs.
+  -->
+  <PropertyGroup>
+    <Version>0.8.9</Version>
+    <Company>PitCrew</Company>
+    <Product>PitCrew</Product>
+  </PropertyGroup>
+
+  <!--
+    The console tools (the sims, probes and checks that only use Core and Services) build for Windows on Windows, as
+    always, and for plain .NET elsewhere: the coaching runs on Linux too (Docs/LINUX-SUPPORT.md). A Linux build of one,
+    from Windows:
+      dotnet publish tools/commentary-sim/CommentarySim -r linux-x64 -p:PitCrewToolFramework=net10.0
+    (-p:TargetFramework=... doesn't reach the package restore; this does.)
+  -->
+  <PropertyGroup>
+    <PitCrewToolFramework Condition="'$(PitCrewToolFramework)' == '' and $([MSBuild]::IsOSPlatform('Windows'))">net10.0-windows</PitCrewToolFramework>
+    <PitCrewToolFramework Condition="'$(PitCrewToolFramework)' == ''">net10.0</PitCrewToolFramework>
+  </PropertyGroup>
+
+  <!--
+    A Linux build made on Windows restores into obj\linux\. With one obj folder for both, each restore overwrote the other's
+    package list, and the next Windows build of the tool came out without its packages (Microsoft.Data.Sqlite missing at
+    start, 22 Oct 2026). obj\** is left out of the sources then too: the Windows build's generated files are in it.
+  -->
+  <PropertyGroup Condition="'$(PitCrewToolFramework)' == 'net10.0' and $([MSBuild]::IsOSPlatform('Windows'))">
+    <BaseIntermediateOutputPath>obj\linux\</BaseIntermediateOutputPath>
+    <DefaultItemExcludes>$(DefaultItemExcludes);obj\**</DefaultItemExcludes>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Ontwikkeltool, niet onderdeel van de app: start de PaintBooth-helper los van PitCrew (om hem te testen en om PaintBooth
+    in de browser tegen te proberen). In de app draait dezelfde PaintBoothServer vanuit PitCrew.Services.
+
+    Vanuit de map App: "dotnet run" op dit project met het argument serve [poort] (standaard 4590) start de helper,
+    met het argument selftest doet hij controles zonder spelbestanden.
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>$(PitCrewToolFramework)</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\PitCrew.Services\PitCrew.Services.csproj" />
+  </ItemGroup>
+
+</Project>

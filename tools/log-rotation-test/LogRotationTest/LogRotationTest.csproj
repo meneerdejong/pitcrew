@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Checks the log rotation of the diagnostic logs (AppLog / RotatingLog in PitCrew.Services), without a game
+       or a server: rotation at the cap, the number of generations kept, that the newest lines are never lost,
+       a huge log from before the rotation existed, a locked file, both sync.log writers at once, and that the
+       bug report still only reads the current files (not the sync.1.log generations).
+       Run from App: dotnet run, with the project tools\log-rotation-test\LogRotationTest
+       Everything happens in a temp folder: PITCREW_LOG_DIR sends AppLog there, so the real
+       %LocalAppData%\PitCrew logs are not touched (or rotated). -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>$(PitCrewToolFramework)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\PitCrew.Core\PitCrew.Core.csproj" />
+    <ProjectReference Include="..\..\..\PitCrew.Services\PitCrew.Services.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+set -eu
+folder=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+cd "$folder"
+exec "$folder/PitCrew.Linux" "$@"

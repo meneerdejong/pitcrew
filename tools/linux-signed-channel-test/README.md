@@ -1,0 +1,11 @@
+# Proposed signed Linux channel: isolated fixture
+
+`dotnet run --project tools/linux-signed-channel-test/LinuxSignedChannelTest.csproj -c Debug`
+
+The fixture compiles the actual Services verifier and proposed channel component. It uses a fake HTTP handler and ephemeral in-memory P-256 keys; it does not access any network, create release keys, sign a real package or modify an installation.
+
+The proposed endpoint `https://api.pitcrewdrive.nl/api/update/linux-x64/signed-v1` is **not deployed**. Its proposed bounded JSON envelope has exactly two strings: `metadata` (canonical standard base64 of the exact original UTF-8 signed bytes) and `signature` (canonical standard base64 of the 64-byte P1363 signature). The verifier authenticates the original bytes before accepting the version, size and digest. The archive URL is derived exclusively from the verified version. The public production entry point creates its own redirect-disabled, cookie-free handler; the internal test overload accepts a synthetic client whose redirect behavior must be controlled by the test. No unsigned-channel fallback exists.
+
+The caller's key set is copied with entry count and length limits before the request, then copied again after receipt; the same signed metadata must verify against both snapshots. Invalid entries or ordinary concurrent enumeration errors fail closed. This does not prove uninterrupted trust between snapshots or protect against revocation after the final snapshot. Callers must manage concurrent access to mutable collections and revalidate using their current trust state before use.
+
+Returned offers retain the original metadata and signature for explicit revalidation against the caller's current keys, clock and installed version. An offer is not automatically invalidated when a key is revoked, time advances, or a profile changes: the eventual caller must revalidate immediately before use and control concurrent state. This only authenticates metadata. It does not authenticate a downloaded archive until its bytes have been independently verified, bind a later file to the verified stream, install anything or protect an installation from rollback. It supplies no production trust anchor, trusted clock, persistent version/digest history, rotation/revocation policy or actual server endpoint. The existing UI and updater do not call this component.

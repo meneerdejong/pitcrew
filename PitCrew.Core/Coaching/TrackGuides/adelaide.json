@@ -1,0 +1,28 @@
+{
+  "track": "Adelaide Street Circuit (Clipsal 500 layout)",
+  "games": {"ams2": ["Adelaide"], "ac": [], "acc": [], "lmu": []},
+  "length_km": 3.2,
+  "character": "Street circuit between walls: light brake dabs and 'nose light' turn-ins in the fast sections, one very heavy braking zone into the hairpin where smooth, unhurried downshifts prevent rear lock-ups under compression. Short-shift and avoid wheelspin out of the slow corners.",
+  "corners": [
+    {"n": 1, "name": "Senna chicane (Turns 1-2)", "kind": "fast chicane after the start", "gear": "4",
+     "brake": "as far right as possible (right wheels over the pit-exit line); a stab at about 70 m to load the nose",
+     "apex": "aim for the first apex and genuinely turn left there - then you get more room on the exit (skip it and the game penalises you)"},
+    {"n": 3, "name": "Turns 3-4", "kind": "long braking sequence", "gear": "2-3",
+     "brake": "at the gantry (in sun, just past its shadow); long braking from there to just past the apex, tapering 20% to 10%",
+     "apex": "release as the car squares up", "exit": "throttle; the section is all second gear"},
+    {"n": 5, "name": "Fast section (Turns 5-8)", "kind": "quick direction changes", "gear": "2",
+     "brake": "a dab at the 50 m marker; for the next a small dab behind the marshal post", "apex": "nose light, little steering across the apex, let it drift onto the rumble strip edge",
+     "exit": "don't grab too much of the more aggressive kerb"},
+    {"n": 8, "name": "Fast right before the back straight", "kind": "fast right", "gear": "5",
+     "brake": "a last dab from about 220 km/h, at the 60 m mark as the fence comes at you", "apex": "aim across the apex", "exit": "let the car run out toward the wall"},
+    {"n": 9, "name": "Hairpin", "kind": "heavy-braking hairpin", "gear": "1",
+     "brake": "the biggest stop: around 150 m from 5th; smooth downshifts (4-3-2, first just before the apex) - jamming them locks the rear in the compression",
+     "apex": "hit the apex", "exit": "short-shift to second at once; avoid wheelspin, up to third"},
+    {"n": 10, "name": "Turns 10-11", "kind": "kerb-cut sequence", "gear": "2",
+     "brake": "just inside the 50 m mark, quick downshift", "apex": "fairly aggressive on the kerb", "exit": "use the outside kerb as exit width without unsettling the car"},
+    {"n": 13, "name": "Final section", "kind": "fast sweep then the final hairpin", "gear": "2 then 1",
+     "brake": "fast part: just a lift to shift the weight, hug the apex; for the last hairpin brake as the pit-lane entry comes into view",
+     "apex": "nose light into the hairpin"}
+  ],
+  "summary": "Commit to the first chicane's apex; long tapering brake from the gantry; light dabs and nose-light turn-ins; smooth downshifts into the hairpin and short-shift out."
+}

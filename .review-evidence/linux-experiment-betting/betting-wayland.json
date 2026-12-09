@@ -1,0 +1,134 @@
+{
+  "Success": true,
+  "Checks": {
+    "isolated_network": true,
+    "betting_stake_validation": true,
+    "betting_payload_names_one_subject": true,
+    "betting_success_uses_server_payout": true,
+    "betting_unknown_is_not_retried": true,
+    "betting_profile_change_keeps_review_marker": true,
+    "betting_cancel_never_sends": true,
+    "betting_hidden_window_cannot_send": true,
+    "betting_confirm_sends_once": true,
+    "betting_uncertain_blocks_further_bets": true,
+    "betting_review_requires_user_action": true,
+    "betting_pending_post_blocks_review_on_tab_switch": true,
+    "betting_pending_post_blocks_review_after_profile_switch": true,
+    "betting_review_waits_for_post_and_refresh": true
+  },
+  "Failures": [],
+  "Backend": "Avalonia",
+  "Platform": "Unix 7.0.0.42",
+  "ActualPlatformHandleDescriptor": null,
+  "ActualWindowingImplementation": "Avalonia.Wayland.WindowImpl",
+  "WindowWidth": 1060,
+  "WindowHeight": 140,
+  "InitialWindowFitComplete": true,
+  "Screens": [
+    {
+      "Bounds": {
+        "X": 0,
+        "Y": 0,
+        "Width": 1536,
+        "Height": 960,
+        "Position": {
+          "X": 0,
+          "Y": 0
+        },
+        "Size": {
+          "AspectRatio": 1.6,
+          "Width": 1536,
+          "Height": 960
+        },
+        "Right": 1536,
+        "Bottom": 960,
+        "TopLeft": {
+          "X": 0,
+          "Y": 0
+        },
+        "TopRight": {
+          "X": 1536,
+          "Y": 0
+        },
+        "BottomLeft": {
+          "X": 0,
+          "Y": 960
+        },
+        "BottomRight": {
+          "X": 1536,
+          "Y": 960
+        },
+        "Center": {
+          "X": 768,
+          "Y": 480
+        }
+      },
+      "WorkingArea": {
+        "X": 0,
+        "Y": 0,
+        "Width": 1536,
+        "Height": 960,
+        "Position": {
+          "X": 0,
+          "Y": 0
+        },
+        "Size": {
+          "AspectRatio": 1.6,
+          "Width": 1536,
+          "Height": 960
+        },
+        "Right": 1536,
+        "Bottom": 960,
+        "TopLeft": {
+          "X": 0,
+          "Y": 0
+        },
+        "TopRight": {
+          "X": 1536,
+          "Y": 0
+        },
+        "BottomLeft": {
+          "X": 0,
+          "Y": 960
+        },
+        "BottomRight": {
+          "X": 1536,
+          "Y": 960
+        },
+        "Center": {
+          "X": 768,
+          "Y": 480
+        }
+      },
+      "Scaling": 1,
+      "IsPrimary": false
+    }
+  ],
+  "VrTransport": "Fake transport; actual Avalonia rendering and routed input",
+  "VrCompositorTested": false,
+  "NetworkDisabled": true,
+  "DataRoot": "/tmp/pitcrew-betting-SEIusb/evidence/race-fix/profile",
+  "Routes": [
+    "dashboard",
+    "sessions",
+    "jack",
+    "fred",
+    "coaches",
+    "coach-control",
+    "account",
+    "ai",
+    "sound",
+    "voice",
+    "settings",
+    "community",
+    "leaderboard",
+    "quiz",
+    "gallery",
+    "betting",
+    "championship",
+    "engineering",
+    "vr"
+  ],
+  "Frames": 0,
+  "Sessions": 0
+}

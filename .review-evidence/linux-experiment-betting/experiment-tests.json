@@ -1,0 +1,73 @@
+{
+  "os": "Ubuntu 26.04.1 LTS",
+  "architecture": "X64",
+  "passed": 13,
+  "failed": 0,
+  "cases": [
+    {
+      "name": "Experiment never posts without the exact safe-server capability",
+      "passed": true,
+      "detail": "ordered posts: 0"
+    },
+    {
+      "name": "Experiment result survives restart and goes only to the ordered route",
+      "passed": true,
+      "detail": "ordered posts: 1"
+    },
+    {
+      "name": "Experiment keeps the result after a lost answer",
+      "passed": true,
+      "detail": "ordered posts: 1"
+    },
+    {
+      "name": "Experiment shows an equal-time conflict rather than claiming it was shared",
+      "passed": true,
+      "detail": "ordered posts: 2"
+    },
+    {
+      "name": "Experiment never uploads a result completed without sharing consent",
+      "passed": true,
+      "detail": "ordered posts: 0"
+    },
+    {
+      "name": "Experiment failed privacy save keeps all previous values and stops uploads",
+      "passed": true,
+      "detail": "ordered posts: 0"
+    },
+    {
+      "name": "Experiment privacy transaction rolls back after restart",
+      "passed": true,
+      "detail": "ordered posts: 0"
+    },
+    {
+      "name": "Experiment failed ACK storage retains pending state",
+      "passed": true,
+      "detail": "ordered posts: 1"
+    },
+    {
+      "name": "Experiment pending result survives failed ACK storage and restart",
+      "passed": true,
+      "detail": "ordered posts: 1"
+    },
+    {
+      "name": "Experiment late answer cannot change the next profile",
+      "passed": true,
+      "detail": "ordered posts: 1"
+    },
+    {
+      "name": "Experiment after session expiry is saved locally without sending",
+      "passed": true,
+      "detail": "ordered posts: 0"
+    },
+    {
+      "name": "Experiment malformed network week leaves the current week intact",
+      "passed": true,
+      "detail": "ordered posts: 0"
+    },
+    {
+      "name": "Experiment malformed cached week cannot break profile startup",
+      "passed": true,
+      "detail": "ordered posts: 0"
+    }
+  ]
+}

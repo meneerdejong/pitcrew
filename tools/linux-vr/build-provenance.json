@@ -1,0 +1,38 @@
+﻿{
+    "sdk":  "v2.5.1",
+    "commit":  "ae46a8dd0172580648c8922658a100439115d3eb",
+    "sdk_archive_sha256":  "500b6bc63a70161cb1b07fe7d5e498daa5ea067c05165447e516e686167d6dca",
+    "sdk_client_sha256":  "9ba64e5288d450e4b856b7bfbb5de0fa0dcdbdbaba1ae71ccd5a7ae3ae7d6662",
+    "host_sha256":  "4c5d361e2cd2bf1314e42adc8fdf7c4084968153b3e51d05eed520fe3e257357",
+    "host_source_sha256":  "c7b78151aeaf62d342f27892b120c49e1844a5749a8e7f338c77805550497b46",
+    "build_inputs":  [
+                         {
+                             "path":  "host.cpp",
+                             "sha256":  "c7b78151aeaf62d342f27892b120c49e1844a5749a8e7f338c77805550497b46"
+                         },
+                         {
+                             "path":  "build.sh",
+                             "sha256":  "e96fbdc80169523b2ccb0ee21e30d7f0b1265e83a1f655e05d2f50a29227ee7b"
+                         },
+                         {
+                             "path":  "vendor/openvr.h",
+                             "sha256":  "94e5545370159c85f87cd6e15dd3739f7c919fc7a6e869f5e4ed463533a07ed0"
+                         },
+                         {
+                             "path":  "vendor/OpenVR-LICENSE.txt",
+                             "sha256":  "f56ff606104d4ef18e617921a75c73ad73b5a1a1d70c69590c29de16919e04ad"
+                         },
+                         {
+                             "path":  "bin/linux-x64/libopenvr_api.so",
+                             "sha256":  "9ba64e5288d450e4b856b7bfbb5de0fa0dcdbdbaba1ae71ccd5a7ae3ae7d6662"
+                         }
+                     ],
+    "builder_image_id":  "sha256:ef769ae32298b3ee324e8af87dd906118851774c68e0802eb84117ea7d0a2baa",
+    "compiler":  [
+                     "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+                     "Copyright (C) 2021 Free Software Foundation, Inc.",
+                     "This is free software; see the source for copying conditions.  There is NO",
+                     "warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+                     ""
+                 ]
+}

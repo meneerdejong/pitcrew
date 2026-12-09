@@ -1,0 +1,2301 @@
+{
+ "_about": "A few pieces of history per circuit, PitCrew's own short sentences, one row per fact in every language. Fred tells one in a quiet spell of a race (RaceCommentary.WatchQuiet, trigger history_fact). A circuit is found by TrackGuides.Find (the guide's id), else by its 'keys' (letters and digits of the game's track name).",
+ "tracks": {
+  "adelaide": {
+   "facts": [
+    {
+     "en": "Adelaide's street circuit ran through the city's parklands and hosted the Australian Grand Prix from 1985 to 1995.",
+     "nl": "Het stratencircuit van Adelaide liep door de parken van de stad en was van 1985 tot 1995 het decor van de Grand Prix van Australië.",
+     "de": "Der Stadtkurs von Adelaide führte durch die Parks der Stadt und war von 1985 bis 1995 Schauplatz des Großen Preises von Australien.",
+     "fr": "Le circuit urbain d'Adélaïde traversait les parcs de la ville et a accueilli le Grand Prix d'Australie de 1985 à 1995.",
+     "es": "El circuito urbano de Adelaida atravesaba los parques de la ciudad y acogió el Gran Premio de Australia de 1985 a 1995.",
+     "it": "Il circuito cittadino di Adelaide attraversava i parchi della città e ospitò il Gran Premio d'Australia dal 1985 al 1995.",
+     "pl": "Uliczny tor w Adelajdzie biegł przez miejskie parki i od 1985 do 1995 roku gościł Grand Prix Australii.",
+     "ko": "애들레이드 시가지 서킷은 도시의 공원을 가로질렀고, 1985년부터 1995년까지 호주 그랑프리가 열렸어요.",
+     "ru": "Городская трасса Аделаиды проходила через парки города, и с 1985 по 1995 год здесь проводили Гран-при Австралии.",
+     "pt": "O circuito de rua de Adelaide cortava os parques da cidade e recebeu o Grande Prêmio da Austrália de 1985 a 1995."
+    },
+    {
+     "en": "The 1994 title was decided here, when Schumacher and Hill collided in the last race of the season.",
+     "nl": "De titel van 1994 werd hier beslist, toen Schumacher en Hill in de laatste race van het seizoen botsten.",
+     "de": "Der Titel 1994 wurde hier entschieden, als Schumacher und Hill im letzten Rennen der Saison kollidierten.",
+     "fr": "Le titre 1994 s'est joué ici, quand Schumacher et Hill se sont accrochés lors de la dernière course de la saison.",
+     "es": "El título de 1994 se decidió aquí, cuando Schumacher y Hill chocaron en la última carrera de la temporada.",
+     "it": "Il titolo del 1994 si decise qui, quando Schumacher e Hill si scontrarono nell'ultima gara della stagione.",
+     "pl": "Tytuł w 1994 roku rozstrzygnął się tutaj, gdy Schumacher i Hill zderzyli się w ostatnim wyścigu sezonu.",
+     "ko": "1994년 챔피언은 여기서 결정됐어요. 시즌 마지막 레이스에서 슈마허와 힐이 충돌했죠.",
+     "ru": "Титул 1994 года решился здесь, когда Шумахер и Хилл столкнулись в последней гонке сезона.",
+     "pt": "O título de 1994 foi decidido aqui, quando Schumacher e Hill bateram na última corrida da temporada."
+    },
+    {
+     "en": "In 1986 Mansell's rear tyre exploded on the long straight, and the title went to Prost.",
+     "nl": "In 1986 klapte de achterband van Mansell op het lange rechte stuk, en de titel ging naar Prost.",
+     "de": "1986 platzte Mansell auf der langen Geraden der Hinterreifen, und der Titel ging an Prost.",
+     "fr": "En 1986, le pneu arrière de Mansell a explosé dans la longue ligne droite, et le titre est revenu à Prost.",
+     "es": "En 1986 reventó el neumático trasero de Mansell en la recta larga, y el título fue para Prost.",
+     "it": "Nel 1986 a Mansell esplose la gomma posteriore sul lungo rettilineo, e il titolo andò a Prost.",
+     "pl": "W 1986 roku na długiej prostej eksplodowała tylna opona Mansella i tytuł przypadł Prostowi.",
+     "ko": "1986년에는 긴 직선에서 만셀의 뒷타이어가 터졌고, 챔피언은 프로스트에게 돌아갔어요.",
+     "ru": "В 1986 году у Мэнселла на длинной прямой взорвалась задняя шина, и титул достался Просту.",
+     "pt": "Em 1986 o pneu traseiro de Mansell estourou na reta longa, e o título ficou com Prost."
+    }
+   ]
+  },
+  "bahrain": {
+   "facts": [
+    {
+     "en": "Bahrain hosted the first Formula One Grand Prix in the Middle East, in 2004.",
+     "nl": "Bahrein had in 2004 de eerste Formule 1-Grand Prix in het Midden-Oosten.",
+     "de": "Bahrain war 2004 Gastgeber des ersten Formel-1-Grand-Prix im Nahen Osten.",
+     "fr": "Bahreïn a accueilli en 2004 le premier Grand Prix de Formule 1 du Moyen-Orient.",
+     "es": "Baréin acogió en 2004 el primer Gran Premio de Fórmula 1 de Oriente Medio.",
+     "it": "Il Bahrein ospitò nel 2004 il primo Gran Premio di Formula 1 del Medio Oriente.",
+     "pl": "Bahrajn w 2004 roku gościł pierwsze Grand Prix Formuły 1 na Bliskim Wschodzie.",
+     "ko": "바레인은 2004년에 중동 최초의 포뮬러 원 그랑프리를 열었어요.",
+     "ru": "В 2004 году Бахрейн принял первый Гран-при Формулы-1 на Ближнем Востоке.",
+     "pt": "O Bahrein recebeu em 2004 o primeiro Grande Prêmio de Fórmula 1 do Oriente Médio."
+    },
+    {
+     "en": "The circuit lies in the desert at Sakhir, and since 2014 the Grand Prix has run at night under floodlights.",
+     "nl": "Het circuit ligt in de woestijn bij Sakhir, en sinds 2014 wordt de Grand Prix 's avonds onder de lampen verreden.",
+     "de": "Die Strecke liegt in der Wüste bei Sakhir, und seit 2014 wird der Grand Prix abends unter Flutlicht gefahren.",
+     "fr": "Le circuit se trouve dans le désert, à Sakhir, et depuis 2014 le Grand Prix se court de nuit, sous les projecteurs.",
+     "es": "El circuito está en el desierto de Sakhir, y desde 2014 el Gran Premio se corre de noche, bajo los focos.",
+     "it": "Il circuito è nel deserto di Sakhir, e dal 2014 il Gran Premio si corre di sera, sotto i riflettori.",
+     "pl": "Tor leży na pustyni w Sakhir, a od 2014 roku Grand Prix jedzie się nocą, w świetle reflektorów.",
+     "ko": "서킷은 사키르의 사막에 있고, 2014년부터는 조명 아래 야간에 그랑프리가 열려요.",
+     "ru": "Трасса стоит в пустыне в Сахире, а с 2014 года Гран-при проходит ночью, при свете прожекторов.",
+     "pt": "O circuito fica no deserto de Sakhir, e desde 2014 o Grande Prêmio é disputado à noite, sob os refletores."
+    },
+    {
+     "en": "Sand blown onto the track can change the grip from one lap to the next.",
+     "nl": "Zand dat op de baan waait kan de grip van de ene ronde op de andere veranderen.",
+     "de": "Sand, der auf die Strecke weht, kann den Grip von einer Runde zur nächsten verändern.",
+     "fr": "Le sable qui vole sur la piste peut changer l'adhérence d'un tour à l'autre.",
+     "es": "La arena que vuela sobre la pista puede cambiar el agarre de una vuelta a otra.",
+     "it": "La sabbia che vola in pista può cambiare l'aderenza da un giro all'altro.",
+     "pl": "Piasek nawiewany na tor potrafi zmienić przyczepność z okrążenia na okrążenie.",
+     "ko": "트랙으로 날아든 모래 때문에 랩마다 그립이 달라질 수 있어요.",
+     "ru": "Песок, который наносит на трассу, может менять сцепление от круга к кругу.",
+     "pt": "A areia que voa para a pista pode mudar a aderência de uma volta para outra."
+    }
+   ]
+  },
+  "barcelona": {
+   "facts": [
+    {
+     "en": "The Circuit de Barcelona-Catalunya opened in 1991, the year before Barcelona hosted the Olympic Games.",
+     "nl": "Het Circuit de Barcelona-Catalunya ging in 1991 open, een jaar voor Barcelona de Olympische Spelen hield.",
+     "de": "Der Circuit de Barcelona-Catalunya wurde 1991 eröffnet, ein Jahr bevor Barcelona die Olympischen Spiele ausrichtete.",
+     "fr": "Le Circuit de Barcelona-Catalunya a ouvert en 1991, un an avant les Jeux olympiques de Barcelone.",
+     "es": "El Circuit de Barcelona-Catalunya se inauguró en 1991, un año antes de los Juegos Olímpicos de Barcelona.",
+     "it": "Il Circuit de Barcelona-Catalunya fu inaugurato nel 1991, un anno prima delle Olimpiadi di Barcellona.",
+     "pl": "Circuit de Barcelona-Catalunya otwarto w 1991 roku, rok przed igrzyskami olimpijskimi w Barcelonie.",
+     "ko": "바르셀로나 카탈루냐 서킷은 바르셀로나 올림픽 한 해 전인 1991년에 문을 열었어요.",
+     "ru": "Трассу Барселона-Каталунья открыли в 1991 году, за год до Олимпийских игр в Барселоне.",
+     "pt": "O Circuit de Barcelona-Catalunya foi inaugurado em 1991, um ano antes dos Jogos Olímpicos de Barcelona."
+    },
+    {
+     "en": "For years the Formula One teams did their winter testing here, so the drivers know every bump by heart.",
+     "nl": "Jarenlang testten de Formule 1-teams hier in de winter, dus de coureurs kennen elke hobbel uit hun hoofd.",
+     "de": "Jahrelang haben die Formel-1-Teams hier im Winter getestet, die Fahrer kennen jede Bodenwelle auswendig.",
+     "fr": "Pendant des années, les écuries de Formule 1 y ont fait leurs essais d'hiver : les pilotes en connaissent chaque bosse par cœur.",
+     "es": "Durante años los equipos de Fórmula 1 hicieron aquí sus test de invierno: los pilotos conocen cada bache de memoria.",
+     "it": "Per anni le squadre di Formula 1 ci hanno fatto i test invernali: i piloti ne conoscono ogni avvallamento a memoria.",
+     "pl": "Przez lata zespoły Formuły 1 testowały tu zimą, więc kierowcy znają każdy garb na pamięć.",
+     "ko": "오랫동안 포뮬러 원 팀들이 이곳에서 겨울 테스트를 해서, 드라이버들은 모든 범프를 외우고 있어요.",
+     "ru": "Годами команды Формулы-1 проводили здесь зимние тесты, так что гонщики знают каждую неровность наизусть.",
+     "pt": "Por anos as equipes de Fórmula 1 fizeram aqui os testes de inverno, então os pilotos conhecem cada ondulação de cor."
+    },
+    {
+     "en": "Michael Schumacher's first win for Ferrari came here, in the pouring rain of 1996.",
+     "nl": "Michael Schumacher won hier zijn eerste race voor Ferrari, in de stromende regen van 1996.",
+     "de": "Michael Schumachers erster Sieg für Ferrari gelang hier, im strömenden Regen von 1996.",
+     "fr": "La première victoire de Michael Schumacher avec Ferrari a eu lieu ici, sous la pluie battante de 1996.",
+     "es": "La primera victoria de Michael Schumacher con Ferrari llegó aquí, bajo la lluvia torrencial de 1996.",
+     "it": "La prima vittoria di Michael Schumacher con la Ferrari arrivò qui, sotto la pioggia battente del 1996.",
+     "pl": "Pierwsze zwycięstwo Michaela Schumachera w Ferrari przyszło właśnie tutaj, w ulewie w 1996 roku.",
+     "ko": "미하엘 슈마허의 페라리 첫 우승이 바로 여기, 1996년 폭우 속에서 나왔어요.",
+     "ru": "Первую победу за Ferrari Михаэль Шумахер одержал именно здесь, под проливным дождём 1996 года.",
+     "pt": "A primeira vitória de Michael Schumacher pela Ferrari veio aqui, debaixo do temporal de 1996."
+    }
+   ]
+  },
+  "bathurst": {
+   "facts": [
+    {
+     "en": "Mount Panorama is a public road for most of the year, with a speed limit and houses along the way.",
+     "nl": "Mount Panorama is het grootste deel van het jaar een gewone weg, met een snelheidslimiet en huizen langs de kant.",
+     "de": "Mount Panorama ist den größten Teil des Jahres eine öffentliche Straße, mit Tempolimit und Häusern am Rand.",
+     "fr": "Le Mont Panorama est une route ouverte la plus grande partie de l'année, avec une limitation de vitesse et des maisons au bord.",
+     "es": "El Monte Panorama es una carretera abierta casi todo el año, con límite de velocidad y casas a los lados.",
+     "it": "Il Mount Panorama è una strada pubblica per gran parte dell'anno, con limiti di velocità e case ai lati.",
+     "pl": "Mount Panorama przez większą część roku jest zwykłą drogą, z ograniczeniem prędkości i domami przy trasie.",
+     "ko": "마운트 파노라마는 1년 대부분 동안 속도 제한과 집들이 있는 일반 도로예요.",
+     "ru": "Маунт-Панорама большую часть года — обычная дорога, с ограничением скорости и домами вдоль обочины.",
+     "pt": "O Mount Panorama é uma estrada pública na maior parte do ano, com limite de velocidade e casas na beira."
+    },
+    {
+     "en": "The great race here has run since 1963, and Peter Brock won it nine times: the King of the Mountain.",
+     "nl": "De grote race wordt hier sinds 1963 verreden, en Peter Brock won hem negen keer: de koning van de berg.",
+     "de": "Das große Rennen hier wird seit 1963 gefahren, und Peter Brock gewann es neunmal: der König des Berges.",
+     "fr": "La grande course s'y dispute depuis 1963, et Peter Brock l'a gagnée neuf fois : le roi de la montagne.",
+     "es": "La gran carrera se disputa aquí desde 1963, y Peter Brock la ganó nueve veces: el rey de la montaña.",
+     "it": "La grande corsa si disputa qui dal 1963, e Peter Brock l'ha vinta nove volte: il re della montagna.",
+     "pl": "Wielki wyścig odbywa się tu od 1963 roku, a Peter Brock wygrał go dziewięć razy: król góry.",
+     "ko": "이곳의 대표 레이스는 1963년부터 열렸고, 피터 브록이 아홉 번 우승해 '산의 왕'으로 불렸어요.",
+     "ru": "Главная гонка проходит здесь с 1963 года, а Питер Брок выиграл её девять раз: король горы.",
+     "pt": "A grande corrida acontece aqui desde 1963, e Peter Brock venceu nove vezes: o rei da montanha."
+    },
+    {
+     "en": "From the bottom of Mountain Straight to the top at Skyline the road climbs about 170 metres.",
+     "nl": "Van de voet van Mountain Straight tot boven bij Skyline klimt de weg zo'n 170 meter.",
+     "de": "Vom Fuß der Mountain Straight bis hinauf zur Skyline steigt die Straße um etwa 170 Meter.",
+     "fr": "Du bas de Mountain Straight jusqu'en haut, à Skyline, la route grimpe d'environ 170 mètres.",
+     "es": "Desde el pie de Mountain Straight hasta lo alto, en Skyline, la carretera sube unos 170 metros.",
+     "it": "Dal fondo della Mountain Straight fino in cima, a Skyline, la strada sale di circa 170 metri.",
+     "pl": "Od dołu Mountain Straight aż na szczyt przy Skyline droga wznosi się o około 170 metrów.",
+     "ko": "마운틴 스트레이트 아래에서 스카이라인 꼭대기까지 길이 약 170미터나 올라가요.",
+     "ru": "От подножия Маунтин-Стрейт до вершины у Скайлайна дорога поднимается примерно на 170 метров.",
+     "pt": "Do pé da Mountain Straight até o alto, no Skyline, a estrada sobe uns 170 metros."
+    }
+   ]
+  },
+  "brands_hatch": {
+   "facts": [
+    {
+     "en": "Brands Hatch began as a grass track for motorcycles in the 1920s.",
+     "nl": "Brands Hatch begon in de jaren twintig als grasbaan voor motoren.",
+     "de": "Brands Hatch begann in den 1920er-Jahren als Graspiste für Motorräder.",
+     "fr": "Brands Hatch a commencé dans les années 1920 comme piste en herbe pour les motos.",
+     "es": "Brands Hatch empezó en los años veinte como una pista de hierba para motos.",
+     "it": "Brands Hatch nacque negli anni Venti come pista in erba per le moto.",
+     "pl": "Brands Hatch zaczynał w latach dwudziestych jako trawiasty tor dla motocykli.",
+     "ko": "브랜즈 해치는 1920년대에 오토바이용 잔디 트랙으로 시작했어요.",
+     "ru": "Брэндс-Хэтч начинался в 1920-х как травяная трасса для мотоциклов.",
+     "pt": "Brands Hatch começou nos anos 1920 como uma pista de grama para motos."
+    },
+    {
+     "en": "It hosted the British Grand Prix twelve times between 1964 and 1986, taking turns with Silverstone.",
+     "nl": "Tussen 1964 en 1986 was het twaalf keer het toneel van de Britse Grand Prix, om en om met Silverstone.",
+     "de": "Zwischen 1964 und 1986 war es zwölfmal Schauplatz des Großen Preises von Großbritannien, im Wechsel mit Silverstone.",
+     "fr": "Il a accueilli douze fois le Grand Prix de Grande-Bretagne entre 1964 et 1986, en alternance avec Silverstone.",
+     "es": "Acogió doce veces el Gran Premio de Gran Bretaña entre 1964 y 1986, alternándose con Silverstone.",
+     "it": "Ospitò dodici volte il Gran Premio di Gran Bretagna tra il 1964 e il 1986, alternandosi con Silverstone.",
+     "pl": "Między 1964 a 1986 rokiem dwanaście razy gościł Grand Prix Wielkiej Brytanii, na zmianę z Silverstone.",
+     "ko": "1964년부터 1986년 사이 실버스톤과 번갈아 가며 영국 그랑프리를 열두 번 열었어요.",
+     "ru": "С 1964 по 1986 год он двенадцать раз принимал Гран-при Великобритании, по очереди с Сильверстоуном.",
+     "pt": "Recebeu o Grande Prêmio da Inglaterra doze vezes entre 1964 e 1986, alternando com Silverstone."
+    },
+    {
+     "en": "Paddock Hill Bend drops away steeply on the first lap: one of the most famous first corners in Britain.",
+     "nl": "Paddock Hill Bend duikt in de eerste ronde steil naar beneden: een van de beroemdste eerste bochten van Engeland.",
+     "de": "Paddock Hill Bend fällt in der ersten Runde steil ab: eine der berühmtesten ersten Kurven Englands.",
+     "fr": "Paddock Hill Bend plonge brutalement dans le premier tour : l'un des premiers virages les plus célèbres d'Angleterre.",
+     "es": "Paddock Hill Bend cae en picado en la primera vuelta: una de las primeras curvas más famosas de Inglaterra.",
+     "it": "Paddock Hill Bend precipita in discesa al primo giro: una delle prime curve più famose d'Inghilterra.",
+     "pl": "Paddock Hill Bend stromo opada na pierwszym okrążeniu: jeden z najsłynniejszych pierwszych zakrętów w Anglii.",
+     "ko": "패독 힐 벤드는 첫 랩에 가파르게 내리꽂혀요. 영국에서 가장 유명한 첫 코너 중 하나예요.",
+     "ru": "Паддок-Хилл-Бенд круто уходит вниз на первом круге: один из самых знаменитых первых поворотов в Англии.",
+     "pt": "A Paddock Hill Bend despenca morro abaixo na primeira volta: uma das primeiras curvas mais famosas da Inglaterra."
+    }
+   ]
+  },
+  "brasilia": {
+   "facts": [
+    {
+     "en": "The circuit in Brazil's capital held a Formula One race outside the championship in 1974, won by Emerson Fittipaldi.",
+     "nl": "Op het circuit in de Braziliaanse hoofdstad werd in 1974 een Formule 1-race buiten het kampioenschap verreden, gewonnen door Emerson Fittipaldi.",
+     "de": "Auf der Strecke in Brasiliens Hauptstadt fand 1974 ein Formel-1-Rennen außerhalb der Meisterschaft statt, gewonnen von Emerson Fittipaldi.",
+     "fr": "Le circuit de la capitale brésilienne a accueilli en 1974 une course de Formule 1 hors championnat, gagnée par Emerson Fittipaldi.",
+     "es": "El circuito de la capital de Brasil acogió en 1974 una carrera de Fórmula 1 fuera del campeonato, ganada por Emerson Fittipaldi.",
+     "it": "Il circuito della capitale brasiliana ospitò nel 1974 una gara di Formula 1 fuori campionato, vinta da Emerson Fittipaldi.",
+     "pl": "Na torze w stolicy Brazylii w 1974 roku odbył się pozamistrzowski wyścig Formuły 1, który wygrał Emerson Fittipaldi.",
+     "ko": "브라질 수도의 이 서킷에서는 1974년에 챔피언십 외 포뮬러 원 레이스가 열렸고, 에메르송 피티팔디가 우승했어요.",
+     "ru": "На трассе в столице Бразилии в 1974 году прошла внезачётная гонка Формулы-1, которую выиграл Эмерсон Фиттипальди.",
+     "pt": "O autódromo da capital recebeu em 1974 uma corrida de Fórmula 1 fora do campeonato, vencida por Emerson Fittipaldi."
+    },
+    {
+     "en": "It is named after Nelson Piquet, the triple world champion who grew up in Brasília.",
+     "nl": "Het is vernoemd naar Nelson Piquet, de drievoudig wereldkampioen die in Brasília opgroeide.",
+     "de": "Sie trägt den Namen von Nelson Piquet, dem dreifachen Weltmeister, der in Brasília aufwuchs.",
+     "fr": "Il porte le nom de Nelson Piquet, le triple champion du monde qui a grandi à Brasília.",
+     "es": "Lleva el nombre de Nelson Piquet, el triple campeón del mundo que creció en Brasilia.",
+     "it": "Porta il nome di Nelson Piquet, il tre volte campione del mondo cresciuto a Brasília.",
+     "pl": "Tor nosi imię Nelsona Piqueta, trzykrotnego mistrza świata, który dorastał w Brasílii.",
+     "ko": "브라질리아에서 자란 3회 월드 챔피언 넬송 피케의 이름을 따왔어요.",
+     "ru": "Трасса носит имя Нельсона Пике, трёхкратного чемпиона мира, который вырос в Бразилиа.",
+     "pt": "Ele leva o nome de Nelson Piquet, o tricampeão mundial que cresceu em Brasília."
+    }
+   ]
+  },
+  "brno": {
+   "facts": [
+    {
+     "en": "Racing in Brno goes back to 1930, when the Masaryk Circuit used the public roads around the city.",
+     "nl": "In Brno wordt al sinds 1930 geracet, toen het Masaryk-circuit over de openbare wegen rond de stad liep.",
+     "de": "In Brünn wird seit 1930 gefahren, damals auf dem Masaryk-Ring über die öffentlichen Straßen rund um die Stadt.",
+     "fr": "On court à Brno depuis 1930, quand le circuit Masaryk empruntait les routes autour de la ville.",
+     "es": "En Brno se corre desde 1930, cuando el circuito Masaryk usaba las carreteras alrededor de la ciudad.",
+     "it": "A Brno si corre dal 1930, quando il circuito Masaryk usava le strade intorno alla città.",
+     "pl": "W Brnie ściga się od 1930 roku, gdy Masaryk Circuit biegł publicznymi drogami wokół miasta.",
+     "ko": "브르노의 레이스 역사는 1930년, 도시 주변 일반 도로를 쓰던 마사리크 서킷에서 시작됐어요.",
+     "ru": "В Брно гоняются с 1930 года, когда трасса имени Масарика проходила по дорогам вокруг города.",
+     "pt": "Em Brno se corre desde 1930, quando o circuito Masaryk usava as estradas ao redor da cidade."
+    },
+    {
+     "en": "The present track opened in 1987 in wooded hills, and for decades it was a fixture of motorcycle Grand Prix racing.",
+     "nl": "De huidige baan ging in 1987 open in de beboste heuvels en was decennialang een vaste stop van de motor-GP.",
+     "de": "Die heutige Strecke wurde 1987 in den bewaldeten Hügeln eröffnet und war jahrzehntelang fester Teil der Motorrad-WM.",
+     "fr": "La piste actuelle a ouvert en 1987 dans les collines boisées, et elle a longtemps été une étape fixe du Grand Prix moto.",
+     "es": "La pista actual se abrió en 1987 entre colinas boscosas y fue durante décadas una cita fija del Mundial de motociclismo.",
+     "it": "La pista attuale fu aperta nel 1987 tra colline boscose e per decenni è stata una tappa fissa del motomondiale.",
+     "pl": "Obecny tor otwarto w 1987 roku wśród zalesionych wzgórz i przez dekady był stałym punktem motocyklowych mistrzostw świata.",
+     "ko": "지금의 트랙은 1987년 숲이 우거진 언덕에 문을 열었고, 수십 년 동안 모터사이클 그랑프리의 단골 무대였어요.",
+     "ru": "Нынешнюю трассу открыли в 1987 году среди лесистых холмов, и десятилетиями она была постоянным этапом мотоциклетного чемпионата мира.",
+     "pt": "A pista atual foi aberta em 1987 entre morros cobertos de floresta e por décadas foi parada fixa do Mundial de Motovelocidade."
+    }
+   ]
+  },
+  "cadwell": {
+   "facts": [
+    {
+     "en": "Cadwell Park is called the Mini Nürburgring, for its narrow, twisting lap through the Lincolnshire woods.",
+     "nl": "Cadwell Park heet de mini-Nürburgring, om de smalle, kronkelende ronde door de bossen van Lincolnshire.",
+     "de": "Cadwell Park heißt der Mini-Nürburgring, wegen der schmalen, kurvigen Runde durch die Wälder von Lincolnshire.",
+     "fr": "On surnomme Cadwell Park le mini-Nürburgring, pour son tour étroit et sinueux dans les bois du Lincolnshire.",
+     "es": "A Cadwell Park lo llaman el mini Nürburgring, por su vuelta estrecha y retorcida entre los bosques de Lincolnshire.",
+     "it": "Cadwell Park lo chiamano il mini Nürburgring, per il suo giro stretto e tortuoso nei boschi del Lincolnshire.",
+     "pl": "Cadwell Park nazywają mini Nürburgringiem, bo jego wąskie, kręte okrążenie wije się przez lasy Lincolnshire.",
+     "ko": "캐드웰 파크는 링컨셔 숲을 지나는 좁고 구불구불한 랩 때문에 '미니 뉘르부르크링'으로 불려요.",
+     "ru": "Кэдвелл-Парк называют мини-Нюрбургрингом за узкий, извилистый круг через леса Линкольншира.",
+     "pt": "Cadwell Park é chamado de mini Nürburgring, pela volta estreita e sinuosa pelos bosques de Lincolnshire."
+    },
+    {
+     "en": "At the Mountain the motorcycles famously take off over the crest.",
+     "nl": "Bij de Mountain gaan de motoren beroemd genoeg de lucht in over de top.",
+     "de": "An der Mountain heben die Motorräder bekanntlich über die Kuppe ab.",
+     "fr": "À la Mountain, les motos décollent au sommet de la bosse, c'est devenu une légende.",
+     "es": "En la Mountain las motos despegan sobre la cresta, una imagen ya legendaria.",
+     "it": "Alla Mountain le moto decollano sul dosso, una scena ormai leggendaria.",
+     "pl": "Na Mountain motocykle słynnie odrywają się od ziemi na grzbiecie.",
+     "ko": "마운틴에서는 오토바이들이 언덕 꼭대기에서 날아오르는 것으로 유명해요.",
+     "ru": "На Маунтин мотоциклы знаменито взлетают над гребнем.",
+     "pt": "Na Mountain as motos decolam na crista, uma cena que virou lenda."
+    }
+   ]
+  },
+  "cota": {
+   "facts": [
+    {
+     "en": "The Circuit of the Americas near Austin opened in 2012, the first track in the United States built for Formula One.",
+     "nl": "Het Circuit of the Americas bij Austin ging in 2012 open, de eerste baan in de Verenigde Staten die voor de Formule 1 werd gebouwd.",
+     "de": "Der Circuit of the Americas bei Austin wurde 2012 eröffnet, die erste Strecke in den USA, die für die Formel 1 gebaut wurde.",
+     "fr": "Le Circuit of the Americas, près d'Austin, a ouvert en 2012 : la première piste des États-Unis construite pour la Formule 1.",
+     "es": "El Circuito de las Américas, cerca de Austin, se inauguró en 2012: la primera pista de Estados Unidos construida para la Fórmula 1.",
+     "it": "Il Circuit of the Americas, vicino ad Austin, fu inaugurato nel 2012: la prima pista degli Stati Uniti costruita per la Formula 1.",
+     "pl": "Circuit of the Americas pod Austin otwarto w 2012 roku: to pierwszy tor w Stanach Zjednoczonych zbudowany dla Formuły 1.",
+     "ko": "오스틴 근처의 서킷 오브 디 아메리카스는 2012년에 문을 연, 미국 최초의 포뮬러 원 전용 서킷이에요.",
+     "ru": "Трассу Америк под Остином открыли в 2012 году — это первая трасса в США, построенная специально для Формулы-1.",
+     "pt": "O Circuito das Américas, perto de Austin, foi inaugurado em 2012: a primeira pista dos Estados Unidos construída para a Fórmula 1."
+    },
+    {
+     "en": "The climb to turn 1 rises about 40 metres: from the grid you can hardly see the corner.",
+     "nl": "De klim naar bocht 1 is zo'n 40 meter: vanaf de grid zie je de bocht nauwelijks.",
+     "de": "Der Anstieg zu Kurve 1 beträgt etwa 40 Meter: Von der Startaufstellung sieht man die Kurve kaum.",
+     "fr": "La montée vers le virage 1 fait environ 40 mètres : depuis la grille, on voit à peine le virage.",
+     "es": "La subida a la curva 1 es de unos 40 metros: desde la parrilla apenas se ve la curva.",
+     "it": "La salita verso la curva 1 è di circa 40 metri: dalla griglia la curva quasi non si vede.",
+     "pl": "Podjazd do pierwszego zakrętu ma około 40 metrów: z pola startowego ledwo widać zakręt.",
+     "ko": "1번 코너까지 오르막이 약 40미터라서, 그리드에서는 코너가 거의 안 보여요.",
+     "ru": "Подъём к первому повороту — около 40 метров: со стартового поля поворот почти не видно.",
+     "pt": "A subida até a curva 1 tem uns 40 metros: do grid quase não se vê a curva."
+    },
+    {
+     "en": "Several corners echo famous ones elsewhere, like Silverstone's Maggotts and Becketts.",
+     "nl": "Een paar bochten lijken op beroemde bochten elders, zoals Maggotts en Becketts van Silverstone.",
+     "de": "Einige Kurven erinnern an berühmte Vorbilder, etwa an Maggotts und Becketts in Silverstone.",
+     "fr": "Plusieurs virages rappellent des virages célèbres ailleurs, comme Maggotts et Becketts à Silverstone.",
+     "es": "Varias curvas recuerdan a otras famosas, como Maggotts y Becketts de Silverstone.",
+     "it": "Alcune curve ne ricordano altre famose, come Maggotts e Becketts di Silverstone.",
+     "pl": "Kilka zakrętów przypomina słynne łuki z innych torów, na przykład Maggotts i Becketts z Silverstone.",
+     "ko": "몇몇 코너는 실버스톤의 매고츠와 베케츠처럼 다른 곳의 유명한 코너를 닮았어요.",
+     "ru": "Некоторые повороты напоминают знаменитые связки других трасс, например Мэготтс и Беккетс в Сильверстоуне.",
+     "pt": "Algumas curvas lembram outras famosas, como a Maggotts e a Becketts de Silverstone."
+    }
+   ]
+  },
+  "croft": {
+   "facts": [
+    {
+     "en": "Croft in North Yorkshire was built on an airfield from the Second World War.",
+     "nl": "Croft in North Yorkshire is aangelegd op een vliegveld uit de Tweede Wereldoorlog.",
+     "de": "Croft in North Yorkshire wurde auf einem Flugplatz aus dem Zweiten Weltkrieg angelegt.",
+     "fr": "Croft, dans le North Yorkshire, a été construit sur un aérodrome de la Seconde Guerre mondiale.",
+     "es": "Croft, en North Yorkshire, se construyó sobre un aeródromo de la Segunda Guerra Mundial.",
+     "it": "Croft, nel North Yorkshire, fu costruito su un aeroporto della Seconda guerra mondiale.",
+     "pl": "Croft w North Yorkshire zbudowano na lotnisku z czasów drugiej wojny światowej.",
+     "ko": "노스요크셔의 크로프트는 제2차 세계대전 때의 비행장 위에 지어졌어요.",
+     "ru": "Крофт в Северном Йоркшире построили на аэродроме времён Второй мировой войны.",
+     "pt": "Croft, em North Yorkshire, foi construído num aeródromo da Segunda Guerra Mundial."
+    },
+    {
+     "en": "The British touring cars have been regular visitors here for decades.",
+     "nl": "De Britse toerwagens komen hier al tientallen jaren geregeld langs.",
+     "de": "Die britischen Tourenwagen sind hier seit Jahrzehnten regelmäßig zu Gast.",
+     "fr": "Les voitures de tourisme britanniques y viennent régulièrement depuis des décennies.",
+     "es": "Los turismos británicos vienen aquí con regularidad desde hace décadas.",
+     "it": "Le turismo britanniche ci corrono regolarmente da decenni.",
+     "pl": "Brytyjskie samochody turystyczne regularnie się tu ścigają od dziesięcioleci.",
+     "ko": "영국 투어링카들이 수십 년째 이곳을 꾸준히 찾고 있어요.",
+     "ru": "Британские кузовные машины уже десятилетиями регулярно гоняются здесь.",
+     "pt": "Os carros de turismo ingleses correm aqui com frequência há décadas."
+    }
+   ]
+  },
+  "daytona": {
+   "facts": [
+    {
+     "en": "Before the speedway was built, races at Daytona ran on the hard sand of the beach itself.",
+     "nl": "Voordat de speedway er was, werd er in Daytona op het harde zand van het strand zelf geracet.",
+     "de": "Bevor der Speedway gebaut wurde, fuhr man in Daytona auf dem harten Sand des Strandes selbst.",
+     "fr": "Avant la construction du speedway, on courait à Daytona sur le sable dur de la plage elle-même.",
+     "es": "Antes de construirse el speedway, en Daytona se corría sobre la arena dura de la propia playa.",
+     "it": "Prima che costruissero lo speedway, a Daytona si correva sulla sabbia dura della spiaggia stessa.",
+     "pl": "Zanim zbudowano speedway, w Daytonie ścigano się po twardym piasku samej plaży.",
+     "ko": "스피드웨이가 생기기 전, 데이토나에서는 해변의 단단한 모래 위에서 레이스를 했어요.",
+     "ru": "До постройки спидвея в Дайтоне гонялись прямо по твёрдому песку пляжа.",
+     "pt": "Antes de existir o speedway, em Daytona se corria na própria areia dura da praia."
+    },
+    {
+     "en": "The 24 Hours of Daytona opens the sports car season every January, on the banking and an infield road course.",
+     "nl": "De 24 uur van Daytona opent elk jaar in januari het sportwagenseizoen, op de kombochten en een binnenparcours.",
+     "de": "Die 24 Stunden von Daytona eröffnen jedes Jahr im Januar die Sportwagensaison, auf der Steilkurve und einem Innenkurs.",
+     "fr": "Les 24 Heures de Daytona ouvrent chaque année en janvier la saison des sport-prototypes, sur l'anneau relevé et un tracé intérieur.",
+     "es": "Las 24 Horas de Daytona abren cada enero la temporada de prototipos, sobre el peralte y un trazado interior.",
+     "it": "La 24 Ore di Daytona apre ogni gennaio la stagione delle sport prototipo, sul catino sopraelevato e su un tracciato interno.",
+     "pl": "Wyścig 24h Daytona co roku w styczniu otwiera sezon prototypów, na nachylonych wirażach i torze wewnętrznym.",
+     "ko": "데이토나 24시는 매년 1월 뱅크 코너와 인필드 코스에서 스포츠카 시즌의 막을 올려요.",
+     "ru": "Суточная гонка в Дайтоне каждый январь открывает сезон спортпрототипов, на виражах и внутренней дорожной трассе.",
+     "pt": "As 24 Horas de Daytona abrem todo janeiro a temporada de protótipos, na inclinação do oval e num traçado interno."
+    },
+    {
+     "en": "The turns are banked at 31 degrees: standing on them, it feels like a wall.",
+     "nl": "De bochten hellen 31 graden: als je erop staat, voelt het als een muur.",
+     "de": "Die Kurven sind um 31 Grad überhöht: Wer darauf steht, hat das Gefühl, vor einer Wand zu stehen.",
+     "fr": "Les virages sont relevés à 31 degrés : debout dessus, on a l'impression d'être face à un mur.",
+     "es": "Las curvas tienen un peralte de 31 grados: de pie sobre ellas, parece una pared.",
+     "it": "Le curve sono inclinate di 31 gradi: a starci in piedi sembra un muro.",
+     "pl": "Wiraże są nachylone pod kątem 31 stopni: stojąc na nich, ma się wrażenie, że to ściana.",
+     "ko": "코너의 경사가 31도라서, 그 위에 서 있으면 벽처럼 느껴져요.",
+     "ru": "Виражи наклонены на 31 градус: если встать на них, кажется, что перед тобой стена.",
+     "pt": "As curvas têm 31 graus de inclinação: em pé sobre elas, parece uma parede."
+    }
+   ]
+  },
+  "donington": {
+   "facts": [
+    {
+     "en": "Before the war the Silver Arrows of Mercedes and Auto Union raced at Donington Park.",
+     "nl": "Voor de oorlog reden de Zilverpijlen van Mercedes en Auto Union op Donington Park.",
+     "de": "Vor dem Krieg fuhren die Silberpfeile von Mercedes und Auto Union in Donington Park.",
+     "fr": "Avant la guerre, les Flèches d'argent de Mercedes et d'Auto Union couraient à Donington Park.",
+     "es": "Antes de la guerra, las Flechas de Plata de Mercedes y Auto Union corrían en Donington Park.",
+     "it": "Prima della guerra le Frecce d'argento di Mercedes e Auto Union correvano a Donington Park.",
+     "pl": "Przed wojną Srebrne Strzały Mercedesa i Auto Union ścigały się na Donington Park.",
+     "ko": "전쟁 전에는 메르세데스와 아우토 우니온의 '은빛 화살'들이 도닝턴 파크를 달렸어요.",
+     "ru": "До войны на Донингтон-Парке гонялись «Серебряные стрелы» Mercedes и Auto Union.",
+     "pt": "Antes da guerra, as Flechas de Prata da Mercedes e da Auto Union corriam em Donington Park."
+    },
+    {
+     "en": "In 1993 Ayrton Senna won the European Grand Prix here in the wet, passing four cars on the opening lap.",
+     "nl": "In 1993 won Ayrton Senna hier in de regen de Grand Prix van Europa, met vier auto's ingehaald in de eerste ronde.",
+     "de": "1993 gewann Ayrton Senna hier im Regen den Großen Preis von Europa und überholte in der ersten Runde vier Autos.",
+     "fr": "En 1993, Ayrton Senna y a gagné le Grand Prix d'Europe sous la pluie, en dépassant quatre voitures dans le premier tour.",
+     "es": "En 1993 Ayrton Senna ganó aquí el Gran Premio de Europa bajo la lluvia, adelantando a cuatro coches en la primera vuelta.",
+     "it": "Nel 1993 Ayrton Senna vinse qui il Gran Premio d'Europa sotto la pioggia, superando quattro macchine nel primo giro.",
+     "pl": "W 1993 roku Ayrton Senna wygrał tu w deszczu Grand Prix Europy, wyprzedzając cztery samochody na pierwszym okrążeniu.",
+     "ko": "1993년 아일톤 세나는 빗속에서 이곳 유럽 그랑프리를 우승했는데, 첫 랩에만 네 대를 추월했어요.",
+     "ru": "В 1993 году Айртон Сенна выиграл здесь Гран-при Европы под дождём, обогнав четыре машины на первом круге.",
+     "pt": "Em 1993 Ayrton Senna venceu aqui o Grande Prêmio da Europa na chuva, passando quatro carros na primeira volta."
+    }
+   ]
+  },
+  "estoril": {
+   "facts": [
+    {
+     "en": "Estoril hosted the Portuguese Grand Prix from 1984 to 1996.",
+     "nl": "Estoril was van 1984 tot 1996 het toneel van de Grand Prix van Portugal.",
+     "de": "Estoril war von 1984 bis 1996 Schauplatz des Großen Preises von Portugal.",
+     "fr": "Estoril a accueilli le Grand Prix du Portugal de 1984 à 1996.",
+     "es": "Estoril acogió el Gran Premio de Portugal de 1984 a 1996.",
+     "it": "Estoril ospitò il Gran Premio del Portogallo dal 1984 al 1996.",
+     "pl": "Estoril gościł Grand Prix Portugalii od 1984 do 1996 roku.",
+     "ko": "에스토릴은 1984년부터 1996년까지 포르투갈 그랑프리를 열었어요.",
+     "ru": "Эшторил принимал Гран-при Португалии с 1984 по 1996 год.",
+     "pt": "O Estoril recebeu o Grande Prêmio de Portugal de 1984 a 1996."
+    },
+    {
+     "en": "Ayrton Senna took his first Formula One win here in 1985, in torrential rain.",
+     "nl": "Ayrton Senna won hier in 1985 zijn eerste Formule 1-race, in de stromende regen.",
+     "de": "Ayrton Senna holte hier 1985 seinen ersten Formel-1-Sieg, im strömenden Regen.",
+     "fr": "Ayrton Senna y a remporté sa première victoire en Formule 1 en 1985, sous une pluie diluvienne.",
+     "es": "Ayrton Senna logró aquí su primera victoria en Fórmula 1 en 1985, bajo un diluvio.",
+     "it": "Ayrton Senna conquistò qui la sua prima vittoria in Formula 1 nel 1985, sotto il diluvio.",
+     "pl": "Ayrton Senna odniósł tu pierwsze zwycięstwo w Formule 1 w 1985 roku, w ulewnym deszczu.",
+     "ko": "아일톤 세나는 1985년 폭우 속에서 이곳에서 포뮬러 원 첫 우승을 거뒀어요.",
+     "ru": "Айртон Сенна одержал здесь свою первую победу в Формуле-1 в 1985 году, под проливным дождём.",
+     "pt": "Ayrton Senna conquistou aqui sua primeira vitória na Fórmula 1 em 1985, debaixo de um temporal."
+    },
+    {
+     "en": "In 1984 Niki Lauda won his third title here, by half a point from Alain Prost.",
+     "nl": "In 1984 werd Niki Lauda hier voor de derde keer kampioen, met een half punt voor Alain Prost.",
+     "de": "1984 wurde Niki Lauda hier zum dritten Mal Weltmeister, mit einem halben Punkt vor Alain Prost.",
+     "fr": "En 1984, Niki Lauda y a décroché son troisième titre, avec un demi-point d'avance sur Alain Prost.",
+     "es": "En 1984 Niki Lauda ganó aquí su tercer título, por medio punto sobre Alain Prost.",
+     "it": "Nel 1984 Niki Lauda vinse qui il suo terzo titolo, per mezzo punto su Alain Prost.",
+     "pl": "W 1984 roku Niki Lauda zdobył tu trzeci tytuł, o pół punktu przed Alainem Prostem.",
+     "ko": "1984년 니키 라우다는 여기서 알랭 프로스트를 단 0.5점 차로 제치고 세 번째 챔피언이 됐어요.",
+     "ru": "В 1984 году Ники Лауда завоевал здесь третий титул, на пол-очка опередив Алена Проста.",
+     "pt": "Em 1984 Niki Lauda ganhou aqui seu terceiro título, meio ponto à frente de Alain Prost."
+    }
+   ]
+  },
+  "fuji": {
+   "facts": [
+    {
+     "en": "Fuji Speedway lies at the foot of Mount Fuji, and on a clear day the mountain fills the view down the straight.",
+     "nl": "Fuji Speedway ligt aan de voet van de berg Fuji, en op een heldere dag vult de berg het uitzicht over het rechte stuk.",
+     "de": "Fuji Speedway liegt am Fuß des Fuji, und an klaren Tagen füllt der Berg den Blick über die Gerade.",
+     "fr": "Le Fuji Speedway est au pied du mont Fuji, et par temps clair la montagne remplit la vue au bout de la ligne droite.",
+     "es": "Fuji Speedway está al pie del monte Fuji, y en un día despejado la montaña llena la vista al fondo de la recta.",
+     "it": "Il Fuji Speedway è ai piedi del monte Fuji, e nelle giornate limpide la montagna riempie la vista in fondo al rettilineo.",
+     "pl": "Fuji Speedway leży u stóp góry Fuji, a w pogodny dzień góra wypełnia cały widok na końcu prostej.",
+     "ko": "후지 스피드웨이는 후지산 기슭에 있어서, 맑은 날엔 직선 끝으로 산이 가득 보여요.",
+     "ru": "Фудзи Спидвей стоит у подножия горы Фудзи, и в ясный день гора заполняет весь вид в конце прямой.",
+     "pt": "O Fuji Speedway fica ao pé do monte Fuji, e num dia limpo a montanha enche a vista no fim da reta."
+    },
+    {
+     "en": "The 1976 title was decided here in torrential rain: Lauda withdrew, and James Hunt became champion by one point.",
+     "nl": "De titel van 1976 werd hier in de stromende regen beslist: Lauda stopte, en James Hunt werd met één punt kampioen.",
+     "de": "Der Titel 1976 wurde hier im strömenden Regen entschieden: Lauda gab auf, und James Hunt wurde mit einem Punkt Weltmeister.",
+     "fr": "Le titre 1976 s'est joué ici sous une pluie diluvienne : Lauda a abandonné, et James Hunt a été sacré pour un point.",
+     "es": "El título de 1976 se decidió aquí bajo un diluvio: Lauda se retiró, y James Hunt fue campeón por un punto.",
+     "it": "Il titolo del 1976 si decise qui sotto il diluvio: Lauda si ritirò, e James Hunt fu campione per un punto.",
+     "pl": "Tytuł w 1976 roku rozstrzygnął się tu w ulewie: Lauda się wycofał, a James Hunt został mistrzem o jeden punkt.",
+     "ko": "1976년 챔피언은 이곳 폭우 속에서 결정됐어요. 라우다가 기권했고, 제임스 헌트가 1점 차로 챔피언이 됐죠.",
+     "ru": "Титул 1976 года решился здесь под ливнем: Лауда сошёл, и Джеймс Хант стал чемпионом с перевесом в одно очко.",
+     "pt": "O título de 1976 foi decidido aqui debaixo de um temporal: Lauda abandonou, e James Hunt foi campeão por um ponto."
+    },
+    {
+     "en": "The main straight is about one and a half kilometres long, one of the longest anywhere.",
+     "nl": "Het rechte stuk is zo'n anderhalve kilometer lang, een van de langste ter wereld.",
+     "de": "Die Start-Ziel-Gerade ist rund anderthalb Kilometer lang, eine der längsten überhaupt.",
+     "fr": "La ligne droite des stands mesure environ un kilomètre et demi, l'une des plus longues au monde.",
+     "es": "La recta principal mide alrededor de kilómetro y medio, una de las más largas del mundo.",
+     "it": "Il rettilineo principale è lungo circa un chilometro e mezzo, uno dei più lunghi al mondo.",
+     "pl": "Prosta startowa ma około półtora kilometra, to jedna z najdłuższych na świecie.",
+     "ko": "메인 직선은 약 1.5킬로미터로, 세계에서 가장 긴 직선 중 하나예요.",
+     "ru": "Главная прямая длиной около полутора километров — одна из самых длинных в мире.",
+     "pt": "A reta principal tem cerca de um quilômetro e meio, uma das mais longas do mundo."
+    }
+   ]
+  },
+  "hockenheim": {
+   "facts": [
+    {
+     "en": "The old Hockenheim ran deep into the forest on long flat-out straights, broken only by chicanes.",
+     "nl": "Het oude Hockenheim liep diep het bos in over lange rechte stukken vol gas, alleen onderbroken door chicanes.",
+     "de": "Das alte Hockenheim führte tief in den Wald, auf langen Vollgasgeraden, nur von Schikanen unterbrochen.",
+     "fr": "L'ancien Hockenheim s'enfonçait dans la forêt par de longues lignes droites à fond, coupées seulement par des chicanes.",
+     "es": "El viejo Hockenheim se adentraba en el bosque por largas rectas a fondo, cortadas solo por chicanes.",
+     "it": "Il vecchio Hockenheim entrava nel profondo del bosco con lunghi rettilinei in pieno, interrotti solo dalle chicane.",
+     "pl": "Stare Hockenheim wbiegało głęboko w las długimi prostymi na pełnym gazie, przerywanymi tylko szykanami.",
+     "ko": "옛 호켄하임은 시케인으로만 끊기는 긴 풀스로틀 직선으로 숲 깊숙이 들어갔어요.",
+     "ru": "Старый Хоккенхайм уходил глубоко в лес длинными прямыми в пол, прерываясь лишь шиканами.",
+     "pt": "O velho Hockenheim entrava fundo na floresta em longas retas de pé embaixo, cortadas só por chicanes."
+    },
+    {
+     "en": "The track was shortened in 2002, and the forest section was given back to the trees.",
+     "nl": "In 2002 werd de baan ingekort, en het bosgedeelte werd teruggegeven aan de bomen.",
+     "de": "2002 wurde die Strecke verkürzt, und das Waldstück wurde den Bäumen zurückgegeben.",
+     "fr": "La piste a été raccourcie en 2002, et la partie en forêt a été rendue aux arbres.",
+     "es": "La pista se acortó en 2002, y el tramo del bosque se devolvió a los árboles.",
+     "it": "La pista fu accorciata nel 2002, e il tratto nel bosco fu restituito agli alberi.",
+     "pl": "W 2002 roku tor skrócono, a leśny odcinek oddano drzewom.",
+     "ko": "2002년에 트랙이 짧아지면서 숲 구간은 다시 나무들에게 돌아갔어요.",
+     "ru": "В 2002 году трассу укоротили, а лесной участок вернули деревьям.",
+     "pt": "A pista foi encurtada em 2002, e o trecho da floresta foi devolvido às árvores."
+    },
+    {
+     "en": "In the Motodrom, with grandstands all around, the crowd sees most of the action.",
+     "nl": "In het Motodrom, met tribunes rondom, ziet het publiek de meeste actie.",
+     "de": "Im Motodrom, mit Tribünen rundherum, sehen die Zuschauer die meiste Action.",
+     "fr": "Dans le Motodrom, entouré de tribunes, le public voit l'essentiel de l'action.",
+     "es": "En el Motodrom, rodeado de tribunas, el público ve la mayor parte de la acción.",
+     "it": "Nel Motodrom, circondato dalle tribune, il pubblico vede gran parte dell'azione.",
+     "pl": "W Motodromie, otoczonym trybunami, widzowie oglądają większość akcji.",
+     "ko": "관중석으로 둘러싸인 모토드롬에서 관중들은 대부분의 승부를 지켜봐요.",
+     "ru": "В Мотодроме, окружённом трибунами, зрители видят большую часть борьбы.",
+     "pt": "No Motodrom, cercado de arquibancadas, o público vê a maior parte da ação."
+    }
+   ]
+  },
+  "hungaroring": {
+   "facts": [
+    {
+     "en": "In 1986 the Hungaroring held the first Formula One race behind the Iron Curtain.",
+     "nl": "In 1986 was de Hungaroring de eerste Formule 1-race achter het IJzeren Gordijn.",
+     "de": "1986 fand auf dem Hungaroring das erste Formel-1-Rennen hinter dem Eisernen Vorhang statt.",
+     "fr": "En 1986, le Hungaroring a accueilli la première course de Formule 1 derrière le rideau de fer.",
+     "es": "En 1986 el Hungaroring acogió la primera carrera de Fórmula 1 tras el Telón de Acero.",
+     "it": "Nel 1986 l'Hungaroring ospitò la prima gara di Formula 1 oltre la cortina di ferro.",
+     "pl": "W 1986 roku Hungaroring gościł pierwszy wyścig Formuły 1 za żelazną kurtyną.",
+     "ko": "1986년 헝가로링은 철의 장막 너머에서 처음으로 포뮬러 원 레이스를 열었어요.",
+     "ru": "В 1986 году Хунгароринг принял первую гонку Формулы-1 за железным занавесом.",
+     "pt": "Em 1986 o Hungaroring recebeu a primeira corrida de Fórmula 1 atrás da Cortina de Ferro."
+    },
+    {
+     "en": "Tight and twisty, with little room to pass, it is often called Monaco without the walls.",
+     "nl": "Krap en bochtig, met weinig ruimte om in te halen: ze noemen het weleens Monaco zonder muren.",
+     "de": "Eng und kurvig, mit wenig Platz zum Überholen: Man nennt ihn oft Monaco ohne Mauern.",
+     "fr": "Étroit et sinueux, avec peu de place pour dépasser, on l'appelle souvent Monaco sans les murs.",
+     "es": "Estrecho y revirado, con poco espacio para adelantar, a menudo lo llaman Mónaco sin muros.",
+     "it": "Stretto e tortuoso, con poco spazio per sorpassare, lo chiamano spesso Monaco senza muri.",
+     "pl": "Ciasny i kręty, z małą ilością miejsca do wyprzedzania, często nazywany jest Monako bez ścian.",
+     "ko": "좁고 구불구불해 추월할 곳이 적어서, 흔히 '벽 없는 모나코'라고 불려요.",
+     "ru": "Тесный и извилистый, почти без мест для обгона — его часто называют Монако без стен.",
+     "pt": "Estreito e sinuoso, com pouco espaço para ultrapassar, muitos o chamam de Mônaco sem muros."
+    },
+    {
+     "en": "Jenson Button's first Grand Prix win came here, in the wet, in 2006.",
+     "nl": "Jenson Button won hier in 2006 zijn eerste Grand Prix, in de regen.",
+     "de": "Jenson Button feierte hier 2006 seinen ersten Grand-Prix-Sieg, im Regen.",
+     "fr": "Jenson Button y a remporté son premier Grand Prix, sous la pluie, en 2006.",
+     "es": "Jenson Button ganó aquí su primer Gran Premio, bajo la lluvia, en 2006.",
+     "it": "Jenson Button vinse qui il suo primo Gran Premio, sotto la pioggia, nel 2006.",
+     "pl": "Jenson Button odniósł tu pierwsze zwycięstwo w Grand Prix, w deszczu, w 2006 roku.",
+     "ko": "젠슨 버튼은 2006년 빗속에서 이곳에서 그랑프리 첫 우승을 거뒀어요.",
+     "ru": "Дженсон Баттон одержал здесь первую победу в Гран-при, под дождём, в 2006 году.",
+     "pt": "Jenson Button venceu aqui seu primeiro Grande Prêmio, na chuva, em 2006."
+    }
+   ]
+  },
+  "imola": {
+   "facts": [
+    {
+     "en": "Imola is named after Enzo and Dino Ferrari: the founder of Ferrari and his son.",
+     "nl": "Imola is vernoemd naar Enzo en Dino Ferrari: de oprichter van Ferrari en zijn zoon.",
+     "de": "Imola trägt die Namen von Enzo und Dino Ferrari: dem Gründer von Ferrari und seinem Sohn.",
+     "fr": "Imola porte les noms d'Enzo et Dino Ferrari : le fondateur de Ferrari et son fils.",
+     "es": "Imola lleva los nombres de Enzo y Dino Ferrari: el fundador de Ferrari y su hijo.",
+     "it": "Imola porta i nomi di Enzo e Dino Ferrari: il fondatore della Ferrari e suo figlio.",
+     "pl": "Imola nosi imiona Enza i Dina Ferrarich: założyciela Ferrari i jego syna.",
+     "ko": "이몰라는 페라리 창업자 엔초 페라리와 그의 아들 디노의 이름을 땄어요.",
+     "ru": "Имола носит имена Энцо и Дино Феррари: основателя Ferrari и его сына.",
+     "pt": "Ímola leva os nomes de Enzo e Dino Ferrari: o fundador da Ferrari e seu filho."
+    },
+    {
+     "en": "The track runs anticlockwise through the hills along the river Santerno.",
+     "nl": "De baan loopt tegen de klok in door de heuvels langs de rivier de Santerno.",
+     "de": "Die Strecke verläuft gegen den Uhrzeigersinn durch die Hügel am Fluss Santerno.",
+     "fr": "La piste tourne dans le sens inverse des aiguilles d'une montre, à travers les collines le long du Santerno.",
+     "es": "La pista se recorre en sentido antihorario por las colinas junto al río Santerno.",
+     "it": "La pista gira in senso antiorario tra le colline lungo il fiume Santerno.",
+     "pl": "Tor biegnie przeciwnie do ruchu wskazówek zegara przez wzgórza nad rzeką Santerno.",
+     "ko": "트랙은 산테르노강을 따라 언덕을 반시계 방향으로 돌아요.",
+     "ru": "Трасса идёт против часовой стрелки по холмам вдоль реки Сантерно.",
+     "pt": "A pista corre no sentido anti-horário pelos morros às margens do rio Santerno."
+    },
+    {
+     "en": "After the dark weekend of 1994, Tamburello became a chicane, and safety in racing changed for good.",
+     "nl": "Na het zwarte weekend van 1994 werd Tamburello een chicane, en de veiligheid in de racerij veranderde voorgoed.",
+     "de": "Nach dem schwarzen Wochenende von 1994 wurde Tamburello zur Schikane, und die Sicherheit im Rennsport änderte sich für immer.",
+     "fr": "Après le sombre week-end de 1994, Tamburello est devenu une chicane, et la sécurité en course a changé pour de bon.",
+     "es": "Tras el negro fin de semana de 1994, Tamburello se convirtió en chicane, y la seguridad en las carreras cambió para siempre.",
+     "it": "Dopo il weekend nero del 1994, il Tamburello diventò una chicane, e la sicurezza nelle corse cambiò per sempre.",
+     "pl": "Po czarnym weekendzie w 1994 roku Tamburello zamieniono w szykanę, a bezpieczeństwo w wyścigach zmieniło się na zawsze.",
+     "ko": "1994년의 어두운 주말 이후 탐부렐로는 시케인이 됐고, 레이스의 안전은 완전히 바뀌었어요.",
+     "ru": "После чёрного уик-энда 1994 года Тамбурелло превратили в шикану, и безопасность в гонках изменилась навсегда.",
+     "pt": "Depois do fim de semana sombrio de 1994, a Tamburello virou chicane, e a segurança nas corridas mudou para sempre."
+    }
+   ]
+  },
+  "indianapolis": {
+   "facts": [
+    {
+     "en": "The Indianapolis Motor Speedway opened in 1909 and was later paved with more than three million bricks: the Brickyard.",
+     "nl": "De Indianapolis Motor Speedway ging in 1909 open en werd later geplaveid met meer dan drie miljoen bakstenen: de Brickyard.",
+     "de": "Der Indianapolis Motor Speedway wurde 1909 eröffnet und später mit über drei Millionen Ziegelsteinen gepflastert: der Brickyard.",
+     "fr": "L'Indianapolis Motor Speedway a ouvert en 1909 et a ensuite été pavé de plus de trois millions de briques : le Brickyard.",
+     "es": "El Indianapolis Motor Speedway abrió en 1909 y después se pavimentó con más de tres millones de ladrillos: el Brickyard.",
+     "it": "L'Indianapolis Motor Speedway fu aperto nel 1909 e poi lastricato con più di tre milioni di mattoni: il Brickyard.",
+     "pl": "Indianapolis Motor Speedway otwarto w 1909 roku, a później wyłożono go ponad trzema milionami cegieł: stąd nazwa Brickyard.",
+     "ko": "인디애나폴리스 모터 스피드웨이는 1909년에 문을 열었고, 나중에 300만 개가 넘는 벽돌로 포장돼 '브릭야드'가 됐어요.",
+     "ru": "Индианаполис Мотор Спидвей открыли в 1909 году, а позже вымостили больше чем тремя миллионами кирпичей — отсюда прозвище Брикъярд.",
+     "pt": "O Indianapolis Motor Speedway abriu em 1909 e depois foi pavimentado com mais de três milhões de tijolos: o Brickyard."
+    },
+    {
+     "en": "A strip of the old bricks still marks the start and finish line, and the winners kiss it.",
+     "nl": "Een strook van de oude stenen ligt nog op de start-finishlijn, en de winnaars kussen hem.",
+     "de": "Ein Streifen der alten Steine markiert noch die Start-Ziel-Linie, und die Sieger küssen ihn.",
+     "fr": "Une bande des anciennes briques marque encore la ligne de départ et d'arrivée, et les vainqueurs l'embrassent.",
+     "es": "Una franja de los viejos ladrillos aún marca la línea de salida y meta, y los ganadores la besan.",
+     "it": "Una striscia dei vecchi mattoni segna ancora la linea del traguardo, e i vincitori la baciano.",
+     "pl": "Pas starych cegieł wciąż wyznacza linię startu i mety, a zwycięzcy go całują.",
+     "ko": "옛 벽돌 한 줄이 아직도 출발·결승선을 표시하고, 우승자들은 그 벽돌에 입을 맞춰요.",
+     "ru": "Полоса старых кирпичей до сих пор отмечает линию старта и финиша, и победители её целуют.",
+     "pt": "Uma faixa dos tijolos antigos ainda marca a linha de largada e chegada, e os vencedores a beijam."
+    },
+    {
+     "en": "The first Indianapolis 500 was held in 1911.",
+     "nl": "De eerste Indianapolis 500 werd in 1911 verreden.",
+     "de": "Die ersten 500 Meilen von Indianapolis wurden 1911 gefahren.",
+     "fr": "Les premiers 500 Miles d'Indianapolis ont eu lieu en 1911.",
+     "es": "Las primeras 500 Millas de Indianápolis se corrieron en 1911.",
+     "it": "La prima 500 Miglia di Indianapolis si corse nel 1911.",
+     "pl": "Pierwszy wyścig Indianapolis 500 odbył się w 1911 roku.",
+     "ko": "첫 인디애나폴리스 500은 1911년에 열렸어요.",
+     "ru": "Первая гонка «Индианаполис 500» прошла в 1911 году.",
+     "pt": "As primeiras 500 Milhas de Indianápolis foram disputadas em 1911."
+    }
+   ]
+  },
+  "interlagos": {
+   "facts": [
+    {
+     "en": "Interlagos takes its name from the two lakes it was built between, in the south of São Paulo.",
+     "nl": "Interlagos dankt zijn naam aan de twee meren waartussen het is gebouwd, in het zuiden van São Paulo.",
+     "de": "Interlagos verdankt seinen Namen den zwei Seen, zwischen denen es im Süden von São Paulo gebaut wurde.",
+     "fr": "Interlagos doit son nom aux deux lacs entre lesquels il a été construit, au sud de São Paulo.",
+     "es": "Interlagos debe su nombre a los dos lagos entre los que se construyó, al sur de São Paulo.",
+     "it": "Interlagos deve il suo nome ai due laghi tra cui fu costruito, nel sud di San Paolo.",
+     "pl": "Interlagos zawdzięcza nazwę dwóm jeziorom, między którymi go zbudowano, na południu São Paulo.",
+     "ko": "인테를라고스라는 이름은 상파울루 남쪽, 서킷을 사이에 둔 두 호수에서 왔어요.",
+     "ru": "Интерлагос назван по двум озёрам, между которыми его построили, на юге Сан-Паулу.",
+     "pt": "Interlagos deve o nome às duas represas entre as quais foi construído, na zona sul de São Paulo."
+    },
+    {
+     "en": "Its official name honours José Carlos Pace, the Brazilian driver who won here in 1975.",
+     "nl": "De officiële naam eert José Carlos Pace, de Braziliaan die hier in 1975 won.",
+     "de": "Der offizielle Name ehrt José Carlos Pace, den Brasilianer, der hier 1975 gewann.",
+     "fr": "Son nom officiel rend hommage à José Carlos Pace, le Brésilien qui y a gagné en 1975.",
+     "es": "Su nombre oficial honra a José Carlos Pace, el brasileño que ganó aquí en 1975.",
+     "it": "Il nome ufficiale rende omaggio a José Carlos Pace, il brasiliano che vinse qui nel 1975.",
+     "pl": "Oficjalna nazwa upamiętnia José Carlosa Pace'a, Brazylijczyka, który wygrał tu w 1975 roku.",
+     "ko": "공식 이름은 1975년 이곳에서 우승한 브라질 드라이버 조제 카를루스 파시를 기려요.",
+     "ru": "Официальное название чтит Жозе Карлоса Пасе, бразильца, победившего здесь в 1975 году.",
+     "pt": "O nome oficial homenageia José Carlos Pace, o brasileiro que venceu aqui em 1975."
+    },
+    {
+     "en": "It runs anticlockwise, and the downhill Senna S right after the start is a favourite place to pass.",
+     "nl": "De baan loopt tegen de klok in, en de Senna S bergaf direct na de start is een geliefde plek om in te halen.",
+     "de": "Die Strecke läuft gegen den Uhrzeigersinn, und das Senna-S bergab direkt nach dem Start ist ein beliebter Überholpunkt.",
+     "fr": "La piste tourne dans le sens inverse des aiguilles d'une montre, et le S de Senna en descente juste après le départ est un endroit idéal pour dépasser.",
+     "es": "Se corre en sentido antihorario, y la S de Senna cuesta abajo, justo tras la salida, es el lugar favorito para adelantar.",
+     "it": "Si gira in senso antiorario, e la S di Senna in discesa subito dopo il via è il punto preferito per sorpassare.",
+     "pl": "Tor biegnie przeciwnie do ruchu wskazówek zegara, a zjazd w Senna S tuż po starcie to ulubione miejsce do wyprzedzania.",
+     "ko": "반시계 방향으로 돌고, 출발 직후 내리막의 세나 S는 추월 명소예요.",
+     "ru": "Трасса идёт против часовой стрелки, а спуск в «S Сенны» сразу после старта — любимое место для обгонов.",
+     "pt": "A pista corre no sentido anti-horário, e o S do Senna, na descida logo depois da largada, é o lugar preferido para ultrapassar."
+    }
+   ]
+  },
+  "knockhill": {
+   "facts": [
+    {
+     "en": "Knockhill, in Fife, is Scotland's national motorsport centre.",
+     "nl": "Knockhill, in Fife, is het nationale motorsportcentrum van Schotland.",
+     "de": "Knockhill in Fife ist Schottlands nationales Motorsportzentrum.",
+     "fr": "Knockhill, dans le Fife, est le centre national du sport automobile en Écosse.",
+     "es": "Knockhill, en Fife, es el centro nacional del motor de Escocia.",
+     "it": "Knockhill, nel Fife, è il centro nazionale del motorsport scozzese.",
+     "pl": "Knockhill w hrabstwie Fife to narodowe centrum sportów motorowych Szkocji.",
+     "ko": "파이프에 있는 녹힐은 스코틀랜드의 국립 모터스포츠 센터예요.",
+     "ru": "Нокхилл в области Файф — национальный центр автоспорта Шотландии.",
+     "pt": "Knockhill, em Fife, é o centro nacional de automobilismo da Escócia."
+    },
+    {
+     "en": "It opened in 1974 on a hillside farm, and its crests and dips make it a short but busy lap.",
+     "nl": "Het ging in 1974 open op een boerderij tegen een heuvel, en de toppen en dalen maken de korte ronde druk.",
+     "de": "Es wurde 1974 auf einem Bauernhof am Hang eröffnet, und seine Kuppen und Senken machen die kurze Runde intensiv.",
+     "fr": "Il a ouvert en 1974 sur une ferme à flanc de colline, et ses bosses et ses creux rendent le tour court mais intense.",
+     "es": "Abrió en 1974 en una granja en la ladera, y sus crestas y hondonadas hacen de su vuelta corta una vuelta muy intensa.",
+     "it": "Fu aperto nel 1974 in una fattoria sul fianco di una collina, e i suoi dossi e avvallamenti rendono il giro corto ma intenso.",
+     "pl": "Otwarto go w 1974 roku na farmie na zboczu wzgórza, a grzbiety i dołki sprawiają, że krótkie okrążenie jest bardzo intensywne.",
+     "ko": "1974년 언덕 농장에 문을 열었고, 오르내림이 많아 짧지만 바쁜 랩이에요.",
+     "ru": "Его открыли в 1974 году на ферме на склоне холма, и гребни и провалы делают короткий круг очень насыщенным.",
+     "pt": "Abriu em 1974 numa fazenda na encosta, e as cristas e baixadas fazem da volta curta uma volta muito intensa."
+    }
+   ]
+  },
+  "kyalami": {
+   "facts": [
+    {
+     "en": "Kyalami, near Johannesburg, hosted the South African Grand Prix for many years from 1967.",
+     "nl": "Kyalami, bij Johannesburg, was vanaf 1967 jarenlang het toneel van de Grand Prix van Zuid-Afrika.",
+     "de": "Kyalami bei Johannesburg war ab 1967 viele Jahre Schauplatz des Großen Preises von Südafrika.",
+     "fr": "Kyalami, près de Johannesburg, a accueilli pendant de longues années le Grand Prix d'Afrique du Sud à partir de 1967.",
+     "es": "Kyalami, cerca de Johannesburgo, acogió durante muchos años el Gran Premio de Sudáfrica desde 1967.",
+     "it": "Kyalami, vicino a Johannesburg, ospitò per molti anni il Gran Premio del Sudafrica a partire dal 1967.",
+     "pl": "Kyalami pod Johannesburgiem przez wiele lat od 1967 roku gościło Grand Prix RPA.",
+     "ko": "요하네스버그 근처의 키알라미는 1967년부터 오랫동안 남아공 그랑프리를 열었어요.",
+     "ru": "Кьялами под Йоханнесбургом много лет, начиная с 1967 года, принимал Гран-при ЮАР.",
+     "pt": "Kyalami, perto de Joanesburgo, recebeu por muitos anos o Grande Prêmio da África do Sul a partir de 1967."
+    },
+    {
+     "en": "The name means 'my home' in Zulu.",
+     "nl": "De naam betekent 'mijn thuis' in het Zoeloe.",
+     "de": "Der Name bedeutet auf Zulu 'mein Zuhause'.",
+     "fr": "Le nom signifie « ma maison » en zoulou.",
+     "es": "El nombre significa 'mi hogar' en zulú.",
+     "it": "Il nome in lingua zulu significa 'casa mia'.",
+     "pl": "Nazwa w języku zulu oznacza 'mój dom'.",
+     "ko": "이름은 줄루어로 '나의 집'이라는 뜻이에요.",
+     "ru": "Название на языке зулу означает «мой дом».",
+     "pt": "O nome quer dizer 'minha casa' em zulu."
+    },
+    {
+     "en": "It lies high on the Highveld, at about 1500 metres, where the thin air robs the engines of power.",
+     "nl": "Het ligt hoog op de Highveld, op zo'n 1500 meter, waar de ijle lucht de motoren vermogen kost.",
+     "de": "Es liegt hoch auf dem Highveld, auf etwa 1500 Metern, wo die dünne Luft den Motoren Leistung raubt.",
+     "fr": "Il est perché sur le Highveld, à environ 1500 mètres, où l'air raréfié prive les moteurs de puissance.",
+     "es": "Está en lo alto del Highveld, a unos 1500 metros, donde el aire fino les roba potencia a los motores.",
+     "it": "Si trova in alto sull'Highveld, a circa 1500 metri, dove l'aria rarefatta toglie potenza ai motori.",
+     "pl": "Tor leży wysoko na Highveld, na około 1500 metrach, gdzie rozrzedzone powietrze odbiera silnikom moc.",
+     "ko": "해발 약 1500미터의 하이벨드 고원에 있어서, 희박한 공기가 엔진 출력을 빼앗아요.",
+     "ru": "Трасса лежит высоко на плато Хайвельд, на высоте около 1500 метров, где разреженный воздух отнимает у моторов мощность.",
+     "pt": "Fica no alto do Highveld, a uns 1500 metros, onde o ar rarefeito rouba potência dos motores."
+    }
+   ]
+  },
+  "laguna_seca": {
+   "facts": [
+    {
+     "en": "Laguna Seca means 'dry lagoon' in Spanish, and the track was built in 1957 in the hills near Monterey.",
+     "nl": "Laguna Seca betekent 'droge lagune' in het Spaans, en de baan werd in 1957 aangelegd in de heuvels bij Monterey.",
+     "de": "Laguna Seca heißt auf Spanisch 'trockene Lagune', und die Strecke wurde 1957 in den Hügeln bei Monterey gebaut.",
+     "fr": "Laguna Seca signifie « lagune sèche » en espagnol, et la piste a été construite en 1957 dans les collines près de Monterey.",
+     "es": "Laguna Seca se construyó en 1957 en las colinas cerca de Monterey.",
+     "it": "Laguna Seca in spagnolo significa 'laguna asciutta', e la pista fu costruita nel 1957 sulle colline vicino a Monterey.",
+     "pl": "Laguna Seca po hiszpańsku znaczy 'sucha laguna', a tor zbudowano w 1957 roku na wzgórzach koło Monterey.",
+     "ko": "라구나 세카는 스페인어로 '마른 석호'라는 뜻이고, 트랙은 1957년 몬터레이 근처 언덕에 지어졌어요.",
+     "ru": "Лагуна-Сека по-испански значит «сухая лагуна», а трассу построили в 1957 году на холмах у Монтерея.",
+     "pt": "Laguna Seca quer dizer 'lagoa seca' em espanhol, e a pista foi construída em 1957 nos morros perto de Monterey."
+    },
+    {
+     "en": "The Corkscrew drops about 18 metres in a few car lengths, and you turn in blind over the crest.",
+     "nl": "De Corkscrew zakt zo'n 18 meter in een paar autolengtes, en je stuurt blind in over de top.",
+     "de": "Der Corkscrew fällt auf wenigen Wagenlängen etwa 18 Meter ab, und man lenkt blind über die Kuppe ein.",
+     "fr": "Le Corkscrew plonge d'environ 18 mètres en quelques longueurs de voiture, et l'on tourne à l'aveugle au sommet.",
+     "es": "El Corkscrew cae unos 18 metros en pocos largos de coche, y se entra a ciegas sobre la cresta.",
+     "it": "Il Corkscrew scende di circa 18 metri in poche lunghezze di macchina, e si inserisce alla cieca sul dosso.",
+     "pl": "Corkscrew opada o około 18 metrów na kilku długościach samochodu, a w zakręt wjeżdża się na ślepo przez grzbiet.",
+     "ko": "코크스크루는 차 몇 대 길이 만에 약 18미터를 떨어지고, 언덕 너머로 보이지 않는 채 턴인해야 해요.",
+     "ru": "«Штопор» падает метров на 18 за несколько корпусов машины, и в поворот входишь вслепую через гребень.",
+     "pt": "O Corkscrew despenca uns 18 metros em poucos comprimentos de carro, e você entra às cegas por cima da crista."
+    },
+    {
+     "en": "In 1996 Alex Zanardi passed Bryan Herta in the Corkscrew on the last lap: people still call it The Pass.",
+     "nl": "In 1996 haalde Alex Zanardi in de laatste ronde Bryan Herta in de Corkscrew in: ze noemen het nog steeds The Pass.",
+     "de": "1996 überholte Alex Zanardi Bryan Herta in der letzten Runde im Corkscrew: Man nennt es bis heute The Pass.",
+     "fr": "En 1996, Alex Zanardi a dépassé Bryan Herta dans le Corkscrew au dernier tour : on l'appelle encore The Pass.",
+     "es": "En 1996 Alex Zanardi adelantó a Bryan Herta en el Corkscrew en la última vuelta: todavía lo llaman The Pass.",
+     "it": "Nel 1996 Alex Zanardi superò Bryan Herta nel Corkscrew all'ultimo giro: lo chiamano ancora The Pass.",
+     "pl": "W 1996 roku Alex Zanardi wyprzedził Bryana Hertę w Corkscrew na ostatnim okrążeniu: do dziś mówi się na to The Pass.",
+     "ko": "1996년 알렉스 자나르디가 마지막 랩 코크스크루에서 브라이언 허타를 추월했어요. 지금도 '더 패스'라고 불려요.",
+     "ru": "В 1996 году Алекс Занарди обогнал Брайана Херту в «Штопоре» на последнем круге: этот манёвр до сих пор зовут The Pass.",
+     "pt": "Em 1996 Alex Zanardi passou Bryan Herta no Corkscrew na última volta: até hoje chamam de The Pass."
+    }
+   ]
+  },
+  "le_mans": {
+   "facts": [
+    {
+     "en": "The 24 Hours of Le Mans was first run in 1923, and much of the circuit is public road the rest of the year.",
+     "nl": "De 24 uur van Le Mans werd voor het eerst verreden in 1923, en een groot deel van het circuit is de rest van het jaar openbare weg.",
+     "de": "Die 24 Stunden von Le Mans wurden 1923 zum ersten Mal gefahren, und ein großer Teil der Strecke ist den Rest des Jahres öffentliche Straße.",
+     "fr": "Les 24 Heures du Mans ont été courues pour la première fois en 1923, et une grande partie du circuit est une route ouverte le reste de l'année.",
+     "es": "Las 24 Horas de Le Mans se corrieron por primera vez en 1923, y buena parte del circuito es carretera abierta el resto del año.",
+     "it": "La 24 Ore di Le Mans si corse per la prima volta nel 1923, e buona parte del circuito è strada pubblica per il resto dell'anno.",
+     "pl": "Wyścig 24h Le Mans pierwszy raz odbył się w 1923 roku, a duża część toru przez resztę roku jest publiczną drogą.",
+     "ko": "르망 24시는 1923년에 처음 열렸고, 서킷의 상당 부분은 나머지 기간에 일반 도로예요.",
+     "ru": "Суточную гонку в Ле-Мане впервые провели в 1923 году, а большая часть трассы весь остальной год — обычная дорога.",
+     "pt": "As 24 Horas de Le Mans foram disputadas pela primeira vez em 1923, e boa parte do circuito é estrada pública no resto do ano."
+    },
+    {
+     "en": "The Mulsanne Straight once ran for almost six kilometres without a break; two chicanes came in 1990.",
+     "nl": "Het rechte stuk van Mulsanne was ooit bijna zes kilometer lang zonder onderbreking; in 1990 kwamen er twee chicanes.",
+     "de": "Die Hunaudières-Gerade war einst fast sechs Kilometer lang ohne Unterbrechung; 1990 kamen zwei Schikanen dazu.",
+     "fr": "La ligne droite des Hunaudières faisait autrefois près de six kilomètres d'une traite ; deux chicanes y ont été ajoutées en 1990.",
+     "es": "La recta de Mulsanne medía casi seis kilómetros sin interrupción; en 1990 se añadieron dos chicanes.",
+     "it": "Il rettilineo dell'Hunaudières era lungo quasi sei chilometri senza interruzioni; nel 1990 arrivarono due chicane.",
+     "pl": "Prosta Mulsanne miała kiedyś prawie sześć kilometrów bez przerwy; w 1990 roku dodano dwie szykany.",
+     "ko": "뮐산 직선은 한때 거의 6킬로미터를 끊김 없이 이어졌고, 1990년에 시케인 두 개가 생겼어요.",
+     "ru": "Прямая Мюльсан когда-то тянулась почти на шесть километров без перерыва; в 1990 году на ней сделали две шиканы.",
+     "pt": "A reta Mulsanne já teve quase seis quilômetros sem interrupção; em 1990 ganhou duas chicanes."
+    },
+    {
+     "en": "In 1988 a car was timed at 405 km/h on the Mulsanne, the fastest ever seen here.",
+     "nl": "In 1988 werd een auto op de Mulsanne geklokt op 405 km/u, het snelste wat hier ooit is gezien.",
+     "de": "1988 wurde dort ein Auto mit 405 km/h gemessen, so schnell wie nie zuvor hier.",
+     "fr": "En 1988, une voiture y a été chronométrée à 405 km/h, le record absolu du circuit.",
+     "es": "En 1988 se cronometró allí un coche a 405 km/h, lo más rápido jamás visto aquí.",
+     "it": "Nel 1988 una macchina fu cronometrata lì a 405 km/h, la velocità più alta mai vista qui.",
+     "pl": "W 1988 roku zmierzono tam samochód jadący 405 km/h, najszybciej w historii tego toru.",
+     "ko": "1988년 뮐산에서 시속 405킬로미터가 측정됐는데, 이곳 역사상 가장 빠른 기록이에요.",
+     "ru": "В 1988 году на Мюльсане машину засекли на скорости 405 км/ч — быстрее здесь не ездил никто.",
+     "pt": "Em 1988 um carro foi cronometrado ali a 405 km/h, o mais rápido já visto aqui."
+    }
+   ]
+  },
+  "long_beach": {
+   "facts": [
+    {
+     "en": "The Long Beach street race began in 1975 and is the longest-running major street race in the United States.",
+     "nl": "De stratenrace van Long Beach begon in 1975 en is de langstlopende grote stratenrace van de Verenigde Staten.",
+     "de": "Das Stadtrennen von Long Beach begann 1975 und ist das älteste große Stadtrennen der USA.",
+     "fr": "La course urbaine de Long Beach a commencé en 1975, et c'est la plus ancienne grande course en ville des États-Unis.",
+     "es": "La carrera urbana de Long Beach empezó en 1975 y es la gran carrera callejera más veterana de Estados Unidos.",
+     "it": "La corsa cittadina di Long Beach cominciò nel 1975 ed è la più longeva grande gara cittadina degli Stati Uniti.",
+     "pl": "Uliczny wyścig w Long Beach zaczął się w 1975 roku i jest najdłużej rozgrywanym dużym wyścigiem ulicznym w Stanach Zjednoczonych.",
+     "ko": "롱비치 시가지 레이스는 1975년에 시작됐고, 미국에서 가장 오래 이어진 주요 시가지 레이스예요.",
+     "ru": "Городская гонка в Лонг-Бич началась в 1975 году — это самая давняя крупная уличная гонка в США.",
+     "pt": "A corrida de rua de Long Beach começou em 1975 e é a grande corrida de rua mais antiga dos Estados Unidos."
+    },
+    {
+     "en": "Formula One raced here from 1976 to 1983, before the IndyCars took over.",
+     "nl": "De Formule 1 reed hier van 1976 tot 1983, daarna namen de IndyCars het over.",
+     "de": "Die Formel 1 fuhr hier von 1976 bis 1983, danach übernahmen die IndyCars.",
+     "fr": "La Formule 1 y a couru de 1976 à 1983, avant que les IndyCar ne prennent le relais.",
+     "es": "La Fórmula 1 corrió aquí de 1976 a 1983, antes de que llegaran los IndyCar.",
+     "it": "La Formula 1 corse qui dal 1976 al 1983, prima che subentrassero le IndyCar.",
+     "pl": "Formuła 1 ścigała się tu od 1976 do 1983 roku, potem tor przejęły IndyCary.",
+     "ko": "포뮬러 원은 1976년부터 1983년까지 이곳을 달렸고, 그 뒤 인디카가 이어받았어요.",
+     "ru": "Формула-1 гонялась здесь с 1976 по 1983 год, а потом трассу заняли машины IndyCar.",
+     "pt": "A Fórmula 1 correu aqui de 1976 a 1983, antes de a Fórmula Indy assumir."
+    }
+   ]
+  },
+  "lusail": {
+   "facts": [
+    {
+     "en": "Lusail opened in 2004 for motorcycle racing, and in 2008 it held the first night race in MotoGP history.",
+     "nl": "Lusail ging in 2004 open voor de motorsport, en in 2008 werd hier de eerste nachtrace uit de geschiedenis van de MotoGP verreden.",
+     "de": "Lusail wurde 2004 für den Motorradsport eröffnet, und 2008 fand hier das erste Nachtrennen der MotoGP-Geschichte statt.",
+     "fr": "Lusail a ouvert en 2004 pour la moto, et en 2008 il a accueilli la première course de nuit de l'histoire du MotoGP.",
+     "es": "Lusail abrió en 2004 para las motos, y en 2008 acogió la primera carrera nocturna de la historia de MotoGP.",
+     "it": "Lusail aprì nel 2004 per le moto, e nel 2008 ospitò la prima gara in notturna della storia della MotoGP.",
+     "pl": "Lusail otwarto w 2004 roku dla motocykli, a w 2008 roku odbył się tu pierwszy nocny wyścig w historii MotoGP.",
+     "ko": "루사일은 2004년 모터사이클 레이스용으로 문을 열었고, 2008년 모토GP 역사상 첫 야간 레이스를 열었어요.",
+     "ru": "Лусаил открыли в 2004 году для мотогонок, а в 2008 году здесь прошла первая ночная гонка в истории MotoGP.",
+     "pt": "Lusail abriu em 2004 para as motos, e em 2008 recebeu a primeira corrida noturna da história da MotoGP."
+    },
+    {
+     "en": "Formula One first came here in 2021.",
+     "nl": "De Formule 1 kwam hier voor het eerst in 2021.",
+     "de": "Die Formel 1 kam 2021 zum ersten Mal hierher.",
+     "fr": "La Formule 1 y est venue pour la première fois en 2021.",
+     "es": "La Fórmula 1 llegó aquí por primera vez en 2021.",
+     "it": "La Formula 1 arrivò qui per la prima volta nel 2021.",
+     "pl": "Formuła 1 przyjechała tu po raz pierwszy w 2021 roku.",
+     "ko": "포뮬러 원은 2021년에 처음 이곳에 왔어요.",
+     "ru": "Формула-1 впервые приехала сюда в 2021 году.",
+     "pt": "A Fórmula 1 veio para cá pela primeira vez em 2021."
+    }
+   ]
+  },
+  "misano": {
+   "facts": [
+    {
+     "en": "Misano lies on the Adriatic coast near Rimini, in the heart of Italy's motorcycle country.",
+     "nl": "Misano ligt aan de Adriatische kust bij Rimini, in het hart van het Italiaanse motorland.",
+     "de": "Misano liegt an der Adriaküste bei Rimini, im Herzen des italienischen Motorradlandes.",
+     "fr": "Misano se trouve sur la côte adriatique près de Rimini, au cœur du pays de la moto en Italie.",
+     "es": "Misano está en la costa del Adriático, cerca de Rímini, en el corazón de la tierra de las motos en Italia.",
+     "it": "Misano è sulla costa adriatica vicino a Rimini, nel cuore della terra dei motori italiana.",
+     "pl": "Misano leży na wybrzeżu Adriatyku koło Rimini, w sercu włoskiej krainy motocykli.",
+     "ko": "미사노는 리미니 근처 아드리아해 연안, 이탈리아 모터사이클의 심장부에 있어요.",
+     "ru": "Мизано стоит на берегу Адриатики под Римини, в самом сердце итальянского мотоциклетного края.",
+     "pt": "Misano fica no litoral do Adriático, perto de Rimini, no coração da terra das motos na Itália."
+    },
+    {
+     "en": "It is named after Marco Simoncelli, the much-loved rider from the area.",
+     "nl": "Het is vernoemd naar Marco Simoncelli, de geliefde coureur uit de streek.",
+     "de": "Die Strecke trägt den Namen von Marco Simoncelli, dem beliebten Fahrer aus der Gegend.",
+     "fr": "Il porte le nom de Marco Simoncelli, le pilote adoré de la région.",
+     "es": "Lleva el nombre de Marco Simoncelli, el querido piloto de la zona.",
+     "it": "Porta il nome di Marco Simoncelli, il pilota amatissimo di queste parti.",
+     "pl": "Tor nosi imię Marca Simoncellego, ukochanego zawodnika z tych stron.",
+     "ko": "이 지역 출신으로 사랑받던 라이더 마르코 시몬첼리의 이름을 땄어요.",
+     "ru": "Трасса носит имя Марко Симончелли, всеобщего любимца из этих мест.",
+     "pt": "Leva o nome de Marco Simoncelli, o piloto querido da região."
+    }
+   ]
+  },
+  "monaco": {
+   "facts": [
+    {
+     "en": "The Monaco Grand Prix was first held in 1929, through the streets of Monte Carlo.",
+     "nl": "De Grand Prix van Monaco werd voor het eerst verreden in 1929, door de straten van Monte Carlo.",
+     "de": "Der Große Preis von Monaco wurde 1929 zum ersten Mal ausgetragen, durch die Straßen von Monte Carlo.",
+     "fr": "Le Grand Prix de Monaco a eu lieu pour la première fois en 1929, dans les rues de Monte-Carlo.",
+     "es": "El Gran Premio de Mónaco se celebró por primera vez en 1929, por las calles de Montecarlo.",
+     "it": "Il Gran Premio di Monaco si corse per la prima volta nel 1929, per le strade di Monte Carlo.",
+     "pl": "Grand Prix Monako pierwszy raz odbyło się w 1929 roku, ulicami Monte Carlo.",
+     "ko": "모나코 그랑프리는 1929년 몬테카를로 거리에서 처음 열렸어요.",
+     "ru": "Гран-при Монако впервые провели в 1929 году, по улицам Монте-Карло.",
+     "pt": "O Grande Prêmio de Mônaco foi disputado pela primeira vez em 1929, pelas ruas de Monte Carlo."
+    },
+    {
+     "en": "Ayrton Senna won here six times, more than anyone else.",
+     "nl": "Ayrton Senna won hier zes keer, meer dan wie ook.",
+     "de": "Ayrton Senna gewann hier sechsmal, öfter als jeder andere.",
+     "fr": "Ayrton Senna y a gagné six fois, plus que quiconque.",
+     "es": "Ayrton Senna ganó aquí seis veces, más que nadie.",
+     "it": "Ayrton Senna vinse qui sei volte, più di chiunque altro.",
+     "pl": "Ayrton Senna wygrał tu sześć razy, więcej niż ktokolwiek inny.",
+     "ko": "아일톤 세나는 이곳에서 여섯 번 우승했는데, 누구보다 많은 기록이에요.",
+     "ru": "Айртон Сенна побеждал здесь шесть раз — больше всех.",
+     "pt": "Ayrton Senna venceu aqui seis vezes, mais do que qualquer outro."
+    },
+    {
+     "en": "The tunnel takes the cars from daylight into darkness and back out at well over 250 km/h.",
+     "nl": "De tunnel voert de auto's van daglicht naar donker en weer terug, met ruim 250 km/u.",
+     "de": "Der Tunnel führt die Autos mit weit über 250 km/h vom Tageslicht ins Dunkel und wieder hinaus.",
+     "fr": "Le tunnel fait passer les voitures du jour à l'obscurité et retour, à bien plus de 250 km/h.",
+     "es": "El túnel lleva a los coches de la luz del día a la oscuridad y de vuelta, a más de 250 km/h.",
+     "it": "Il tunnel porta le macchine dalla luce del giorno al buio e di nuovo fuori, a ben oltre 250 km/h.",
+     "pl": "Tunel przenosi samochody z dziennego światła w ciemność i z powrotem, przy prędkości ponad 250 km/h.",
+     "ko": "터널에서는 시속 250킬로미터가 훨씬 넘는 속도로 햇빛에서 어둠으로, 다시 밖으로 나와요.",
+     "ru": "Тоннель переносит машины из дневного света в темноту и обратно на скорости далеко за 250 км/ч.",
+     "pt": "O túnel leva os carros da luz do dia para o escuro e de volta, a bem mais de 250 km/h."
+    }
+   ]
+  },
+  "montreal": {
+   "facts": [
+    {
+     "en": "The Circuit Gilles Villeneuve lies on an artificial island in the St. Lawrence River, made for the 1967 world fair.",
+     "nl": "Het Circuit Gilles Villeneuve ligt op een kunstmatig eiland in de Saint Lawrence, aangelegd voor de wereldtentoonstelling van 1967.",
+     "de": "Der Circuit Gilles Villeneuve liegt auf einer künstlichen Insel im Sankt-Lorenz-Strom, angelegt für die Weltausstellung 1967.",
+     "fr": "Le circuit Gilles-Villeneuve se trouve sur une île artificielle du Saint-Laurent, créée pour l'Exposition universelle de 1967.",
+     "es": "El circuito Gilles Villeneuve está en una isla artificial del río San Lorenzo, creada para la Exposición Universal de 1967.",
+     "it": "Il circuito Gilles Villeneuve si trova su un'isola artificiale del fiume San Lorenzo, creata per l'Esposizione universale del 1967.",
+     "pl": "Tor Gilles'a Villeneuve'a leży na sztucznej wyspie na rzece Świętego Wawrzyńca, usypanej na wystawę światową w 1967 roku.",
+     "ko": "질 빌뇌브 서킷은 1967년 엑스포를 위해 만든 세인트로렌스강의 인공 섬에 있어요.",
+     "ru": "Трасса имени Жиля Вильнёва стоит на искусственном острове на реке Святого Лаврентия, насыпанном для Всемирной выставки 1967 года.",
+     "pt": "O circuito Gilles Villeneuve fica numa ilha artificial no rio São Lourenço, criada para a Exposição Mundial de 1967."
+    },
+    {
+     "en": "It is named after Gilles Villeneuve, who won the first Grand Prix held here, in 1978.",
+     "nl": "Het is vernoemd naar Gilles Villeneuve, die hier in 1978 de eerste Grand Prix won.",
+     "de": "Er trägt den Namen von Gilles Villeneuve, der hier 1978 den ersten Grand Prix gewann.",
+     "fr": "Il porte le nom de Gilles Villeneuve, qui y a gagné le premier Grand Prix, en 1978.",
+     "es": "Lleva el nombre de Gilles Villeneuve, que ganó aquí el primer Gran Premio, en 1978.",
+     "it": "Porta il nome di Gilles Villeneuve, che vinse qui il primo Gran Premio, nel 1978.",
+     "pl": "Nosi imię Gilles'a Villeneuve'a, który wygrał tu pierwsze Grand Prix w 1978 roku.",
+     "ko": "1978년 이곳 첫 그랑프리에서 우승한 질 빌뇌브의 이름을 땄어요.",
+     "ru": "Она носит имя Жиля Вильнёва, который выиграл здесь первый Гран-при в 1978 году.",
+     "pt": "Leva o nome de Gilles Villeneuve, que venceu aqui o primeiro Grande Prêmio, em 1978."
+    },
+    {
+     "en": "The wall at the last chicane is the Wall of Champions, after three world champions hit it in 1999.",
+     "nl": "De muur bij de laatste chicane heet de Muur van de Kampioenen, sinds er in 1999 drie wereldkampioenen tegenaan gingen.",
+     "de": "Die Mauer an der letzten Schikane heißt Mauer der Champions, seit 1999 drei Weltmeister dort einschlugen.",
+     "fr": "Le mur de la dernière chicane s'appelle le mur des Champions, depuis que trois champions du monde l'ont heurté en 1999.",
+     "es": "El muro de la última chicane es el Muro de los Campeones, desde que tres campeones del mundo se estrellaron contra él en 1999.",
+     "it": "Il muro all'ultima chicane è il Muro dei Campioni, da quando tre campioni del mondo ci finirono contro nel 1999.",
+     "pl": "Ściana na ostatniej szykanie to Ściana Mistrzów, odkąd w 1999 roku uderzyło w nią trzech mistrzów świata.",
+     "ko": "마지막 시케인의 벽은 1999년 월드 챔피언 세 명이 부딪힌 뒤로 '챔피언의 벽'이라고 불려요.",
+     "ru": "Стену у последней шиканы называют Стеной чемпионов: в 1999 году в неё врезались три чемпиона мира.",
+     "pt": "O muro da última chicane é o Muro dos Campeões, desde que três campeões mundiais bateram nele em 1999."
+    }
+   ]
+  },
+  "monza": {
+   "facts": [
+    {
+     "en": "Monza opened in 1922 in a royal park north of Milan, one of the oldest circuits in the world.",
+     "nl": "Monza ging in 1922 open in een koninklijk park ten noorden van Milaan, een van de oudste circuits ter wereld.",
+     "de": "Monza wurde 1922 in einem königlichen Park nördlich von Mailand eröffnet, eine der ältesten Rennstrecken der Welt.",
+     "fr": "Monza a ouvert en 1922 dans un parc royal au nord de Milan : l'un des plus anciens circuits du monde.",
+     "es": "Monza se inauguró en 1922 en un parque real al norte de Milán: uno de los circuitos más antiguos del mundo.",
+     "it": "Monza fu inaugurata nel 1922 in un parco reale a nord di Milano: uno dei circuiti più antichi del mondo.",
+     "pl": "Monzę otwarto w 1922 roku w królewskim parku na północ od Mediolanu: to jeden z najstarszych torów na świecie.",
+     "ko": "몬차는 1922년 밀라노 북쪽의 왕실 공원에 문을 연, 세계에서 가장 오래된 서킷 중 하나예요.",
+     "ru": "Монцу открыли в 1922 году в королевском парке к северу от Милана — это одна из старейших трасс мира.",
+     "pt": "Monza foi inaugurado em 1922 num parque real ao norte de Milão: um dos circuitos mais antigos do mundo."
+    },
+    {
+     "en": "Its old banked oval still stands among the trees, slowly crumbling.",
+     "nl": "De oude kombaan staat nog tussen de bomen, langzaam afbrokkelend.",
+     "de": "Das alte Steilwandoval steht noch zwischen den Bäumen und bröckelt langsam.",
+     "fr": "Son vieil anneau de vitesse relevé se dresse encore entre les arbres, et s'effrite lentement.",
+     "es": "Su viejo óvalo peraltado sigue en pie entre los árboles, desmoronándose poco a poco.",
+     "it": "Il vecchio anello sopraelevato è ancora lì tra gli alberi, e si sgretola lentamente.",
+     "pl": "Stary owal z nachylonymi wirażami wciąż stoi wśród drzew i powoli się kruszy.",
+     "ko": "옛 뱅크 오벌은 아직도 나무 사이에 서서 천천히 무너지고 있어요.",
+     "ru": "Старый овал с наклонными виражами до сих пор стоит среди деревьев и медленно разрушается.",
+     "pt": "O velho oval inclinado ainda está de pé entre as árvores, desmoronando aos poucos."
+    },
+    {
+     "en": "They call it the Temple of Speed: nowhere in Formula One is the average speed higher.",
+     "nl": "Ze noemen het de Tempel van de Snelheid: nergens in de Formule 1 ligt de gemiddelde snelheid hoger.",
+     "de": "Man nennt es den Tempel der Geschwindigkeit: Nirgends in der Formel 1 ist der Schnitt höher.",
+     "fr": "On l'appelle le temple de la vitesse : nulle part en Formule 1 la moyenne n'est plus élevée.",
+     "es": "Lo llaman el Templo de la Velocidad: en ningún sitio de la Fórmula 1 es más alta la velocidad media.",
+     "it": "La chiamano il Tempio della Velocità: in nessun'altra pista di Formula 1 la media è più alta.",
+     "pl": "Nazywają ją Świątynią Prędkości: nigdzie w Formule 1 średnia prędkość nie jest wyższa.",
+     "ko": "'속도의 신전'이라 불리고, 포뮬러 원에서 평균 속도가 가장 높은 곳이에요.",
+     "ru": "Её называют храмом скорости: нигде в Формуле-1 средняя скорость не выше.",
+     "pt": "Chamam de Templo da Velocidade: em nenhum lugar da Fórmula 1 a média é mais alta."
+    }
+   ]
+  },
+  "mosport": {
+   "facts": [
+    {
+     "en": "Mosport, now Canadian Tire Motorsport Park, opened in 1961 in the rolling hills east of Toronto.",
+     "nl": "Mosport, nu Canadian Tire Motorsport Park, ging in 1961 open in de glooiende heuvels ten oosten van Toronto.",
+     "de": "Mosport, heute Canadian Tire Motorsport Park, wurde 1961 in den sanften Hügeln östlich von Toronto eröffnet.",
+     "fr": "Mosport, aujourd'hui Canadian Tire Motorsport Park, a ouvert en 1961 dans les collines à l'est de Toronto.",
+     "es": "Mosport, hoy Canadian Tire Motorsport Park, se inauguró en 1961 entre las colinas al este de Toronto.",
+     "it": "Mosport, oggi Canadian Tire Motorsport Park, fu aperto nel 1961 tra le colline a est di Toronto.",
+     "pl": "Mosport, dziś Canadian Tire Motorsport Park, otwarto w 1961 roku wśród pagórków na wschód od Toronto.",
+     "ko": "모스포트, 지금의 캐나디안 타이어 모터스포츠 파크는 1961년 토론토 동쪽 구릉지에 문을 열었어요.",
+     "ru": "Моспорт, ныне Canadian Tire Motorsport Park, открыли в 1961 году среди холмов к востоку от Торонто.",
+     "pt": "Mosport, hoje Canadian Tire Motorsport Park, foi inaugurado em 1961 entre as colinas a leste de Toronto."
+    },
+    {
+     "en": "It hosted the Canadian Grand Prix in its early years, before the race moved to Montreal.",
+     "nl": "In de beginjaren was het het toneel van de Grand Prix van Canada, voor die naar Montreal verhuisde.",
+     "de": "In den frühen Jahren war es Schauplatz des Großen Preises von Kanada, bevor dieser nach Montreal zog.",
+     "fr": "Il a accueilli le Grand Prix du Canada à ses débuts, avant que la course ne parte à Montréal.",
+     "es": "Acogió el Gran Premio de Canadá en sus primeros años, antes de que la carrera se mudara a Montreal.",
+     "it": "Nei primi anni ospitò il Gran Premio del Canada, prima che la gara si trasferisse a Montréal.",
+     "pl": "W pierwszych latach gościł Grand Prix Kanady, zanim wyścig przeniósł się do Montrealu.",
+     "ko": "초창기에는 캐나다 그랑프리를 열었고, 그 뒤 레이스는 몬트리올로 옮겨 갔어요.",
+     "ru": "В первые годы он принимал Гран-при Канады, пока гонка не переехала в Монреаль.",
+     "pt": "Nos primeiros anos recebeu o Grande Prêmio do Canadá, antes de a corrida se mudar para Montreal."
+    }
+   ]
+  },
+  "mugello": {
+   "facts": [
+    {
+     "en": "Mugello lies in the hills north of Florence and has belonged to Ferrari since 1988.",
+     "nl": "Mugello ligt in de heuvels ten noorden van Florence en is sinds 1988 van Ferrari.",
+     "de": "Mugello liegt in den Hügeln nördlich von Florenz und gehört seit 1988 Ferrari.",
+     "fr": "Le Mugello se trouve dans les collines au nord de Florence et appartient à Ferrari depuis 1988.",
+     "es": "Mugello está en las colinas al norte de Florencia y pertenece a Ferrari desde 1988.",
+     "it": "Il Mugello è sulle colline a nord di Firenze e appartiene alla Ferrari dal 1988.",
+     "pl": "Mugello leży na wzgórzach na północ od Florencji i od 1988 roku należy do Ferrari.",
+     "ko": "무겔로는 피렌체 북쪽 언덕에 있고, 1988년부터 페라리 소유예요.",
+     "ru": "Муджелло лежит в холмах к северу от Флоренции и с 1988 года принадлежит Ferrari.",
+     "pt": "Mugello fica nos morros ao norte de Florença e pertence à Ferrari desde 1988."
+    },
+    {
+     "en": "Its long straight and fast sweepers make it a favourite of motorcycle riders.",
+     "nl": "Het lange rechte stuk en de snelle bochten maken het een favoriet van motorcoureurs.",
+     "de": "Die lange Gerade und die schnellen Bögen machen es zum Liebling der Motorradfahrer.",
+     "fr": "Sa longue ligne droite et ses grandes courbes rapides en font un favori des pilotes moto.",
+     "es": "Su larga recta y sus curvas rápidas lo convierten en el favorito de los pilotos de motos.",
+     "it": "Il lungo rettilineo e le curve veloci lo rendono il preferito dei piloti di moto.",
+     "pl": "Długa prosta i szybkie łuki sprawiają, że to ulubiony tor motocyklistów.",
+     "ko": "긴 직선과 빠른 코너 덕분에 모터사이클 라이더들이 가장 좋아하는 곳이에요.",
+     "ru": "Длинная прямая и быстрые дуги сделали её любимой трассой мотогонщиков.",
+     "pt": "A reta longa e as curvas rápidas fazem dele o favorito dos pilotos de moto."
+    }
+   ]
+  },
+  "nordschleife": {
+   "facts": [
+    {
+     "en": "The Nordschleife opened in 1927 and winds about 20 kilometres through the Eifel forest.",
+     "nl": "De Nordschleife ging in 1927 open en slingert zo'n 20 kilometer door de bossen van de Eifel.",
+     "de": "Die Nordschleife wurde 1927 eröffnet und windet sich rund 20 Kilometer durch die Wälder der Eifel.",
+     "fr": "La Nordschleife a ouvert en 1927 et serpente sur environ 20 kilomètres à travers la forêt de l'Eifel.",
+     "es": "El Nordschleife se inauguró en 1927 y serpentea unos 20 kilómetros por los bosques del Eifel.",
+     "it": "La Nordschleife fu aperta nel 1927 e si snoda per circa 20 chilometri nei boschi dell'Eifel.",
+     "pl": "Nordschleife otwarto w 1927 roku; wije się przez około 20 kilometrów lasów Eifel.",
+     "ko": "노르트슐라이페는 1927년에 문을 열었고, 아이펠 숲을 약 20킬로미터나 굽이쳐요.",
+     "ru": "Нордшляйфе открыли в 1927 году; она вьётся около 20 километров по лесам Айфеля.",
+     "pt": "O Nordschleife foi aberto em 1927 e serpenteia por uns 20 quilômetros pela floresta do Eifel."
+    },
+    {
+     "en": "Jackie Stewart called it the Green Hell, and the name stuck.",
+     "nl": "Jackie Stewart noemde het de Groene Hel, en die naam bleef hangen.",
+     "de": "Jackie Stewart nannte sie die Grüne Hölle, und der Name blieb.",
+     "fr": "Jackie Stewart l'a surnommée l'Enfer vert, et le nom est resté.",
+     "es": "Jackie Stewart lo llamó el Infierno Verde, y el nombre se quedó.",
+     "it": "Jackie Stewart la chiamò l'Inferno Verde, e il nome è rimasto.",
+     "pl": "Jackie Stewart nazwał ją Zielonym Piekłem i ta nazwa przylgnęła.",
+     "ko": "재키 스튜어트가 '녹색 지옥'이라고 불렀고, 그 이름이 굳어졌어요.",
+     "ru": "Джеки Стюарт назвал её «Зелёным адом», и это имя прижилось.",
+     "pt": "Jackie Stewart o chamou de Inferno Verde, e o nome pegou."
+    },
+    {
+     "en": "Formula One stopped racing here after Niki Lauda's fiery crash in 1976.",
+     "nl": "De Formule 1 stopte hier na het vurige ongeluk van Niki Lauda in 1976.",
+     "de": "Die Formel 1 fuhr hier nicht mehr, nachdem Niki Lauda 1976 im Feuer verunglückt war.",
+     "fr": "La Formule 1 a cessé d'y courir après l'accident en flammes de Niki Lauda en 1976.",
+     "es": "La Fórmula 1 dejó de correr aquí tras el accidente en llamas de Niki Lauda en 1976.",
+     "it": "La Formula 1 smise di correre qui dopo l'incidente in fiamme di Niki Lauda nel 1976.",
+     "pl": "Formuła 1 przestała się tu ścigać po ognistym wypadku Nikiego Laudy w 1976 roku.",
+     "ko": "1976년 니키 라우다의 화염 사고 이후 포뮬러 원은 이곳을 떠났어요.",
+     "ru": "Формула-1 перестала здесь гоняться после огненной аварии Ники Лауды в 1976 году.",
+     "pt": "A Fórmula 1 deixou de correr aqui depois do acidente em chamas de Niki Lauda em 1976."
+    }
+   ]
+  },
+  "nurburgring_gp": {
+   "facts": [
+    {
+     "en": "The modern Grand Prix circuit opened in 1984, next to the old Nordschleife.",
+     "nl": "Het moderne Grand Prix-circuit ging in 1984 open, naast de oude Nordschleife.",
+     "de": "Die moderne Grand-Prix-Strecke wurde 1984 eröffnet, gleich neben der alten Nordschleife.",
+     "fr": "Le circuit Grand Prix moderne a ouvert en 1984, à côté de l'ancienne Nordschleife.",
+     "es": "El moderno circuito de Gran Premio se inauguró en 1984, junto al viejo Nordschleife.",
+     "it": "Il moderno circuito da Gran Premio fu inaugurato nel 1984, accanto alla vecchia Nordschleife.",
+     "pl": "Nowoczesny tor Grand Prix otwarto w 1984 roku, obok starej Nordschleife.",
+     "ko": "현대식 그랑프리 서킷은 1984년 옛 노르트슐라이페 옆에 문을 열었어요.",
+     "ru": "Современную трассу Гран-при открыли в 1984 году рядом со старой Нордшляйфе.",
+     "pt": "O moderno circuito de Grande Prêmio foi inaugurado em 1984, ao lado do velho Nordschleife."
+    },
+    {
+     "en": "Its opening race, in identical Mercedes saloons, was won by a young Ayrton Senna.",
+     "nl": "De openingsrace, in identieke Mercedes-sedans, werd gewonnen door een jonge Ayrton Senna.",
+     "de": "Das Eröffnungsrennen in identischen Mercedes-Limousinen gewann ein junger Ayrton Senna.",
+     "fr": "Sa course d'ouverture, en berlines Mercedes identiques, a été gagnée par un jeune Ayrton Senna.",
+     "es": "Su carrera inaugural, con berlinas Mercedes idénticas, la ganó un joven Ayrton Senna.",
+     "it": "La gara inaugurale, con berline Mercedes tutte uguali, la vinse un giovane Ayrton Senna.",
+     "pl": "Wyścig otwarcia, w jednakowych sedanach Mercedesa, wygrał młody Ayrton Senna.",
+     "ko": "똑같은 메르세데스 세단으로 치른 개장 레이스에서 젊은 아일톤 세나가 우승했어요.",
+     "ru": "Гонку открытия на одинаковых седанах Mercedes выиграл молодой Айртон Сенна.",
+     "pt": "A corrida de inauguração, com sedãs Mercedes iguais, foi vencida por um jovem Ayrton Senna."
+    }
+   ]
+  },
+  "okayama": {
+   "facts": [
+    {
+     "en": "Okayama, then called TI Circuit Aida, hosted the Pacific Grand Prix in 1994 and 1995.",
+     "nl": "Okayama, toen nog TI Circuit Aida, was in 1994 en 1995 het toneel van de Grand Prix van de Pacific.",
+     "de": "Okayama, damals noch TI Circuit Aida, war 1994 und 1995 Schauplatz des Großen Preises des Pazifiks.",
+     "fr": "Okayama, alors appelé TI Circuit Aida, a accueilli le Grand Prix du Pacifique en 1994 et 1995.",
+     "es": "Okayama, entonces llamado TI Circuit Aida, acogió el Gran Premio del Pacífico en 1994 y 1995.",
+     "it": "Okayama, allora TI Circuit Aida, ospitò il Gran Premio del Pacifico nel 1994 e nel 1995.",
+     "pl": "Okayama, wtedy jeszcze TI Circuit Aida, gościła Grand Prix Pacyfiku w 1994 i 1995 roku.",
+     "ko": "당시 TI 서킷 아이다였던 오카야마는 1994년과 1995년에 퍼시픽 그랑프리를 열었어요.",
+     "ru": "Окаяма, тогда ещё TI Circuit Aida, принимала Гран-при Тихого океана в 1994 и 1995 годах.",
+     "pt": "Okayama, então chamado TI Circuit Aida, recebeu o Grande Prêmio do Pacífico em 1994 e 1995."
+    },
+    {
+     "en": "It is a tight, technical track in the hills of western Japan.",
+     "nl": "Het is een krappe, technische baan in de heuvels van West-Japan.",
+     "de": "Es ist eine enge, technische Strecke in den Hügeln Westjapans.",
+     "fr": "C'est une piste étroite et technique dans les collines de l'ouest du Japon.",
+     "es": "Es una pista estrecha y técnica en las colinas del oeste de Japón.",
+     "it": "È una pista stretta e tecnica sulle colline del Giappone occidentale.",
+     "pl": "To ciasny, techniczny tor wśród wzgórz zachodniej Japonii.",
+     "ko": "일본 서부 산지에 있는 좁고 기술적인 트랙이에요.",
+     "ru": "Это тесная, техничная трасса в холмах западной Японии.",
+     "pt": "É uma pista estreita e técnica nos morros do oeste do Japão."
+    }
+   ]
+  },
+  "oulton_park": {
+   "facts": [
+    {
+     "en": "Oulton Park is laid out in the grounds of an old country estate in Cheshire.",
+     "nl": "Oulton Park ligt op het terrein van een oud landgoed in Cheshire.",
+     "de": "Oulton Park liegt auf dem Gelände eines alten Landguts in Cheshire.",
+     "fr": "Oulton Park est tracé dans le domaine d'une ancienne propriété du Cheshire.",
+     "es": "Oulton Park está trazado en los terrenos de una antigua finca de Cheshire.",
+     "it": "Oulton Park è tracciato nella tenuta di una vecchia villa di campagna del Cheshire.",
+     "pl": "Oulton Park wytyczono na terenie dawnej posiadłości w Cheshire.",
+     "ko": "울턴 파크는 체셔의 옛 영지 안에 자리하고 있어요.",
+     "ru": "Олтон-Парк проложен на землях старого поместья в Чешире.",
+     "pt": "Oulton Park fica nas terras de uma antiga propriedade rural de Cheshire."
+    },
+    {
+     "en": "With its blind crests and little run-off, its parkland lap is one of the most demanding in Britain.",
+     "nl": "Met blinde toppen en weinig uitloop is de ronde door het park een van de zwaarste van Engeland.",
+     "de": "Mit blinden Kuppen und wenig Auslauf ist die Runde durch den Park eine der anspruchsvollsten Englands.",
+     "fr": "Avec ses bosses aveugles et ses dégagements réduits, son tour à travers le parc est l'un des plus exigeants d'Angleterre.",
+     "es": "Con sus crestas ciegas y poca escapatoria, su vuelta por el parque es una de las más exigentes de Inglaterra.",
+     "it": "Con dossi ciechi e poche vie di fuga, il suo giro nel parco è uno dei più impegnativi d'Inghilterra.",
+     "pl": "Ze ślepymi grzbietami i małymi poboczami jego okrążenie przez park należy do najtrudniejszych w Anglii.",
+     "ko": "보이지 않는 언덕과 좁은 탈출 공간 때문에 영국에서 가장 까다로운 랩 중 하나예요.",
+     "ru": "Слепые гребни и маленькие зоны безопасности делают его круг по парку одним из самых трудных в Англии.",
+     "pt": "Com cristas cegas e pouca área de escape, sua volta pelo parque é uma das mais exigentes da Inglaterra."
+    }
+   ]
+  },
+  "paul_ricard": {
+   "facts": [
+    {
+     "en": "Paul Ricard was built in 1970 by the drinks maker of the same name, on a plateau above the Mediterranean.",
+     "nl": "Paul Ricard werd in 1970 gebouwd door de drankfabrikant met dezelfde naam, op een plateau boven de Middellandse Zee.",
+     "de": "Paul Ricard wurde 1970 vom gleichnamigen Getränkehersteller gebaut, auf einem Plateau über dem Mittelmeer.",
+     "fr": "Le circuit Paul-Ricard a été construit en 1970 par le fabricant de boissons du même nom, sur un plateau au-dessus de la Méditerranée.",
+     "es": "Paul Ricard lo construyó en 1970 el fabricante de bebidas del mismo nombre, en una meseta sobre el Mediterráneo.",
+     "it": "Il Paul Ricard fu costruito nel 1970 dall'omonimo produttore di bevande, su un altopiano sopra il Mediterraneo.",
+     "pl": "Paul Ricard zbudował w 1970 roku producent napojów o tym samym nazwisku, na płaskowyżu nad Morzem Śródziemnym.",
+     "ko": "폴 리카르는 1970년 같은 이름의 음료 회사 창업자가 지중해 위 고원에 지었어요.",
+     "ru": "Трассу Поль Рикар построил в 1970 году одноимённый производитель напитков, на плато над Средиземным морем.",
+     "pt": "Paul Ricard foi construído em 1970 pelo fabricante de bebidas de mesmo nome, num planalto acima do Mediterrâneo."
+    },
+    {
+     "en": "Its blue and red striped run-off areas slow down any car that leaves the track.",
+     "nl": "De blauw-rood gestreepte uitloopstroken remmen elke auto af die van de baan raakt.",
+     "de": "Die blau-rot gestreiften Auslaufzonen bremsen jedes Auto, das von der Strecke abkommt.",
+     "fr": "Ses dégagements rayés de bleu et de rouge freinent toute voiture qui sort de la piste.",
+     "es": "Sus escapatorias a rayas azules y rojas frenan a cualquier coche que se salga de la pista.",
+     "it": "Le sue vie di fuga a strisce blu e rosse frenano qualsiasi macchina esca di pista.",
+     "pl": "Niebiesko-czerwone pasy na poboczach hamują każdy samochód, który wyjedzie z toru.",
+     "ko": "파랑과 빨강 줄무늬의 탈출로가 트랙을 벗어난 차의 속도를 줄여 줘요.",
+     "ru": "Сине-красные полосатые зоны безопасности тормозят любую машину, вылетевшую с трассы.",
+     "pt": "As áreas de escape listradas de azul e vermelho freiam qualquer carro que saia da pista."
+    },
+    {
+     "en": "The Mistral straight is named after the cold wind that blows down the Rhône valley.",
+     "nl": "Het rechte stuk van Mistral is vernoemd naar de koude wind die door het Rhônedal waait.",
+     "de": "Die Mistral-Gerade ist nach dem kalten Wind benannt, der durch das Rhônetal weht.",
+     "fr": "La ligne droite du Mistral porte le nom du vent froid qui descend la vallée du Rhône.",
+     "es": "La recta de Mistral lleva el nombre del viento frío que baja por el valle del Ródano.",
+     "it": "Il rettilineo del Mistral prende il nome dal vento freddo che scende lungo la valle del Rodano.",
+     "pl": "Prosta Mistral nosi nazwę zimnego wiatru, który wieje doliną Rodanu.",
+     "ko": "미스트랄 직선은 론강 계곡을 따라 부는 차가운 바람에서 이름을 땄어요.",
+     "ru": "Прямая Мистраль названа в честь холодного ветра, который дует вниз по долине Роны.",
+     "pt": "A reta Mistral leva o nome do vento frio que desce pelo vale do Ródano."
+    }
+   ]
+  },
+  "portimao": {
+   "facts": [
+    {
+     "en": "The Algarve circuit near Portimão opened in 2008, and its blind crests make it feel like a roller coaster.",
+     "nl": "Het circuit van de Algarve bij Portimão ging in 2008 open, en de blinde toppen maken het een achtbaan.",
+     "de": "Die Algarve-Strecke bei Portimão wurde 2008 eröffnet, und ihre blinden Kuppen machen sie zur Achterbahn.",
+     "fr": "Le circuit de l'Algarve, près de Portimão, a ouvert en 2008, et ses bosses aveugles en font des montagnes russes.",
+     "es": "El circuito del Algarve, cerca de Portimão, se inauguró en 2008, y sus crestas ciegas lo convierten en una montaña rusa.",
+     "it": "Il circuito dell'Algarve, vicino a Portimão, fu aperto nel 2008, e i suoi dossi ciechi lo rendono una montagna russa.",
+     "pl": "Tor Algarve koło Portimão otwarto w 2008 roku, a ślepe grzbiety robią z niego kolejkę górską.",
+     "ko": "포르티망 근처의 알가르브 서킷은 2008년에 문을 열었고, 보이지 않는 언덕들 때문에 롤러코스터 같아요.",
+     "ru": "Трассу Алгарве у Портимана открыли в 2008 году, и слепые гребни превращают её в американские горки.",
+     "pt": "O circuito do Algarve, perto de Portimão, foi inaugurado em 2008, e suas cristas cegas fazem dele uma montanha-russa."
+    },
+    {
+     "en": "Lewis Hamilton broke the record for the most Grand Prix wins here, in 2020.",
+     "nl": "Lewis Hamilton brak hier in 2020 het record voor de meeste Grand Prix-zeges.",
+     "de": "Lewis Hamilton stellte hier 2020 den Rekord für die meisten Grand-Prix-Siege auf.",
+     "fr": "Lewis Hamilton y a battu le record du nombre de victoires en Grand Prix, en 2020.",
+     "es": "Lewis Hamilton batió aquí el récord de victorias en Grandes Premios, en 2020.",
+     "it": "Lewis Hamilton batté qui il record di vittorie nei Gran Premi, nel 2020.",
+     "pl": "Lewis Hamilton pobił tu w 2020 roku rekord zwycięstw w Grand Prix.",
+     "ko": "루이스 해밀턴은 2020년 이곳에서 그랑프리 최다 우승 기록을 깼어요.",
+     "ru": "Льюис Хэмилтон побил здесь рекорд по числу побед в Гран-при, в 2020 году.",
+     "pt": "Lewis Hamilton quebrou aqui o recorde de vitórias em Grandes Prêmios, em 2020."
+    }
+   ]
+  },
+  "red_bull_ring": {
+   "facts": [
+    {
+     "en": "The circuit at Spielberg began as the Österreichring, one of the fastest tracks of the 1970s.",
+     "nl": "Het circuit in Spielberg begon als de Österreichring, een van de snelste banen van de jaren zeventig.",
+     "de": "Die Strecke in Spielberg begann als Österreichring, einer der schnellsten Kurse der 1970er-Jahre.",
+     "fr": "Le circuit de Spielberg a commencé sous le nom d'Österreichring, l'une des pistes les plus rapides des années 1970.",
+     "es": "El circuito de Spielberg nació como el Österreichring, una de las pistas más rápidas de los años setenta.",
+     "it": "Il circuito di Spielberg nacque come Österreichring, una delle piste più veloci degli anni Settanta.",
+     "pl": "Tor w Spielbergu zaczynał jako Österreichring, jeden z najszybszych torów lat siedemdziesiątych.",
+     "ko": "슈필베르크의 서킷은 1970년대 가장 빠른 트랙 중 하나였던 외스터라이히링에서 시작했어요.",
+     "ru": "Трасса в Шпильберге начиналась как Остеррайхринг, одна из самых быстрых трасс 1970-х.",
+     "pt": "O circuito de Spielberg nasceu como Österreichring, uma das pistas mais rápidas dos anos 1970."
+    },
+    {
+     "en": "It was rebuilt as the A1-Ring in the 1990s, and again as the Red Bull Ring, which opened in 2011.",
+     "nl": "In de jaren negentig werd het herbouwd als de A1-Ring, en opnieuw als de Red Bull Ring, die in 2011 openging.",
+     "de": "In den 1990er-Jahren wurde sie zum A1-Ring umgebaut, und noch einmal zum Red Bull Ring, der 2011 eröffnet wurde.",
+     "fr": "Il a été reconstruit en A1-Ring dans les années 1990, puis en Red Bull Ring, ouvert en 2011.",
+     "es": "Se reconstruyó como A1-Ring en los noventa, y otra vez como Red Bull Ring, que abrió en 2011.",
+     "it": "Fu ricostruito come A1-Ring negli anni Novanta, e di nuovo come Red Bull Ring, aperto nel 2011.",
+     "pl": "W latach dziewięćdziesiątych przebudowano go na A1-Ring, a potem na Red Bull Ring, otwarty w 2011 roku.",
+     "ko": "1990년대에 A1링으로, 다시 2011년에 문을 연 레드불링으로 새로 지어졌어요.",
+     "ru": "В 1990-х её перестроили в A1-Ring, а затем ещё раз — в Red Bull Ring, открытый в 2011 году.",
+     "pt": "Foi reconstruído como A1-Ring nos anos 1990, e de novo como Red Bull Ring, inaugurado em 2011."
+    },
+    {
+     "en": "The lap is short, but the climb to turn 3 is steep, with the Styrian hills all around.",
+     "nl": "De ronde is kort, maar de klim naar bocht 3 is steil, met de Stiermarkse heuvels rondom.",
+     "de": "Die Runde ist kurz, aber der Anstieg zu Kurve 3 ist steil, mit den steirischen Hügeln ringsum.",
+     "fr": "Le tour est court, mais la montée vers le virage 3 est raide, au milieu des collines de Styrie.",
+     "es": "La vuelta es corta, pero la subida a la curva 3 es empinada, con las colinas de Estiria alrededor.",
+     "it": "Il giro è corto, ma la salita verso la curva 3 è ripida, con le colline della Stiria tutto intorno.",
+     "pl": "Okrążenie jest krótkie, ale podjazd do trzeciego zakrętu jest stromy, a wokół są wzgórza Styrii.",
+     "ko": "랩은 짧지만 3번 코너까지의 오르막은 가파르고, 주위는 슈타이어마르크의 언덕이에요.",
+     "ru": "Круг короткий, но подъём к третьему повороту крутой, а вокруг — холмы Штирии.",
+     "pt": "A volta é curta, mas a subida até a curva 3 é íngreme, com os morros da Estíria em volta."
+    }
+   ]
+  },
+  "road_america": {
+   "facts": [
+    {
+     "en": "Road America, at Elkhart Lake in Wisconsin, opened in 1955, when racing on the town's public roads had become too dangerous.",
+     "nl": "Road America, bij Elkhart Lake in Wisconsin, ging in 1955 open, toen racen over de openbare wegen van het dorp te gevaarlijk was geworden.",
+     "de": "Road America bei Elkhart Lake in Wisconsin wurde 1955 eröffnet, als Rennen auf den Straßen des Ortes zu gefährlich geworden waren.",
+     "fr": "Road America, à Elkhart Lake dans le Wisconsin, a ouvert en 1955, quand courir sur les routes du village était devenu trop dangereux.",
+     "es": "Road America, en Elkhart Lake, Wisconsin, abrió en 1955, cuando correr por las calles del pueblo se había vuelto demasiado peligroso.",
+     "it": "Road America, a Elkhart Lake nel Wisconsin, fu aperta nel 1955, quando correre sulle strade del paese era diventato troppo pericoloso.",
+     "pl": "Road America w Elkhart Lake w Wisconsin otwarto w 1955 roku, gdy ściganie się ulicami miasteczka stało się zbyt niebezpieczne.",
+     "ko": "위스콘신 엘크하트 레이크의 로드 아메리카는 마을 도로에서의 레이스가 너무 위험해진 뒤 1955년에 문을 열었어요.",
+     "ru": "Роуд Америка в Элкхарт-Лейк, штат Висконсин, открылась в 1955 году, когда гонки по улицам городка стали слишком опасными.",
+     "pt": "Road America, em Elkhart Lake, Wisconsin, abriu em 1955, quando correr pelas ruas da cidadezinha ficou perigoso demais."
+    },
+    {
+     "en": "At about six and a half kilometres it is one of the longest permanent road courses in America.",
+     "nl": "Met zo'n zes en een halve kilometer is het een van de langste vaste wegcircuits van Amerika.",
+     "de": "Mit rund sechseinhalb Kilometern ist es eine der längsten permanenten Rennstrecken Amerikas.",
+     "fr": "Avec environ six kilomètres et demi, c'est l'un des plus longs circuits routiers permanents d'Amérique.",
+     "es": "Con unos seis kilómetros y medio, es uno de los circuitos permanentes más largos de América.",
+     "it": "Con circa sei chilometri e mezzo è uno dei circuiti permanenti più lunghi d'America.",
+     "pl": "Ma około sześciu i pół kilometra i jest jednym z najdłuższych stałych torów w Ameryce.",
+     "ko": "약 6.5킬로미터로 미국에서 가장 긴 상설 로드 코스 중 하나예요.",
+     "ru": "Около шести с половиной километров — это одна из самых длинных постоянных трасс Америки.",
+     "pt": "Com uns seis quilômetros e meio, é um dos circuitos permanentes mais longos da América."
+    },
+    {
+     "en": "The Kink is taken nearly flat out: few corners in America ask for as much nerve.",
+     "nl": "The Kink gaat bijna vol gas: weinig bochten in Amerika vragen zoveel lef.",
+     "de": "The Kink wird fast voll gefahren: Kaum eine Kurve in Amerika verlangt so viel Mut.",
+     "fr": "The Kink se passe presque à fond : peu de virages en Amérique demandent autant de cran.",
+     "es": "The Kink se toma casi a fondo: pocas curvas en América exigen tanto valor.",
+     "it": "The Kink si fa quasi in pieno: poche curve in America chiedono altrettanto coraggio.",
+     "pl": "The Kink pokonuje się prawie na pełnym gazie: mało który zakręt w Ameryce wymaga tyle odwagi.",
+     "ko": "더 킹크는 거의 풀스로틀로 지나가요. 미국에서 이만큼 배짱이 필요한 코너는 드물어요.",
+     "ru": "Кинк проходят почти в пол: мало какой поворот в Америке требует столько смелости.",
+     "pt": "The Kink é feita quase de pé embaixo: poucas curvas na América pedem tanta coragem."
+    }
+   ]
+  },
+  "road_atlanta": {
+   "facts": [
+    {
+     "en": "Road Atlanta opened in 1970 in the hills north of Atlanta and is the home of the Petit Le Mans.",
+     "nl": "Road Atlanta ging in 1970 open in de heuvels ten noorden van Atlanta en is het thuis van de Petit Le Mans.",
+     "de": "Road Atlanta wurde 1970 in den Hügeln nördlich von Atlanta eröffnet und ist die Heimat des Petit Le Mans.",
+     "fr": "Road Atlanta a ouvert en 1970 dans les collines au nord d'Atlanta et accueille le Petit Le Mans.",
+     "es": "Road Atlanta abrió en 1970 en las colinas al norte de Atlanta y es la casa del Petit Le Mans.",
+     "it": "Road Atlanta fu aperta nel 1970 sulle colline a nord di Atlanta ed è la casa della Petit Le Mans.",
+     "pl": "Road Atlanta otwarto w 1970 roku na wzgórzach na północ od Atlanty; to dom wyścigu Petit Le Mans.",
+     "ko": "로드 애틀랜타는 1970년 애틀랜타 북쪽 언덕에 문을 열었고, 프티 르망의 고향이에요.",
+     "ru": "Роуд Атланта открылась в 1970 году в холмах к северу от Атланты; это дом гонки Petit Le Mans.",
+     "pt": "Road Atlanta abriu em 1970 nos morros ao norte de Atlanta e é a casa da Petit Le Mans."
+    },
+    {
+     "en": "The esses climb the hill in quick changes of direction, and later the track plunges down under the bridge.",
+     "nl": "De esses klimmen de heuvel op met snelle richtingwisselingen, en later duikt de baan onder de brug door naar beneden.",
+     "de": "Die Esses klettern den Hügel mit schnellen Richtungswechseln hinauf, und später stürzt die Strecke unter der Brücke hindurch bergab.",
+     "fr": "Les esses grimpent la colline en changements de direction rapides, puis la piste plonge sous le pont.",
+     "es": "Las eses suben la colina con rápidos cambios de dirección, y luego la pista se lanza cuesta abajo bajo el puente.",
+     "it": "Le esse salgono sulla collina con rapidi cambi di direzione, e poi la pista si tuffa in discesa sotto il ponte.",
+     "pl": "Esy wspinają się na wzgórze w szybkich zmianach kierunku, a potem tor opada pod mostem.",
+     "ko": "에스 구간은 빠르게 방향을 바꾸며 언덕을 오르고, 이어서 다리 밑으로 내리꽂혀요.",
+     "ru": "Эски взбираются на холм быстрыми перекладками, а потом трасса ныряет вниз под мост.",
+     "pt": "Os esses sobem o morro com mudanças rápidas de direção, e depois a pista despenca por baixo da ponte."
+    }
+   ]
+  },
+  "sebring": {
+   "facts": [
+    {
+     "en": "Sebring was built on a wartime airfield in Florida, and its old concrete runways still make it the bumpiest track around.",
+     "nl": "Sebring is aangelegd op een vliegveld uit de oorlog in Florida, en de oude betonnen startbanen maken het nog altijd de hobbeligste baan die er is.",
+     "de": "Sebring wurde auf einem Kriegsflugplatz in Florida angelegt, und die alten Betonpisten machen es bis heute zur holprigsten Strecke überhaupt.",
+     "fr": "Sebring a été construit sur un aérodrome militaire de Floride, et ses vieilles pistes en béton en font toujours le circuit le plus bosselé qui soit.",
+     "es": "Sebring se construyó sobre un aeródromo militar de Florida, y sus viejas pistas de hormigón la siguen haciendo la pista con más baches que existe.",
+     "it": "Sebring fu costruita su un aeroporto militare in Florida, e le vecchie piste di cemento la rendono ancora oggi la pista più sconnessa che ci sia.",
+     "pl": "Sebring zbudowano na wojskowym lotnisku na Florydzie, a stare betonowe pasy do dziś robią z niego najbardziej wyboisty tor.",
+     "ko": "세브링은 플로리다의 전시 비행장 위에 지어졌고, 오래된 콘크리트 활주로 때문에 지금도 가장 울퉁불퉁한 트랙이에요.",
+     "ru": "Себринг построили на военном аэродроме во Флориде, и старые бетонные полосы до сих пор делают его самой ухабистой трассой.",
+     "pt": "Sebring foi construído num aeródromo militar na Flórida, e as velhas pistas de concreto ainda fazem dele o circuito mais ondulado que existe."
+    },
+    {
+     "en": "The 12 Hours of Sebring was first held in 1952, one of America's oldest endurance races.",
+     "nl": "De 12 uur van Sebring werd in 1952 voor het eerst verreden, een van de oudste duurraces van Amerika.",
+     "de": "Die 12 Stunden von Sebring wurden 1952 zum ersten Mal gefahren, eines der ältesten Langstreckenrennen Amerikas.",
+     "fr": "Les 12 Heures de Sebring ont été courues pour la première fois en 1952 : l'une des plus anciennes courses d'endurance d'Amérique.",
+     "es": "Las 12 Horas de Sebring se corrieron por primera vez en 1952, una de las carreras de resistencia más antiguas de América.",
+     "it": "La 12 Ore di Sebring si corse per la prima volta nel 1952, una delle gare di durata più antiche d'America.",
+     "pl": "Wyścig 12h Sebring pierwszy raz odbył się w 1952 roku; to jeden z najstarszych wyścigów długodystansowych w Ameryce.",
+     "ko": "세브링 12시는 1952년에 처음 열린, 미국에서 가장 오래된 내구 레이스 중 하나예요.",
+     "ru": "Двенадцатичасовую гонку в Себринге впервые провели в 1952 году — одна из старейших гонок на выносливость в Америке.",
+     "pt": "As 12 Horas de Sebring foram disputadas pela primeira vez em 1952, uma das provas de endurance mais antigas da América."
+    },
+    {
+     "en": "The first United States Grand Prix of the world championship was held here, in 1959.",
+     "nl": "De eerste Grand Prix van de Verenigde Staten voor het wereldkampioenschap werd hier verreden, in 1959.",
+     "de": "Der erste Große Preis der USA in der Weltmeisterschaft fand hier statt, 1959.",
+     "fr": "Le premier Grand Prix des États-Unis du championnat du monde s'est couru ici, en 1959.",
+     "es": "El primer Gran Premio de Estados Unidos del campeonato del mundo se corrió aquí, en 1959.",
+     "it": "Il primo Gran Premio degli Stati Uniti valido per il mondiale si corse qui, nel 1959.",
+     "pl": "Pierwsze Grand Prix Stanów Zjednoczonych w mistrzostwach świata odbyło się tutaj, w 1959 roku.",
+     "ko": "월드 챔피언십 최초의 미국 그랑프리가 1959년 이곳에서 열렸어요.",
+     "ru": "Первый Гран-при США в зачёт чемпионата мира прошёл здесь, в 1959 году.",
+     "pt": "O primeiro Grande Prêmio dos Estados Unidos válido pelo mundial foi disputado aqui, em 1959."
+    }
+   ]
+  },
+  "silverstone": {
+   "facts": [
+    {
+     "en": "Silverstone was built on a wartime bomber airfield, and the runways shaped its first layouts.",
+     "nl": "Silverstone is aangelegd op een bommenwerpervliegveld uit de oorlog, en de startbanen bepaalden de eerste versies van de baan.",
+     "de": "Silverstone wurde auf einem Bomberflugplatz aus dem Krieg angelegt, und die Pisten prägten die ersten Streckenvarianten.",
+     "fr": "Silverstone a été construit sur un aérodrome de bombardiers de la guerre, et les pistes ont dessiné ses premiers tracés.",
+     "es": "Silverstone se construyó sobre un aeródromo de bombarderos de la guerra, y las pistas marcaron sus primeros trazados.",
+     "it": "Silverstone fu costruito su un aeroporto di bombardieri della guerra, e le piste diedero forma ai suoi primi tracciati.",
+     "pl": "Silverstone zbudowano na wojennym lotnisku bombowców, a pasy startowe ukształtowały jego pierwsze konfiguracje.",
+     "ko": "실버스톤은 전시 폭격기 비행장 위에 지어졌고, 활주로가 초기 레이아웃을 만들었어요.",
+     "ru": "Сильверстоун построили на аэродроме бомбардировщиков времён войны, и взлётные полосы определили его первые конфигурации.",
+     "pt": "Silverstone foi construído num aeródromo de bombardeiros da guerra, e as pistas de pouso deram forma aos primeiros traçados."
+    },
+    {
+     "en": "It hosted the very first race of the Formula One world championship, in May 1950.",
+     "nl": "Hier werd in mei 1950 de allereerste race van het wereldkampioenschap Formule 1 verreden.",
+     "de": "Hier fand im Mai 1950 das allererste Rennen der Formel-1-Weltmeisterschaft statt.",
+     "fr": "C'est ici qu'a eu lieu la toute première course du championnat du monde de Formule 1, en mai 1950.",
+     "es": "Aquí se corrió la primerísima carrera del Mundial de Fórmula 1, en mayo de 1950.",
+     "it": "Qui si corse la primissima gara del mondiale di Formula 1, nel maggio del 1950.",
+     "pl": "Tutaj w maju 1950 roku odbył się pierwszy w historii wyścig mistrzostw świata Formuły 1.",
+     "ko": "1950년 5월, 포뮬러 원 월드 챔피언십의 첫 레이스가 바로 여기서 열렸어요.",
+     "ru": "Здесь в мае 1950 года прошла самая первая гонка чемпионата мира Формулы-1.",
+     "pt": "Aqui foi disputada a primeiríssima corrida do Mundial de Fórmula 1, em maio de 1950."
+    },
+    {
+     "en": "Maggotts, Becketts and Chapel are one of the great sequences of fast corners in the world.",
+     "nl": "Maggotts, Becketts en Chapel vormen een van de mooiste reeksen snelle bochten ter wereld.",
+     "de": "Maggotts, Becketts und Chapel sind eine der großartigsten Folgen schneller Kurven der Welt.",
+     "fr": "Maggotts, Becketts et Chapel forment l'un des plus beaux enchaînements de virages rapides au monde.",
+     "es": "Maggotts, Becketts y Chapel forman una de las grandes secuencias de curvas rápidas del mundo.",
+     "it": "Maggotts, Becketts e Chapel sono una delle più belle sequenze di curve veloci al mondo.",
+     "pl": "Maggotts, Becketts i Chapel to jedna z najwspanialszych sekwencji szybkich zakrętów na świecie.",
+     "ko": "매고츠, 베케츠, 채플은 세계에서 손꼽히는 고속 코너 연속 구간이에요.",
+     "ru": "Мэготтс, Беккетс и Чэпел — одна из величайших связок быстрых поворотов в мире.",
+     "pt": "Maggotts, Becketts e Chapel formam uma das grandes sequências de curvas rápidas do mundo."
+    }
+   ]
+  },
+  "snetterton": {
+   "facts": [
+    {
+     "en": "Snetterton in Norfolk was an airfield in the war too, home to American bombers.",
+     "nl": "Snetterton in Norfolk was in de oorlog ook een vliegveld, met Amerikaanse bommenwerpers.",
+     "de": "Snetterton in Norfolk war im Krieg ebenfalls ein Flugplatz, Heimat amerikanischer Bomber.",
+     "fr": "Snetterton, dans le Norfolk, était lui aussi un aérodrome pendant la guerre, base de bombardiers américains.",
+     "es": "Snetterton, en Norfolk, también fue un aeródromo en la guerra, base de bombarderos estadounidenses.",
+     "it": "Anche Snetterton, nel Norfolk, era un aeroporto in guerra, base di bombardieri americani.",
+     "pl": "Snetterton w Norfolk też był w czasie wojny lotniskiem, bazą amerykańskich bombowców.",
+     "ko": "노퍽의 스네터턴도 전쟁 때 미군 폭격기가 머물던 비행장이었어요.",
+     "ru": "Снеттертон в Норфолке тоже был аэродромом во время войны, базой американских бомбардировщиков.",
+     "pt": "Snetterton, em Norfolk, também foi um aeródromo na guerra, base de bombardeiros americanos."
+    },
+    {
+     "en": "The long Bentley Straight is one of the best places to slipstream past a rival.",
+     "nl": "Het lange Bentley Straight is een van de beste plekken om in de slipstream een rivaal te passeren.",
+     "de": "Die lange Bentley Straight ist einer der besten Orte, um im Windschatten an einem Rivalen vorbeizugehen.",
+     "fr": "La longue Bentley Straight est l'un des meilleurs endroits pour dépasser un rival dans l'aspiration.",
+     "es": "La larga Bentley Straight es uno de los mejores lugares para adelantar a un rival con el rebufo.",
+     "it": "Il lungo Bentley Straight è uno dei posti migliori per passare un rivale in scia.",
+     "pl": "Długa Bentley Straight to jedno z najlepszych miejsc, by wyprzedzić rywala, jadąc w jego cieniu aerodynamicznym.",
+     "ko": "긴 벤틀리 스트레이트는 슬립스트림으로 라이벌을 추월하기 가장 좋은 곳 중 하나예요.",
+     "ru": "Длинная прямая Бентли — одно из лучших мест, чтобы обойти соперника по слипстриму.",
+     "pt": "A longa Bentley Straight é um dos melhores lugares para passar um rival no vácuo."
+    }
+   ]
+  },
+  "sonoma": {
+   "facts": [
+    {
+     "en": "Sonoma Raceway, once called Sears Point, lies in the hills of California's wine country.",
+     "nl": "Sonoma Raceway, vroeger Sears Point, ligt in de heuvels van het Californische wijnland.",
+     "de": "Sonoma Raceway, früher Sears Point, liegt in den Hügeln des kalifornischen Weinlandes.",
+     "fr": "Sonoma Raceway, autrefois Sears Point, se trouve dans les collines du pays du vin en Californie.",
+     "es": "Sonoma Raceway, antes Sears Point, está en las colinas de la zona vinícola de California.",
+     "it": "Il Sonoma Raceway, un tempo Sears Point, è sulle colline della terra del vino in California.",
+     "pl": "Sonoma Raceway, dawniej Sears Point, leży wśród wzgórz kalifornijskiej krainy wina.",
+     "ko": "예전 이름이 시어스 포인트였던 소노마 레이스웨이는 캘리포니아 와인 산지의 언덕에 있어요.",
+     "ru": "Сонома Рейсвей, раньше Сирс-Пойнт, лежит в холмах винного края Калифорнии.",
+     "pt": "O Sonoma Raceway, antes Sears Point, fica nos morros da região dos vinhos da Califórnia."
+    },
+    {
+     "en": "It opened in 1968, and its steep climbs and drops make the lap a workout.",
+     "nl": "Het ging in 1968 open, en de steile klimmen en afdalingen maken van de ronde een flinke work-out.",
+     "de": "Die Strecke wurde 1968 eröffnet, und ihre steilen Anstiege und Gefälle machen die Runde zum Kraftakt.",
+     "fr": "Il a ouvert en 1968, et ses montées et descentes raides font du tour un vrai effort physique.",
+     "es": "Abrió en 1968, y sus subidas y bajadas pronunciadas hacen de la vuelta todo un esfuerzo físico.",
+     "it": "Fu aperto nel 1968, e le sue salite e discese ripide fanno del giro una vera fatica.",
+     "pl": "Otwarto go w 1968 roku, a strome podjazdy i zjazdy robią z okrążenia prawdziwy trening.",
+     "ko": "1968년에 문을 열었고, 가파른 오르막과 내리막 때문에 한 랩이 꽤 힘든 운동이에요.",
+     "ru": "Её открыли в 1968 году, и крутые подъёмы и спуски превращают круг в настоящую тренировку.",
+     "pt": "Foi aberto em 1968, e as subidas e descidas íngremes fazem da volta um verdadeiro treino."
+    }
+   ]
+  },
+  "spa": {
+   "facts": [
+    {
+     "en": "Spa-Francorchamps first hosted a race in the 1920s, on a triangle of public roads about 15 kilometres long.",
+     "nl": "Op Spa-Francorchamps werd in de jaren twintig voor het eerst geracet, op een driehoek van openbare wegen van zo'n 15 kilometer.",
+     "de": "In Spa-Francorchamps wurde in den 1920er-Jahren zum ersten Mal gefahren, auf einem Dreieck öffentlicher Straßen von rund 15 Kilometern.",
+     "fr": "On a couru pour la première fois à Spa-Francorchamps dans les années 1920, sur un triangle de routes d'environ 15 kilomètres.",
+     "es": "En Spa-Francorchamps se corrió por primera vez en los años veinte, sobre un triángulo de carreteras de unos 15 kilómetros.",
+     "it": "A Spa-Francorchamps si corse per la prima volta negli anni Venti, su un triangolo di strade pubbliche di circa 15 chilometri.",
+     "pl": "Na Spa-Francorchamps pierwszy raz ścigano się w latach dwudziestych, na trójkącie publicznych dróg o długości około 15 kilometrów.",
+     "ko": "스파 프랑코샹에서는 1920년대에 약 15킬로미터 길이의 삼각형 일반 도로에서 처음 레이스가 열렸어요.",
+     "ru": "В Спа-Франкоршаме впервые гонялись в 1920-х, на треугольнике дорог общего пользования длиной около 15 километров.",
+     "pt": "Em Spa-Francorchamps se correu pela primeira vez nos anos 1920, num triângulo de estradas públicas de uns 15 quilômetros."
+    },
+    {
+     "en": "Eau Rouge and Raidillon are the most famous climb in racing: about 40 metres from the bottom of the dip to the top.",
+     "nl": "Eau Rouge en Raidillon zijn de beroemdste klim in de racerij: zo'n 40 meter van de bodem van het dal tot boven.",
+     "de": "Eau Rouge und Raidillon sind der berühmteste Anstieg im Rennsport: rund 40 Meter von der Senke bis oben.",
+     "fr": "Le Raidillon de l'Eau Rouge est la montée la plus célèbre de la course automobile : environ 40 mètres du fond du creux jusqu'en haut.",
+     "es": "Eau Rouge y Raidillon son la subida más famosa del automovilismo: unos 40 metros desde el fondo de la hondonada hasta arriba.",
+     "it": "Eau Rouge e Raidillon sono la salita più famosa delle corse: circa 40 metri dal fondo della valletta fino in cima.",
+     "pl": "Eau Rouge i Raidillon to najsłynniejszy podjazd w wyścigach: około 40 metrów od dna doliny do szczytu.",
+     "ko": "오 루주와 라이디용은 레이스에서 가장 유명한 오르막으로, 골짜기 바닥에서 꼭대기까지 약 40미터예요.",
+     "ru": "О-Руж и Радийон — самый знаменитый подъём в автогонках: около 40 метров от дна низины до вершины.",
+     "pt": "Eau Rouge e Raidillon são a subida mais famosa do automobilismo: uns 40 metros do fundo da baixada até o alto."
+    },
+    {
+     "en": "The weather here can be dry at one end of the lap and wet at the other.",
+     "nl": "Het weer kan hier aan het ene eind van de ronde droog zijn en aan het andere nat.",
+     "de": "Das Wetter kann hier am einen Ende der Runde trocken und am anderen nass sein.",
+     "fr": "Il peut faire sec à un bout du tour et pleuvoir à l'autre.",
+     "es": "Aquí puede estar seco en un extremo de la vuelta y llover en el otro.",
+     "it": "Qui può essere asciutto da una parte del giro e piovere dall'altra.",
+     "pl": "Pogoda potrafi tu być sucha na jednym końcu okrążenia i deszczowa na drugim.",
+     "ko": "이곳은 랩의 한쪽은 마르고 다른 쪽은 비가 올 수도 있어요.",
+     "ru": "Погода здесь бывает сухой на одном конце круга и дождливой на другом.",
+     "pt": "O tempo aqui pode estar seco numa ponta da volta e chovendo na outra."
+    }
+   ]
+  },
+  "suzuka": {
+   "facts": [
+    {
+     "en": "Suzuka was built by Honda as a test track and opened in 1962.",
+     "nl": "Suzuka werd door Honda als testbaan gebouwd en ging in 1962 open.",
+     "de": "Suzuka wurde von Honda als Teststrecke gebaut und 1962 eröffnet.",
+     "fr": "Suzuka a été construit par Honda comme piste d'essais et a ouvert en 1962.",
+     "es": "Suzuka la construyó Honda como pista de pruebas y se inauguró en 1962.",
+     "it": "Suzuka fu costruita dalla Honda come pista di prova e aperta nel 1962.",
+     "pl": "Suzukę zbudowała Honda jako tor testowy i otwarto ją w 1962 roku.",
+     "ko": "스즈카는 혼다가 테스트 트랙으로 지었고 1962년에 문을 열었어요.",
+     "ru": "Сузуку построила Honda как испытательную трассу, её открыли в 1962 году.",
+     "pt": "Suzuka foi construído pela Honda como pista de testes e inaugurado em 1962."
+    },
+    {
+     "en": "It is a figure of eight: the track crosses over itself on a bridge.",
+     "nl": "Het is een acht: de baan kruist zichzelf via een brug.",
+     "de": "Die Strecke ist eine Acht: Sie kreuzt sich auf einer Brücke selbst.",
+     "fr": "C'est un huit : la piste passe au-dessus d'elle-même sur un pont.",
+     "es": "Es un ocho: la pista se cruza a sí misma por un puente.",
+     "it": "È un otto: la pista passa sopra sé stessa su un ponte.",
+     "pl": "To ósemka: tor przecina sam siebie na moście.",
+     "ko": "8자 모양이라서 트랙이 다리 위로 자기 자신과 교차해요.",
+     "ru": "Это восьмёрка: трасса пересекает сама себя по мосту.",
+     "pt": "É um oito: a pista passa por cima de si mesma numa ponte."
+    },
+    {
+     "en": "The world title was decided here several times, among them the famous clashes of Senna and Prost in 1989 and 1990.",
+     "nl": "De wereldtitel werd hier meerdere keren beslist, waaronder de beroemde botsingen van Senna en Prost in 1989 en 1990.",
+     "de": "Der WM-Titel wurde hier mehrmals entschieden, darunter bei den berühmten Kollisionen von Senna und Prost 1989 und 1990.",
+     "fr": "Le titre mondial s'y est joué plusieurs fois, notamment lors des célèbres accrochages entre Senna et Prost en 1989 et 1990.",
+     "es": "El título mundial se decidió aquí varias veces, entre ellas en los famosos choques entre Senna y Prost de 1989 y 1990.",
+     "it": "Il titolo mondiale si è deciso qui più volte, tra cui i famosi scontri tra Senna e Prost del 1989 e del 1990.",
+     "pl": "Tytuł mistrza świata rozstrzygał się tu kilka razy, między innymi w słynnych starciach Senny i Prosta w 1989 i 1990 roku.",
+     "ko": "여기서 월드 챔피언이 여러 번 결정됐는데, 1989년과 1990년 세나와 프로스트의 유명한 충돌도 그중 하나예요.",
+     "ru": "Здесь не раз решался чемпионский титул, в том числе в знаменитых столкновениях Сенны и Проста в 1989 и 1990 годах.",
+     "pt": "O título mundial foi decidido aqui várias vezes, entre elas nos famosos choques entre Senna e Prost em 1989 e 1990."
+    }
+   ]
+  },
+  "thruxton": {
+   "facts": [
+    {
+     "en": "Thruxton in Hampshire is the fastest circuit in Britain.",
+     "nl": "Thruxton in Hampshire is het snelste circuit van Engeland.",
+     "de": "Thruxton in Hampshire ist die schnellste Rennstrecke Englands.",
+     "fr": "Thruxton, dans le Hampshire, est le circuit le plus rapide d'Angleterre.",
+     "es": "Thruxton, en Hampshire, es el circuito más rápido de Inglaterra.",
+     "it": "Thruxton, nell'Hampshire, è il circuito più veloce d'Inghilterra.",
+     "pl": "Thruxton w Hampshire to najszybszy tor w Anglii.",
+     "ko": "햄프셔의 스럭스턴은 영국에서 가장 빠른 서킷이에요.",
+     "ru": "Тракстон в Хэмпшире — самая быстрая трасса Англии.",
+     "pt": "Thruxton, em Hampshire, é o circuito mais rápido da Inglaterra."
+    },
+    {
+     "en": "It was laid out on a wartime airfield, and its long sweeping bends are taken at huge speed.",
+     "nl": "Het ligt op een vliegveld uit de oorlog, en de lange vloeiende bochten gaan met enorme snelheid.",
+     "de": "Sie liegt auf einem Kriegsflugplatz, und die langen, weiten Kurven werden mit enormem Tempo genommen.",
+     "fr": "Il est tracé sur un aérodrome de la guerre, et ses longues courbes se prennent à une vitesse folle.",
+     "es": "Está trazado sobre un aeródromo de la guerra, y sus largas curvas se toman a una velocidad enorme.",
+     "it": "È tracciato su un aeroporto della guerra, e i suoi lunghi curvoni si fanno a velocità altissima.",
+     "pl": "Wytyczono go na wojennym lotnisku, a długie, szerokie łuki pokonuje się z ogromną prędkością.",
+     "ko": "전시 비행장 위에 만들어졌고, 길게 휘어지는 코너들을 엄청난 속도로 지나가요.",
+     "ru": "Её проложили на аэродроме времён войны, и длинные плавные дуги проходят на огромной скорости.",
+     "pt": "Foi traçado num aeródromo da guerra, e suas curvas longas são feitas a uma velocidade enorme."
+    }
+   ]
+  },
+  "valencia": {
+   "facts": [
+    {
+     "en": "The Ricardo Tormo circuit is named after a motorcycle world champion from Valencia.",
+     "nl": "Het circuit Ricardo Tormo is vernoemd naar een motorwereldkampioen uit Valencia.",
+     "de": "Die Strecke Ricardo Tormo trägt den Namen eines Motorrad-Weltmeisters aus Valencia.",
+     "fr": "Le circuit Ricardo Tormo porte le nom d'un champion du monde de moto originaire de Valence.",
+     "es": "El circuito Ricardo Tormo lleva el nombre de un campeón del mundo de motociclismo valenciano.",
+     "it": "Il circuito Ricardo Tormo porta il nome di un campione del mondo di motociclismo di Valencia.",
+     "pl": "Tor Ricardo Tormo nosi imię motocyklowego mistrza świata z Walencji.",
+     "ko": "리카르도 토르모 서킷은 발렌시아 출신 모터사이클 월드 챔피언의 이름을 땄어요.",
+     "ru": "Трасса имени Рикардо Тормо названа в честь чемпиона мира по мотогонкам из Валенсии.",
+     "pt": "O circuito Ricardo Tormo leva o nome de um campeão mundial de motovelocidade de Valência."
+    },
+    {
+     "en": "It is laid out like a stadium: from the grandstands you can see almost the whole lap.",
+     "nl": "Het ligt als een stadion: vanaf de tribunes zie je bijna de hele ronde.",
+     "de": "Sie ist wie ein Stadion angelegt: Von den Tribünen sieht man fast die ganze Runde.",
+     "fr": "Il est conçu comme un stade : depuis les tribunes, on voit presque tout le tour.",
+     "es": "Está diseñado como un estadio: desde las gradas se ve casi toda la vuelta.",
+     "it": "È fatto come uno stadio: dalle tribune si vede quasi tutto il giro.",
+     "pl": "Jest zbudowany jak stadion: z trybun widać prawie całe okrążenie.",
+     "ko": "경기장처럼 생겨서 관중석에서 거의 한 랩 전체가 보여요.",
+     "ru": "Она устроена как стадион: с трибун видно почти весь круг.",
+     "pt": "É feito como um estádio: das arquibancadas se vê quase a volta inteira."
+    }
+   ]
+  },
+  "vallelunga": {
+   "facts": [
+    {
+     "en": "Vallelunga lies just north of Rome and carries the name of the racing driver Piero Taruffi.",
+     "nl": "Vallelunga ligt net ten noorden van Rome en draagt de naam van coureur Piero Taruffi.",
+     "de": "Vallelunga liegt gleich nördlich von Rom und trägt den Namen des Rennfahrers Piero Taruffi.",
+     "fr": "Vallelunga se trouve juste au nord de Rome et porte le nom du pilote Piero Taruffi.",
+     "es": "Vallelunga está justo al norte de Roma y lleva el nombre del piloto Piero Taruffi.",
+     "it": "Vallelunga è appena a nord di Roma e porta il nome del pilota Piero Taruffi.",
+     "pl": "Vallelunga leży tuż na północ od Rzymu i nosi imię kierowcy Piera Taruffiego.",
+     "ko": "발레룽가는 로마 바로 북쪽에 있고, 레이서 피에로 타루피의 이름을 달고 있어요.",
+     "ru": "Валлелунга находится к северу от Рима и носит имя гонщика Пьеро Таруффи.",
+     "pt": "Vallelunga fica logo ao norte de Roma e leva o nome do piloto Piero Taruffi."
+    },
+    {
+     "en": "It has been a home of Italian touring car and single-seater racing for decades.",
+     "nl": "Het is al tientallen jaren een thuis van de Italiaanse toerwagens en formulewagens.",
+     "de": "Seit Jahrzehnten ist es eine Heimat des italienischen Tourenwagen- und Formelsports.",
+     "fr": "C'est depuis des décennies un fief du tourisme et des monoplaces en Italie.",
+     "es": "Desde hace décadas es casa de los turismos y los monoplazas italianos.",
+     "it": "Da decenni è una casa delle turismo e delle monoposto italiane.",
+     "pl": "Od dziesięcioleci to dom włoskich wyścigów samochodów turystycznych i bolidów.",
+     "ko": "수십 년째 이탈리아 투어링카와 포뮬러 레이스의 본거지예요.",
+     "ru": "Уже десятилетия это дом итальянских кузовных и формульных гонок.",
+     "pt": "Há décadas é casa dos carros de turismo e dos monopostos italianos."
+    }
+   ]
+  },
+  "watkins_glen": {
+   "facts": [
+    {
+     "en": "Racing at Watkins Glen began in 1948, on the public roads around the village.",
+     "nl": "In Watkins Glen werd vanaf 1948 geracet, over de openbare wegen rond het dorp.",
+     "de": "In Watkins Glen wurde ab 1948 gefahren, auf den öffentlichen Straßen rund um den Ort.",
+     "fr": "On a commencé à courir à Watkins Glen en 1948, sur les routes autour du village.",
+     "es": "En Watkins Glen se empezó a correr en 1948, por las carreteras alrededor del pueblo.",
+     "it": "A Watkins Glen si cominciò a correre nel 1948, sulle strade intorno al paese.",
+     "pl": "W Watkins Glen zaczęto się ścigać w 1948 roku, po publicznych drogach wokół miasteczka.",
+     "ko": "왓킨스 글렌의 레이스는 1948년 마을 주변 일반 도로에서 시작됐어요.",
+     "ru": "В Уоткинс-Глене начали гоняться в 1948 году, по дорогам вокруг городка.",
+     "pt": "Em Watkins Glen se começou a correr em 1948, pelas estradas em volta da cidadezinha."
+    },
+    {
+     "en": "It hosted the United States Grand Prix for twenty years, from 1961 to 1980.",
+     "nl": "Twintig jaar lang, van 1961 tot 1980, was het het toneel van de Grand Prix van de Verenigde Staten.",
+     "de": "Zwanzig Jahre lang, von 1961 bis 1980, war es Schauplatz des Großen Preises der USA.",
+     "fr": "Il a accueilli le Grand Prix des États-Unis pendant vingt ans, de 1961 à 1980.",
+     "es": "Acogió el Gran Premio de Estados Unidos durante veinte años, de 1961 a 1980.",
+     "it": "Ospitò il Gran Premio degli Stati Uniti per vent'anni, dal 1961 al 1980.",
+     "pl": "Przez dwadzieścia lat, od 1961 do 1980 roku, gościł Grand Prix Stanów Zjednoczonych.",
+     "ko": "1961년부터 1980년까지 20년 동안 미국 그랑프리를 열었어요.",
+     "ru": "Двадцать лет, с 1961 по 1980 год, здесь проходил Гран-при США.",
+     "pt": "Recebeu o Grande Prêmio dos Estados Unidos por vinte anos, de 1961 a 1980."
+    },
+    {
+     "en": "The track lies above Seneca Lake, in the Finger Lakes of New York.",
+     "nl": "De baan ligt boven Seneca Lake, in de Finger Lakes van New York.",
+     "de": "Die Strecke liegt über dem Seneca Lake, in den Finger Lakes von New York.",
+     "fr": "La piste domine le lac Seneca, dans la région des Finger Lakes, dans l'État de New York.",
+     "es": "La pista está sobre el lago Seneca, en la región de los Finger Lakes de Nueva York.",
+     "it": "La pista domina il lago Seneca, nella regione dei Finger Lakes nello stato di New York.",
+     "pl": "Tor leży nad jeziorem Seneca, w regionie Finger Lakes w stanie Nowy Jork.",
+     "ko": "트랙은 뉴욕주 핑거 레이크스 지역의 세네카 호수 위쪽에 있어요.",
+     "ru": "Трасса стоит над озером Сенека, в районе Фингер-Лейкс штата Нью-Йорк.",
+     "pt": "A pista fica acima do lago Seneca, na região dos Finger Lakes, em Nova York."
+    }
+   ]
+  },
+  "zandvoort": {
+   "facts": [
+    {
+     "en": "Zandvoort lies in the dunes right behind the North Sea beach, and the sand blows onto the track.",
+     "nl": "Zandvoort ligt in de duinen vlak achter het strand, en het zand waait op de baan.",
+     "de": "Zandvoort liegt in den Dünen direkt hinter dem Nordseestrand, und der Sand weht auf die Strecke.",
+     "fr": "Zandvoort se trouve dans les dunes juste derrière la plage de la mer du Nord, et le sable vole sur la piste.",
+     "es": "Zandvoort está en las dunas, justo detrás de la playa del mar del Norte, y la arena vuela sobre la pista.",
+     "it": "Zandvoort è tra le dune, subito dietro la spiaggia del mare del Nord, e la sabbia vola in pista.",
+     "pl": "Zandvoort leży wśród wydm tuż za plażą Morza Północnego, a piasek nawiewa na tor.",
+     "ko": "잔드보르트는 북해 해변 바로 뒤 모래언덕에 있어서, 모래가 트랙으로 날아들어요.",
+     "ru": "Зандворт лежит в дюнах прямо за пляжем Северного моря, и песок наносит на трассу.",
+     "pt": "Zandvoort fica nas dunas logo atrás da praia do mar do Norte, e a areia voa para a pista."
+    },
+    {
+     "en": "Its first race was in 1948, partly on roads built during the war.",
+     "nl": "De eerste race was in 1948, deels over wegen die in de oorlog waren aangelegd.",
+     "de": "Das erste Rennen fand 1948 statt, zum Teil auf Straßen, die im Krieg gebaut worden waren.",
+     "fr": "Sa première course a eu lieu en 1948, en partie sur des routes construites pendant la guerre.",
+     "es": "Su primera carrera fue en 1948, en parte sobre carreteras construidas durante la guerra.",
+     "it": "La prima gara si corse nel 1948, in parte su strade costruite durante la guerra.",
+     "pl": "Pierwszy wyścig odbył się tu w 1948 roku, częściowo na drogach zbudowanych w czasie wojny.",
+     "ko": "첫 레이스는 1948년에 열렸고, 일부 구간은 전쟁 중에 만든 도로를 썼어요.",
+     "ru": "Первая гонка прошла здесь в 1948 году, частично по дорогам, построенным во время войны.",
+     "pt": "A primeira corrida foi em 1948, em parte em estradas construídas durante a guerra."
+    },
+    {
+     "en": "The banking added for Formula One's return in 2021 is steeper than the turns at Indianapolis.",
+     "nl": "De kombochten die voor de terugkeer van de Formule 1 in 2021 zijn aangelegd, zijn steiler dan de bochten van Indianapolis.",
+     "de": "Die Steilkurven für die Rückkehr der Formel 1 im Jahr 2021 sind steiler als die Kurven von Indianapolis.",
+     "fr": "Les virages relevés ajoutés pour le retour de la Formule 1 en 2021 sont plus pentus que ceux d'Indianapolis.",
+     "es": "Los peraltes añadidos para el regreso de la Fórmula 1 en 2021 son más empinados que las curvas de Indianápolis.",
+     "it": "Le curve sopraelevate aggiunte per il ritorno della Formula 1 nel 2021 sono più inclinate di quelle di Indianapolis.",
+     "pl": "Nachylone wiraże dodane na powrót Formuły 1 w 2021 roku są bardziej strome niż zakręty w Indianapolis.",
+     "ko": "2021년 포뮬러 원 복귀를 위해 만든 뱅크 코너는 인디애나폴리스의 코너보다 가팔라요.",
+     "ru": "Виражи, построенные к возвращению Формулы-1 в 2021 году, круче поворотов Индианаполиса.",
+     "pt": "As curvas inclinadas feitas para a volta da Fórmula 1 em 2021 são mais inclinadas que as curvas de Indianápolis."
+    }
+   ]
+  },
+  "zolder": {
+   "facts": [
+    {
+     "en": "Zolder, in the Belgian province of Limburg, hosted the Belgian Grand Prix ten times between 1973 and 1984.",
+     "nl": "Zolder, in Belgisch Limburg, was tussen 1973 en 1984 tien keer het toneel van de Grand Prix van België.",
+     "de": "Zolder in der belgischen Provinz Limburg war zwischen 1973 und 1984 zehnmal Schauplatz des Großen Preises von Belgien.",
+     "fr": "Zolder, dans la province belge du Limbourg, a accueilli dix fois le Grand Prix de Belgique entre 1973 et 1984.",
+     "es": "Zolder, en la provincia belga de Limburgo, acogió diez veces el Gran Premio de Bélgica entre 1973 y 1984.",
+     "it": "Zolder, nella provincia belga del Limburgo, ospitò dieci volte il Gran Premio del Belgio tra il 1973 e il 1984.",
+     "pl": "Zolder w belgijskiej prowincji Limburgia między 1973 a 1984 rokiem dziesięć razy gościł Grand Prix Belgii.",
+     "ko": "벨기에 림뷔르흐주의 졸더는 1973년부터 1984년 사이 벨기에 그랑프리를 열 번 열었어요.",
+     "ru": "Зольдер в бельгийской провинции Лимбург с 1973 по 1984 год десять раз принимал Гран-при Бельгии.",
+     "pt": "Zolder, na província belga de Limburgo, recebeu o Grande Prêmio da Bélgica dez vezes entre 1973 e 1984."
+    },
+    {
+     "en": "Today it is a home of touring cars, GT racing and even cyclo-cross.",
+     "nl": "Nu is het een thuis van toerwagens, GT-races en zelfs veldrijden.",
+     "de": "Heute ist es eine Heimat für Tourenwagen, GT-Rennen und sogar Querfeldein.",
+     "fr": "Aujourd'hui, on y voit des voitures de tourisme, des GT et même du cyclo-cross.",
+     "es": "Hoy es casa de turismos, GT e incluso ciclocrós.",
+     "it": "Oggi è una casa per le turismo, le GT e perfino il ciclocross.",
+     "pl": "Dziś to dom samochodów turystycznych, wyścigów GT, a nawet przełajów rowerowych.",
+     "ko": "지금은 투어링카, GT 레이스, 심지어 사이클로크로스까지 열려요.",
+     "ru": "Сегодня здесь гоняются кузовные машины, GT и даже велокроссмены.",
+     "pt": "Hoje é casa dos carros de turismo, das corridas de GT e até do ciclocross."
+    }
+   ]
+  },
+  "jerez": {
+   "keys": [
+    "jerez"
+   ],
+   "facts": [
+    {
+     "en": "Jerez hosted the Spanish Grand Prix in the late 1980s.",
+     "nl": "Jerez was eind jaren tachtig het toneel van de Grand Prix van Spanje.",
+     "de": "Jerez war Ende der 1980er-Jahre Schauplatz des Großen Preises von Spanien.",
+     "fr": "Jerez a accueilli le Grand Prix d'Espagne à la fin des années 1980.",
+     "es": "Jerez acogió el Gran Premio de España a finales de los años ochenta.",
+     "it": "Jerez ospitò il Gran Premio di Spagna alla fine degli anni Ottanta.",
+     "pl": "Jerez gościło Grand Prix Hiszpanii pod koniec lat osiemdziesiątych.",
+     "ko": "헤레스는 1980년대 후반에 스페인 그랑프리를 열었어요.",
+     "ru": "Херес принимал Гран-при Испании в конце 1980-х.",
+     "pt": "Jerez recebeu o Grande Prêmio da Espanha no fim dos anos 1980."
+    },
+    {
+     "en": "The 1997 title was decided here: Michael Schumacher and Jacques Villeneuve collided, and Villeneuve became champion.",
+     "nl": "De titel van 1997 werd hier beslist: Michael Schumacher en Jacques Villeneuve botsten, en Villeneuve werd kampioen.",
+     "de": "Der Titel 1997 wurde hier entschieden: Michael Schumacher und Jacques Villeneuve kollidierten, und Villeneuve wurde Weltmeister.",
+     "fr": "Le titre 1997 s'est joué ici : Michael Schumacher et Jacques Villeneuve se sont accrochés, et Villeneuve a été sacré.",
+     "es": "El título de 1997 se decidió aquí: Michael Schumacher y Jacques Villeneuve chocaron, y Villeneuve fue campeón.",
+     "it": "Il titolo del 1997 si decise qui: Michael Schumacher e Jacques Villeneuve si scontrarono, e Villeneuve diventò campione.",
+     "pl": "Tytuł w 1997 roku rozstrzygnął się tutaj: Michael Schumacher i Jacques Villeneuve zderzyli się, a mistrzem został Villeneuve.",
+     "ko": "1997년 챔피언은 여기서 결정됐어요. 미하엘 슈마허와 자크 빌뇌브가 충돌했고, 빌뇌브가 챔피언이 됐죠.",
+     "ru": "Титул 1997 года решился здесь: Михаэль Шумахер и Жак Вильнёв столкнулись, и чемпионом стал Вильнёв.",
+     "pt": "O título de 1997 foi decidido aqui: Michael Schumacher e Jacques Villeneuve bateram, e Villeneuve foi campeão."
+    },
+    {
+     "en": "In 1986 Senna beat Mansell here by just 0.014 seconds.",
+     "nl": "In 1986 versloeg Senna hier Mansell met slechts 0,014 seconde.",
+     "de": "1986 schlug Senna hier Mansell um nur 0,014 Sekunden.",
+     "fr": "En 1986, Senna y a battu Mansell de seulement 0,014 seconde.",
+     "es": "En 1986 Senna le ganó aquí a Mansell por solo 0,014 segundos.",
+     "it": "Nel 1986 Senna batté qui Mansell per appena 0,014 secondi.",
+     "pl": "W 1986 roku Senna pokonał tu Mansella o zaledwie 0,014 sekundy.",
+     "ko": "1986년 세나는 이곳에서 만셀을 단 0.014초 차로 이겼어요.",
+     "ru": "В 1986 году Сенна опередил здесь Мэнселла всего на 0,014 секунды.",
+     "pt": "Em 1986 Senna venceu Mansell aqui por apenas 0,014 segundo."
+    }
+   ]
+  },
+  "buenos_aires": {
+   "keys": [
+    "buenosaires",
+    "galvez"
+   ],
+   "facts": [
+    {
+     "en": "The Buenos Aires circuit is named after the brothers Oscar and Juan Gálvez, legends of Argentine racing.",
+     "nl": "Het circuit van Buenos Aires is vernoemd naar de broers Oscar en Juan Gálvez, legendes van de Argentijnse autosport.",
+     "de": "Die Strecke von Buenos Aires trägt die Namen der Brüder Oscar und Juan Gálvez, Legenden des argentinischen Rennsports.",
+     "fr": "Le circuit de Buenos Aires porte le nom des frères Oscar et Juan Gálvez, légendes du sport automobile argentin.",
+     "es": "El autódromo de Buenos Aires lleva el nombre de los hermanos Oscar y Juan Gálvez, leyendas del automovilismo argentino.",
+     "it": "L'autodromo di Buenos Aires porta il nome dei fratelli Oscar e Juan Gálvez, leggende dell'automobilismo argentino.",
+     "pl": "Tor w Buenos Aires nosi imiona braci Oscara i Juana Gálvezów, legend argentyńskich wyścigów.",
+     "ko": "부에노스아이레스 서킷은 아르헨티나 레이스의 전설인 오스카르와 후안 갈베스 형제의 이름을 땄어요.",
+     "ru": "Автодром Буэнос-Айреса носит имя братьев Оскара и Хуана Гальвесов, легенд аргентинских гонок.",
+     "pt": "O autódromo de Buenos Aires leva o nome dos irmãos Oscar e Juan Gálvez, lendas do automobilismo argentino."
+    },
+    {
+     "en": "It hosted the Argentine Grand Prix, which Juan Manuel Fangio won four times in a row.",
+     "nl": "Hier werd de Grand Prix van Argentinië verreden, die Juan Manuel Fangio vier keer op rij won.",
+     "de": "Hier fand der Große Preis von Argentinien statt, den Juan Manuel Fangio viermal in Folge gewann.",
+     "fr": "Il a accueilli le Grand Prix d'Argentine, que Juan Manuel Fangio a gagné quatre fois de suite.",
+     "es": "Aquí se corrió el Gran Premio de Argentina, que Juan Manuel Fangio ganó cuatro veces seguidas.",
+     "it": "Qui si corse il Gran Premio d'Argentina, che Juan Manuel Fangio vinse quattro volte di fila.",
+     "pl": "Gościł Grand Prix Argentyny, które Juan Manuel Fangio wygrał cztery razy z rzędu.",
+     "ko": "여기서 열린 아르헨티나 그랑프리를 후안 마누엘 판지오가 네 번 연속 우승했어요.",
+     "ru": "Здесь проходил Гран-при Аргентины, который Хуан Мануэль Фанхио выиграл четыре раза подряд.",
+     "pt": "Aqui foi disputado o Grande Prêmio da Argentina, que Juan Manuel Fangio venceu quatro vezes seguidas."
+    }
+   ]
+  },
+  "cordoba": {
+   "keys": [
+    "cordoba",
+    "cabalen"
+   ],
+   "facts": [
+    {
+     "en": "The circuit near Córdoba is named after Oscar Cabalén, a local racing hero.",
+     "nl": "Het circuit bij Córdoba is vernoemd naar Oscar Cabalén, een plaatselijke held.",
+     "de": "Die Strecke bei Córdoba trägt den Namen von Oscar Cabalén, einem Rennhelden aus der Gegend.",
+     "fr": "Le circuit près de Córdoba porte le nom d'Oscar Cabalén, un héros local de la course.",
+     "es": "El autódromo cerca de Córdoba lleva el nombre de Oscar Cabalén, un héroe local de las carreras.",
+     "it": "L'autodromo vicino a Córdoba porta il nome di Oscar Cabalén, un eroe locale delle corse.",
+     "pl": "Tor pod Córdobą nosi imię Oscara Cabaléna, miejscowego bohatera wyścigów.",
+     "ko": "코르도바 근처의 서킷은 이 지역 레이스 영웅 오스카르 카발렌의 이름을 땄어요.",
+     "ru": "Автодром под Кордовой носит имя Оскара Кабалена, местного героя гонок.",
+     "pt": "O autódromo perto de Córdoba leva o nome de Oscar Cabalén, um herói local das pistas."
+    },
+    {
+     "en": "It is a regular stop for Argentina's touring cars, the most popular racing in the country.",
+     "nl": "Het is een vaste stop voor de Argentijnse toerwagens, de populairste racerij van het land.",
+     "de": "Sie ist eine feste Station der argentinischen Tourenwagen, des beliebtesten Rennsports im Land.",
+     "fr": "C'est une étape régulière des voitures de tourisme argentines, la course la plus populaire du pays.",
+     "es": "Es una parada fija de los turismos argentinos, el automovilismo más popular del país.",
+     "it": "È una tappa fissa delle turismo argentine, le corse più popolari del paese.",
+     "pl": "To stały przystanek argentyńskich samochodów turystycznych, najpopularniejszych wyścigów w kraju.",
+     "ko": "아르헨티나에서 가장 인기 있는 레이스인 투어링카의 단골 무대예요.",
+     "ru": "Это постоянный этап аргентинских кузовных гонок, самых популярных в стране.",
+     "pt": "É parada fixa dos carros de turismo argentinos, a categoria mais popular do país."
+    }
+   ]
+  },
+  "termas": {
+   "keys": [
+    "termas",
+    "riohondo"
+   ],
+   "facts": [
+    {
+     "en": "Termas de Río Hondo reopened in 2008, and in 2014 it brought motorcycle Grand Prix racing back to Argentina.",
+     "nl": "Termas de Río Hondo ging in 2008 opnieuw open, en in 2014 bracht het de motor-GP terug naar Argentinië.",
+     "de": "Termas de Río Hondo wurde 2008 neu eröffnet und holte 2014 die Motorrad-WM zurück nach Argentinien.",
+     "fr": "Termas de Río Hondo a rouvert en 2008, et en 2014 il a ramené le Grand Prix moto en Argentine.",
+     "es": "Termas de Río Hondo reabrió en 2008, y en 2014 devolvió el Mundial de motociclismo a Argentina.",
+     "it": "Termas de Río Hondo riaprì nel 2008, e nel 2014 riportò il motomondiale in Argentina.",
+     "pl": "Termas de Río Hondo otwarto ponownie w 2008 roku, a w 2014 roku przywrócono tu do Argentyny motocyklowe mistrzostwa świata.",
+     "ko": "테르마스 데 리오 온도는 2008년에 새로 문을 열었고, 2014년 모터사이클 그랑프리를 아르헨티나로 다시 불러왔어요.",
+     "ru": "Термас-де-Рио-Ондо заново открыли в 2008 году, а в 2014 году трасса вернула в Аргентину мотоциклетный чемпионат мира.",
+     "pt": "Termas de Río Hondo reabriu em 2008, e em 2014 trouxe o Mundial de Motovelocidade de volta à Argentina."
+    },
+    {
+     "en": "The town takes its name from its hot springs.",
+     "nl": "Het stadje dankt zijn naam aan de warmwaterbronnen.",
+     "de": "Die Stadt verdankt ihren Namen ihren heißen Quellen.",
+     "fr": "La ville doit son nom à ses sources chaudes.",
+     "es": "La ciudad debe su nombre a sus aguas termales.",
+     "it": "La città deve il suo nome alle sorgenti termali.",
+     "pl": "Miasto zawdzięcza nazwę gorącym źródłom.",
+     "ko": "도시 이름은 이곳의 온천에서 왔어요.",
+     "ru": "Город назван в честь горячих источников.",
+     "pt": "A cidade deve o nome às suas águas termais."
+    }
+   ]
+  },
+  "jacarepagua": {
+   "keys": [
+    "jacarepagua"
+   ],
+   "facts": [
+    {
+     "en": "Jacarepaguá in Rio de Janeiro hosted the Brazilian Grand Prix through most of the 1980s.",
+     "nl": "Jacarepaguá in Rio de Janeiro was het grootste deel van de jaren tachtig het toneel van de Grand Prix van Brazilië.",
+     "de": "Jacarepaguá in Rio de Janeiro war den Großteil der 1980er-Jahre Schauplatz des Großen Preises von Brasilien.",
+     "fr": "Jacarepaguá, à Rio de Janeiro, a accueilli le Grand Prix du Brésil pendant la plus grande partie des années 1980.",
+     "es": "Jacarepaguá, en Río de Janeiro, acogió el Gran Premio de Brasil durante casi todos los años ochenta.",
+     "it": "Jacarepaguá, a Rio de Janeiro, ospitò il Gran Premio del Brasile per quasi tutti gli anni Ottanta.",
+     "pl": "Jacarepaguá w Rio de Janeiro przez większość lat osiemdziesiątych gościło Grand Prix Brazylii.",
+     "ko": "리우데자네이루의 자카레파과는 1980년대 대부분 동안 브라질 그랑프리를 열었어요.",
+     "ru": "Жакарепагуа в Рио-де-Жанейро большую часть 1980-х принимала Гран-при Бразилии.",
+     "pt": "Jacarepaguá, no Rio de Janeiro, recebeu o Grande Prêmio do Brasil durante quase todos os anos 1980."
+    },
+    {
+     "en": "Alain Prost won here five times.",
+     "nl": "Alain Prost won hier vijf keer.",
+     "de": "Alain Prost gewann hier fünfmal.",
+     "fr": "Alain Prost y a gagné cinq fois.",
+     "es": "Alain Prost ganó aquí cinco veces.",
+     "it": "Alain Prost vinse qui cinque volte.",
+     "pl": "Alain Prost wygrał tu pięć razy.",
+     "ko": "알랭 프로스트는 이곳에서 다섯 번 우승했어요.",
+     "ru": "Ален Прост побеждал здесь пять раз.",
+     "pt": "Alain Prost venceu aqui cinco vezes."
+    },
+    {
+     "en": "The circuit was demolished in 2012 to make way for the Olympic Park.",
+     "nl": "Het circuit werd in 2012 gesloopt om plaats te maken voor het Olympisch Park.",
+     "de": "Die Strecke wurde 2012 abgerissen, um Platz für den Olympiapark zu machen.",
+     "fr": "Le circuit a été démoli en 2012 pour laisser la place au Parc olympique.",
+     "es": "El circuito se demolió en 2012 para dejar sitio al Parque Olímpico.",
+     "it": "Il circuito fu demolito nel 2012 per fare posto al Parco Olimpico.",
+     "pl": "Tor zburzono w 2012 roku, by zrobić miejsce dla Parku Olimpijskiego.",
+     "ko": "서킷은 2012년 올림픽 공원을 짓기 위해 철거됐어요.",
+     "ru": "Трассу снесли в 2012 году, чтобы освободить место для Олимпийского парка.",
+     "pt": "O autódromo foi demolido em 2012 para dar lugar ao Parque Olímpico."
+    }
+   ]
+  },
+  "curitiba": {
+   "keys": [
+    "curitiba",
+    "pinhais"
+   ],
+   "facts": [
+    {
+     "en": "The circuit at Pinhais, near Curitiba, has been a stage for Brazilian stock car racing for decades.",
+     "nl": "Het circuit in Pinhais, bij Curitiba, is al tientallen jaren een podium voor de Braziliaanse stockcars.",
+     "de": "Die Strecke in Pinhais bei Curitiba ist seit Jahrzehnten eine Bühne für die brasilianischen Stock Cars.",
+     "fr": "Le circuit de Pinhais, près de Curitiba, est depuis des décennies une scène du stock-car brésilien.",
+     "es": "El circuito de Pinhais, cerca de Curitiba, es desde hace décadas un escenario del Stock Car brasileño.",
+     "it": "Il circuito di Pinhais, vicino a Curitiba, è da decenni un palcoscenico della Stock Car brasiliana.",
+     "pl": "Tor w Pinhais koło Kurytyby od dziesięcioleci jest sceną brazylijskich wyścigów Stock Car.",
+     "ko": "쿠리치바 근처 피냐이스의 서킷은 수십 년째 브라질 스톡카 레이스의 무대예요.",
+     "ru": "Трасса в Пиньяйсе под Куритибой уже десятилетия служит сценой бразильских гонок Stock Car.",
+     "pt": "O autódromo de Pinhais, perto de Curitiba, é há décadas um palco da Stock Car brasileira."
+    },
+    {
+     "en": "Its long straights reward a strong engine and a good tow.",
+     "nl": "De lange rechte stukken belonen een sterke motor en een goede slipstream.",
+     "de": "Die langen Geraden belohnen einen starken Motor und einen guten Windschatten.",
+     "fr": "Ses longues lignes droites récompensent un moteur puissant et une bonne aspiration.",
+     "es": "Sus largas rectas premian un motor fuerte y un buen rebufo.",
+     "it": "I suoi lunghi rettilinei premiano un motore potente e una buona scia.",
+     "pl": "Długie proste nagradzają mocny silnik i dobrą jazdę w cieniu aerodynamicznym.",
+     "ko": "긴 직선이라 강한 엔진과 좋은 슬립스트림이 유리해요.",
+     "ru": "Длинные прямые вознаграждают мощный мотор и хороший слипстрим.",
+     "pt": "As retas longas premiam um motor forte e um bom vácuo."
+    }
+   ]
+  },
+  "goiania": {
+   "keys": [
+    "goiania"
+   ],
+   "facts": [
+    {
+     "en": "The circuit in Goiânia carries the name of Ayrton Senna.",
+     "nl": "Het circuit in Goiânia draagt de naam van Ayrton Senna.",
+     "de": "Die Strecke in Goiânia trägt den Namen von Ayrton Senna.",
+     "fr": "Le circuit de Goiânia porte le nom d'Ayrton Senna.",
+     "es": "El circuito de Goiânia lleva el nombre de Ayrton Senna.",
+     "it": "Il circuito di Goiânia porta il nome di Ayrton Senna.",
+     "pl": "Tor w Goiânii nosi imię Ayrtona Senny.",
+     "ko": "고이아니아 서킷은 아일톤 세나의 이름을 달고 있어요.",
+     "ru": "Трасса в Гоянии носит имя Айртона Сенны.",
+     "pt": "O autódromo de Goiânia leva o nome de Ayrton Senna."
+    },
+    {
+     "en": "It hosted the Brazilian round of the motorcycle Grand Prix in the late 1980s.",
+     "nl": "Eind jaren tachtig was het het toneel van de Braziliaanse ronde van de motor-GP.",
+     "de": "Ende der 1980er-Jahre war sie Schauplatz des brasilianischen Laufs der Motorrad-WM.",
+     "fr": "Il a accueilli la manche brésilienne du Grand Prix moto à la fin des années 1980.",
+     "es": "A finales de los ochenta acogió la cita brasileña del Mundial de motociclismo.",
+     "it": "Alla fine degli anni Ottanta ospitò la tappa brasiliana del motomondiale.",
+     "pl": "Pod koniec lat osiemdziesiątych gościł brazylijską rundę motocyklowych mistrzostw świata.",
+     "ko": "1980년대 후반에는 모터사이클 그랑프리 브라질 라운드를 열었어요.",
+     "ru": "В конце 1980-х она принимала бразильский этап мотоциклетного чемпионата мира.",
+     "pt": "No fim dos anos 1980 recebeu a etapa brasileira do Mundial de Motovelocidade."
+    }
+   ]
+  },
+  "cascavel": {
+   "keys": [
+    "cascavel"
+   ],
+   "facts": [
+    {
+     "en": "The Cascavel circuit, in the state of Paraná, is named after Zilmar Beux and is a regular stop for Stock Car Brasil.",
+     "nl": "Het circuit van Cascavel, in de staat Paraná, is vernoemd naar Zilmar Beux en een vaste stop voor de Stock Car Brasil.",
+     "de": "Die Strecke von Cascavel im Bundesstaat Paraná trägt den Namen von Zilmar Beux und ist feste Station der Stock Car Brasil.",
+     "fr": "Le circuit de Cascavel, dans l'État du Paraná, porte le nom de Zilmar Beux et reçoit régulièrement la Stock Car Brasil.",
+     "es": "El circuito de Cascavel, en el estado de Paraná, lleva el nombre de Zilmar Beux y es parada fija de la Stock Car Brasil.",
+     "it": "Il circuito di Cascavel, nello stato del Paraná, porta il nome di Zilmar Beux ed è una tappa fissa della Stock Car Brasil.",
+     "pl": "Tor w Cascavel w stanie Paraná nosi imię Zilmara Beuxa i jest stałym przystankiem Stock Car Brasil.",
+     "ko": "파라나주의 카스카베우 서킷은 질마르 베욱스의 이름을 땄고, 스톡카 브라질의 단골 무대예요.",
+     "ru": "Трасса в Каскавеле, в штате Парана, носит имя Зилмара Беукса и регулярно принимает Stock Car Brasil.",
+     "pt": "O autódromo de Cascavel, no Paraná, leva o nome de Zilmar Beux e é parada fixa da Stock Car Brasil."
+    }
+   ]
+  },
+  "londrina": {
+   "keys": [
+    "londrina"
+   ],
+   "facts": [
+    {
+     "en": "Like Goiânia, the Londrina circuit carries the name of Ayrton Senna.",
+     "nl": "Net als in Goiânia draagt het circuit van Londrina de naam van Ayrton Senna.",
+     "de": "Wie in Goiânia trägt auch die Strecke von Londrina den Namen von Ayrton Senna.",
+     "fr": "Comme celui de Goiânia, le circuit de Londrina porte le nom d'Ayrton Senna.",
+     "es": "Como el de Goiânia, el circuito de Londrina lleva el nombre de Ayrton Senna.",
+     "it": "Come quello di Goiânia, anche il circuito di Londrina porta il nome di Ayrton Senna.",
+     "pl": "Podobnie jak w Goiânii, tor w Londrinie nosi imię Ayrtona Senny.",
+     "ko": "고이아니아처럼 론드리나 서킷도 아일톤 세나의 이름을 달고 있어요.",
+     "ru": "Как и в Гоянии, трасса в Лондрине носит имя Айртона Сенны.",
+     "pt": "Assim como o de Goiânia, o autódromo de Londrina leva o nome de Ayrton Senna."
+    },
+    {
+     "en": "It is a regular stop for Brazilian touring car racing.",
+     "nl": "Het is een vaste stop voor de Braziliaanse toerwagens.",
+     "de": "Sie ist eine feste Station der brasilianischen Tourenwagen.",
+     "fr": "C'est une étape régulière des voitures de tourisme brésiliennes.",
+     "es": "Es una parada fija de los turismos brasileños.",
+     "it": "È una tappa fissa delle turismo brasiliane.",
+     "pl": "To stały przystanek brazylijskich samochodów turystycznych.",
+     "ko": "브라질 투어링카 레이스의 단골 무대예요.",
+     "ru": "Это постоянный этап бразильских кузовных гонок.",
+     "pt": "É parada fixa dos carros de turismo brasileiros."
+    }
+   ]
+  },
+  "campo_grande": {
+   "keys": [
+    "campogrande"
+   ],
+   "facts": [
+    {
+     "en": "The Campo Grande circuit, named after Orlando Moura, lies in Mato Grosso do Sul, in the heart of Brazil.",
+     "nl": "Het circuit van Campo Grande, vernoemd naar Orlando Moura, ligt in Mato Grosso do Sul, in het hart van Brazilië.",
+     "de": "Die Strecke von Campo Grande, benannt nach Orlando Moura, liegt in Mato Grosso do Sul, im Herzen Brasiliens.",
+     "fr": "Le circuit de Campo Grande, qui porte le nom d'Orlando Moura, se trouve dans le Mato Grosso do Sul, au cœur du Brésil.",
+     "es": "El circuito de Campo Grande, que lleva el nombre de Orlando Moura, está en Mato Grosso do Sul, en el corazón de Brasil.",
+     "it": "Il circuito di Campo Grande, intitolato a Orlando Moura, si trova nel Mato Grosso do Sul, nel cuore del Brasile.",
+     "pl": "Tor w Campo Grande, nazwany imieniem Orlanda Moury, leży w stanie Mato Grosso do Sul, w sercu Brazylii.",
+     "ko": "오를란두 모우라의 이름을 딴 캄푸그란지 서킷은 브라질 한가운데 마투그로수두술주에 있어요.",
+     "ru": "Трасса в Кампу-Гранди, названная в честь Орланду Моуры, находится в штате Мату-Гросу-ду-Сул, в самом сердце Бразилии.",
+     "pt": "O autódromo de Campo Grande, que leva o nome de Orlando Moura, fica em Mato Grosso do Sul, no coração do Brasil."
+    }
+   ]
+  },
+  "santa_cruz": {
+   "keys": [
+    "santacruzdosul",
+    "santacruz"
+   ],
+   "facts": [
+    {
+     "en": "Santa Cruz do Sul, in the far south of Brazil, is a regular stop for Stock Car Brasil.",
+     "nl": "Santa Cruz do Sul, in het uiterste zuiden van Brazilië, is een vaste stop voor de Stock Car Brasil.",
+     "de": "Santa Cruz do Sul, im äußersten Süden Brasiliens, ist eine feste Station der Stock Car Brasil.",
+     "fr": "Santa Cruz do Sul, à l'extrême sud du Brésil, est une étape régulière de la Stock Car Brasil.",
+     "es": "Santa Cruz do Sul, en el extremo sur de Brasil, es una parada fija de la Stock Car Brasil.",
+     "it": "Santa Cruz do Sul, nell'estremo sud del Brasile, è una tappa fissa della Stock Car Brasil.",
+     "pl": "Santa Cruz do Sul, na dalekim południu Brazylii, to stały przystanek Stock Car Brasil.",
+     "ko": "브라질 최남단의 산타크루스두술은 스톡카 브라질의 단골 무대예요.",
+     "ru": "Санта-Крус-ду-Сул, на крайнем юге Бразилии, — постоянный этап Stock Car Brasil.",
+     "pt": "Santa Cruz do Sul, no extremo sul do Brasil, é parada fixa da Stock Car Brasil."
+    }
+   ]
+  },
+  "taruma": {
+   "keys": [
+    "taruma"
+   ],
+   "facts": [
+    {
+     "en": "Tarumã, near Porto Alegre, opened in 1970, one of Brazil's first permanent circuits.",
+     "nl": "Tarumã, bij Porto Alegre, ging in 1970 open, een van de eerste vaste circuits van Brazilië.",
+     "de": "Tarumã bei Porto Alegre wurde 1970 eröffnet, eine der ersten permanenten Rennstrecken Brasiliens.",
+     "fr": "Tarumã, près de Porto Alegre, a ouvert en 1970 : l'un des premiers circuits permanents du Brésil.",
+     "es": "Tarumã, cerca de Porto Alegre, abrió en 1970: uno de los primeros circuitos permanentes de Brasil.",
+     "it": "Tarumã, vicino a Porto Alegre, fu aperto nel 1970: uno dei primi circuiti permanenti del Brasile.",
+     "pl": "Tarumã pod Porto Alegre otwarto w 1970 roku; to jeden z pierwszych stałych torów w Brazylii.",
+     "ko": "포르투알레그리 근처의 타루망은 1970년에 문을 연, 브라질 최초의 상설 서킷 중 하나예요.",
+     "ru": "Таруман под Порту-Алегри открыли в 1970 году — одна из первых постоянных трасс Бразилии.",
+     "pt": "Tarumã, perto de Porto Alegre, abriu em 1970: um dos primeiros autódromos permanentes do Brasil."
+    },
+    {
+     "en": "It is known for its fast, flowing corners.",
+     "nl": "Het staat bekend om zijn snelle, vloeiende bochten.",
+     "de": "Sie ist für ihre schnellen, fließenden Kurven bekannt.",
+     "fr": "Il est réputé pour ses virages rapides et fluides.",
+     "es": "Es conocido por sus curvas rápidas y fluidas.",
+     "it": "È noto per le sue curve veloci e scorrevoli.",
+     "pl": "Słynie z szybkich, płynnych zakrętów.",
+     "ko": "빠르고 흐르는 듯한 코너로 유명해요.",
+     "ru": "Она славится быстрыми, плавными поворотами.",
+     "pt": "É conhecido pelas curvas rápidas e fluidas."
+    }
+   ]
+  },
+  "cleveland": {
+   "keys": [
+    "cleveland",
+    "burkelakefront"
+   ],
+   "facts": [
+    {
+     "en": "The Cleveland race ran on the runways of Burke Lakefront Airport, on the shore of Lake Erie.",
+     "nl": "De race van Cleveland werd verreden op de startbanen van Burke Lakefront Airport, aan de oever van het Eriemeer.",
+     "de": "Das Rennen von Cleveland wurde auf den Pisten des Burke Lakefront Airport gefahren, am Ufer des Eriesees.",
+     "fr": "La course de Cleveland se disputait sur les pistes de l'aéroport Burke Lakefront, au bord du lac Érié.",
+     "es": "La carrera de Cleveland se corría en las pistas del aeropuerto Burke Lakefront, a orillas del lago Erie.",
+     "it": "La gara di Cleveland si correva sulle piste dell'aeroporto Burke Lakefront, sulla riva del lago Erie.",
+     "pl": "Wyścig w Cleveland odbywał się na pasach lotniska Burke Lakefront, nad brzegiem jeziora Erie.",
+     "ko": "클리블랜드 레이스는 이리호 기슭의 버크 레이크프런트 공항 활주로에서 열렸어요.",
+     "ru": "Гонка в Кливленде проходила на полосах аэропорта Бёрк-Лейкфронт, на берегу озера Эри.",
+     "pt": "A corrida de Cleveland era disputada nas pistas do aeroporto Burke Lakefront, na beira do lago Erie."
+    },
+    {
+     "en": "It was so wide and open that the drivers could pass almost anywhere.",
+     "nl": "Het was zo breed en open dat de coureurs bijna overal konden inhalen.",
+     "de": "Die Strecke war so breit und offen, dass die Fahrer fast überall überholen konnten.",
+     "fr": "C'était si large et si ouvert que les pilotes pouvaient dépasser presque partout.",
+     "es": "Era tan ancho y abierto que los pilotos podían adelantar casi en cualquier parte.",
+     "it": "Era così largo e aperto che i piloti potevano sorpassare quasi ovunque.",
+     "pl": "Był tak szeroki i otwarty, że kierowcy mogli wyprzedzać niemal wszędzie.",
+     "ko": "너무 넓고 탁 트여서 드라이버들이 거의 어디서든 추월할 수 있었어요.",
+     "ru": "Трасса была такой широкой и открытой, что обгонять можно было почти везде.",
+     "pt": "Era tão larga e aberta que os pilotos podiam ultrapassar quase em qualquer lugar."
+    }
+   ]
+  },
+  "fontana": {
+   "keys": [
+    "fontana",
+    "autoclubspeedway"
+   ],
+   "facts": [
+    {
+     "en": "The speedway at Fontana opened in 1997, on the site of an old steel mill.",
+     "nl": "De speedway van Fontana ging in 1997 open, op de plek van een oude staalfabriek.",
+     "de": "Der Speedway in Fontana wurde 1997 eröffnet, auf dem Gelände eines alten Stahlwerks.",
+     "fr": "Le speedway de Fontana a ouvert en 1997, à l'emplacement d'une ancienne aciérie.",
+     "es": "El speedway de Fontana abrió en 1997, donde antes había una vieja acería.",
+     "it": "Lo speedway di Fontana fu aperto nel 1997, dove prima c'era una vecchia acciaieria.",
+     "pl": "Speedway w Fontanie otwarto w 1997 roku, w miejscu dawnej huty stali.",
+     "ko": "폰태나의 스피드웨이는 1997년 옛 제철소 자리에 문을 열었어요.",
+     "ru": "Спидвей в Фонтане открыли в 1997 году на месте старого сталелитейного завода.",
+     "pt": "O speedway de Fontana abriu em 1997, onde antes havia uma velha siderúrgica."
+    },
+    {
+     "en": "In 2000 Gil de Ferran set a qualifying lap here at more than 388 km/h, a record for a closed course.",
+     "nl": "In 2000 reed Gil de Ferran hier een kwalificatieronde van meer dan 388 km/u, een record op een gesloten circuit.",
+     "de": "2000 fuhr Gil de Ferran hier eine Qualifikationsrunde mit über 388 km/h, ein Rekord auf einer geschlossenen Strecke.",
+     "fr": "En 2000, Gil de Ferran y a bouclé un tour de qualification à plus de 388 km/h, un record sur circuit fermé.",
+     "es": "En 2000 Gil de Ferran dio aquí una vuelta de clasificación a más de 388 km/h, un récord en circuito cerrado.",
+     "it": "Nel 2000 Gil de Ferran fece qui un giro di qualifica a oltre 388 km/h, un record su circuito chiuso.",
+     "pl": "W 2000 roku Gil de Ferran przejechał tu okrążenie kwalifikacyjne z prędkością ponad 388 km/h, rekord na zamkniętym torze.",
+     "ko": "2000년 질 드 페랑이 여기서 시속 388킬로미터가 넘는 예선 랩을 기록했는데, 폐쇄 코스 최고 기록이에요.",
+     "ru": "В 2000 году Жиль де Ферран проехал здесь квалификационный круг быстрее 388 км/ч — рекорд для замкнутой трассы.",
+     "pt": "Em 2000 Gil de Ferran fez aqui uma volta de classificação a mais de 388 km/h, um recorde em circuito fechado."
+    }
+   ]
+  },
+  "gateway": {
+   "keys": [
+    "gateway",
+    "worldwidetechnology"
+   ],
+   "facts": [
+    {
+     "en": "Gateway, in Madison, Illinois, lies just across the Mississippi from St. Louis and its great arch.",
+     "nl": "Gateway, in Madison, Illinois, ligt net over de Mississippi tegenover St. Louis en zijn grote boog.",
+     "de": "Gateway in Madison, Illinois, liegt direkt gegenüber von St. Louis und seinem großen Bogen, auf der anderen Seite des Mississippi.",
+     "fr": "Gateway, à Madison dans l'Illinois, se trouve juste de l'autre côté du Mississippi, face à Saint-Louis et à sa grande arche.",
+     "es": "Gateway, en Madison, Illinois, está justo al otro lado del Misisipi, frente a San Luis y su gran arco.",
+     "it": "Gateway, a Madison nell'Illinois, si trova proprio di fronte a St. Louis e al suo grande arco, dall'altra parte del Mississippi.",
+     "pl": "Gateway w Madison w stanie Illinois leży tuż za Missisipi, naprzeciwko St. Louis i jego wielkiego łuku.",
+     "ko": "일리노이주 매디슨의 게이트웨이는 미시시피강 건너편, 세인트루이스와 그 거대한 아치 바로 맞은편에 있어요.",
+     "ru": "Гейтвей в Мэдисоне, штат Иллинойс, стоит прямо через Миссисипи от Сент-Луиса и его огромной арки.",
+     "pt": "Gateway, em Madison, Illinois, fica bem do outro lado do Mississippi, de frente para St. Louis e seu grande arco."
+    }
+   ]
+  },
+  "virginia": {
+   "keys": [
+    "virginia"
+   ],
+   "facts": [
+    {
+     "en": "Virginia International Raceway first opened in 1957, closed in 1974 and came back to life in 2000.",
+     "nl": "Virginia International Raceway ging in 1957 open, sloot in 1974 en kwam in 2000 weer tot leven.",
+     "de": "Virginia International Raceway wurde 1957 eröffnet, 1974 geschlossen und im Jahr 2000 wiederbelebt.",
+     "fr": "Le Virginia International Raceway a ouvert en 1957, fermé en 1974, et repris vie en 2000.",
+     "es": "El Virginia International Raceway abrió en 1957, cerró en 1974 y volvió a la vida en 2000.",
+     "it": "Il Virginia International Raceway aprì nel 1957, chiuse nel 1974 e tornò in vita nel 2000.",
+     "pl": "Virginia International Raceway otwarto w 1957 roku, zamknięto w 1974, a w 2000 roku tor wrócił do życia.",
+     "ko": "버지니아 인터내셔널 레이스웨이는 1957년에 문을 열었다가 1974년에 닫았고, 2000년에 다시 살아났어요.",
+     "ru": "Virginia International Raceway открыли в 1957 году, закрыли в 1974-м и вернули к жизни в 2000-м.",
+     "pt": "O Virginia International Raceway abriu em 1957, fechou em 1974 e voltou à vida em 2000."
+    },
+    {
+     "en": "The Climbing Esses go uphill at high speed: some of the most thrilling corners in America.",
+     "nl": "De Climbing Esses gaan met hoge snelheid bergop: een paar van de spannendste bochten van Amerika.",
+     "de": "Die Climbing Esses führen mit hohem Tempo bergauf: einige der aufregendsten Kurven Amerikas.",
+     "fr": "Les Climbing Esses montent à grande vitesse : quelques-uns des virages les plus grisants d'Amérique.",
+     "es": "Las Climbing Esses suben a gran velocidad: algunas de las curvas más emocionantes de América.",
+     "it": "Le Climbing Esses salgono ad alta velocità: alcune delle curve più emozionanti d'America.",
+     "pl": "Climbing Esses prowadzą pod górę z dużą prędkością: to jedne z najbardziej emocjonujących zakrętów w Ameryce.",
+     "ko": "클라이밍 에스는 빠른 속도로 오르막을 오르는, 미국에서 가장 짜릿한 코너 중 하나예요.",
+     "ru": "Climbing Esses идут в гору на высокой скорости: одни из самых захватывающих поворотов Америки.",
+     "pt": "Os Climbing Esses sobem em alta velocidade: algumas das curvas mais emocionantes da América."
+    }
+   ]
+  }
+ }
+}

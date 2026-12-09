@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Simulatietest van de destructie-modus (DestructionScorer), de rally-modus (RallyStageTracker)
+       en de pakketten van BeamNG (PCB3), DiRT Rally 2.0 en Richard Burns Rally. Draaien vanuit App:
+       dotnet run (project tools\modes-sim\ModesSim) -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>$(PitCrewToolFramework)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\PitCrew.Core\PitCrew.Core.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Checks the bug report pipeline without a server: log redaction, reading the end of huge logs,
+       the JSON that goes over the wire (a fake HTTP handler plays the server), the zip export,
+       the pending-crash file and that every language has every bug.* string.
+       Run from App: dotnet run, with the project tools\bug-report-test\BugReportTest
+       Add the argument render (two dashes in front) plus a file name to draw the real report window
+       to a PNG, for a look at the layout without starting the whole app.
+       The API client logs through AppLog; PITCREW_LOG_DIR sends that to a temp folder, so the tests neither
+       write to nor rotate the real %LocalAppData%\PitCrew\sync.log. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\PitCrew.Core\PitCrew.Core.csproj" />
+    <ProjectReference Include="..\..\..\PitCrew.Services\PitCrew.Services.csproj" />
+    <ProjectReference Include="..\..\..\PitCrew.App\PitCrew.App.csproj" />
+  </ItemGroup>
+</Project>

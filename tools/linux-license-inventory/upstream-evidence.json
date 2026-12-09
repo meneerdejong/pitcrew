@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "entries": [
+    {
+      "package": "IPNetwork2/2.1.2",
+      "archiveSha256": "13aa66191d64edc113ba087611646d764b27ce591d61fe2ce01496236ca84e3b",
+      "nuspecSha256": "433b708977650bf0b6f7ea796f5bfba53a9b1cdb4603b73b075134a76f46a110",
+      "asset": "lib/netstandard1.3/System.Net.IPNetwork.dll",
+      "assetSha256": "14c9961d11769ecbb0ba3b2b8ab18eb8939bf62b2645298ac9f9314d7e932039",
+      "text": "upstream/IPNetwork2-2.1.2.txt",
+      "textSha256": "3008cd3226731b919830bb984856ff5f19f3beb1bff2ab062a07b4fb21965feb",
+      "sourceRevision": "09614c5d334751f3f4a75872a3f6760c33ccff93",
+      "sourceUrl": "https://raw.githubusercontent.com/lduchosal/ipnetwork/09614c5d334751f3f4a75872a3f6760c33ccff93/LICENSE",
+      "basis": "NuSpec links to the project; upstream 2.1.2 tag resolves to this commit. The binary was not independently rebuilt from it."
+    },
+    {
+      "package": "Makaretu.Dns.Multicast/0.27.0",
+      "archiveSha256": "07ff5821436699b8e3c9ea90744daa5a5aff28269a7058192ab86f4b01044794",
+      "nuspecSha256": "60e1b40d424a1928c343a727153625fd291360c1d9ff0c2baea99f9d7da213e4",
+      "asset": "lib/netstandard2.0/Makaretu.Dns.Multicast.dll",
+      "assetSha256": "023391027c668e58b1ffdf2c37448121979d01c3e2722e697bedcd6819837e8e",
+      "text": "upstream/Makaretu.Dns.Multicast-0.27.0.txt",
+      "textSha256": "37920e72b0c28aa74ad0eb9b37814a69d44614eb1991c0f1cd7e6caad735d7ad",
+      "sourceRevision": "b9f2f8158052568a19d09536179ceaf5cae9b23e",
+      "sourceUrl": "https://raw.githubusercontent.com/richardschneider/net-mdns/b9f2f8158052568a19d09536179ceaf5cae9b23e/LICENSE",
+      "basis": "NuSpec links to the project; upstream v0.27.0 tag resolves to this commit. The binary was not independently rebuilt from it."
+    },
+    {
+      "package": "Makaretu.Dns/2.0.1",
+      "archiveSha256": "cde20a0a8bf827aaca7db82caded211035681721d51acad101ffe2cd9a93cad0",
+      "nuspecSha256": "a13ed84b0a4ff02eda1367b358f5ff5def395a4884bac1cbbf18b056bffe4217",
+      "asset": "lib/netstandard2.0/Makaretu.Dns.dll",
+      "assetSha256": "a5060d45f711f01fe1dff20568aabdc1014c5b843be15383ee40ccd4f88e147a",
+      "text": "upstream/Makaretu.Dns-2.0.1.txt",
+      "textSha256": "37920e72b0c28aa74ad0eb9b37814a69d44614eb1991c0f1cd7e6caad735d7ad",
+      "sourceRevision": "701463d2091e6d98d4cc4490abb0e0ead8ae2985",
+      "sourceUrl": "https://raw.githubusercontent.com/richardschneider/net-dns/701463d2091e6d98d4cc4490abb0e0ead8ae2985/LICENSE",
+      "basis": "NuSpec references this repository and commit; that metadata does not independently verify the binary."
+    },
+    {
+      "package": "SocketIO.Serializer.SystemTextJson/3.1.1",
+      "archiveSha256": "eb0da49f80bf5f9d1620fb73463a261b5043385a5c0ec81b6f5a2beca9751936",
+      "nuspecSha256": "a408d9ea1b53c1d04ad1ac63797d15a07ae28bc769ce1a30a47c3d11f1ad812b",
+      "asset": "lib/netstandard2.0/SocketIO.Serializer.SystemTextJson.dll",
+      "assetSha256": "03ddc08cdf50f6459342190b5c420aa34593b30a8bef6bdb151f9a0b6da99178",
+      "text": "upstream/SocketIO.Serializer.SystemTextJson-3.1.1.txt",
+      "textSha256": "e97ff25fc8529385c2a1a12a3a780f07322c32d95f2b00b5a277e7855a900fb8",
+      "sourceRevision": "e1420af21cef3eab9df5bbd7e89c835c5f679ee1",
+      "sourceUrl": "https://raw.githubusercontent.com/doghappy/socket.io-client-csharp/e1420af21cef3eab9df5bbd7e89c835c5f679ee1/LICENSE",
+      "basis": "Serializer NuSpec has no source link; the related SocketIOClient package names the project and the v3.1.1 source project declares this version. The binary was not independently rebuilt."
+    },
+    {
+      "package": "Common.Logging.Core/3.4.1",
+      "archiveSha256": "5e167886779fc6311c426e8bb3f3853d908338d16cea3fed33d08a400f03081a",
+      "nuspecSha256": "f9197049305ff7b283f253d51da78b96418e55ce78cbb5ea888f522db6e09cc4",
+      "asset": "lib/netstandard1.0/Common.Logging.Core.dll",
+      "assetSha256": "3757adbaf8ab360e9b3c135af64fad025329f0648bacb8076ac66a3eeddbd10a",
+      "text": "upstream/Common.Logging-3.4.1.txt",
+      "textSha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
+      "sourceRevision": "8f8a3ac5bf3fba04e8962abaf8668d31897a2363",
+      "sourceUrl": "https://raw.githubusercontent.com/net-commons/common-logging/8f8a3ac5bf3fba04e8962abaf8668d31897a2363/license.txt",
+      "basis": "NuSpec names the upstream project; its 3.4.1.GA tag resolves to this commit. The binary was not independently rebuilt."
+    },
+    {
+      "package": "Common.Logging/3.4.1",
+      "archiveSha256": "d7179b9736214022af794bfacfc675ec3a753fa28a751f311b2925eeda6a6d07",
+      "nuspecSha256": "bd3deeb27415fd1117dcae464b38476f0c6476099b5517c92a9c9ef29114c53f",
+      "asset": "lib/netstandard1.3/Common.Logging.dll",
+      "assetSha256": "cfaa8a06f5afac6f7f5825f5ac74f50ee2ca869c131e09377bbcc464ee21c0b2",
+      "text": "upstream/Common.Logging-3.4.1.txt",
+      "textSha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
+      "sourceRevision": "8f8a3ac5bf3fba04e8962abaf8668d31897a2363",
+      "sourceUrl": "https://raw.githubusercontent.com/net-commons/common-logging/8f8a3ac5bf3fba04e8962abaf8668d31897a2363/license.txt",
+      "basis": "NuSpec names the upstream project; its 3.4.1.GA tag resolves to this commit. The binary was not independently rebuilt."
+    },
+    {
+      "package": "SimpleBase/1.3.1",
+      "archiveSha256": "16d44871f2d85f151fb4486af241e034d91a85d7ba16fda13d519935ecc25b56",
+      "nuspecSha256": "9237da65f9c124c415de6147fdfb0a55c5d8dfd75b90a0599427477c77c2f3e6",
+      "asset": "lib/netstandard1.3/SimpleBase.dll",
+      "assetSha256": "72b1b02ee7ac700a212216ff5261f1ee5b04cabd5ed56b4e620579c9d7075e10",
+      "text": "upstream/SimpleBase-1.3.1.txt",
+      "textSha256": "00d7839fe77ff1e115765e6a473ff45a49e7c1607bc5fd9e2dda045ada997bc0",
+      "sourceRevision": "fa6e85e7f967601ba5844ef10600bb0fc6656859",
+      "sourceUrl": "https://raw.githubusercontent.com/ssg/SimpleBase/fa6e85e7f967601ba5844ef10600bb0fc6656859/LICENSE.txt",
+      "basis": "NuSpec links to the project; this source commit explicitly declares version 1.3.1. There is no matching tag or independently rebuilt binary."
+    }
+  ]
+}

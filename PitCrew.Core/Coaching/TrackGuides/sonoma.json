@@ -1,0 +1,22 @@
+{
+  "track": "Sonoma Raceway",
+  "games": {"ams2": [], "ac": [], "acc": [], "lmu": [], "iracing": ["Sonoma Raceway"]},
+  "length_km": 4.0,
+  "character": "Hilly with uphill braking zones and blind crests; many corners need only a light brake (5-10%) to put weight on the front and point the car, not to slow it. Brake soft and trail long rather than late and hard (the car understeers uphill). Several places allow cutting sand inside the gold line without an off-track. Corner numbers are approximate.",
+  "corners": [
+    {"n": 1, "name": "Turns 1-2", "kind": "uphill left kink then right", "brake": "stage 1: when the blue cones on the left are out of sight, a light ~10% brake while still turning left, to get the car fully left uphill; stage 2: brake harder up to the kerb for the right",
+     "apex": "you can cut the sand where the gold line meets it; mount the kerb, arrive near mid-track", "exit": "touch the kerb with the right tyres while putting the power down"},
+    {"n": 3, "name": "Turn 3", "kind": "uphill hop braking zone", "brake": "open up to the right (cutting the sand is allowed); brake when you feel the nose drop into the compression at the kink in the gold line (feel / force feedback)",
+     "apex": "brake only to point the car left, reach the top of the gold line on the left; then a blip of throttle, brake again, throttle out"},
+    {"n": 4, "name": "Turn 4", "kind": "corner after a hidden kerb", "brake": "when the windscreen wiper covers the start of the exit kerb (your eyes are already in the corner)",
+     "apex": "cut the S a bit to carry speed; turn right very close to the wall", "exit": "a wider exit is fine"},
+    {"n": 7, "name": "Hairpin (Turn 7)", "kind": "slow corner with lots of room on the left", "brake": "a few metres after the wall ends, straight, close to the left wall (right tyres on the gold line)",
+     "apex": "very late apex: slow in, fast out; barely kiss the kerb, don't go over it (it delays the throttle)", "exit": "important: power down smoothly to 100% - a straight and a flat corner follow"},
+    {"n": 8, "name": "Esses (Turns 8-9)", "kind": "fast direction changes", "brake": "flat and over the kerbs; then light taps close to the left kerb (10%, then 5%) only to rotate", "exit": "power down, all the track"},
+    {"n": 10, "name": "Fast corner (Turn 10)", "kind": "fast left", "brake": "at the end of the kerb on the left: minimum pressure, trail long",
+     "apex": "a little sand on the inside tyres is not an off-track", "exit": "carries a lot of speed"},
+    {"n": 11, "name": "Final hairpin (Turn 11)", "kind": "slow corner before the straight", "brake": "peak pressure at the cone on the left (start just before), straight and close to the white wall on the left",
+     "apex": "turn in still trailing the brake", "exit": "power, very close to the yellow-blue tyres on the right; a tight line gives a good exit"}
+  ],
+  "summary": "Light brakes to point the car uphill, soft trail braking, late apex at the hairpin, flat through the esses, peak brake at the cone into the last corner."
+}

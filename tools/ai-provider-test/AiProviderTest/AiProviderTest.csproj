@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Checks the AI provider layer (AiChatService + AiModelCatalog) without real API keys:
+       a fake HTTP handler plays the providers, so the tests see exactly what would be sent.
+       Run from App: dotnet run, project tools\ai-provider-test\AiProviderTest.
+       Add the argument "live" (two dashes in front) to also read OpenRouter's public model catalogue. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>$(PitCrewToolFramework)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\PitCrew.Core\PitCrew.Core.csproj" />
+    <ProjectReference Include="..\..\..\PitCrew.Services\PitCrew.Services.csproj" />
+    <!-- The Codex CLI provider's tests run the real MCP server against a stand-in for Codex: both are built next to the tests -->
+    <ProjectReference Include="..\..\..\PitCrew.Mcp\PitCrew.Mcp.csproj" />
+    <ProjectReference Include="..\..\codex-fake\CodexFake\CodexFake.csproj" />
+  </ItemGroup>
+</Project>

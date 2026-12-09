@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>$(PitCrewToolFramework)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../PitCrew.Core/PitCrew.Core.csproj" />
+    <Compile Include="../../PitCrew.Core/SharedMemory/Lmu/LmuFrameParser.cs" Link="Source/LmuFrameParser.cs" />
+    <Compile Include="../../PitCrew.Core/SharedMemory/Lmu/LmuLayout.g.cs" Link="Source/LmuLayout.g.cs" />
+    <Compile Include="../../PitCrew.Core/SharedMemory/RaceRoom/RaceRoomFrameParser.cs" Link="Source/RaceRoomFrameParser.cs" />
+    <Compile Include="../../PitCrew.Core/SharedMemory/RaceRoom/R3eNative.cs" Link="Source/R3eNative.cs" />
+  </ItemGroup>
+</Project>

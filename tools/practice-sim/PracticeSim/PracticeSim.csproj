@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Drives the real CoachingEngine with made-up laps to check how a session is practised (CoachingEngine.Practice,
+       Docs/research/driving-coaching.md §10.5-10.7): the 90% stint, race-ready, Carlo's calmer and sharper car and the
+       ownership prompt after a race. Run from App: dotnet run, project tools/practice-sim/PracticeSim -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>$(PitCrewToolFramework)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\PitCrew.Core\PitCrew.Core.csproj" />
+    <ProjectReference Include="..\..\..\PitCrew.Services\PitCrew.Services.csproj" />
+  </ItemGroup>
+</Project>

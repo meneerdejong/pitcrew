@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    PaintBooth Helper: het kleine programma voor mensen die PaintBooth zonder PitCrew willen gebruiken. Een icoontje bij de klok,
+    en op 127.0.0.1:4590 dezelfde PaintBoothServer als in PitCrew. Bewust NIET aan PitCrew.Services gekoppeld (dat trekt audio,
+    SIP, OpenVR enz. mee): alleen de vier PaintBooth-bestanden worden meegecompileerd, plus een klein AppLog-vervangertje.
+
+    Bouwen: dotnet publish -c Release  (geeft een enkel zelfstandig .exe, zie de publish-instellingen hieronder).
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>PaintBoothHelper</AssemblyName>
+    <RootNamespace>PaintBoothHelper</RootNamespace>
+    <Version>0.8.9</Version>
+    <Product>PaintBooth Helper</Product>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\PitCrew.Services\PaintBooth\*.cs" LinkBase="PaintBooth" />
+    <!-- The painter itself (the web build of PaintBooth), served by the helper at http://127.0.0.1:4590/.
+         Refresh with "node tools/publish-web.mjs" in the LiveriePaint app folder. -->
+    <EmbeddedResource Include="web\**\*" LogicalName="web/%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+</Project>

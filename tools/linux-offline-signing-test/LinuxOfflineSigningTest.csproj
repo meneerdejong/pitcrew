@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../PitCrew.Services/Desktop/LinuxDurability.cs" Link="LinuxDurability.cs" />
+    <Compile Include="../linux-offline-signing/OfflineSigner.cs" Link="OfflineSigner.cs" />
+    <Compile Include="../../PitCrew.Services/Desktop/LinuxSignedRelease.cs" Link="LinuxSignedRelease.cs" />
+    <Compile Include="../../PitCrew.Services/Desktop/LinuxSignedChannel.cs" Link="LinuxSignedChannel.cs" />
+    <Compile Include="../../PitCrew.Services/Desktop/LinuxReleaseArchivePolicy.cs" Link="LinuxReleaseArchivePolicy.cs" />
+    <Compile Include="../../PitCrew.Services/Desktop/LinuxStrictGzipStream.cs" Link="LinuxStrictGzipStream.cs" />
+    <Compile Remove="Baseline/**/*.cs" />
+    <ProjectReference Include="Baseline/SignerFixture.csproj" ReferenceOutputAssembly="false" />
+  </ItemGroup>
+  <Target Name="CopySignerFixture" AfterTargets="Build">
+    <Copy SourceFiles="$(MSBuildThisFileDirectory)Baseline/bin/$(Configuration)/net10.0/PitCrew.Linux.dll" DestinationFiles="$(OutDir)signer-baseline-fixture.dll" />
+  </Target>
+</Project>

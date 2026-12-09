@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>PitCrew</AssemblyName>
+    <RootNamespace>PitCrew.App</RootNamespace>
+    <ApplicationIcon>pitcrew.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PitCrew.Core\PitCrew.Core.csproj" />
+    <ProjectReference Include="..\PitCrew.Services\PitCrew.Services.csproj" />
+    <!-- The AI coach tools as an MCP server for the Codex CLI provider (Ai/CodexCli): built and copied next to PitCrew.exe -->
+    <ProjectReference Include="..\PitCrew.Mcp\PitCrew.Mcp.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- PaintBooth in the dashboard: the painter is a web page, shown in WebView2 (the runtime ships with Windows 10/11). -->
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4258.31" />
+    <!-- Quiz signs: most are SVG, which WPF cannot draw by itself. -->
+    <PackageReference Include="SharpVectors.Wpf" Version="1.8.4" />
+    <!-- The painter itself (the web build of PaintBooth), served by the app's helper at http://127.0.0.1:4590/: the same files
+         as the standalone PaintBooth Helper. Refresh with "node tools/publish-web.mjs" in LiveriePaint/app. -->
+    <EmbeddedResource Include="..\tools\PaintBoothHelper\web\**\*" LogicalName="web/%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+</Project>

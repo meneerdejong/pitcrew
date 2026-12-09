@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- Plain net10.0: Core needs nothing of Windows' own, so the same build serves the Windows app and the Linux one
+         (Docs/LINUX-SUPPORT.md). A Windows-only call must sit behind OperatingSystem.IsWindows(), or it's a build error. -->
+    <TargetFramework>net10.0</TargetFramework>
+    <WarningsAsErrors>$(WarningsAsErrors);CA1416</WarningsAsErrors>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+
+  <ItemGroup>
+    <!--
+      TrackDatabase en LiveryDatabase lezen allebei uit <AppContext.BaseDirectory>/Data.
+      In de bronboom staan de bestanden onder Championship/Data, dus Link zet ze in de
+      uitvoer op de plek waar de code ze zoekt. Zonder die Link belanden ze in
+      Championship/Data naast de dll en vindt niemand ze - stil, want beide databases
+      geven een lege lijst terug als het bestand er niet is.
+    -->
+    <None Update="Championship/Data/ams2_tracks.psv">
+      <Link>Data/ams2_tracks.psv</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <!-- Liverynamen moeten EXACT overeenkomen met AMS2, anders negeert het spel de coureur. -->
+    <None Update="Championship/Data/ams2_liveries.psv">
+      <Link>Data/ams2_liveries.psv</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <!-- The AI drivers per language (names, roles, stories), read by SeedData.GetInitialDrivers. -->
+    <EmbeddedResource Include="Championship/ai_rosters.json" LogicalName="PitCrew.Core.ai_rosters.json" />
+    <!-- Career mode: the ladder of classes (Career.cs). -->
+    <EmbeddedResource Include="Championship/career_ladder.json" LogicalName="PitCrew.Core.career_ladder.json" />
+    <!-- Corner-by-corner track guides from Docs/research/track-guides (TrackGuides.cs), context for the AI coaches. -->
+    <EmbeddedResource Include="Coaching/TrackGuides/*.json" LogicalName="PitCrew.Core.TrackGuides.%(Filename).json" />
+    <!-- The corner notes Jack speaks (brake, apex, exit, mistakes) in the other nine languages (TrackGuides.Note). -->
+    <EmbeddedResource Include="Coaching/TrackGuides/i18n/*.json" LogicalName="PitCrew.Core.TrackGuides.i18n.%(Filename).json" />
+    <!-- A few pieces of history per circuit in every language, for Fred and Ed in a quiet spell (TrackHistory.cs). -->
+    <EmbeddedResource Include="Coaching/TrackHistory/track_history.json" LogicalName="PitCrew.Core.TrackHistory.json" />
+    <!-- What every car holds in every game, measured over all PitCrew drivers (CarLimits.cs): the copy of the archive's
+         derived/car-limits/car-limits.app.json the app ships with (Server/tools/archive/car_limits.py makes it). -->
+    <EmbeddedResource Include="Coaching/CarLimits/car_limits.json" LogicalName="PitCrew.Core.car_limits.json" />
+  </ItemGroup>
+
+</Project>

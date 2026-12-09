@@ -1,0 +1,17 @@
+# Signed Linux package download: isolated fixture
+
+```sh
+dotnet run --project tools/linux-signed-download-test/LinuxSignedDownloadTest.csproj -c Debug
+```
+
+The fixture compiles the actual signed-channel, signature-verifier and manual download Services sources. It uses a temporary P-256 key only in memory, fake HTTP handlers and a private temporary directory of synthetic files. It does not contact a server, create a real release key, touch a user installation or launch PitCrew. The helper is **not connected to the product UI** and does not install anything or fall back to the existing unsigned downloader.
+
+The caller supplies an already verified `LinuxSignedChannelOffer`, a current public-key-set provider, a clock, installed-version provider and a cooperating synchronous publication guard. The original signed metadata is revalidated before the request, after streaming and inside the guard immediately before the final no-overwrite move. Under the same guard, the caller must serialize profile switches, trusted-key changes and installed-version changes. Cancellation is checked inside the guard, but cancellation or key changes after that check and changes by non-cooperating code cannot be excluded. The guard must invoke its action at most once synchronously, and return `true` exactly if it completed the action. Revocation immediately after the guard or later modification by a process with the same user ID remain possible. An installer must independently authenticate the exact stable bytes it uses.
+
+The endpoint and archive URL are fixed/derived by the signed-channel component. The public download entry creates its own handler with redirects, cookies and default credentials disabled; the internal fixture entry accepts only a test-supplied client. The helper requires an absolute destination directory, refuses pre-existing files, directories and symlinks, creates an owner-only temporary file, bounds the entire stream to signed size + 1, and checks the signed length and SHA-256 before an exclusive final move. A signed `Content-Length` mismatch is rejected before reading; an absent length is permitted. The fixture uses private temporary paths and tests a destination appearing before the move.
+
+The public test-contract limits are two hours total and 30 seconds each for response headers and read inactivity. The total deadline bounds cooperative asynchronous operations; it **cannot preempt** synchronous disk flush, the publication guard, trust/clock/version providers or a progress callback. These values are not a final product policy, and slow networks, disk errors and memory exhaustion need further practical evaluation. The final move and file flush are not a power-loss durability guarantee for the parent directory.
+
+If a broken guard moves the file and then returns false, throws or invokes its action twice, the helper reports `LinuxSignedPublicationUncertainException`. It does not delete the destination: another process could have replaced it, and safely reconciling it requires the caller to inspect/reverify. With a correctly cooperating guard, validation failure, profile refusal or cancellation before the move cleans up the temporary file; a crash or unremovable file can still leave one behind. The helper cannot prove that a guard is well behaved.
+
+This fixture does not provision trusted keys, a trusted clock, key rotation/revocation, durable version/hash high-water state, safe archive extraction, a launcher or an automatic updater. It tests a handoff primitive, not public release readiness.

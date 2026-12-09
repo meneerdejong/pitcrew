@@ -1,0 +1,20 @@
+{
+  "track": "Cadwell Park",
+  "games": {"ams2": ["Cadwell"], "ac": [], "acc": [], "lmu": []},
+  "length_km": 3.5,
+  "character": "One of the narrowest circuits in the UK, hilly, with blind brows; you need to be precise. Short source: a two-minute real-car lap (no braking references).",
+  "corners": [
+    {"n": 1, "name": "Coppice", "kind": "fast right", "brake": "just a dab in most cars; light low-powered cars may take it flat"},
+    {"n": 2, "name": "Charlies", "kind": "long left onto the back straight", "brake": "over the brow, get the car to the outside", "apex": "drop the car onto the kerb",
+     "exit": "a really clean exit: the back straight is long and uphill"},
+    {"n": 3, "name": "Park", "kind": "downhill right", "brake": "steep and downhill: finish the braking before turn-in", "apex": "the inside kerb", "exit": "tightens a little on exit"},
+    {"n": 4, "name": "Chris Curve", "kind": "left", "apex": "front-drive cars wash out: modulate the throttle", "exit": "set the car up for the Gooseneck"},
+    {"n": 5, "name": "The Gooseneck", "kind": "right-left over a crest", "apex": "fling it right then left - all timing; turn left at the end of the kerb"},
+    {"n": 6, "name": "Mansfield", "kind": "left", "apex": "an early turn-in; tighter than you think", "exit": "tends to wash out; leave yourself some room"},
+    {"n": 7, "name": "The Mountain", "kind": "steep uphill kink", "apex": "close to the left, cut it", "exit": "don't lose momentum up the hill"},
+    {"n": 8, "name": "Hall Bends", "kind": "right-left-right", "brake": "don't go too fast into the first right or you lose momentum for the left and right after", "apex": "the setup into the first right is everything"},
+    {"n": 9, "name": "Hairpin", "kind": "tightest right", "gear": "1 or 2", "brake": "get the car stopped"},
+    {"n": 10, "name": "Barn", "kind": "final corner onto the main straight", "apex": "turn in a little earlier than you think and hook the inside kerb", "exit": "a clean exit onto the straight"}
+  ],
+  "summary": "Clean exit out of Charlies for the uphill straight; brake early into the steep Park; time the Gooseneck flick; momentum up the Mountain and through Hall Bends; early turn-in at Barn."
+}

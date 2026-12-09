@@ -1,0 +1,6 @@
+!/bin/
+/bin/*
+!/bin/linux-x64/
+/bin/linux-x64/*
+!/bin/linux-x64/pitcrew-vr-host
+!/bin/linux-x64/libopenvr_api.so

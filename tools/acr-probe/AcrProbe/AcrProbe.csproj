@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Leest de shared memory van Assetto Corsa Rally (ACC-indeling, Local\acpmf_*) alleen uit. Draaien vanuit App:
+       dotnet run project tools\acr-probe\AcrProbe -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>$(PitCrewToolFramework)</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- replay: een opname door AcrSharedMemoryReader.Map en de RallyStageTracker halen, zoals de app dat doet. -->
+    <ProjectReference Include="..\..\..\PitCrew.Core\PitCrew.Core.csproj" />
+  </ItemGroup>
+</Project>

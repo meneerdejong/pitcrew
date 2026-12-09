@@ -1,0 +1,101 @@
+{
+  "1": {
+    "apex": {
+      "nl": "een van de engste bochten: eerst iets naar links, blijf wat aan de binnenkant, en weer vol gas",
+      "de": "eine der furchteinflößendsten Kurven: erst etwas nach links, ein wenig innen bleiben, dann wieder Vollgas",
+      "fr": "un des virages les plus effrayants : un peu à gauche d'abord, reste un peu à l'intérieur, puis à fond",
+      "es": "una de las curvas que más impone: primero un poco a la izquierda, mantente algo por dentro y vuelve a fondo",
+      "it": "una delle curve più impressionanti: prima un po' a sinistra, resta un po' all'interno, poi di nuovo pieno gas",
+      "pl": "jeden z najstraszniejszych zakrętów: najpierw trochę w lewo, trzymaj się nieco wewnątrz i z powrotem pełny gaz",
+      "ko": "가장 무서운 코너 중 하나: 먼저 살짝 왼쪽, 안쪽을 조금 유지하고 다시 풀 스로틀",
+      "ru": "один из самых страшных поворотов: сначала чуть влево, держись немного внутри и снова газ в пол",
+      "pt": "uma das curvas mais assustadoras: primeiro um pouco para a esquerda, fique um pouco por dentro e volte ao acelerador total",
+      "ja": "最も怖いコーナーの一つ。まず少し左へ、やや内側に残り、再び全開にします"
+    }
+  },
+  "2": {
+    "brake": {
+      "nl": "hier ligt veel tijd: rem echt hard", "de": "hier liegt viel Zeit: brems richtig hart", "fr": "beaucoup de temps ici : freine vraiment fort",
+      "es": "aquí hay mucho tiempo: frena muy fuerte", "it": "qui c'è tanto tempo: frena davvero forte", "pl": "tu jest dużo czasu: hamuj naprawdę mocno",
+      "ko": "여기서 시간이 많이 걸려요: 정말 세게 브레이킹하세요", "ru": "здесь много времени: тормози по-настоящему сильно", "pt": "tem muito tempo aqui: freie forte de verdade",
+      "ja": "ここには多くのタイムがあります。しっかり強くブレーキ"
+    },
+    "apex": {
+      "nl": "vol over de eerste kerb, dan een beetje naar links; de kerbs zijn slecht voor de banden",
+      "de": "voll über den ersten Curb, dann etwas nach links; die Curbs setzen den Reifen zu",
+      "fr": "franchement sur le premier vibreur, puis un peu à gauche ; les vibreurs abîment les pneus",
+      "es": "de lleno sobre el primer piano y luego un poco a la izquierda; los pianos castigan los neumáticos",
+      "it": "dritto sul primo cordolo, poi un po' a sinistra; i cordoli rovinano le gomme",
+      "pl": "prosto po pierwszej tarce, potem trochę w lewo; tarki niszczą opony",
+      "ko": "첫 번째 연석을 확실히 넘고 살짝 왼쪽으로; 연석은 타이어를 상하게 해요",
+      "ru": "смело через первый поребрик, потом чуть влево; поребрики бьют по шинам",
+      "pt": "em cheio na primeira zebra, depois um pouco à esquerda; as zebras castigam os pneus",
+      "ja": "最初の縁石を大きく越え、次に少し左へ。縁石はタイヤに負担をかけます"
+    },
+    "exit": {
+      "nl": "vol gas door de laatste rechter", "de": "voll durch die letzte Rechtskurve", "fr": "à fond dans le dernier droite", "es": "a fondo por la última derecha",
+      "it": "in pieno nell'ultima destra", "pl": "pełny gaz w ostatnim prawym", "ko": "마지막 오른쪽 코너는 풀 스로틀", "ru": "в пол через последний правый", "pt": "de pé embaixo na última direita",
+      "ja": "最後の右を全開で抜けます"
+    }
+  },
+  "4": {
+    "apex": {
+      "nl": "een klein beetje gas los om de neus erin te krijgen; de auto beweegt, houd hem rustig",
+      "de": "kurz etwas vom Gas, um die Front reinzubekommen; das Auto bewegt sich, halt es ruhig",
+      "fr": "un petit lever pour faire rentrer l'avant ; la voiture bouge, garde-la calme",
+      "es": "un pequeño levantamiento para meter el morro; el coche se mueve, mantenlo tranquilo",
+      "it": "un piccolo rilascio per far entrare il muso; la macchina si muove, tienila calma",
+      "pl": "małe odjęcie gazu, żeby wprowadzić przód; auto pracuje, trzymaj je spokojnie",
+      "ko": "앞을 넣으려고 살짝 가속을 풀어요; 차가 움직이니 침착하게 잡아요",
+      "ru": "немного сбрось газ, чтобы занести перед; машина гуляет, держи её спокойно",
+      "pt": "tire um pouco o pé para colocar a frente; o carro se mexe, mantenha-o calmo",
+      "ja": "ノーズを入れるため少しアクセルを戻します。車が動くので落ち着かせます"
+    }
+  },
+  "5": {
+    "apex": {
+      "nl": "let op de binnenkerb", "de": "Vorsicht mit dem inneren Curb", "fr": "attention au vibreur intérieur", "es": "cuidado con el piano interior",
+      "it": "attento al cordolo interno", "pl": "uważaj na wewnętrzną tarkę", "ko": "안쪽 연석 조심하세요", "ru": "осторожно с внутренним поребриком", "pt": "cuidado com a zebra interna",
+      "ja": "内側縁石に注意"
+    },
+    "exit": {
+      "nl": "meteen weer vol gas", "de": "sofort wieder Vollgas", "fr": "tout de suite à fond", "es": "enseguida a fondo otra vez", "it": "subito di nuovo pieno gas",
+      "pl": "od razu znowu pełny gaz", "ko": "바로 다시 풀 스로틀", "ru": "сразу снова газ в пол", "pt": "volte logo ao acelerador total",
+      "ja": "すぐに再び全開"
+    }
+  },
+  "6": {
+    "apex": {
+      "nl": "vol gas in de zesde", "de": "voll im sechsten Gang", "fr": "à fond en sixième", "es": "a fondo en sexta", "it": "in pieno in sesta",
+      "pl": "pełny gaz na szóstce", "ko": "6단 풀 스로틀", "ru": "в пол на шестой", "pt": "de pé embaixo em sexta",
+      "ja": "6速で全開"
+    }
+  },
+  "7": {
+    "brake": {
+      "nl": "rem in de kom en dan weer vol gas", "de": "in die Senke bremsen, dann wieder Vollgas", "fr": "freine dans la compression, puis à fond",
+      "es": "frena en la compresión y luego a fondo", "it": "frena nella compressione, poi di nuovo pieno gas", "pl": "hamuj w ściśnięciu, potem znowu pełny gaz",
+      "ko": "압축 구간에서 브레이킹하고 다시 풀 스로틀", "ru": "тормози в компрессии, потом снова газ в пол", "pt": "freie na compressão e depois acelerador total",
+      "ja": "くぼみでブレーキし、再び全開"
+    }
+  },
+  "8": {
+    "brake": {
+      "nl": "de marshalpost links als rempunt", "de": "der Streckenposten links als Bremspunkt", "fr": "le poste de commissaire à gauche comme repère",
+      "es": "el puesto de comisarios a la izquierda como referencia", "it": "la postazione dei commissari a sinistra come riferimento", "pl": "posterunek sędziów po lewej jako punkt odniesienia",
+      "ko": "왼쪽 마셜 포스트를 기준으로", "ru": "пост маршала слева как ориентир", "pt": "o posto dos fiscais à esquerda como referência",
+      "ja": "左のマーシャルポストをブレーキ目印にします"
+    },
+    "apex": {
+      "nl": "vol over de kerb rechts, dan naar de kerb links", "de": "voll über den Curb rechts, dann rüber auf links", "fr": "franchement sur le vibreur droit, puis sur celui de gauche",
+      "es": "de lleno sobre el piano derecho y luego al izquierdo", "it": "dritto sul cordolo a destra, poi su quello a sinistra", "pl": "prosto po tarce z prawej, potem na lewą",
+      "ko": "오른쪽 연석을 확실히 타고, 그다음 왼쪽으로", "ru": "смело по поребрику справа, потом на левый", "pt": "em cheio na zebra da direita, depois na da esquerda",
+      "ja": "右の縁石を大きく越え、次に左の縁石へ"
+    },
+    "exit": {
+      "nl": "zo schoon mogelijk aan het gas", "de": "so sauber wie möglich ans Gas", "fr": "remets les gaz le plus proprement possible", "es": "acelera lo más limpio posible",
+      "it": "sul gas nel modo più pulito possibile", "pl": "jak najczyściej na gaz", "ko": "최대한 깔끔하게 가속해요", "ru": "как можно чище на газ", "pt": "acelere da forma mais limpa possível",
+      "ja": "できるだけ滑らかにアクセルを開けます"
+    }
+  }
+}

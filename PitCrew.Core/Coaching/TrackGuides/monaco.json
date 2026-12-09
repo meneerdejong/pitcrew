@@ -1,0 +1,127 @@
+{
+  "track": "Monaco (street circuit)",
+  "games": {
+    "ac": [
+      "monaco"
+    ],
+    "ams2": [
+      "Azure Circuit"
+    ],
+    "acc": [],
+    "lmu": []
+  },
+  "length_km": 3.3,
+  "character": "Walls everywhere, bumpy braking zones, few clear references; it takes a long time to learn. Many kerbs bounce the car and spoil the exit: use them only where noted. Patience on throttle (only after the apex) matters more than late braking. AMS2's fictional 'Azure Circuit' follows the same layout.",
+  "learning": [
+    "Expect many laps before it feels right; build up to the walls rather than starting at them.",
+    "Qualifying here is about rhythm: build up lap by lap from the first practice laps; a clean early rhythm keeps you a step ahead all weekend.",
+    "Downshift timing matters: early downshifts get the rear disturbances out of the way so the end of braking is smooth; late downshifts let you brake perfectly first and accept a little rear unease at the end."
+  ],
+  "corners": [
+    {
+      "n": 1,
+      "name": "Sainte Dévote",
+      "kind": "bumpy right after the start",
+      "gear": "2",
+      "brake": "stay close to the right wall then drift to mid-track; brake alongside the blue object on the left (a few car lengths before the sign above the track); careful, it's bumpy",
+      "apex": "use as much of the kerb as possible without cutting too much (lap invalid)",
+      "exit": "carry speed up the hill, close to but not into the fence",
+      "tip": "Finish the braking before you add much steering: braking hard with lots of lock unloads the inside front and the brakes stop feeling trustworthy. Use some inside kerb, not all of it."
+    },
+    {
+      "n": 3,
+      "name": "Massenet - Casino",
+      "kind": "fast uphill left then right",
+      "brake": "a couple of car lengths after the pedestrian crossing at the crest (where the white line turns left)",
+      "apex": "trust the downforce; first apex between the two white lines; don't slow too much; second apex close to the left wall",
+      "exit": "stay left to open Mirabeau",
+      "tip": "Over the blind crest stay off the inside at first, touch the kerb late, come back to the middle and take a late apex at Casino so the car stays left. Keep a little lock on the exit to avoid the bump that lightens the rear."
+    },
+    {
+      "n": 5,
+      "name": "Mirabeau",
+      "kind": "downhill right",
+      "brake": "midway along the white signs on the fence (middle of the short straight)",
+      "apex": "a little kerb, never the wall",
+      "exit": "gentle on the throttle to avoid oversteer",
+      "tip": "Downhill braking with the inside falling away: the fronts lock easily, so use less pressure than you think and finish braking close to the inside."
+    },
+    {
+      "n": 6,
+      "name": "Turn 6 (before the hairpin)",
+      "kind": "left",
+      "brake": "middle of the right kerb or under the black balcony",
+      "apex": "close to the inside fence; the car may drift away on exit",
+      "exit": "wait until the car comes back toward the inside before throttle"
+    },
+    {
+      "n": 7,
+      "name": "Loews / Grand Hotel hairpin",
+      "kind": "slowest corner",
+      "gear": "1",
+      "brake": "under the light above the track, hard",
+      "apex": "stay wide, don't turn in early (wall on exit) and stay off the entry kerb; huge steering lock",
+      "overtaking": "don't attempt passes here",
+      "tip": "Do the braking in a straight line, then full lock (move your hands on the wheel) and get back to the left quickly for the next corner."
+    },
+    {
+      "n": 8,
+      "name": "Portier",
+      "kind": "right onto the tunnel",
+      "gear": "1",
+      "brake": "a gentle touch to slow just enough, then at the end of the black sign",
+      "apex": "only the inside tyres over the kerb (all four push you into the wall); don't hit the inside kerb (bounce)",
+      "exit": "patient: throttle just after the apex; flat through the tunnel close to the right wall",
+      "tip": "Keep the left tyres on the asphalt; the strip by the wall has little grip and is bumpy. Turn in tighter than feels natural, where the grip is, and accept getting on the power a bit later."
+    },
+    {
+      "n": 10,
+      "name": "Nouvelle chicane",
+      "kind": "chicane after the tunnel",
+      "gear": "1",
+      "brake": "just before the 100 m board on the right wall, hard, down to first",
+      "apex": "trail a little, close to the wall, then a quick change right cutting the kerb a lot (not so much the lap is invalid)",
+      "exit": "hot but clear of the wall",
+      "tip": "Out of the tunnel the road drops just at the 100 m board, so the car goes light under braking and the rears lock if you brake too hard. Turn in early, carry speed in, and straighten the car for traction before you add more steering."
+    },
+    {
+      "n": 12,
+      "name": "Tabac",
+      "kind": "fast left",
+      "brake": "at or just after the 50 m board",
+      "apex": "the turn-in point is critical - too early hits the wall",
+      "exit": "only accelerate after the apex"
+    },
+    {
+      "n": 13,
+      "name": "Swimming pool",
+      "kind": "fast left-right then right-left",
+      "brake": "over the left kerb, straighten, cut over the right kerb; brake for the second part alongside the pole on the left",
+      "apex": "a hidden wall as you turn in: don't turn early; the next part can be cut more",
+      "exit": "first gear out, not too hard on the throttle",
+      "tip": "Quick in, then it tightens and slows: mind the barrier on entry and don't use too much exit kerb, or the car bottoms out towards the wall."
+    },
+    {
+      "n": 18,
+      "name": "La Rascasse",
+      "kind": "slow right",
+      "gear": "1",
+      "brake": "as the sign on the right begins, hard",
+      "apex": "lots of lock, coast with both feet off as it turns",
+      "exit": "only accelerate when straight again",
+      "tip": "You brake while the road snakes left and right: keep the car as straight as you can, steer late, and aim for the second apex; it is blind."
+    },
+    {
+      "n": 19,
+      "name": "Anthony Noghès (final)",
+      "kind": "final right onto the straight",
+      "gear": "1",
+      "brake": "a light touch where the wall ends",
+      "apex": "close to but clear of the protruding wall (easy to hit)",
+      "exit": "not too much kerb on exit; keep close to the right on the straight",
+      "tip": "Go wide for the best exit, then take the shortest way to the line."
+    }
+  ],
+  "summary": "References over bravado: brake points per landmark, inside tyres only over kerbs, throttle after the apex, stay wide into the hairpin, respect the hidden walls at the pool.",
+  "overtaking": "Very hard: build up to it, get as close as possible out of the last corner for a slipstream, and attack into the harbour (Nouvelle) chicane."
+}
