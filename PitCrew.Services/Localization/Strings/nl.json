@@ -2759,5 +2759,5 @@
   "ui.first_ride.open_jack": "Open Jacks tab",
   "ui.first_ride.hide": "Verbergen",
   "ui.first_ride.done": "Dat is de werkwijze: Jack kiest één bocht, jij werkt eraan, zijn tab laat zien of het werkte. Elke training gaat zo.",
-  "ui.about.licence": "PitCrew is vrije software onder de GNU General Public License versie 3, zonder enige garantie. De licentie (LICENSE.txt) en de vermeldingen van de onderdelen waarmee het gebouwd is (THIRD-PARTY-NOTICES.md) staan in de PitCrew-map; de broncode staat op github.com/meneerdejong/pitcrew."
+  "ui.about.licence": "PitCrew valt onder de GNU General Public License versie 3, zonder enige garantie. De licentie (LICENSE.txt) en de vermeldingen van de onderdelen waarmee het gebouwd is (THIRD-PARTY-NOTICES.md) staan in de PitCrew-map; de broncode staat op github.com/meneerdejong/pitcrew."
 }

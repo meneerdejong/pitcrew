@@ -2759,5 +2759,5 @@
   "ui.first_ride.open_jack": "Jack 탭 열기",
   "ui.first_ride.hide": "숨기기",
   "ui.first_ride.done": "이게 기본 방식입니다: Jack이 코너 하나를 고르고, 당신이 연습하고, 그의 탭이 효과를 보여 줍니다. 모든 연습 세션이 이렇게 진행됩니다.",
-  "ui.about.licence": "PitCrew는 GNU 일반 공중 사용 허가서 버전 3에 따른 자유 소프트웨어이며, 어떠한 보증도 없습니다. 라이선스(LICENSE.txt)와 사용된 구성 요소의 고지(THIRD-PARTY-NOTICES.md)는 PitCrew 폴더에 있으며, 소스 코드는 github.com/meneerdejong/pitcrew에 있습니다."
+  "ui.about.licence": "PitCrew는 GNU 일반 공중 사용 허가서 버전 3에 따라 배포되며, 어떠한 보증도 없습니다. 라이선스(LICENSE.txt)와 사용된 구성 요소의 고지(THIRD-PARTY-NOTICES.md)는 PitCrew 폴더에 있으며, 소스 코드는 github.com/meneerdejong/pitcrew에 있습니다."
 }

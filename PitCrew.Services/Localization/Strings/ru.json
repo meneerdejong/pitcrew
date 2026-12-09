@@ -2792,5 +2792,5 @@
   "ui.first_ride.open_jack": "Открыть вкладку Джека",
   "ui.first_ride.hide": "Скрыть",
   "ui.first_ride.done": "Так это работает: Джек выбирает поворот, ты над ним работаешь, его вкладка показывает, помогло ли. Так проходит каждая тренировка.",
-  "ui.about.licence": "PitCrew — свободная программа под лицензией GNU General Public License версии 3, без каких-либо гарантий. Лицензия (LICENSE.txt) и сведения о компонентах, из которых она собрана (THIRD-PARTY-NOTICES.md), находятся в папке PitCrew; исходный код — на github.com/meneerdejong/pitcrew."
+  "ui.about.licence": "PitCrew распространяется под лицензией GNU General Public License версии 3, без каких-либо гарантий. Лицензия (LICENSE.txt) и сведения о компонентах, из которых она собрана (THIRD-PARTY-NOTICES.md), находятся в папке PitCrew; исходный код — на github.com/meneerdejong/pitcrew."
 }

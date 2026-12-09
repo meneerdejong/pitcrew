@@ -2774,5 +2774,5 @@
   "ui.first_ride.open_jack": "Otwórz zakładkę Jacka",
   "ui.first_ride.hide": "Ukryj",
   "ui.first_ride.done": "Tak to działa: Jack wybiera jeden zakręt, ty nad nim pracujesz, jego zakładka pokazuje, czy to zadziałało. Każdy trening tak wygląda.",
-  "ui.about.licence": "PitCrew to wolne oprogramowanie na licencji GNU General Public License w wersji 3, bez żadnej gwarancji. Licencja (LICENSE.txt) i informacje o użytych komponentach (THIRD-PARTY-NOTICES.md) są w folderze PitCrew; kod źródłowy jest na github.com/meneerdejong/pitcrew."
+  "ui.about.licence": "PitCrew jest objęty licencją GNU General Public License w wersji 3, bez żadnej gwarancji. Licencja (LICENSE.txt) i informacje o użytych komponentach (THIRD-PARTY-NOTICES.md) są w folderze PitCrew; kod źródłowy jest na github.com/meneerdejong/pitcrew."
 }

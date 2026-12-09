@@ -2765,5 +2765,5 @@
   "ui.first_ride.open_jack": "Abrir a aba do Jack",
   "ui.first_ride.hide": "Ocultar",
   "ui.first_ride.done": "É assim: o Jack escolhe uma curva, você trabalha nela e a aba dele mostra se funcionou. Todo treino funciona assim.",
-  "ui.about.licence": "O PitCrew é software livre sob a Licença Pública Geral GNU versão 3, sem nenhuma garantia. A licença (LICENSE.txt) e os avisos dos componentes com que é feito (THIRD-PARTY-NOTICES.md) estão na pasta do PitCrew; o código-fonte está em github.com/meneerdejong/pitcrew."
+  "ui.about.licence": "O PitCrew está sob a Licença Pública Geral GNU versão 3, sem nenhuma garantia. A licença (LICENSE.txt) e os avisos dos componentes com que é feito (THIRD-PARTY-NOTICES.md) estão na pasta do PitCrew; o código-fonte está em github.com/meneerdejong/pitcrew."
 }

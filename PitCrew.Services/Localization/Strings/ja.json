@@ -2759,5 +2759,5 @@
   "ui.first_ride.open_jack": "Jackのタブを開く",
   "ui.first_ride.hide": "非表示",
   "ui.first_ride.done": "これが基本の流れです: Jackがコーナーをひとつ選び、あなたが取り組み、彼のタブで効果を確認します。練習走行はいつもこの流れです。",
-  "ui.about.licence": "PitCrewはGNU一般公衆利用許諾書バージョン3に基づくフリーソフトウェアで、いかなる保証もありません。ライセンス（LICENSE.txt）と使用しているコンポーネントの告知（THIRD-PARTY-NOTICES.md）はPitCrewフォルダーにあり、ソースコードはgithub.com/meneerdejong/pitcrewにあります。"
+  "ui.about.licence": "PitCrewはGNU一般公衆利用許諾書バージョン3の下で配布されており、いかなる保証もありません。ライセンス（LICENSE.txt）と使用しているコンポーネントの告知（THIRD-PARTY-NOTICES.md）はPitCrewフォルダーにあり、ソースコードはgithub.com/meneerdejong/pitcrewにあります。"
 }

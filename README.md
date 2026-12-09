@@ -1,12 +1,11 @@
 # PitCrew
 
-PitCrew is a free sim-racing companion: a driving coach (Jack), a race engineer and spotter (Carlo) and race commentary
+PitCrew is a sim-racing companion: a driving coach (Jack), a race engineer and spotter (Carlo) and race commentary
 (Fred), with telemetry, setups, leagues and voice chat, for Windows and Linux. Website: https://pitcrewdrive.nl
 
 ## Licence
 
-PitCrew is free software: you can redistribute it and/or modify it under the terms of the **GNU General Public License,
-version 3** (see [LICENSE](LICENSE)), as published by the Free Software Foundation. PitCrew is distributed in the hope that
+PitCrew is licensed under the **GNU General Public License, version 3**: you can redistribute it and/or modify it under its terms (see [LICENSE](LICENSE)), as published by the Free Software Foundation. PitCrew is distributed in the hope that
 it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
 PARTICULAR PURPOSE. See the GNU General Public License for more details.
 

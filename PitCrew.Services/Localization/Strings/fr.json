@@ -2759,5 +2759,5 @@
   "ui.first_ride.open_jack": "Ouvrir l'onglet de Jack",
   "ui.first_ride.hide": "Masquer",
   "ui.first_ride.done": "Voilà la méthode : Jack choisit un virage, tu travailles dessus, son onglet montre si ça a marché. Chaque séance d'essais fonctionne ainsi.",
-  "ui.about.licence": "PitCrew est un logiciel libre sous la licence publique générale GNU version 3, sans aucune garantie. La licence (LICENSE.txt) et les mentions des composants utilisés (THIRD-PARTY-NOTICES.md) se trouvent dans le dossier de PitCrew ; le code source est sur github.com/meneerdejong/pitcrew."
+  "ui.about.licence": "PitCrew est distribué sous la licence publique générale GNU version 3, sans aucune garantie. La licence (LICENSE.txt) et les mentions des composants utilisés (THIRD-PARTY-NOTICES.md) se trouvent dans le dossier de PitCrew ; le code source est sur github.com/meneerdejong/pitcrew."
 }
