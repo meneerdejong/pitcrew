@@ -1,6 +1,17 @@
 # Offline Linux release signing experiment
 
-This is a standalone local tool for preparing a P-256 signed Linux package. It is **not connected to the PitCrew updater and is not a complete public release process**. No real key has been generated. The user chose offline private-key custody with their own backup; neither this program nor its tests can establish that a machine is offline or that a backup exists. Use a genuinely disconnected, trusted machine and plan recovery before creating a real key. Never copy a private key into a Git checkout, online system, chat, command-line argument or logs.
+This is a standalone local tool for preparing a P-256 signed Linux package. Its envelope is understood by the PitCrew
+signed download code, but this is **not a complete public release process**. No real release key is provisioned in the
+repository. The user chose offline private-key custody with their own backup; neither this program nor its tests can
+establish that a machine is offline or that a backup exists. Use a genuinely disconnected, trusted machine and plan
+recovery before creating a real key. Never copy a private key into a Git checkout, online system, chat, command-line
+argument or logs. On Megatron, create the key directly on suitable offline storage with private Linux ownership and
+permissions; detach the key and backup media before reconnecting. The owner enters the real passphrase locally.
+
+See [first-install verification](../linux-release-verify/README.md) for the separate verifier and independent public
+fingerprint requirement. The publisher verifies a private snapshot with the same product pins; its current empty pinset
+prevents real publication. `PITCREW_RELEASE_PACKAGE=1` creates an unsigned Release candidate for this signer; ordinary
+local test packages remain refused. Do not generate a real key to run the disposable-key tests.
 
 The signer requires the Linux x86-64 system library `libz.so.1` (Ubuntu/Debian package `zlib1g`); missing or unusable zlib prevents signing. The archive reader accepts plain regular-file and directory GNU/ustar headers, not v7, PAX, GNU long-name records, base-256 sizes, links or special files. Other distributions and zlib builds have not been verified.
 

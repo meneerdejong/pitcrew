@@ -67,6 +67,16 @@ class UpstreamEvidenceTests(TestCase):
             self._stage()
         self.assertEqual(copied.read_bytes(), b'synthetic upstream text')
 
+    def test_large_assembly_is_streamed_under_asset_limit_not_text_limit(self):
+        asset = b'b' * (2 * 1024 * 1024)
+        (self.fixture.package / 'lib' / 'Example.dll').write_bytes(asset)
+        (self.fixture.bundle / 'Example.dll').write_bytes(asset)
+        self._archive(asset)
+        self.entry['archiveSha256'] = self._sha(self.archive)
+        self.entry['assetSha256'] = hashlib.sha256(asset).hexdigest()
+        self._manifest()
+        self.assertEqual(self._stage(), 1)
+
     def test_changed_bundle_binary_fails_before_output(self):
         (self.fixture.bundle / 'Example.dll').write_bytes(b'different')
         with self.assertRaises(ValueError):
@@ -152,6 +162,14 @@ class UpstreamEvidenceTests(TestCase):
             self.assertEqual(self._stage(), 1)
         index = json.loads((self.destination / 'index.json').read_text(encoding='utf-8'))
         self.assertEqual(index['files'][0]['sourceUrl'], self.entry['sourceUrl'])
+
+    def test_versioned_upstream_license_html_is_staged_as_unchanged_text(self):
+        self.entry['sourceUrl'] = self.entry['sourceUrl'].removesuffix('/LICENSE') + '/License.html'
+        original = self.text.read_bytes()
+        self._manifest()
+        with mock.patch('socket.socket', side_effect=AssertionError('network access is forbidden')):
+            self.assertEqual(self._stage(), 1)
+        self.assertEqual((self.destination / 'Example' / '1.0.0' / 'UPSTREAM-LICENSE.txt').read_bytes(), original)
 
     def test_upstream_license_url_must_be_pinned_without_query_or_other_file(self):
         for suffix in ('/license.txt?branch=main', '/LICENSE.bak', '/another.txt'):

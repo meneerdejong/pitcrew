@@ -2771,7 +2771,16 @@
         <!-- Main HUD Bar -->
         <Border Grid.Row="1" Background="#E8101014" CornerRadius="12" BorderBrush="#40FFFFFF" BorderThickness="1"
                 x:Name="MainHudBorder">
-            <Grid x:Name="HudGrid" Margin="12,8">
+            <!-- The brake trainer (13 Dec 2026, MainWindow.BrakeTrainer): a row of its own above the HUD while the mode is on,
+                 so the HUD does not jump at every braking zone; the meter is hidden (not collapsed) between them. -->
+            <Grid x:Name="HudStack">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <loc:BrakeMeterControl x:Name="BrakeMeter" Grid.Row="0" Height="16" Margin="12,6,12,-4" Visibility="Collapsed"
+                                   ToolTip="{loc:Loc ui.hud.brake_trainer_tip}"/>
+            <Grid x:Name="HudGrid" Grid.Row="1" Margin="12,8">
                 <Grid.ColumnDefinitions>
                     <ColumnDefinition Width="Auto"/>   <!-- Col 0: Settings toggle -->
                     <ColumnDefinition Width="Auto"/>   <!-- Col 1: Speed -->
@@ -3189,6 +3198,7 @@
                 <!-- The mini HUD's cartoon effects (smoke, debris, sparkles), over the whole HUD; takes no clicks -->
                 <Canvas x:Name="MiniFxLayer" Grid.ColumnSpan="13" IsHitTestVisible="False" ClipToBounds="False" Panel.ZIndex="5"/>
             </Grid>
+            </Grid>
         </Border>
         
         <!-- Settings Panel (slides down) -->
@@ -3535,6 +3545,7 @@
                                 <ComboBoxItem Tag="gemini" Content="{loc:Loc x.google_gemini}"/>
                                 <ComboBoxItem Tag="openrouter" Content="OpenRouter"/>
                                 <ComboBoxItem Tag="codex" Content="{loc:Loc ui.ai.provider_codex}"/>
+                                <ComboBoxItem Tag="antigravity" Content="{loc:Loc ui.ai.provider_antigravity}"/>
                                 <ComboBoxItem Tag="ollama" Content="{loc:Loc ui.ai.provider_local}"/>
                             </ComboBox>
                             <TextBlock x:Name="AiProviderHint" Foreground="#50FFFFFF" FontSize="9"
@@ -4488,7 +4499,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="P" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="JackFreqP" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Jack_Practice" ValueChanged="SessionFreqSlider_Changed"/>
+                                <Slider Grid.Column="1" x:Name="JackFreqP" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Jack_Practice" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
                                 <TextBlock Grid.Column="2" x:Name="JackFreqPLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Grid Margin="20,0,0,2">
@@ -4496,7 +4507,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="Q" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="JackFreqQ" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Jack_Qualify" ValueChanged="SessionFreqSlider_Changed"/>
+                                <Slider Grid.Column="1" x:Name="JackFreqQ" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Jack_Qualify" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
                                 <TextBlock Grid.Column="2" x:Name="JackFreqQLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Grid Margin="20,0,0,2">
@@ -4504,7 +4515,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="R" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="JackFreqR" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Jack_Race" ValueChanged="SessionFreqSlider_Changed"/>
+                                <Slider Grid.Column="1" x:Name="JackFreqR" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Jack_Race" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
                                 <TextBlock Grid.Column="2" x:Name="JackFreqRLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Grid Margin="20,0,0,2">
@@ -4512,13 +4523,48 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="TT" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="JackFreqTT" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Jack_TimeAttack" ValueChanged="SessionFreqSlider_Changed"/>
+                                <Slider Grid.Column="1" x:Name="JackFreqTT" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Jack_TimeAttack" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
                                 <TextBlock Grid.Column="2" x:Name="JackFreqTTLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
-                            <CheckBox x:Name="JackCountdownCheck" Foreground="#C0FFFFFF" IsChecked="True"
-                                      Margin="20,2,0,2" FontSize="10" Checked="PersonaToggle_Changed" Unchecked="PersonaToggle_Changed"
-                                      ToolTip="{loc:Loc x.in_practice_qualifying_and_time_trial_ja}">
-                                <TextBlock Text="{loc:Loc x.countdown_to_the_braking_point_turn_in_a}" TextWrapping="Wrap"/>
+                            <Rectangle Height="1" Fill="#18FFFFFF" Margin="20,7,0,7"/>
+                            <!-- What counts down to the corner (15 December 2026; MainWindow.BrakeTrainer): one choice, as the beeps
+                                 replace Jack's words. Its volume shows only with the beeps, its timing with either. -->
+                            <Grid Margin="20,0,0,0">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="84"/><ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <TextBlock Text="{loc:Loc ui.coach.countdown}" Foreground="#C0FFFFFF" FontSize="10" VerticalAlignment="Center"
+                                           ToolTip="{loc:Loc ui.coach.countdown_hint}"/>
+                                <ComboBox x:Name="CountdownCombo" Grid.Column="1" Foreground="White" FontSize="10" Padding="8,3" Margin="0,0,0,0"
+                                          BorderThickness="0" SelectedIndex="0" SelectionChanged="CountdownCombo_Changed"
+                                          ToolTip="{loc:Loc ui.coach.countdown_hint}">
+                                    <ComboBoxItem Tag="jack" Content="{loc:Loc ui.coach.countdown_jack}"/>
+                                    <ComboBoxItem Tag="beeps" Content="{loc:Loc ui.coach.countdown_beeps}"/>
+                                    <ComboBoxItem Tag="off" Content="{loc:Loc ui.coach.countdown_off}"/>
+                                </ComboBox>
+                            </Grid>
+                            <Grid x:Name="BeepVolumeRow" Margin="20,5,0,0" Visibility="Collapsed" ToolTip="{loc:Loc ui.coach.beep_volume_hint}">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="84"/><ColumnDefinition Width="*"/><ColumnDefinition Width="42"/>
+                                </Grid.ColumnDefinitions>
+                                <TextBlock Text="{loc:Loc ui.coach.beep_volume}" Foreground="#C0FFFFFF" FontSize="10" VerticalAlignment="Center"/>
+                                <Slider Grid.Column="1" x:Name="BeepVolume" Minimum="10" Maximum="200" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" VerticalAlignment="Center" ValueChanged="BeepVolume_Changed"/>
+                                <TextBlock Grid.Column="2" x:Name="BeepVolumeLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
+                            </Grid>
+                            <!-- The count-down earlier or later (CornerCoachOptions.CueShift): a Bluetooth headset delays it. Right is earlier. -->
+                            <Grid x:Name="JackCueShiftRow" Margin="20,5,0,0" ToolTip="{loc:Loc ui.coach.jack_cue_shift_hint}">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="84"/><ColumnDefinition Width="*"/><ColumnDefinition Width="42"/>
+                                </Grid.ColumnDefinitions>
+                                <TextBlock Text="{loc:Loc ui.coach.jack_cue_shift}" Foreground="#C0FFFFFF" FontSize="10" VerticalAlignment="Center"/>
+                                <Slider Grid.Column="1" x:Name="JackCueShift" Minimum="-300" Maximum="300" Value="0" TickFrequency="50" IsSnapToTickEnabled="True" VerticalAlignment="Center" ValueChanged="JackCueShift_Changed"/>
+                                <TextBlock Grid.Column="2" x:Name="JackCueShiftLabel" Text="0 ms" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
+                            </Grid>
+                            <!-- The brake meter on top of the HUD (MainWindow.BrakeTrainer), with the green zone to keep the brake in. -->
+                            <CheckBox x:Name="BrakeTrainerCheck" Foreground="#C0FFFFFF" IsChecked="False"
+                                      Margin="20,8,0,2" FontSize="10" Checked="BrakeTrainerCheck_Changed" Unchecked="BrakeTrainerCheck_Changed"
+                                      ToolTip="{loc:Loc ui.coach.brake_trainer_hint}">
+                                <TextBlock Text="{loc:Loc ui.coach.brake_trainer}" TextWrapping="Wrap"/>
                             </CheckBox>
                             <!-- Short explanations (CornerCoachOptions.Brief): the corner and the one thing, none of the background. -->
                             <CheckBox x:Name="JackBriefCheck" Foreground="#C0FFFFFF" IsChecked="False"
@@ -4526,16 +4572,6 @@
                                       ToolTip="{loc:Loc ui.coach.jack_brief_hint}">
                                 <TextBlock Text="{loc:Loc ui.coach.jack_brief}" TextWrapping="Wrap"/>
                             </CheckBox>
-                            <!-- The count-down earlier or later (CornerCoachOptions.CueShift): a Bluetooth headset delays every word. Right is earlier. -->
-                            <TextBlock Text="{loc:Loc ui.coach.jack_cue_shift}" Foreground="#C0FFFFFF" FontSize="10" Margin="20,4,0,0"
-                                       TextWrapping="Wrap" ToolTip="{loc:Loc ui.coach.jack_cue_shift_hint}"/>
-                            <Grid Margin="20,0,0,2" ToolTip="{loc:Loc ui.coach.jack_cue_shift_hint}">
-                                <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="*"/><ColumnDefinition Width="48"/>
-                                </Grid.ColumnDefinitions>
-                                <Slider x:Name="JackCueShift" Minimum="-300" Maximum="300" Value="0" TickFrequency="50" IsSnapToTickEnabled="True" ValueChanged="JackCueShift_Changed"/>
-                                <TextBlock Grid.Column="1" x:Name="JackCueShiftLabel" Text="0 ms" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
-                            </Grid>
                         </StackPanel>
                     </Border>
                     <Border Grid.Row="1" Grid.Column="1" Background="#0CFFFFFF" CornerRadius="6" Padding="10,8"
@@ -4549,7 +4585,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="P" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="CarloFreqP" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Carlo_Practice" ValueChanged="SessionFreqSlider_Changed"/>
+                                <Slider Grid.Column="1" x:Name="CarloFreqP" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Carlo_Practice" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
                                 <TextBlock Grid.Column="2" x:Name="CarloFreqPLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Grid Margin="20,0,0,2">
@@ -4557,7 +4593,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="Q" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="CarloFreqQ" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Carlo_Qualify" ValueChanged="SessionFreqSlider_Changed"/>
+                                <Slider Grid.Column="1" x:Name="CarloFreqQ" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Carlo_Qualify" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
                                 <TextBlock Grid.Column="2" x:Name="CarloFreqQLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Grid Margin="20,0,0,2">
@@ -4565,7 +4601,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="R" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="CarloFreqR" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Carlo_Race" ValueChanged="SessionFreqSlider_Changed"/>
+                                <Slider Grid.Column="1" x:Name="CarloFreqR" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Carlo_Race" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
                                 <TextBlock Grid.Column="2" x:Name="CarloFreqRLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Grid Margin="20,0,0,0">
@@ -4573,16 +4609,24 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="TT" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="CarloFreqTT" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Carlo_TimeAttack" ValueChanged="SessionFreqSlider_Changed"/>
+                                <Slider Grid.Column="1" x:Name="CarloFreqTT" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Carlo_TimeAttack" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
                                 <TextBlock Grid.Column="2" x:Name="CarloFreqTTLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
-                            <!-- Carlo spots (RaceSpotter; Max's job until 23 October 2026, then Jack's): one switch since 30 October,
-                                 every call and the HUD glowing where the cars around you are (MainWindow.SpotterGlow.cs). Apart
-                                 from his race-engineer switch and sliders: the spotter alone is fine. -->
+                            <Rectangle Height="1" Fill="#18FFFFFF" Margin="20,7,0,7"/>
+                            <TextBlock Text="{loc:Loc ui.coach.cars_around}" Foreground="#80FFFFFF" FontSize="10" Margin="20,0,0,3"/>
+                            <!-- Carlo spots (RaceSpotter; Max's job until 23 October 2026, then Jack's): his calls. Apart from his
+                                 race-engineer switch and sliders: the spotter alone is fine. The glow where the cars around you are
+                                 (MainWindow.SpotterGlow.cs) has its own switch under it since 13 December 2026 (the owner: the glow
+                                 without Carlo's calls). -->
                             <CheckBox x:Name="SpotterCheck" Foreground="#C0FFFFFF" IsChecked="True"
-                                      Margin="20,6,0,2" FontSize="10" Checked="SpotterToggle_Changed" Unchecked="SpotterToggle_Changed"
+                                      Margin="20,2,0,2" FontSize="10" Checked="SpotterToggle_Changed" Unchecked="SpotterToggle_Changed"
                                       ToolTip="{loc:Loc x.carlo_spotter_tip}">
                                 <TextBlock Text="{loc:Loc x.carlo_spotter}" TextWrapping="Wrap"/>
+                            </CheckBox>
+                            <CheckBox x:Name="SpotterGlowCheck" Foreground="#C0FFFFFF" IsChecked="True"
+                                      Margin="20,2,0,2" FontSize="10" Checked="SpotterGlowToggle_Changed" Unchecked="SpotterGlowToggle_Changed"
+                                      ToolTip="{loc:Loc x.carlo_spotter_glow_tip}">
+                                <TextBlock Text="{loc:Loc x.carlo_spotter_glow}" TextWrapping="Wrap"/>
                             </CheckBox>
                         </StackPanel>
                     </Border>
@@ -4597,7 +4641,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="P" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="FredFreqP" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Fred_Practice" ValueChanged="SessionFreqSlider_Changed"/>
+                                <Slider Grid.Column="1" x:Name="FredFreqP" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Fred_Practice" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
                                 <TextBlock Grid.Column="2" x:Name="FredFreqPLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Grid Margin="20,0,0,2">
@@ -4605,7 +4649,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="Q" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="FredFreqQ" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Fred_Qualify" ValueChanged="SessionFreqSlider_Changed"/>
+                                <Slider Grid.Column="1" x:Name="FredFreqQ" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Fred_Qualify" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
                                 <TextBlock Grid.Column="2" x:Name="FredFreqQLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Grid Margin="20,0,0,2">
@@ -4613,7 +4657,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="R" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="FredFreqR" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Fred_Race" ValueChanged="SessionFreqSlider_Changed"/>
+                                <Slider Grid.Column="1" x:Name="FredFreqR" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Fred_Race" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
                                 <TextBlock Grid.Column="2" x:Name="FredFreqRLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Grid Margin="20,0,0,0">
@@ -4621,7 +4665,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="TT" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="FredFreqTT" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Fred_TimeAttack" ValueChanged="SessionFreqSlider_Changed"/>
+                                <Slider Grid.Column="1" x:Name="FredFreqTT" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Fred_TimeAttack" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
                                 <TextBlock Grid.Column="2" x:Name="FredFreqTTLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <!-- Commentary mode has no switch of its own since 30 October 2026 (CoachingEngine.BroadcastMode) -->

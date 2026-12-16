@@ -1074,13 +1074,56 @@ Section("Jack in traffic");
     Check("clock: 'last lap' once, no new corner after it, the wrap-up when the game goes to the menu", clockBad.Count == 0,
         clockBad.Concat(clockOut.Said.Select(m => m.ToString())));
 
+    // Corner work in a race as in practice (16 December 2026), and the "how often" slider: the first laps quick through turn 1,
+    // the ones after them slow there. Everything: a count-down and feedback. Left out: no count-down, no feedback, no remark.
+    (int Countdowns, int Feedback, int Others) RaceWork(Func<bool>? leaveOut)
+    {
+        var output = new TestCoachOutput();
+        var c = new CornerCoach(output) { LeaveOut = leaveOut };
+        c.StartSession(3000, map, CoachMode.Race);
+        float u = 0, lapStart = 0;
+        bool remark = false;
+        for (float time = 0; u < 30000; time += 0.05f)
+        {
+            int lap = (int)(u / 3000);
+            float d = u % 3000, into = d % 1000;
+            bool late = lap >= 3 && d < 1000;   // turn 1 from the fourth lap (a best counts once it is driven twice): on the brakes 25 m early and slower through it
+            float brakeAt = late ? 425 : 450, slow = late ? 24 : 30;
+            bool braking = into >= brakeAt && into < 520;
+            float v = into < brakeAt || into > 640 ? 50 : into < 520 ? 50 - (50 - slow) * (into - brakeAt) / (520 - brakeAt)
+                : into < 580 ? slow : slow + (50 - slow) * (into - 580) / 60;
+            float angle = u / 3000 * MathF.Tau;
+            c.Update(new CoachSample(d, time - lapStart, v, into is >= 580 or < 400 || !braking && into < 450 ? 1 : 0, braking ? 0.8f : 0,
+                into is > 510 and < 600 ? 0.4f : 0, 4, MathF.Cos(angle) * 477, MathF.Sin(angle) * 477, false, false), clock: time);
+            if (!remark && u > 20700)
+            {
+                remark = true;
+                c.Enqueue(new CoachMessage { Priority = 8, Topic = "race-position" }.Add("rc_position_gained"));
+            }
+            float next = u + v * 0.05f;
+            if ((int)(next / 3000) != lap) { c.OnLapTime(time - lapStart, true, false); lapStart = time + 0.05f; }
+            u = next;
+        }
+        return (output.Said.Count(m => m.Topic == "instruction"), output.Logs.Count(l => l.StartsWith("feedback")),
+            output.Said.Count(m => m.Topic == "race-position"));
+    }
+    var workAll = RaceWork(null);
+    var workNone = RaceWork(() => true);
+    var workDice = new Random(5);
+    var workSome = RaceWork(() => workDice.Next(100) >= 50);
+    Check("race: Jack counts down to a corner and says how it went, as in practice", workAll is { Countdowns: >= 3, Feedback: >= 3, Others: 1 },
+        new[] { workAll.ToString() });
+    Check("slider: at half Jack leaves count-downs out, and left out wholly there is no count-down, feedback or remark",
+        workSome.Countdowns > 0 && workSome.Countdowns < workAll.Countdowns && workNone is { Countdowns: 0, Feedback: 0, Others: 0 },
+        new[] { $"half {workSome}, none {workNone}, all {workAll}" });
+
     // Race: you in a GT3 at 50 m/s (60 s laps). A GT4 1.2 km up the road at 45 m/s, an LMP2 1.2 km back at 58 m/s,
     // a GT3 rival far behind. You pass the GT4 and the LMP2 passes you; the overall order changes twice, your class order never.
     var raceOut = new TestCoachOutput();
     var coach = new CornerCoach(raceOut);
     coach.StartSession(3000, map, CoachMode.Race);
     var tactics = new RaceTactics(coach);
-    tactics.StartSession(null);
+    tactics.StartSession();
     tactics.SetPlayer("Me (profile)");
     var field = new (string Name, string Class, float Start, float Speed)[]
     {
@@ -1113,13 +1156,99 @@ Section("Jack in traffic");
         !raceOut.Said.SelectMany(m => m.Phrases).Any(p => p.Key.StartsWith("rc_attack") || p.Key.StartsWith("rc_defend") || p.Key.StartsWith("rc_closing")),
         keys);
 
+    // ── The end of the race (16 December 2026: "the race was ended and I had no idea") ──
+    // A race of 100-second laps: me at P3 a fifth of a lap behind the leader. In laps or on the clock, seen at every line.
+    (List<string> Said, int FlagLap, List<string> AfterFlag) RaceEnd(uint laps, float minutes, bool extra, float ownLap = 100f, bool finishedState = true, int flagAfter = 0)
+    {
+        var said = new TestCoachOutput();
+        var c = new CornerCoach(said);
+        c.StartSession(3000, map, CoachMode.Race);
+        var count = new RaceCountdown();
+        var t2 = new RaceTactics(c) { LapsToGo = count.LapsToGo };
+        t2.StartSession();
+        int done = 0, flag = 0, atFlag = -1;
+        float clock = minutes * 60f;
+        int leaderEnd = laps > 0 ? (int)laps : (int)MathF.Ceiling(clock / 100f + 0.2f) + (extra ? 1 : 0);
+        for (float time = 0; time < 5000 && done < flag + 2 || flag == 0 && time < 5000; time += 0.5f)
+        {
+            float mine = time / ownLap, lead = time / 100f + 0.2f;
+            bool leaderHome = lead >= leaderEnd;
+            bool crossed = (int)mine > done;
+            if (crossed) done++;
+            if (crossed && leaderHome && flag == 0) { flag = done; atFlag = said.Said.Count; }
+            var frame = new PitCrewSharp.Core.Models.TelemetryData
+            {
+                SessionState = SessionState.Race, RaceState = flag > 0 && finishedState ? RaceState.Finished : RaceState.Racing,
+                HighestFlag = !finishedState && leaderHome ? FlagColour.Chequered : FlagColour.None,
+                TrackLength = 3000, LapDistance = mine % 1f * 3000, LapsCompleted = done, LapsInEvent = laps,
+                SessionTimeRemaining = laps > 0 ? 0 : Math.Max(0, clock - time), SessionDuration = clock,
+                LastLapTime = done > 0 ? ownLap : 0, BestLapTime = done > 0 ? ownLap : 0, PlayerName = "Me", Position = 3,
+                Participants = new[]
+                {
+                    new PitCrewSharp.Core.Models.ParticipantData { IsActive = true, Name = "Leader", RacePosition = 1, LapsCompleted = (int)lead,
+                        CurrentLapDistance = lead % 1f * 3000, LastLapTime = lead >= 1 ? 100f : 0f, RaceState = leaderHome ? RaceState.Finished : RaceState.Racing },
+                    new PitCrewSharp.Core.Models.ParticipantData { IsActive = true, Name = "Me", RacePosition = 3, LapsCompleted = done, CurrentLapDistance = mine % 1f * 3000 },
+                },
+            };
+            count.Update(frame, extra);
+            if (crossed) t2.OnLapCompleted(ownLap, true, done);
+            if (count.Over) c.FinishRace(new CoachMessage { Topic = "race-final" }.Add("rc_finish_place", "P3"));
+            c.Update(Sample(mine * 3000, time));
+        }
+        var all = said.Said.Select(m => m.Phrases[0].Key).Where(k => k.StartsWith("rc_")).ToList();
+        return (all, flag, said.Said.Skip(Math.Max(0, atFlag)).Select(m => m.Phrases[0].Key).ToList());
+    }
+    string Order(List<string> keys) => string.Join(" ", keys.Where(k => k is "rc_halfway" or "rc_ten_laps" or "rc_five_laps" or "rc_final_laps" or "rc_two_laps" or "rc_last_lap" or "rc_finish_place"));
+    const string closing = "rc_halfway rc_five_laps rc_final_laps rc_last_lap rc_finish_place";
+    var endLaps = RaceEnd(15, 0, false);
+    Check("race end: 15 laps, halfway, five, three, the last lap and the flag, each once", Order(endLaps.Said) == closing && endLaps.FlagLap == 15, endLaps.Said);
+    Check("race end: after the flag only Jack's word about it", endLaps.AfterFlag.SequenceEqual(new[] { "rc_finish_place" }), endLaps.AfterFlag);
+    var endClock = RaceEnd(0, 22.5f, true);   // 1350 s: the leader is in lap 14 at zero, one more: 15 laps
+    Check("race end: 22.5 minutes and a lap, the same lines at the same laps", Order(endClock.Said) == closing && endClock.FlagLap == 15, endClock.Said.Append($"flag after {endClock.FlagLap}"));
+    var endPlain = RaceEnd(0, 24.2f, false);   // 1452 s: the leader ends lap 15 (14.72 at zero), without the extra lap
+    Check("race end: on the clock without the extra lap, the last lap is called while time is left", Order(endPlain.Said) == closing && endPlain.FlagLap == 15, endPlain.Said.Append($"flag after {endPlain.FlagLap}"));
+    var endLapped = RaceEnd(30, 0, false, ownLap: 111f);   // lapped three times: 27 laps
+    Check("race end: a car that is lapped gets its own laps to go, not the leader's",
+        Order(endLapped.Said).EndsWith("rc_final_laps rc_last_lap rc_finish_place"), endLapped.Said.Append($"flag after {endLapped.FlagLap}"));
+    var endFlag = RaceEnd(0, 24.2f, false, finishedState: false);
+    Check("race end: a game without \"finished\" ends at the chequered flag and the line", Order(endFlag.Said) == closing, endFlag.Said);
+    Check("race end: a race without a length says nothing about laps", new RaceCountdown().LapsToGo(3) == null);
+
+    // ── What Jack says about a corner: the one thing that stands out ──
+    var jt = map.Turns[0];
+    CornerRun Pass(float corner = 10f, float min = 20f, float exit = 45f, float entry = 60f, DownshiftRun? shifts = null, float brake = 440f,
+        float? on = 560f, bool lifted = false, int lap = 5) => new()
+    {
+        TurnNumber = jt.Number, Lap = lap, Valid = true, CornerTime = corner, MinSpeed = min, ExitSpeed = exit, EntrySpeed = entry, BrakePoint = brake,
+        PeakBrake = 0.8f, ThrottleOn = on, ApexPoint = jt.Apex, ApexGear = 2, Downshifts = shifts, ThrottleLifted = lifted,
+    };
+    var quick = new DownshiftRun(4, 0.2f, 1.2f, -0.6f);
+    var bestPass = Pass(shifts: quick);
+    string[] Judge(CornerRun run, CornerRun? against = null, BrakeZoneResult? zone = null, string? asked = null) =>
+        CornerCoach.JudgeCorner(run, against ?? bestPass, against ?? bestPass, jt, map, zone, asked).OrderByDescending(r => r.Score).Select(r => r.Key).ToArray();
+    var fastExit = Judge(Pass(exit: 46f));
+    Check("corner talk: faster out than the best is praised", fastExit.FirstOrDefault() == "cc_ct_exit_best", fastExit);
+    var lateGas = Judge(Pass(10.2f, exit: 43.5f, on: 580f));
+    Check("corner talk: slow out with the throttle late says that", lateGas.Contains("cc_ct_exit_late") && !lateGas.Contains("cc_ct_exit_slow"), lateGas);
+    var slowShift = Judge(Pass(10.2f, shifts: new DownshiftRun(4, 0.2f, 2.4f, -0.2f)));
+    Check("corner talk: heavy stop, slow down the gears", slowShift.Contains("cc_ct_shift_slow"), slowShift);
+    var lateShift = Judge(Pass(10.2f, shifts: new DownshiftRun(4, 0.5f, 1.2f, 0.3f)));
+    Check("corner talk: still shifting after the turn-in", lateShift.Contains("cc_ct_shift_late"), lateShift);
+    var learned = Judge(Pass(shifts: quick), asked: "cc_ct_shift_slow");
+    Check("corner talk: the shifts Jack asked for are noticed when they come", learned.FirstOrDefault() == "cc_ct_shift_good", learned);
+    var fastBest = Pass(min: 42f, shifts: new DownshiftRun(1, 1.2f, 0f, -0.2f));
+    var rushed = Judge(Pass(10.15f, min: 41f, shifts: new DownshiftRun(1, 0.2f, 0f, -1f)), fastBest);
+    Check("corner talk: a fast corner, no hurry with the gear, and never \"quicker\"", rushed.Contains("cc_ct_shift_rushed") && !rushed.Contains("cc_ct_shift_slow"), rushed);
+    var same = Judge(Pass(10.02f, exit: 44.6f, shifts: new DownshiftRun(4, 0.2f, 1.45f, -0.4f)));
+    Check("corner talk: a pass like the best has no correction", !same.Any(k => k is "cc_ct_shift_slow" or "cc_ct_exit_slow" or "cc_ct_exit_late" or "cc_ct_apex_slow"), same);
+
     // From the back of the grid: five GT3 cars passed, one a minute. "Great move! Now build a gap" came for every pass, 20 s apart
     // (coaching.log, 134 times from two variants); the plain praise is now at most every 90 s, Fred calls the other moves.
     var climbOut = new TestCoachOutput();
     var climbCoach = new CornerCoach(climbOut);
     climbCoach.StartSession(3000, map, CoachMode.Race);
     var climb = new RaceTactics(climbCoach);
-    climb.StartSession(null);
+    climb.StartSession();
     climb.SetPlayer("Me");
     var grid = new (string Name, float Start, float Speed)[]
     {
@@ -1147,6 +1276,19 @@ Section("Jack in traffic");
         new CoachMessage().Add("rc_traffic_slower", "GT4", new Seconds(6.2f), new Seconds(6.7f)),
         new CoachMessage().Add("rc_traffic_faster", "LMP2", new Seconds(4.1f), new Seconds(8.3f)),
     };
+    // The corner remarks and the end of the race: filled in, with the corner or the place in them, in every language
+    var place = new PitCrewSharp.Core.Strategy.RacePosition(8);
+    var remarkLines = new List<CoachMessage>();
+    foreach (var key in new[] { "lifted", "exit_good", "exit_lifted", "line_good", "line_better", "shift_slow", "shift_late", "shift_rushed", "shift_good" })
+        remarkLines.Add(new CoachMessage().Add("cc_ct_" + key, new TurnRef(jt, map, Short: true)));
+    foreach (var key in new[] { "exit_best", "exit_slow", "apex_good", "apex_slow", "ahead_heavy", "ahead_fast" })
+        remarkLines.Add(new CoachMessage().Add("cc_ct_" + key, new TurnRef(jt, map, Short: true), new Kph(5)));
+    foreach (var key in new[] { "exit_late", "line_in", "line_apex", "line_out", "turnin_early", "turnin_late" })
+        remarkLines.Add(new CoachMessage().Add("cc_ct_" + key, new TurnRef(jt, map, Short: true), new Meters(12)));
+    remarkLines.Add(new CoachMessage().Add("cc_ct_best", new TurnRef(jt, map, Short: true), new Seconds(0.2f)));
+    remarkLines.Add(new CoachMessage().Add("rc_finish_next", new TurnRef(jt, map, Short: true)));
+    var endLines = new[] { "rc_halfway", "rc_ten_laps", "rc_five_laps", "rc_final_laps", "rc_two_laps", "rc_last_lap" }.Select(k => new CoachMessage().Add(k, 3)).ToList();
+    var finishLines = new[] { "rc_finish_podium", "rc_finish_gained", "rc_finish_lost", "rc_finish_place" }.Select(k => new CoachMessage().Add(k, place, 4)).ToList();
     foreach (var lang in langs)
     {
         LocalizationService.Instance.SetLanguage(lang);
@@ -1161,7 +1303,27 @@ Section("Jack in traffic");
                 if (lang != "en" && Regex.IsMatch(text, @"\b(traffic|ahead|behind|quicker)\b")) lines.Add($"{lang} in English: \"{text}\"");
             }
     }
+    var corner = new List<string>();
+    foreach (var lang in langs)
+    {
+        LocalizationService.Instance.SetLanguage(lang);
+        var rm = new ResponseManager();
+        rm.SetLanguage(lang);
+        var phrases = new CornerCoachPhrases(rm);
+        string turnName = CornerCoachPhrases.ShortName(jt);
+        for (int round = 0; round < 4; round++)
+            foreach (var (list, must) in new[] { (remarkLines, turnName), (endLines, ""), (finishLines, "P8") })
+                foreach (var m in list)
+                {
+                    var copy = new CoachMessage();
+                    copy.Phrases.AddRange(m.Phrases);
+                    var text = phrases.Text(copy);
+                    if (text.Length == 0 || text.Contains('{') || !text.Contains(must, StringComparison.OrdinalIgnoreCase)) corner.Add($"{lang} {m.Phrases[0].Key}: \"{text}\"");
+                    if (lang != "en" && Regex.IsMatch(text, @"\b(the|you|your|laps)\b")) corner.Add($"{lang} in English: \"{text}\"");
+                }
+    }
     LocalizationService.Instance.SetLanguage("en");
+    Check("race: the corner remarks and the closing laps are filled in, in every language", corner.Count == 0, corner.Distinct());
     Check("race: the traffic lines exist and are filled in, in every language", lines.Count == 0, lines.Distinct());
 }
 

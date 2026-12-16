@@ -21,11 +21,25 @@ public partial class AiChatService
     /// <summary>A Codex run that takes longer is stopped: it looks things up and thinks, but a debrief shouldn't hang.</summary>
     public TimeSpan CodexTimeLimit { get; set; } = TimeSpan.FromMinutes(3);
 
-    private async Task<AiToolReply> ChatWithCodexAsync(string persona, string userMessage, IReadOnlyList<AiTool> tools,
+    private Task<AiToolReply> ChatWithCodexAsync(string persona, string userMessage, IReadOnlyList<AiTool> tools,
+        string system, string? context, bool guardNumbers, CancellationToken ct, bool remember)
+    {
+        if (CodexCli.Find(CodexPath) is not { } codex)
+            return Task.FromResult(new AiToolReply(L.Get("ui.ai.codex_not_installed"), new List<AiToolCall>(), 0, true));
+        return ChatWithCliAsync("Codex", (request, server) => CodexCli.RunAsync(request, codex, server, ct),
+            persona, userMessage, tools, system, context, guardNumbers, ct, remember);
+    }
+
+    /// <summary>
+    /// A conversation through a command-line provider (Codex, Antigravity): one run per question, PitCrew's MCP server for
+    /// the tools, the number guard with one more run when an answer has numbers PitCrew never gave.
+    /// </summary>
+    private async Task<AiToolReply> ChatWithCliAsync(string label,
+        Func<CodexCli.Request, (string, IReadOnlyList<string>)?, Task<CodexCli.Outcome>> run,
+        string persona, string userMessage, IReadOnlyList<AiTool> tools,
         string system, string? context, bool guardNumbers, CancellationToken ct, bool remember)
     {
         var calls = new List<AiToolCall>();
-        if (CodexCli.Find(CodexPath) is not { } codex) return new(L.Get("ui.ai.codex_not_installed"), calls, 0, true);
         McpLaunch? launch;
         (string, IReadOnlyList<string>)? server = null;
         try
@@ -39,11 +53,11 @@ public partial class AiChatService
             return new(L.Get("chat.ai_error", ex.Message), calls, 0, true);
         }
 
-        var first = await CodexCli.RunAsync(new CodexCli.Request(system, userMessage, CodexModel, launch, CodexTimeLimit), codex, server, ct);
+        var first = await run(new CodexCli.Request(system, userMessage, CodexModel, launch, CodexTimeLimit), server);
         calls.AddRange(first.Calls);
-        Usage.Add(null);   // Codex reports no tokens: the user's subscription pays
-        LogCodex(persona, first);
-        if (!first.Ok) return new(L.Get("chat.provider_error", "Codex", first.ExitCode, Snippet(first.Error)), calls, 1, true);
+        Usage.Add(null);   // no tokens counted here: the user's own subscription or login pays
+        LogCli(label, persona, first);
+        if (!first.Ok) return new(L.Get("chat.provider_error", label, first.ExitCode, Snippet(first.Error)), calls, 1, true);
 
         string text = first.Answer;
         int rounds = 1;
@@ -56,12 +70,12 @@ public partial class AiChatService
             if (unbacked.Count > 0)
             {
                 LogGuard(persona, $"not in PitCrew's data: {string.Join(", ", unbacked)}; asked once more");
-                // A Codex run keeps nothing: the second one gets the first answer and the check in its question
+                // A run keeps nothing: the second one gets the first answer and the check in its question
                 var again = userMessage + "\n\nYOUR FIRST ANSWER:\n" + text + "\n\n" + string.Format(NumberCheck, string.Join(", ", unbacked));
-                var second = await CodexCli.RunAsync(new CodexCli.Request(system, again, CodexModel, launch, CodexTimeLimit), codex, server, ct);
+                var second = await run(new CodexCli.Request(system, again, CodexModel, launch, CodexTimeLimit), server);
                 calls.AddRange(second.Calls);
                 Usage.Add(null);
-                LogCodex(persona, second);
+                LogCli(label, persona, second);
                 rounds = 2;
                 if (second.Ok) text = second.Answer;
                 var guard = Guard();
@@ -72,7 +86,7 @@ public partial class AiChatService
                     LogGuard(persona, $"still not in PitCrew's data: {string.Join(", ", unbacked)}; "
                         + (text.Length > 0 ? "those sentences left out" : "nothing left, not shown"));
                     if (text.Length == 0)
-                        return new(L.Get("chat.numbers_unbacked", "Codex"), calls, rounds, true) { Unbacked = unbacked };
+                        return new(L.Get("chat.numbers_unbacked", label), calls, rounds, true) { Unbacked = unbacked };
                 }
                 else LogGuard(persona, "the second answer is backed");
             }
@@ -92,21 +106,27 @@ public partial class AiChatService
     private async Task<string> CallCodexAsync(string systemPrompt, List<ChatMessage> history)
     {
         if (CodexCli.Find(CodexPath) is not { } codex) return L.Get("ui.ai.codex_not_installed");
+        var outcome = await CodexCli.RunAsync(new CodexCli.Request(systemPrompt, CliTranscript(history), CodexModel, null, CodexTimeLimit), codex, null);
+        Usage.Add(null);
+        LogCli("Codex", "chat", outcome);
+        return outcome.Ok ? outcome.Answer : L.Get("chat.provider_error", "Codex", outcome.ExitCode, Snippet(outcome.Error));
+    }
+
+    /// <summary>The conversation so far as one question, for a command-line run that keeps nothing.</summary>
+    private static string CliTranscript(List<ChatMessage> history)
+    {
         var prompt = new StringBuilder();
         foreach (var m in history.SkipLast(1))
             prompt.Append(m.Role == "assistant" ? "COACH: " : "DRIVER: ").AppendLine(m.Content);
         if (history.Count > 1) prompt.AppendLine();
         prompt.Append(history.LastOrDefault()?.Content ?? "");
-        var outcome = await CodexCli.RunAsync(new CodexCli.Request(systemPrompt, prompt.ToString(), CodexModel, null, CodexTimeLimit), codex, null);
-        Usage.Add(null);
-        LogCodex("chat", outcome);
-        return outcome.Ok ? outcome.Answer : L.Get("chat.provider_error", "Codex", outcome.ExitCode, Snippet(outcome.Error));
+        return prompt.ToString();
     }
 
-    /// <summary>The model the user typed for Codex; empty means Codex's own default.</summary>
+    /// <summary>The model the user typed for Codex or Antigravity; empty means the CLI's own default.</summary>
     private string? CodexModel => string.IsNullOrWhiteSpace(_model) ? null : _model;
 
-    private static void LogCodex(string persona, CodexCli.Outcome outcome) =>
-        AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] Codex: {persona}: exit {outcome.ExitCode}, {outcome.Seconds:0.0} s, "
+    private static void LogCli(string label, string persona, CodexCli.Outcome outcome) =>
+        AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] {label}: {persona}: exit {outcome.ExitCode}, {outcome.Seconds:0.0} s, "
             + $"{outcome.Calls.Count} tool calls{(outcome.Ok ? "" : ", failed: " + Clip(outcome.Error, 160))}{Environment.NewLine}");
 }

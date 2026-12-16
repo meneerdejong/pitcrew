@@ -78,6 +78,19 @@ class ExpressionTests(unittest.TestCase):
         self.assertTrue((self.destination / 'Apache-2.0.txt').is_file())
         self.assertFalse((self.destination / 'MIT.txt').exists())
 
+    def test_bsd_expression_carries_the_exact_pinned_spdx_template(self):
+        self.nuspec.write_text(self.nuspec.read_text().replace('>MIT</license>', '>BSD-3-Clause</license>'))
+        self.make_archive()
+        self.stage()
+        index = json.loads((self.destination / 'index.json').read_text())
+        self.assertEqual(index['packages'][0]['nuspecLicenseExpression'], 'BSD-3-Clause')
+        self.assertEqual(index['templates'][0]['sha256'], templates.TEMPLATES['BSD-3-Clause'])
+        self.assertEqual(hashlib.sha256((self.destination / 'BSD-3-Clause.txt').read_bytes()).hexdigest(),
+                         templates.TEMPLATES['BSD-3-Clause'])
+        self.assertTrue(index['templates'][0]['sourceUrl'].endswith(
+            '/' + templates.REVISION + '/text/BSD-3-Clause.txt'))
+        self.assertFalse((self.destination / 'MIT.txt').exists())
+
     def test_refuses_unreviewed_expression(self):
         self.nuspec.write_text(self.nuspec.read_text().replace('>MIT</license>', '>MIT OR Apache-2.0</license>'))
         self.make_archive()

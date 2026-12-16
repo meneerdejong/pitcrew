@@ -215,7 +215,11 @@ public sealed partial class LinuxDesktopHost : IAsyncDisposable, SessionHost.IHo
         if (_gameDucker != null) { _gameDucker.Enabled = Settings.DuckGame; _gameDucker.Depth = Math.Clamp(Settings.DuckDepth, 20, 90) / 100f; }
         Engine.TtsEnabled = Settings.VoicesEnabled;
         Engine.JackEnabled = Settings.JackEnabled;
-        Engine.CornerCountdownEnabled = Settings.JackCountdownEnabled;
+        Engine.CornerCountdownEnabled = Settings.JackCountdownEnabled && !Settings.BrakeBeeps;
+        Engine.BrakeBeepVolume = (Settings.BeepVolume = Math.Clamp(Settings.BeepVolume, 10, 200)) / 100f;
+        // Only when it changes: switching it stops the beeps that are sounding
+        if (Engine.BrakeTrainerSound != Settings.BrakeBeeps) Engine.BrakeTrainerSound = Settings.BrakeBeeps;
+        if (Engine.BrakeTrainerEnabled != (Settings.BrakeMeter || Settings.BrakeBeeps)) Engine.BrakeTrainerEnabled = Settings.BrakeMeter || Settings.BrakeBeeps;
         Engine.CornerBriefEnabled = Settings.JackBrief;
         Engine.CornerCueShiftMs = Settings.JackCueShiftMs = Math.Clamp(Settings.JackCueShiftMs, -300, 300);
         foreach (var coach in new[] { "Jack", "Carlo", "Fred" })
@@ -223,7 +227,8 @@ public sealed partial class LinuxDesktopHost : IAsyncDisposable, SessionHost.IHo
                 Engine.SetSessionFrequency(coach, session, Settings.CoachFrequencies.GetValueOrDefault(coach + "_" + session, 100));
         Engine.CarloEnabled = Settings.CarloEnabled;
         Engine.FredEnabled = Settings.FredEnabled;
-        Engine.SpotterEnabled = Settings.SpotterEnabled;
+        Engine.SpotterEnabled = Settings.SpotterEnabled || Settings.SpotterGlow;
+        Engine.SpotterSpoken = Settings.SpotterEnabled;
         if (_appliedInput != Settings.InputDevice) { _voice.Capture.SetInputDevice(Settings.InputDevice); _appliedInput = Settings.InputDevice; }
         if (_appliedOutput != Settings.OutputDevice) { _voice.Playback.SetOutputDevice(Settings.OutputDevice); _appliedOutput = Settings.OutputDevice; }
         _voice.Ptt.SetKeyboardKeyByName(Settings.PushToTalkKey);

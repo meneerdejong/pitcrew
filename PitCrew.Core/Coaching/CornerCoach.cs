@@ -63,8 +63,8 @@ public sealed class CornerCoachOptions
 ///     meeste verlies. Lukt het na vijf pogingen niet, dan laat hij de bocht
 ///     even rusten en komt er later op terug.
 ///
-/// In de race is er geen aftellen; de metingen lopen door voor
-/// <see cref="RaceTactics"/>, en af en toe een korte tip als je vrij rijdt.
+/// In de race doet hij hetzelfde bochtwerk, kort verteld en zonder rondje langs
+/// de baan, naast de race zelf (<see cref="RaceTactics"/>).
 ///
 /// Wat hij zegt komt nooit door elkaar met het aftellen: berichten wachten tot
 /// er ruimte is voor het volgende aftellen begint.
@@ -77,6 +77,57 @@ public sealed partial class CornerCoach
     private SessionTrace? _trace;
     private TrackCornerMap? _map;
     private CoachMode _mode = CoachMode.Off;
+
+    /// <summary>
+    /// Corner work: the count-down, the feedback, the next corner. In a race too since 16 December 2026 (the owner, after an
+    /// AMS2 race in which Jack hardly said a word: "Jack should coach as much as possible on the sliders highest setting");
+    /// before, only in practice, qualifying and time trial. Who wants less in a race has the slider (<see cref="LeaveOut"/>).
+    /// </summary>
+    public bool Teaching => !_raceOver && _mode is (CoachMode.Technique or CoachMode.Race);
+
+    /// <summary>The player has taken the flag: the corner work is done (<see cref="FinishRace"/>).</summary>
+    private bool _raceOver;
+
+    /// <summary>
+    /// The race is over for the player: no count-down, no remarks and no lines left over from the race any more, and
+    /// Jack's word about it: <paramref name="result"/> (the place, what became of it), then what was worked out in the race
+    /// and where the next gain is.
+    /// </summary>
+    public void FinishRace(CoachMessage result)
+    {
+        if (_raceOver || _mode != CoachMode.Race) return;
+        _raceOver = true;
+        _focus = null;
+        _plan = null;
+        SetCueWindow(false);
+        _pending.Clear();
+        _pendingSince.Clear();
+        if (_map is { Provisional: false } map)
+        {
+            var won = _fixedTurns.OrderByDescending(f => f.Gained).FirstOrDefault();
+            if (won.Turn != null) result.Add("cc_wrap_fixed", new TurnRef(won.Turn, map, Short: true), new Seconds(Math.Max(0.05f, won.Gained)));
+            // Not the corner just praised, also not another part of the same chicane: they carry the same name
+            var next = GroupedRanking().FirstOrDefault(x => x.Loss >= Options.MinFocusLoss && x.Turn.Number != won.Turn?.Number
+                                                           && (string.IsNullOrEmpty(x.Turn.Name) || x.Turn.Name != won.Turn?.Name));
+            if (next.Turn != null) result.Add("rc_finish_next", new TurnRef(next.Turn, map, Short: true));
+        }
+        _out.Log($"race over: {string.Join(" ", result.Phrases.Select(p => p.Key))}");
+        _speechBusyUntil = _clock + _out.Estimate(result) + 0.4f;
+        _out.Say(result);
+    }
+
+    /// <summary>The player has taken the flag in this race.</summary>
+    public bool RaceOver => _raceOver;
+
+    /// <summary>Explanations without the background: the player's choice, and always in a race, where there is no time for it.</summary>
+    private bool Short => Options.Brief || _mode == CoachMode.Race;
+
+    /// <summary>
+    /// Asked for each thing Jack could do (a count-down with its feedback, a remark, a race tip): true leaves it out. The
+    /// player's "how often" slider (CoachingEngine); null or 100% leaves out nothing. Answers to the driver, the corner he
+    /// starts on and the end of the session are always said.
+    /// </summary>
+    public Func<bool>? LeaveOut { get; set; }
     private float _trackLength;
 
     // Metingen per bocht: alle geldige doorkomsten in deze sessie, de snelste
@@ -298,7 +349,7 @@ public sealed partial class CornerCoach
         _rungsIntroduced.Clear();
         _cleanLaps.Clear();
         _preferredUsed = false;
-        _lastTurnSaid = false;
+        _keyTurnSaid = false;
         _rivalName = null;
         _rivalIsGroup = false;
         _rivalLap = null;
@@ -307,6 +358,9 @@ public sealed partial class CornerCoach
         _carLap = null;
         ResetCombined();
         ResetVerdicts();
+        ResetBrakeTalk();
+        ResetCornerTalk();
+        _raceOver = false;
         _carriedCleanLaps = 0;
         if (carried.Map != null)
         {
@@ -436,13 +490,20 @@ public sealed partial class CornerCoach
         _mode = mode;
         _plan = null;
         SetCueWindow(false);
-        if (mode != CoachMode.Technique) _focus = null;
+        _focus = null;
         _pending.RemoveAll(m => m.Topic.StartsWith("tech"));
     }
 
     /// <summary>Een bericht van buitenaf (racetactiek) via dezelfde planning.</summary>
     public void Enqueue(CoachMessage message)
     {
+        // The corner work is left out whole, at its count-down (RunCues) or before its feedback (AddRun), never half of it
+        if (message.Topic is not ("tech-focus" or "tech-feedback" or "tech-learning" or "session-end" or "map" or "race-final")
+            && LeaveOut?.Invoke() == true)
+        {
+            _out.Log($"left out (how often): {message.Topic}");
+            return;
+        }
         if (message.Topic.Length > 0) _pending.RemoveAll(m => m.Topic == message.Topic);
         _pending.Add(message);
         _pendingSince[message.Id] = _clock;
@@ -488,9 +549,11 @@ public sealed partial class CornerCoach
 
             if (_map != null)
             {
+                _lastSpeed = s.Speed;
+                TalkCorners();   // before the measuring: a pass that becomes the best is judged against the best before it
                 MeasureCompletedTurns();
 
-                if (_mode == CoachMode.Technique && Options.CountdownEnabled)
+                if (Teaching && Options.CountdownEnabled)
                     RunCues(s);
                 else if (_cueWindow)
                     SetCueWindow(false);
@@ -556,11 +619,12 @@ public sealed partial class CornerCoach
         if (_mode == CoachMode.Technique && !SessionClockAtLineDone) BriefMemory(atLapLine: true);
         if (_mode == CoachMode.Technique) BriefCommunity();
 
-        if (_map == null || _mode != CoachMode.Technique) return;
+        if (_map == null || !Teaching) return;
 
         if (SessionClockAtLine()) return;
 
-        bool overview = BriefTrack();
+        // The round of the track and what the car can do are for a practice; in a race straight to the corners
+        bool overview = _mode == CoachMode.Technique && BriefTrack();
         BriefLimit();
         if (!overview) BriefVerdicts();   // where the game takes the lap here: not in the same breath as the overview
         if (_focus == null)
@@ -806,7 +870,9 @@ public sealed partial class CornerCoach
     }
 
     /// <summary>Zoek de eerste bocht waarvan het vak nog voor ons ligt.</summary>
-    private void SyncMeasurePointer(float u)
+    private void SyncMeasurePointer(float u) => (_measureTurn, _measureLap) = NextTurnFrom(u);
+
+    private (int Turn, int Lap) NextTurnFrom(float u)
     {
         var map = _map!;
         int lap = (int)MathF.Floor(u / _trackLength);
@@ -815,16 +881,10 @@ public sealed partial class CornerCoach
             for (int t = 0; t < map.Turns.Count; t++)
             {
                 var p = CornerMeasure.Place(map, map.Turns[t], l);
-                if (p.ApproachStart >= u - 1f)
-                {
-                    _measureTurn = t;
-                    _measureLap = l;
-                    return;
-                }
+                if (p.ApproachStart >= u - 1f) return (t, l);
             }
         }
-        _measureTurn = 0;
-        _measureLap = lap + 1;
+        return (0, lap + 1);
     }
 
     // Per ronde de runs, voor de "persoonlijk record"-uitleg.
@@ -911,7 +971,11 @@ public sealed partial class CornerCoach
             if (run.InvalidReason is { } why && why != "pit") _out.Log($"T{run.TurnNumber} lap {run.Lap}: {why}, niet meegeteld");
             // Van de baan met tijdverlies: in de race is dat een incident (RaceTactics), in de training zegt Jack het zelf.
             if (incident && run.InvalidReason == "off" && RepeatedIncident(run, bestBefore!)) return;
-            if (incident && run.InvalidReason == "off" && _mode == CoachMode.Race) Incident?.Invoke(run);
+            if (incident && run.InvalidReason == "off" && _mode == CoachMode.Race)
+            {
+                if (feedback && IsFocusPart(run.TurnNumber)) CountSpoiledPass();
+                Incident?.Invoke(run);
+            }
             else if (feedback) ExplainNotCounted(run);
             return;
         }
@@ -946,8 +1010,8 @@ public sealed partial class CornerCoach
         if (list.Count > 4 && !IsCandidateWithTrace(list[^5])) list[^5].Window = null;
 
         // De bocht waar we aan werken: terugkoppeling als hij helemaal gemeten is (bij een chicane: na het laatste deel).
-        if (feedback && _focus != null && _mode == CoachMode.Technique && run.TurnNumber == _focus.Parts[^1].Number
-            && (!Options.CountdownEnabled || _countdownLap == run.Lap) && HoldNewWork?.Invoke() != true)
+        if (feedback && _focus != null && Teaching && run.TurnNumber == _focus.Parts[^1].Number
+            && (Options.CountdownEnabled ? _countdownLap == run.Lap : LeaveOut?.Invoke() != true) && HoldNewWork?.Invoke() != true)
             FocusFeedback(run.Lap);
     }
 
@@ -980,11 +1044,11 @@ public sealed partial class CornerCoach
     /// <summary>
     /// Een doorkomst die niet meetelt, en waarom. Jack zei daar niets over (Spa, 1 oktober): na 250 meter gras bij de
     /// Bus Stop praatte hij door alsof er niets gebeurd was, en verkeer of een gele vlag in de bocht waar we aan werkten
-    /// bleef onbenoemd. Alleen in de training: in de race gaat het over de race.
+    /// bleef onbenoemd.
     /// </summary>
     private void ExplainNotCounted(CornerRun run)
     {
-        if (_mode != CoachMode.Technique || _map?.TurnByNumber(run.TurnNumber) is not { } turn) return;
+        if (!Teaching || _map?.TurnByNumber(run.TurnNumber) is not { } turn) return;
         if (run.InvalidReason == "off") { SayOff(run, "cc_off"); return; }
         // The game took the lap here, in a corner where it takes laps from more drivers than this one (CornerCoach.Verdicts):
         // that is worth knowing whichever corner is being worked on
@@ -1522,7 +1586,7 @@ public sealed partial class CornerCoach
         var intro = leadIn ?? new CoachMessage { Priority = 3, Topic = "tech-focus" };
         _focus.IntroId = intro.Id;
         // Short explanations (Options.Brief): the corner, the one thing and the plan; none of the background.
-        bool brief = Options.Brief;
+        bool brief = Short;
         // Back on a rung from earlier this session (a brake point that wanders again): straight to the corner.
         if (!brief && newRung && _rungsIntroduced.Add(focusRung) && !Qualifying)
         {
@@ -1651,12 +1715,13 @@ public sealed partial class CornerCoach
     /// <summary>Minder rem dan dit is een tikje op het pedaal, geen percentage om te noemen.</summary>
     private const int LightBrakePercent = 35;
 
-    private static string PlanKey(CornerTargets t) =>
-        t.BrakePoint != null && t.BrakePercent < LightBrakePercent ? "cc_plan_dab"
+    /// <summary>The plan for a corner; without the count-down ("_quiet") it promises a word after the corner, not a count.</summary>
+    private string PlanKey(CornerTargets t) =>
+        (t.BrakePoint != null && t.BrakePercent < LightBrakePercent ? "cc_plan_dab"
         : t.BrakePoint != null ? "cc_plan_brake"
         : t.LiftPoint != null ? "cc_plan_lift"
         : t.Linked ? "cc_plan_linked"
-        : "cc_plan_flat";
+        : "cc_plan_flat") + (Options.CountdownEnabled ? "" : "_quiet");
 
     private static object[] PlanArgs(CornerTargets t) =>
         t.BrakePoint != null ? new object[] { new Percent(t.BrakePercent) } : Array.Empty<object>();
@@ -1681,7 +1746,7 @@ public sealed partial class CornerCoach
     private TrackCornerMap? _overviewFor;
     // Tracks briefed while the app runs (length and corners): practice, qualifying and race of a weekend hear it once.
     private readonly HashSet<string> _overviewSaid = new();
-    private bool _lastTurnSaid;
+    private bool _keyTurnSaid;
 
     private string? _rivalName;
     private bool _rivalIsOwn;
@@ -1698,7 +1763,7 @@ public sealed partial class CornerCoach
     /// <summary>A pass of the fastest driver counts as quicker than yours from this much (seconds, all parts together).</summary>
     public const float RivalMinGap = 0.1f;
 
-    /// <summary>The lap at a glance (sequences, the last corner, the exits that count); null until the map is final.</summary>
+    /// <summary>The lap at a glance (sequences, the key corner, the exits that count); null until the map is final.</summary>
     public TrackOverview? Overview
     {
         get
@@ -1777,7 +1842,7 @@ public sealed partial class CornerCoach
     /// </summary>
     /// <summary>
     /// How many corners the lap has, as Jack numbers them: with the circuit's own numbers the highest one. "Here's the lap in
-    /// one go: 10 corners. The most important corner is the last one: turn 11" (Laguna Seca, 21 October): the map has ten
+    /// one go: 10 corners. The most important corner is ... turn 11" (Laguna Seca, 21 October): the map has ten
     /// corners because the circuit's turn 1 is a flat kink, and the numbers go to 11.
     /// </summary>
     private static int SpokenTurnCount(TrackCornerMap map) =>
@@ -1796,8 +1861,10 @@ public sealed partial class CornerCoach
         // (cc_ov_setup_hint, cc_ov_setup_focus), and the record lap is a message of its own.
         var msg = new CoachMessage { Priority = 3, Topic = "tech-overview" };
         msg.Add("cc_ov_intro", SpokenTurnCount(map));   // as the turns are numbered (cc_map_built says the same)
-        if (ov.LastTurn is { } last)
-            msg.Add("cc_ov_last", new TurnRef(last, map), new Meters(map.Forward(last.End, 0f)));
+        // The corner onto the longest straight (TrackOverview.KeyTurn; the key is still called cc_ov_last, as before
+        // 13 December 2026 when it was always the last corner, so edited lines keep working).
+        if (ov.KeyTurn is { } key)
+            msg.Add("cc_ov_last", new TurnRef(key, map), new Meters(ov.StraightAfter(key)));
         else if (ov.KeyExits.Count > 0)
             msg.Add("cc_ov_exit", new TurnRef(ov.KeyExits[0].Turn, map, Short: true), new Meters(ov.KeyExits[0].Straight));
         Enqueue(msg);
@@ -1820,6 +1887,7 @@ public sealed partial class CornerCoach
     private void UseMap(TrackCornerMap? map)
     {
         _map = map;
+        _talkTurn = -1;
         if (map != null && _trackName.Length > 0)
             _out.Log($"officiele nummers: {map.ApplyOfficialNumbers(_trackName, _trackVariation)} van {map.Turns.Count} bochten");
     }
@@ -1871,8 +1939,8 @@ public sealed partial class CornerCoach
     }
 
     /// <summary>
-    /// The place of the focus corner on the lap: the last corner (said once a session), the corner before last that sets it
-    /// up, and for an entry or line fault in the last corner, that it starts in the one before.
+    /// The place of the focus corner on the lap: the key corner onto the longest straight (said once a session), the corner
+    /// before it that sets it up, and for an entry or line fault in the key corner, that it starts in the one before.
     /// </summary>
 
     private void AddTrackContext(CoachMessage intro, List<TrackTurn> parts, FindingKind? main, float loss = 0f)
@@ -1882,17 +1950,17 @@ public sealed partial class CornerCoach
             && straightLoss >= 0.08f && straightLoss >= 0.5f * loss && straightLoss < loss - 0.02f)
             intro.Add("cc_straight_cost", new Seconds(straightLoss));
 
-        if (Overview is not { } ov || ov.LastTurn is not { } last) return;
+        if (Overview is not { } ov || ov.KeyTurn is not { } key) return;   // the key corner (see BriefTrack)
         var map = _map!;
-        if (parts.Contains(last))
+        if (parts.Contains(key))
         {
-            if (!_lastTurnSaid) { _lastTurnSaid = true; intro.Add("cc_ov_last_focus"); }
+            if (!_keyTurnSaid) { _keyTurnSaid = true; intro.Add("cc_ov_last_focus"); }
             if (ov.SetupTurn is { } setup && !parts.Contains(setup) && main is FindingKind.LineEntryInside or FindingKind.TurnInEarly
                     or FindingKind.TurnInLate or FindingKind.LineApexWide or FindingKind.ApexSlow)
-                intro.Add("cc_ov_setup_hint", new TurnRef(setup, map, Short: true), new TurnRef(last, map, Short: true));
+                intro.Add("cc_ov_setup_hint", new TurnRef(setup, map, Short: true), new TurnRef(key, map, Short: true));
         }
         else if (ov.SetupTurn is { } setup && parts.Contains(setup))
-            intro.Add("cc_ov_setup_focus", new TurnRef(setup, map, Short: true), new TurnRef(last, map, Short: true));
+            intro.Add("cc_ov_setup_focus", new TurnRef(setup, map, Short: true), new TurnRef(key, map, Short: true));
     }
 
     /// <summary>
@@ -2005,8 +2073,11 @@ public sealed partial class CornerCoach
         _focus.IntroId = intro.Id;
         intro.Add(RivalLine("cc_rv_focus"), new TurnRef(c.Turn, map), _rivalName, new Seconds(c.Gap));
         intro.Add(RivalKey(main.Kind)!, DiagnosisArgs(main));
-        AddWorth(intro, main, c.Gap);
-        AddTrackContext(intro, parts0, main.Kind);
+        if (_mode != CoachMode.Race)
+        {
+            AddWorth(intro, main, c.Gap);
+            AddTrackContext(intro, parts0, main.Kind);
+        }
         if (_focusIntros++ < 2 || !targets.Flat && targets.BrakePoint == null)
             intro.Add(PlanKey(targets), PlanArgs(targets));
         Enqueue(intro);
@@ -2392,7 +2463,7 @@ public sealed partial class CornerCoach
 
     private void ExplainPersonalBest(int lap, float lapTime)
     {
-        if (_lastPersonalBest is { } prev && _mode == CoachMode.Technique
+        if (_lastPersonalBest is { } prev && Teaching
             && _lapRuns.TryGetValue(prev.Lap, out var before) && _lapRuns.TryGetValue(lap, out var now))
         {
             var gain = now.Values
@@ -2514,6 +2585,13 @@ public sealed partial class CornerCoach
                 {
                     foreach (var it in plan.Items) it.Done = true;
                     _out.Log($"T{_focus.Turn.Number}: rustige ronden, geen aftellen");
+                    break;
+                }
+                // The player's slider: this pass without Jack, and then without his feedback on it too
+                if (LeaveOut?.Invoke() == true)
+                {
+                    foreach (var it in plan.Items) it.Done = true;
+                    _out.Log($"T{_focus.Turn.Number}: no count-down this time (how often)");
                     break;
                 }
                 // Langzame ronde (afkoelen, verkeer)? Dan niet aftellen.
@@ -2782,7 +2860,7 @@ public sealed partial class CornerCoach
 
         // Komt het aftellen eraan? Dan moet een zin uitgesproken zijn voor het begint.
         float countdownIn = float.PositiveInfinity;
-        if (_mode == CoachMode.Technique && _plan != null && _focus != null && !_plan.Started)
+        if (Teaching && _plan != null && _focus != null && !_plan.Started)
         {
             var first = _plan.Items.FirstOrDefault(i => !i.Done);
             if (first != null)
@@ -2888,7 +2966,8 @@ public sealed partial class CornerCoach
     /// drivers find hard are as true two minutes later, and can wait for the long straight).
     /// </summary>
     private static float SpeechLife(CoachMessage message) =>
-        message.Topic == "tech-feedback" ? 45f : Math.Max(60f, message.MaxDelay);
+        message.Topic == "tech-feedback" ? 45f : message.Topic == CornerTalkTopic ? Math.Min(CornerTalkLife, message.MaxDelay)
+        : Math.Max(60f, message.MaxDelay);
 
     /// <summary>
     /// Metres from <paramref name="lapDistance"/> to where the driver next has to work: the brake, lift or turn-in point of

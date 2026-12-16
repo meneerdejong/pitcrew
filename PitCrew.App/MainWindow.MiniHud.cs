@@ -39,6 +39,7 @@ public partial class MainWindow
         Grid.SetColumn(TyreCanvasRight, mini ? 7 : 8);
         Grid.SetColumn(HudCol7, mini ? 8 : 7);
         HudGrid.Margin = mini ? new Thickness(8, 5, 6, 5) : new Thickness(12, 8, 12, 8);
+        ApplyBrakeMeterLayout(mini);
         HudCol5.Padding = mini ? new Thickness(7, 1, 7, 1) : new Thickness(12, 4, 12, 4);
         HudCol5.Margin = mini ? new Thickness(3, 0, 3, 0) : new Thickness(8, 0, 8, 0);
         GearText.FontSize = mini ? 26 : 32;

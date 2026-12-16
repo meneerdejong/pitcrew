@@ -404,61 +404,71 @@ namespace PitCrewSharp.Services
         /// </summary>
         private void StartJoystickPolling()
         {
+            // Only cancelled from outside, never disposed there: the thread disposes its own source when it ends. A source
+            // disposed under a running thread made token.WaitHandle throw there and took the whole app down (BR-00012).
             try { _joystickCts?.Cancel(); } catch (ObjectDisposedException) { }
-            _joystickCts = new CancellationTokenSource();
-            var token = _joystickCts.Token;
+            var cts = new CancellationTokenSource();
+            _joystickCts = cts;
+            var token = cts.Token;
 
             new Thread(() =>
             {
-                DateTime nextOpen = DateTime.MinValue;
-                while (!token.IsCancellationRequested)
-                {
-                    try
-                    {
-                        if (_joystick == null && DateTime.UtcNow >= nextOpen)
-                        {
-                            if (!OpenJoystick()) nextOpen = DateTime.UtcNow.AddSeconds(5);
-                        }
-                        var joy = _joystick;
-                        if (joy != null && _pttJoystickButton is int btn)
-                        {
-                            bool[] buttons;
-                            lock (DiLock)
-                            {
-                                joy.Poll();
-                                buttons = joy.GetCurrentState().Buttons;
-                            }
-                            if (btn >= 0 && btn < buttons.Length)
-                            {
-                                bool pressed = buttons[btn];
-                                if (pressed && !_isPressed)
-                                {
-                                    _isPressed = true;
-                                    OnPttStateChanged?.Invoke(this, true);
-                                }
-                                else if (!pressed && _isPressed)
-                                {
-                                    _isPressed = false;
-                                    OnPttStateChanged?.Invoke(this, false);
-                                }
-                            }
-                        }
-                    }
-                    catch (SharpDX.SharpDXException)
-                    {
-                        // Device lost: let go of the button, open it again (now or in two seconds).
-                        CloseJoystick();
-                        if (_isPressed)
-                        {
-                            _isPressed = false;
-                            OnPttStateChanged?.Invoke(this, false);
-                        }
-                    }
-                    catch { }
-
-                    if (token.WaitHandle.WaitOne(10)) break;
-                }
+                try { PollJoystick(token); }
+                catch (Exception ex) { Debug.WriteLine($"PushToTalk: wheel polling stopped: {ex.Message}"); }
+                finally { cts.Dispose(); }
             }) { IsBackground = true, Name = "PitCrew push-to-talk wheel" }.Start();
+        }
+
+        private void PollJoystick(CancellationToken token)
+        {
+            DateTime nextOpen = DateTime.MinValue;
+            while (!token.IsCancellationRequested)
+            {
+                try
+                {
+                    if (_joystick == null && DateTime.UtcNow >= nextOpen)
+                    {
+                        if (!OpenJoystick()) nextOpen = DateTime.UtcNow.AddSeconds(5);
+                    }
+                    var joy = _joystick;
+                    if (joy != null && _pttJoystickButton is int btn)
+                    {
+                        bool[] buttons;
+                        lock (DiLock)
+                        {
+                            joy.Poll();
+                            buttons = joy.GetCurrentState().Buttons;
+                        }
+                        if (btn >= 0 && btn < buttons.Length)
+                        {
+                            bool pressed = buttons[btn];
+                            if (pressed && !_isPressed)
+                            {
+                                _isPressed = true;
+                                OnPttStateChanged?.Invoke(this, true);
+                            }
+                            else if (!pressed && _isPressed)
+                            {
+                                _isPressed = false;
+                                OnPttStateChanged?.Invoke(this, false);
+                            }
+                        }
+                    }
+                }
+                catch (SharpDX.SharpDXException)
+                {
+                    // Device lost: let go of the button, open it again (now or in two seconds).
+                    CloseJoystick();
+                    if (_isPressed)
+                    {
+                        _isPressed = false;
+                        OnPttStateChanged?.Invoke(this, false);
+                    }
+                }
+                catch { }
+
+                if (token.WaitHandle.WaitOne(10)) break;
+            }
         }
 
         private static string KeyNameFromVkCode(int vkCode)
@@ -552,8 +562,7 @@ namespace PitCrewSharp.Services
         public void Dispose()
         {
             StopListening();
-            try { _joystickCts?.Cancel(); } catch (ObjectDisposedException) { }
-            try { _joystickCts?.Dispose(); } catch (ObjectDisposedException) { }
+            try { _joystickCts?.Cancel(); } catch (ObjectDisposedException) { }   // the polling thread disposes it
 
             KeyboardHook.Remove(this);
 

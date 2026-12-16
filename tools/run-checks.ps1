@@ -12,7 +12,7 @@ param([string[]]$Only, [int]$TimeoutSeconds = 240)
 $tools = 'modes-sim','replay-coaching-test','drift-sim','beamng-test','native-replay-reader-test','voice-rooms-test',
          'grip-test','limit-test','rally-reader-test','practice-sim','replay-presentation-test','ac-replay-test',
          'cloud-session-test','loc-test','layout-test','sync-safety-test','talkback-sim:--check','talkback-sim:--engine',
-         'csp-replay-test','reference-sync-test','sipsorcery-fix-test','combined-lap-test','lost-laps-test'
+         'csp-replay-test','reference-sync-test','sipsorcery-fix-test','combined-lap-test','lost-laps-test','brake-trainer-test'
 if ($Only) { $tools = $Only }
 
 $root = Split-Path -Parent $PSCommandPath

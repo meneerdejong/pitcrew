@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The brake trainer (13 December 2026): checks the target zone (PitCrew.Core BrakeTrainer, BrakeTrace) on made-up passes,
+       and with render=<folder> draws the HUD meter (PitCrew.App BrakeMeterControl) to PNG pictures off-screen: the states of
+       one braking zone, and with trace=<csv> (corner-coach-sim brake-trainer csv) a strip of a replayed braking zone.
+       Run from App: dotnet run, with the project tools\brake-trainer-test\BrakeTrainerTest. Needs no game and no data. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\PitCrew.Core\PitCrew.Core.csproj" />
+    <ProjectReference Include="..\..\..\PitCrew.Services\PitCrew.Services.csproj" />
+    <ProjectReference Include="..\..\..\PitCrew.App\PitCrew.App.csproj" />
+  </ItemGroup>
+</Project>

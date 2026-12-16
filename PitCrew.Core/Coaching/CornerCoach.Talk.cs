@@ -58,7 +58,7 @@ public sealed partial class CornerCoach
     /// </summary>
     public CornerRequestResult RequestCorner(TrackTurn? wanted)
     {
-        if (_mode != CoachMode.Technique || _trace == null) return CornerRequestResult.NotTeaching;
+        if (!Teaching || _trace == null) return CornerRequestResult.NotTeaching;
         if (_map is not { Provisional: false } map) return CornerRequestResult.NoMap;
         if (!TimeForNewWork) return HoldNewWork?.Invoke() == true ? CornerRequestResult.Calm : CornerRequestResult.Late;
         int lap = _trace.LapIndex;
@@ -188,7 +188,7 @@ public sealed partial class CornerCoach
             }
         _out.Log($"talk: no traffic from {from:F0} to {to:F0} m, {passes} passes counted again{(focusTurn != null ? $", focus T{focusTurn.Number}" : "")}");
         // The feedback the pass did not get, now
-        if (focusTurn != null && _mode == CoachMode.Technique && HoldNewWork?.Invoke() != true) FocusFeedback(focusLap);
+        if (focusTurn != null && Teaching && HoldNewWork?.Invoke() != true) FocusFeedback(focusLap);
         return (passes, focusTurn);
     }
 

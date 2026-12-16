@@ -86,6 +86,7 @@ internal static class RaceRoomFrameParser
             WorldBestLapTime = Time(native.LapTimeBestLeader), NumSectors = 3,
             SplitTimeAhead = Time(native.TimeDeltaFront), SplitTimeBehind = Time(native.TimeDeltaBehind),
             LapsInEvent = (uint)Math.Max(0, native.NumberOfLaps),
+            SessionAdditionalLaps = native.SessionLengthFormat == 2 ? 1 : 0,   // time, then one more lap
             SessionDuration = Known(native.SessionTimeDuration), SessionTimeRemaining = Known(native.SessionTimeRemaining),
             Speed = Known(native.CarSpeed), RPM = Known(native.EngineRps) * (60f / (2f * MathF.PI)),
             MaxRPM = Known(native.MaxEngineRps) * (60f / (2f * MathF.PI)), Gear = Math.Max(-1, native.Gear),

@@ -181,7 +181,7 @@ Mantén las respuestas animadas y concisas (máx 2-3 frases).",
     private string _apiBaseUrl = "";
 
     public bool IsConfigured => _provider != "none"
-        && (_provider is AiModelCatalog.Ollama or AiModelCatalog.Codex || !string.IsNullOrEmpty(_apiKey));
+        && (_provider == AiModelCatalog.Ollama || AiModelCatalog.IsCli(_provider) || !string.IsNullOrEmpty(_apiKey));
     public string Provider => _provider;
     public bool HasApiKey => !string.IsNullOrEmpty(_apiKey);
 
@@ -316,6 +316,7 @@ Mantén las respuestas animadas y concisas (máx 2-3 frases).",
         AiModelCatalog.OpenRouter => "OpenRouter",
         AiModelCatalog.Ollama => "Ollama",
         AiModelCatalog.Codex => "Codex",
+        AiModelCatalog.Antigravity => "Antigravity",
         _ => provider
     };
 
@@ -413,6 +414,7 @@ Mantén las respuestas animadas y concisas (máx 2-3 frases).",
                 AiModelCatalog.OpenRouter => CompleteTextAsync(AnswerTokens, n => CallOpenRouterAsync(systemPrompt, history, n)),
                 AiModelCatalog.Ollama => CallOllamaAsync(systemPrompt, history),
                 AiModelCatalog.Codex => CallCodexAsync(systemPrompt, history),
+                AiModelCatalog.Antigravity => CallAntigravityAsync(systemPrompt, history),
                 _ => Task.FromResult(L.Get("chat.unknown_provider"))
             });
 

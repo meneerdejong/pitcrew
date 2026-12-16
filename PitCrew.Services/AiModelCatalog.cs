@@ -20,6 +20,11 @@ public static class AiModelCatalog
     public const string Ollama = "ollama";
     /// <summary>The Codex CLI with the user's own ChatGPT login (Ai/CodexCli): no key, the model is Codex's unless chosen.</summary>
     public const string Codex = "codex";
+    /// <summary>The Antigravity CLI (agy) with the user's own Google login (Ai/AntigravityCli): no key, agy's model unless chosen.</summary>
+    public const string Antigravity = "antigravity";
+
+    /// <summary>A provider run through a command-line agent with the user's own login (no key, no tokens counted, slow).</summary>
+    public static bool IsCli(string provider) => provider is Codex or Antigravity;
 
     internal const string OpenAiBase = "https://api.openai.com/v1";
     internal const string AnthropicBase = "https://api.anthropic.com/v1";
@@ -99,6 +104,8 @@ public static class AiModelCatalog
                 using var req = new HttpRequestMessage(HttpMethod.Get, $"{url}/api/tags");
                 return ParseOllama(await SendAsync(http, req, ct));
             }
+            case Antigravity:
+                return await Ai.AntigravityCli.ModelsAsync(ct: ct);   // the account's own list, from agy
             default:
                 return Array.Empty<string>();
         }

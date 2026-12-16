@@ -2,11 +2,15 @@ namespace PitCrewSharp.Core.Coaching;
 
 /// <summary>
 /// The whole lap at a glance, for Jack: which corners follow each other so closely that they are driven as one (a
-/// sequence), which exits lead onto long straights, and the last corner with the one before it.
+/// sequence), which exits lead onto long straights, and the key corner (the one onto the longest straight) with the one
+/// before it.
 ///
 /// The owner (8 October 2026): Jack needs an overview of the whole track; he must know when corners come in succession,
-/// focus on exit speeds, treat the last corner as the most important one (its exit runs all the way to the line), and use the
-/// corner before last to place the car for it. A corner's own time already holds the first 250 m after its exit
+/// focus on exit speeds, and use the corner before the key one to place the car for it. Until 13 December 2026 the key corner
+/// was always the last one before the line, "the most important corner, its exit runs all the way to the line". The owner
+/// questioned that, rightly: an exit costs time along the straight after it, and the line changes nothing (Monaco's last
+/// corner leads onto a short run; Portier, onto the tunnel, matters more). Now it is the corner with the longest straight
+/// after it, which on most tracks is still the last one. A corner's own time already holds the first 250 m after its exit
 /// (CornerRun.TechTime); the rest of a long straight did not count, so a weak exit onto the main straight weighed no more than
 /// one onto a short run to a hairpin. <see cref="Weight"/> adds that.
 /// </summary>
@@ -22,19 +26,20 @@ public sealed class TrackOverview
     public TrackCornerMap Map { get; }
     /// <summary>Two or more corners in succession, in the order driven; flat kinks only count inside a sequence of real corners.</summary>
     public IReadOnlyList<List<TrackTurn>> Sequences { get; }
-    /// <summary>The last corner that asks for a brake or a lift before the line (the one onto the main straight).</summary>
-    public TrackTurn? LastTurn { get; }
-    /// <summary>The corner before <see cref="LastTurn"/>, when it is close enough to decide where the car is for it.</summary>
+    /// <summary>The real corner with the longest straight after it, when that straight is at least <see cref="KeyStraight"/>;
+    /// null on a track without a long straight (then no corner is "the most important one").</summary>
+    public TrackTurn? KeyTurn { get; }
+    /// <summary>The corner before <see cref="KeyTurn"/>, when it is close enough to decide where the car is for it.</summary>
     public TrackTurn? SetupTurn { get; }
-    /// <summary>Corners other than the last with a long straight after them, longest straight first.</summary>
+    /// <summary>Corners other than the key one with a long straight after them, longest straight first.</summary>
     public IReadOnlyList<(TrackTurn Turn, float Straight)> KeyExits { get; }
 
-    private TrackOverview(TrackCornerMap map, List<List<TrackTurn>> sequences, TrackTurn? last, TrackTurn? setup,
+    private TrackOverview(TrackCornerMap map, List<List<TrackTurn>> sequences, TrackTurn? key, TrackTurn? setup,
         List<(TrackTurn, float)> keyExits)
     {
         Map = map;
         Sequences = sequences;
-        LastTurn = last;
+        KeyTurn = key;
         SetupTurn = setup;
         KeyExits = keyExits;
     }
@@ -44,16 +49,16 @@ public sealed class TrackOverview
 
     /// <summary>
     /// How much a second lost in this corner matters for choosing what to work on: 1 for most corners, more for an exit
-    /// onto a long straight (up to 1.4 for a kilometre), and the last corner on top of that. The loss Jack names stays the
-    /// measured one; this only orders the corners.
+    /// onto a long straight (up to 1.4 for a kilometre: the key corner gets its weight from its straight, nothing on top), and
+    /// a little for the corner that sets the key one up. The loss Jack names stays the measured one; this only orders the
+    /// corners.
     /// </summary>
     public float Weight(TrackTurn turn)
     {
         if (turn.Flat) return 1f;
         float straight = StraightAfter(turn);
         float w = 1f + Math.Clamp((straight - 250f) / 1875f, 0f, 0.4f);
-        if (turn == LastTurn) w += 0.2f;
-        else if (turn == SetupTurn) w += 0.1f;
+        if (turn == SetupTurn) w += 0.1f;
         return w;
     }
 
@@ -87,31 +92,34 @@ public sealed class TrackOverview
         sequences = sequences.Where(s => s.Count(t => !t.Flat) >= 2 && !(s[0].Name != null && s[0].Name == s[^1].Name)).ToList();
 
         var real = turns.Where(t => !t.Flat).ToList();
-        TrackTurn? last = real.Count > 0 ? real[^1] : null;
+        float Straight(TrackTurn t) => map.Forward(t.End, map.Next(t).Start);
+        // The key corner: the longest straight after it. A tie goes to the later corner (the one nearer the line).
+        TrackTurn? key = real.Where(t => Straight(t) >= KeyStraight)
+            .OrderByDescending(Straight).ThenByDescending(t => real.IndexOf(t)).FirstOrDefault();
         TrackTurn? setup = null;
-        if (last != null && real.Count >= 3)
+        if (key != null && real.Count >= 3)
         {
-            // A chicane at the end (Spa's Bus Stop) is one corner: the one that sets it up comes before its first part.
-            var first = last;
-            while (first.GroupPart > 1) first = map.Previous(first);
+            // A chicane (Spa's Bus Stop) is one corner: the one that sets it up comes before its first part. The corner
+            // before may lie on the lap before (a key corner at the start of the lap).
+            var first = key;
+            for (int guard = 0; first.GroupPart > 1 && guard < n; guard++) first = map.Previous(first);
             int at = real.IndexOf(first);
-            var before = at > 0 ? real[at - 1] : null;
-            if (before != null && before != last && map.Forward(before.End, first.Start) <= SetupGap
-                && !(before.Name != null && before.Name == last.Name))
+            var before = at >= 0 ? real[(at - 1 + real.Count) % real.Count] : null;
+            if (before != null && before != key && map.Forward(before.End, first.Start) <= SetupGap
+                && !(before.Name != null && before.Name == key.Name))
                 setup = before;
         }
 
-        float Straight(TrackTurn t) => map.Forward(t.End, map.Next(t).Start);
-        var keyExits = real.Where(t => t != last && Straight(t) >= KeyStraight)
+        var keyExits = real.Where(t => t != key && Straight(t) >= KeyStraight)
             .Select(t => (t, Straight(t)))
             .OrderByDescending(x => x.Item2)
             .ToList();
-        return new TrackOverview(map, sequences, last, setup, keyExits);
+        return new TrackOverview(map, sequences, key, setup, keyExits);
     }
 
     /// <summary>One line for the logs.</summary>
     public override string ToString() =>
         $"{Map.Turns.Count} bochten; reeksen {string.Join(" ", Sequences.Select(s => $"T{s[0].Number}-T{s[^1].Number}"))}; " +
-        $"laatste T{LastTurn?.Number.ToString() ?? "-"} ({(LastTurn != null ? StraightAfter(LastTurn) : 0):F0} m), " +
+        $"sleutel T{KeyTurn?.Number.ToString() ?? "-"} ({(KeyTurn != null ? StraightAfter(KeyTurn) : 0):F0} m), " +
         $"opzet T{SetupTurn?.Number.ToString() ?? "-"}; uitgangen {string.Join(" ", KeyExits.Select(k => $"T{k.Turn.Number}:{k.Straight:F0}m"))}";
 }

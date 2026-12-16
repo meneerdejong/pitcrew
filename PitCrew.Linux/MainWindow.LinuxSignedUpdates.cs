@@ -1,4 +1,3 @@
-using System.Collections.ObjectModel;
 using Avalonia.Controls;
 using Avalonia.Platform.Storage;
 using PitCrewSharp.Services.Desktop;
@@ -8,10 +7,7 @@ namespace PitCrewSharp.LinuxApp;
 
 public sealed partial class MainWindow
 {
-    // Deliberately empty until an independently confirmed public release key is provided.
-    // Never populate from the server, user settings, environment or a test fixture.
-    private static readonly IReadOnlyDictionary<string, byte[]> SignedReleaseKeys =
-        new ReadOnlyDictionary<string, byte[]>(new Dictionary<string, byte[]>(StringComparer.Ordinal));
+    private static readonly IReadOnlyDictionary<string, byte[]> SignedReleaseKeys = LinuxReleaseTrust.Snapshot();
 #if DEBUG
     private Action? _refreshSignedLinuxUpdates;
     private sealed record SignedLinuxSmokeFakes(

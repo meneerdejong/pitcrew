@@ -41,11 +41,25 @@ public partial class CoachingEngine
     /// <summary>De bochtkaart is gebouwd of bijgewerkt: de app bewaart hem.</summary>
     public event EventHandler<TrackCornerMap>? OnCornerMapReady;
 
-    /// <summary>Aftellen naar rempunt, insturen en gas (training/kwalificatie/tijdrit).</summary>
+    /// <summary>
+    /// Aftellen naar rempunt, insturen en gas (training/kwalificatie/tijdrit): the player's setting. While the brake trainer's
+    /// beeps are on they count down instead and Jack does not (<see cref="ApplyJackCountdown"/>).
+    /// </summary>
     public bool CornerCountdownEnabled
     {
-        get => _cornerCoach?.Options.CountdownEnabled ?? true;
-        set { if (_cornerCoach != null) _cornerCoach.Options.CountdownEnabled = value; }
+        get => _countdownWanted;
+        set { _countdownWanted = value; ApplyJackCountdown(); }
+    }
+    private bool _countdownWanted = true;
+
+    /// <summary>
+    /// Jack counts down when the player wants it and the brake trainer's beeps do not (13 December 2026, the owner: Jack was
+    /// in the way of the beeps). Without his count-down he says after a braking zone how it went (CornerCoach.BrakeZoneDone).
+    /// </summary>
+    private void ApplyJackCountdown()
+    {
+        if (_cornerCoach != null)
+            _cornerCoach.Options.CountdownEnabled = _countdownWanted && !(_brakeTrainerEnabled && _brakeTrainerSound);
     }
 
     /// <summary>Jack keeps his explanations short (CornerCoachOptions.Brief): the corner and the one thing, no background.</summary>
@@ -91,7 +105,10 @@ public partial class CoachingEngine
             Clock = () => SpeechNow,
         };
         _spotterCues = cues;
+        AttachBrakeBeeps(cues);
         _cornerCoach = new CornerCoach(_cornerVoice);
+        _cornerCoach.LeaveOut = () => LeftOutBySlider("Jack");
+        ApplyJackCountdown();
         // The coach measures a corner a little after it, sometimes after the line: count back from its own lap to the game's.
         _cornerCoach.LapSpoiled += traceLap =>
         {
@@ -101,6 +118,7 @@ public partial class CoachingEngine
         _raceTactics = new RaceTactics(_cornerCoach);
         _raceTactics.WhyPassed = names => _participantTracker?.WhyLostPlaces(names);
         _raceTactics.HoldTips = () => HoldRaceTips;
+        _raceTactics.LapsToGo = _raceCountdown.LapsToGo;
         _raceTactics.FasterBehindBySpotter = () => SpotterEnabled && SpotterSpoken && TtsEnabled
             && _spotter.Enabled.HasFlag(RaceSpotter.Calls.FasterBehind);
         // Calm laps asked, or the proef of the week running in its corner (CoachingEngine.Experiment)
@@ -121,7 +139,7 @@ public partial class CoachingEngine
     /// the corner coach had nothing to say and the general tips stayed silent too. After <see cref="CornerCoachQuietSeconds"/>
     /// without a corner line (and from the start of a session until its first one) they are allowed again.
     /// </summary>
-    private bool CornerCoachTeaching => _cornerCoach is { Mode: CoachMode.Technique, Map: { Provisional: false } }
+    private bool CornerCoachTeaching => _cornerCoach is { Teaching: true, Map: { Provisional: false } }
         && _cornerVoice != null && (SpeechNow - _cornerVoice.LastLine).TotalSeconds < CornerCoachQuietSeconds;
 
     /// <summary>How long the corner coach may be quiet (traffic, offs) before Jack's general tips come back.</summary>
@@ -144,7 +162,8 @@ public partial class CoachingEngine
         // The track, so a provisional corner map carries over to the next session of the weekend (CornerCoach.StartSession)
         _cornerCoach.StartSession(t.TrackLength, null, DriftMode ? CoachMode.Off : CornerModeFor(t.SessionState),
             trackKey: $"{t.TrackName}|{t.TrackVariation}");
-        _raceTactics?.StartSession(t.LapsInEvent > 0 ? (int)t.LapsInEvent : null);
+        _raceTactics?.StartSession();
+        ResetRaceEnd();
         _raceTactics?.SetPlayer(t.PlayerName);
         _cornerVoice?.PrepareCues();
     }

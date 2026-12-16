@@ -1,6 +1,35 @@
 # Native Linux verification and local packaging
 
-Run from the App clone on Megatron (PowerShell 5.1). Docker Desktop must be running Linux containers.
+## Release preparation on Megatron (Ubuntu, bash)
+
+The release mode builds the current version as a self-contained Release archive with the pinned public voice assets,
+GPL licence and third-party notices. It does not sign or publish. Run from the App clone; use a new empty output path:
+
+```bash
+dotnet restore PitCrew.Linux/PitCrew.Linux.csproj -r linux-x64 -p:SelfContained=true --configfile tools/linux-desktop-test/NuGet.Config
+bash tools/proton-shm-bridge/build.sh
+PITCREW_RELEASE_PACKAGE=1 PITCREW_VOICES_SOURCE=../Voices \
+  bash tools/linux-desktop-test/package-linux.sh /absolute/new-release-output
+dotnet build tools/linux-offline-signing/LinuxOfflineSigning.csproj -c Debug -p:UseSharedCompilation=false -m:1
+dotnet build tools/linux-release-verify/LinuxReleaseVerify.csproj -c Release -p:UseSharedCompilation=false -m:1
+```
+
+The archive is `PitCrew-<current-version>-linux-x64.tar.gz`. The version is never changed by these scripts. Without
+`PITCREW_RELEASE_PACKAGE=1`, packages remain explicitly marked local tests and the signer refuses them. See the
+[offline signer](../linux-offline-signing/README.md) for the owner's offline key procedure and the
+[separate verifier](../linux-release-verify/README.md) for verification before the first installation. Product trust
+is currently empty: no real release key is provisioned. A successful build or signature is not authorization to publish.
+
+`publish-linux-release.sh` defaults to local verification only. Its `--apply` mode requires product pins and a new private
+state directory for the channel backup and rollback. Explicit public-key/fingerprint overrides are limited to dry runs
+with independently supplied test keys. It never uses the bundle's own public key as a trust anchor. Its static release
+files are also copied to the Pi download backup; the signed API during Pi fallback remains a separate availability choice.
+No live publication is part of a throwaway-key chain test.
+
+## Existing container test runner
+
+The following Docker Desktop example is for Station (PowerShell 5.1) with Linux containers. Native Megatron commands
+above use bash; do not copy this Windows PATH onto Megatron.
 
 ```powershell
 $env:PATH = 'C:\Users\menee\AppData\Local\Programs\DockerDesktop\resources\bin;' + $env:PATH
@@ -50,7 +79,7 @@ bash tools/proton-shm-bridge/build.sh
 PITCREW_ALLOW_VOICE_TEST_PACKAGE=1 bash tools/linux-desktop-test/package-linux.sh /absolute/test-output
 ```
 
-The output directory must be empty; existing files are never overwritten or silently included. Packaging finds voice fixtures in `App/Voices`, then `../Voices`, or takes the explicit `PITCREW_VOICES_SOURCE` directory. The Supertonic model and its two licences, eSpeak data including `COPYING`, and the wake-word assets must match `public_voice_assets.sha256`; unlisted files such as the user's downloaded Piper and Whisper/Speech models are not copied. The list is included as `Voices/SHA256SUMS.txt`. The hashes record the current locally available inputs and detect changes; they are not independent proof of model origin or redistribution rights. A maintainer must review and deliberately update the manifest when changing those inputs. The local wake-word README is not among the pinned inputs. The upstream maintainer confirms [Apache-2.0 for the GigaSpeech KWS model](https://github.com/k2-fsa/sherpa-onnx/issues/3802); see Licenses/README.md for model and VAD provenance. The builder fails if the required assets are absent or changed. Because the complete third-party distribution notices and signed public release chain are not yet ready, it refuses the voice bundle unless PITCREW_ALLOW_VOICE_TEST_PACKAGE=1 explicitly selects a local, non-redistributable test. Every resulting archive contains a NON-REDISTRIBUTABLE-TEST-PACKAGE.txt warning; it must not be published. Only an explicitly non-release test may set `PITCREW_ALLOW_SILENT_PACKAGE=1` when no voice directory exists; the container smoke runner does this when `--voices` is omitted.
+The output directory must be empty; existing files are never overwritten or silently included. Packaging finds voice fixtures in `App/Voices`, then `../Voices`, or takes the explicit `PITCREW_VOICES_SOURCE` directory. The Supertonic model and its two licences, eSpeak data including `COPYING`, and the wake-word assets must match `public_voice_assets.sha256`; unlisted files such as the user's downloaded Piper and Whisper/Speech models are not copied. The list is included as `Voices/SHA256SUMS.txt`. The hashes record the current locally available inputs and detect changes; they are not independent proof of model origin or redistribution rights. A maintainer must review and deliberately update the manifest when changing those inputs. The local wake-word README is not among the pinned inputs. The upstream maintainer confirms [Apache-2.0 for the GigaSpeech KWS model](https://github.com/k2-fsa/sherpa-onnx/issues/3802); see Licenses/README.md for model and VAD provenance. The builder fails if the required assets are absent or changed. For a local test, PITCREW_ALLOW_VOICE_TEST_PACKAGE=1 explicitly selects a non-redistributable voice bundle. These test archives contain a NON-REDISTRIBUTABLE-TEST-PACKAGE.txt warning and must not be published. Only PITCREW_RELEASE_PACKAGE=1 selects the separate Release mode described above; the resulting archive still needs independent verification and offline signing. Only an explicitly non-release test may set `PITCREW_ALLOW_SILENT_PACKAGE=1` when no voice directory exists; the container smoke runner does this when `--voices` is omitted.
 
 The archive includes a `release-manifest.json` with the existing version and `linux-x64` identity. It is not a signature. The actual archive can be checked against the experimental managed-install validation in an isolated throwaway root with `dotnet run --project tools/linux-managed-install-test/LinuxManagedInstallTest.csproj -c Debug -- --package /absolute/package.tar.gz <version>`. This is a compatibility check, not an installation, signature check or application launch.
 

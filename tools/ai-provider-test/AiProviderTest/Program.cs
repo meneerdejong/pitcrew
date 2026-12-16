@@ -759,6 +759,103 @@ Section("Codex CLI provider (through a stand-in for Codex and the real MCP serve
     LocalizationService.Instance.SetLanguage("en");
 }
 
+Section("Antigravity CLI provider (agy): a locked-down run per question");
+{
+    var request = new CodexCli.Request("i", "p", null, null, TimeSpan.FromMinutes(3));
+    var argv = AntigravityCli.RunArguments(request);
+    string joined = string.Join(" ", argv);
+    Check("the question on stdin as stream-json, the answer as stream-json, no slash commands, agy's own time limit",
+        joined.Contains("--input-format stream-json") && joined.Contains("--output-format stream-json")
+        && argv.Contains("--disable-slash-commands") && joined.Contains("--print-timeout 180s") && !argv.Contains("-p"), joined);
+    Check("never the flag that approves everything", !joined.Contains("dangerously"));
+    Check("no model flag without a chosen model; --model with one", !argv.Contains("--model")
+        && AntigravityCli.RunArguments(request with { Model = "gemini-4-neon-medium" }).Contains("gemini-4-neon-medium"));
+    using (var settings = JsonDocument.Parse(AntigravityCli.LockedSettings()))
+    {
+        var perm = settings.RootElement.GetProperty("permissions");
+        var deny = perm.GetProperty("deny").EnumerateArray().Select(e => e.GetString()).ToList();
+        var allow = perm.GetProperty("allow").EnumerateArray().Select(e => e.GetString()).ToList();
+        Check("locked down: commands, file reads and writes and the web denied; only PitCrew's tools allowed",
+            new[] { "command(*)", "write_file(*)", "read_file(*)", "read_url(*)", "execute_url(*)", "download_url(*)" }.All(deny.Contains)
+            && allow.SequenceEqual(new[] { "mcp(pitcrew/*)" }), AntigravityCli.LockedSettings());
+    }
+    var line = AntigravityCli.InputLine("Wat is \"snel\"?\nRegel twee");
+    using (var input = JsonDocument.Parse(line))
+        Check("the question as one stream-json line, quotes and line breaks kept", line.EndsWith("\n") && line.Count(c => c == '\n') == 1
+            && input.RootElement.GetProperty("event").GetString() == "user"
+            && input.RootElement.GetProperty("message").GetProperty("content").GetString() == "Wat is \"snel\"?\nRegel twee", line);
+    var mcpJson = AntigravityCli.McpConfig(("C:\\PitCrew.Mcp.exe", Array.Empty<string>()), new McpLaunch(@"C:\a b\telemetry.db", 286, "Jack", "nl"), @"C:\log.jsonl");
+    using (var mcpDoc = JsonDocument.Parse(mcpJson))
+    {
+        var server = mcpDoc.RootElement.GetProperty("mcpServers").GetProperty("pitcrew");
+        var sargs = server.GetProperty("args").EnumerateArray().Select(e => e.GetString()).ToList();
+        Check("PitCrew's server in the workspace's MCP file: database (with its space), session, coach, language, call log",
+            server.GetProperty("command").GetString() == "C:\\PitCrew.Mcp.exe" && sargs.SequenceEqual(new[]
+            { "--db", @"C:\a b\telemetry.db", "--session", "286", "--persona", "Jack", "--lang", "nl", "--log", @"C:\log.jsonl" }), mcpJson);
+    }
+    string stream = "{\"event\":\"init\",\"conversation_id\":\"abc\"}\n{\"event\":\"step_update\",\"step_update\":{\"text_delta\":\"x\"}}\n"
+        + "{\"event\":\"result\",\"result\":{\"conversation_id\":\"abc\",\"status\":\"SUCCESS\",\"response\":\"Brake later into Turn 9.\\n\"}}\n";
+    Check("the answer and the conversation to delete come from the result event",
+        AntigravityCli.ReadResult(stream) is { Status: "SUCCESS", Answer: "Brake later into Turn 9.", ConversationId: "abc" });
+    Check("a failed run: its status and error",
+        AntigravityCli.ReadResult("{\"event\":\"result\",\"result\":{\"conversation_id\":\"d\",\"status\":\"ERROR\",\"error\":\"authentication required\"}}")
+            is { Status: "ERROR", Error: "authentication required", ConversationId: "d" });
+    Check("no result event: nothing", AntigravityCli.ReadResult("Fetching...\nnot json") == null);
+    var models = AntigravityCli.ParseModels("Fetching available models...\r\ngemini-4-neon-high\tGemini 4 Neon (High)\r\nclaude-opus-5-5-low\tClaude Opus 5.5 (Low)\r\n");
+    Check("the model list: the slugs of agy models", models.SequenceEqual(new[] { "gemini-4-neon-high", "claude-opus-5-5-low" }), string.Join(",", models));
+
+    string bin = AppContext.BaseDirectory;
+    Check("status: not installed", await AntigravityCli.StatusAsync(Path.Combine(bin, "no-agy.exe")) is { Installed: false });
+    var none = new AiChatService(new FakeHandler());
+    none.Configure("antigravity", null);
+    none.AntigravityPath = Path.Combine(bin, "no-agy.exe");
+    Check("Antigravity needs no key", none.IsConfigured);
+    var missing = await none.ChatWithToolsAsync("Jack", "Tip?", Tools());
+    Check("Antigravity not installed: failed, says how to install it", missing.Failed && missing.Text.Contains("antigravity.google/cli/install.ps1"), missing.Text);
+
+    foreach (var lang in new[] { "en", "nl", "de", "fr", "es", "it", "pl", "ko", "ru", "pt", "ja" })
+    {
+        LocalizationService.Instance.SetLanguage(lang);
+        var keys = new[] { "ui.ai.provider_antigravity", "ui.ai.antigravity_checking", "ui.ai.antigravity_ready", "ui.ai.antigravity_not_logged_in", "ui.ai.antigravity_not_installed" };
+        var missingKeys = keys.Where(k => L.Get(k) == k).ToList();
+        Check($"{lang}: the Antigravity texts", missingKeys.Count == 0 && L.Get("ui.ai.antigravity_not_installed").Contains("install.ps1")
+            && L.Get("ui.ai.antigravity_not_logged_in").Contains("agy login"), string.Join(",", missingKeys));
+    }
+    LocalizationService.Instance.SetLanguage("en");
+
+    // With --agy: the real agy, signed in, against the owner's database (asks Google: costs a little of the account's quota)
+    string ownerDb = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "Users", "André de Jong", "Data", "telemetry.db");
+    if (!args.Contains("--agy")) Console.WriteLine("  (skipped: the real agy runs only with --agy)");
+    else if (AntigravityCli.Find() == null || !File.Exists(ownerDb)) Console.WriteLine("  (skipped: --agy needs agy and the owner's database)");
+    else
+    {
+        Check("status: the real agy is installed and signed in", await AntigravityCli.StatusAsync() is { Installed: true, LoggedIn: true });
+        var before = await RunAgy("conversations", "list");
+        var real = new AiChatService(new FakeHandler());
+        real.Configure("antigravity", null);
+        real.McpServerPath = Path.Combine(bin, "PitCrew.Mcp.exe");
+        var plain = await real.ChatAsync("Jack", "In one short sentence: what is trail braking?");
+        Check("plain chat through the real agy", plain.Length > 10 && !plain.Contains("Antigravity", StringComparison.Ordinal), plain);
+        var coachTools = new CoachTools(LocalTelemetryStore.OpenForReading(ownerDb));
+        var reply = await real.ChatWithToolsAsync("Jack", "What was my best lap in this race? One sentence.", coachTools.For("Jack", 650));
+        Check("a question through the real agy with PitCrew's tools (Imola 650): the real best lap, from the tools",
+            !reply.Failed && reply.Text.Contains("1:55.6") && reply.Calls.Count > 0 && reply.Calls.All(c => !c.Failed), $"{reply.Text} [{string.Join(",", reply.Calls.Select(c => c.Name))}]");
+        var left = await RunAgy("conversations", "list");
+        Check("nothing left behind in agy's saved conversations", left == before, left);
+    }
+
+    static async Task<string> RunAgy(params string[] a)
+    {
+        var psi = new System.Diagnostics.ProcessStartInfo(AntigravityCli.Find()!) { RedirectStandardOutput = true, RedirectStandardError = true, RedirectStandardInput = true, UseShellExecute = false, CreateNoWindow = true };
+        foreach (var x in a) psi.ArgumentList.Add(x);
+        using var p = System.Diagnostics.Process.Start(psi)!;
+        p.StandardInput.Close();
+        var o = await p.StandardOutput.ReadToEndAsync();
+        await p.WaitForExitAsync();
+        return o + await p.StandardError.ReadToEndAsync();
+    }
+}
+
 Section("Calm moments (layer 2): the coaches' AI lines on a straight");
 {
     var now = new DateTime(2026, 10, 22, 12, 0, 0);

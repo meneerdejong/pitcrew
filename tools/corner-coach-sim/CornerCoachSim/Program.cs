@@ -12,6 +12,14 @@
 //                               shows (--calm against without it)
 //                  [--decisions file]   per completed lap Jack's own loss ranking and focus as JSON, with the corner positions
 //                                       (Server tools/archive/jack_replay.py compares them with the archive measurements)
+//                  [--brake-trainer <csv|->]   the brake trainer's meter (BrakeTrainer) along the replay: per braking zone
+//                                          how much was in the green, per corner at the end, and every frame to the csv
+//                                          (tools/brake-trainer-test --trace renders it); with --engine through CoachingEngine
+//                  [--brake-beeps <wav>] [--beep-laps a-b]   with --brake-trainer: its beeps (BrakeBeeper, BrakeBeepVoice) as
+//                                          the driver would hear them, laps a to b of the trace (default all, at most 15
+//                                          minutes), and how far the third count-down beep was from the brake point
+//                  [--race-place P] [--finish-lap N]   with --engine, a race: the place in a field of P cars (the rest is
+//                                          not recorded), and the lap after which the game says "finished"
 //                  [--session-minutes M]   a timed session of M minutes from the first row (wall clock of the rows,
 //                                          the clock runs on in the garage like AMS2's practice clock); the end of the
 //                                          rows is the game going to the menu
@@ -203,6 +211,28 @@ if (args.Contains("--control"))
     return 0;
 }
 
+// --passes (with --saved-map): every pass of every corner against the quickest one: speed, shifts down, line and exit. What
+// the limits of Jack's corner remarks (CornerCoach.CornerTalk) are set on.
+if (args.Contains("--passes"))
+{
+    if (map == null) { Console.WriteLine("--passes needs --saved-map and a saved map"); return 1; }
+    var passes = CoachReplay.MeasureAll(CoachReplay.Replay(Samples(sessionId), info.Length), map, "passes");
+    foreach (var turn in map.Turns)
+    {
+        var runs = passes.Where(r => r.TurnNumber == turn.Number && r.Valid && r.Lap > 0).OrderBy(r => r.Lap).ToList();
+        if (runs.Count < 2) continue;
+        var b = runs.MinBy(r => r.TechTime)!;
+        Console.WriteLine($"T{turn.Number} {turn.Name}: straight in {map.Forward(map.Previous(turn).End, turn.Start):F0} m, out {map.Forward(turn.End, map.Next(turn).Start):F0} m, best lap {b.Lap} {b.EntrySpeed * 3.6f:F0}>{b.MinSpeedKph:F0}>{b.ExitSpeed * 3.6f:F0} km/h, gear {b.ApexGear}");
+        foreach (var r in runs)
+        {
+            string ds = r.Downshifts is { } s ? $"{s.Count} gears, first {s.Delay,5:F2} s, span {s.Span,5:F2} s, per gear {s.PerGear,5:F2}, past turn-in {s.PastTurnIn,5:F2}" : "-";
+            string At(float at) => CornerDiagnosis.LineOffset(r, b, at, turn, map) is float o ? $"{o,5:F1}" : "    -";
+            Console.WriteLine($"   lap {r.Lap,2} {r.CornerTime - b.CornerTime,6:F2} s apex {(r.MinSpeed - b.MinSpeed) * 3.6f,5:F1} exit {(r.ExitSpeed - b.ExitSpeed) * 3.6f,5:F1} km/h | line {At(b.TurnIn ?? turn.Start)} {At(b.ApexPoint)} {At(turn.End)} | {ds}{(r.ThrottleLifted ? " | lifted" : "")}");
+        }
+    }
+    return 0;
+}
+
 // De kaart uit de snelste schone ronde van de geschiedenis, zoals de app dat ook doet.
 var fastest = historyTraces
     .Select(t => CoachReplay.FastestCleanLap(t))
@@ -240,6 +270,8 @@ if (args.Contains("--engine"))
     engine.OnCornerMapReady += (_, m) => Console.WriteLine($"  (kaart klaar: {m.Turns.Count} bochten)");
     engine.CornerClock = () => engine.CornerCoach?.Trace?.LatestTime ?? 0f;
     engine.SpeechClock = () => engineNow;
+    engine.BrakeTrainerEnabled = Arg("--brake-trainer") != null;
+    var engineMeter = new Dictionary<BrakeMeterPhase, int>();
     var calmLines = new List<(DateTime At, string Text)>();
     if (args.Contains("--calm"))
     {
@@ -258,6 +290,8 @@ if (args.Contains("--engine"))
     float best = 0;
     var engineMinutes = Arg("--session-minutes") is { } esm ? float.Parse(esm, CultureInfo.InvariantCulture) : 0f;
     DateTime? engineFirst = null;
+    int racePlace = Arg("--race-place") is { } rp ? int.Parse(rp) : 1;
+    int finishLap = Arg("--finish-lap") is { } fl ? int.Parse(fl) : int.MaxValue;
     foreach (var (sample, lap, at, terrain, rpm) in Rows(sessionId))
     {
         engineFirst ??= at;
@@ -274,7 +308,10 @@ if (args.Contains("--engine"))
             // As the AC reader gives them: the names in ui_car.json / ui_track.json of the Assetto Corsa on this PC
             CarDisplayName = ac ? AcContentNames.Car(info.Car) ?? "" : "", TranslatedTrackName = ac ? AcContentNames.Track(info.Track, info.Variation) ?? "" : "",
             TranslatedTrackVariation = ac ? AcContentNames.Track(info.Track, info.Variation) ?? "" : "",
-            TrackLength = info.Length, PlayerName = "Player", Position = 1,
+            TrackLength = info.Length, PlayerName = "Player", Position = racePlace, NumParticipants = racePlace,
+            RaceState = lap >= finishLap ? PitCrewSharp.Core.SharedMemory.RaceState.Finished : PitCrewSharp.Core.SharedMemory.RaceState.Racing,
+            LastLapTime = laps.TryGetValue(lap, out var lastDone) ? lastDone.Time : 0f, BestLapTime = best,
+            SessionDuration = engineMinutes * 60f,
             LapDistance = sample.LapDistance, CurrentLapTime = sample.LapTime,
             Speed = sample.Speed, Throttle = sample.Throttle, Brake = sample.Brake,
             Steering = sample.Steering, Gear = sample.Gear, RPM = rpm,
@@ -309,7 +346,10 @@ if (args.Contains("--engine"))
         }
         prevLap = lap;
         engine.AnalyzeTelemetry(t);
+        if (engine.BrakeMeterNow is { } meterNow) engineMeter[meterNow.Phase] = engineMeter.GetValueOrDefault(meterNow.Phase) + 1;
     }
+    if (engine.BrakeTrainerEnabled)
+        Console.WriteLine($"Brake meter through the engine: {string.Join(", ", engineMeter.Select(kv => $"{kv.Value} {kv.Key}"))} frames");
     if (args.Contains("--calm"))
     {
         // Another line while the calm line is still being said: the voice would make it wait (a countdown cue too late)
@@ -367,6 +407,9 @@ var coach = new CornerCoach(output) { TrackName = info.Track, TrackVariation = i
 output.Coach = coach;
 // --cue-shift <ms>: the player's count-down slider (positive is earlier), to see the words move
 if (Arg("--cue-shift") is { } cueShiftArg) coach.Options.CueShift = float.Parse(cueShiftArg, CultureInfo.InvariantCulture) / 1000f;
+// --how-often <percent>: the player's slider for Jack, the same draws every run
+var howOften = new Random(1);
+if (Arg("--how-often") is { } often && int.Parse(often, CultureInfo.InvariantCulture) is var share) coach.LeaveOut = () => howOften.Next(100) >= share;
 
 var mode = modeArg switch
 {
@@ -443,7 +486,7 @@ if (Arg("--reference") is { } referenceFolder)
 // Racetactiek. De database kent de andere auto's niet; met --rival gap,perLap rijdt er
 // een nep-tegenstander voor je die elke ronde perLap seconden dichterbij komt.
 var tactics = new RaceTactics(coach);
-tactics.StartSession(null);
+tactics.StartSession();
 tactics.SetPlayer("Player");
 var rivalArg = Arg("--rival");
 float rivalGap = 0, rivalClose = 0;
@@ -531,6 +574,30 @@ float bestLap = float.MaxValue;
 int lastLap = -1;
 var sessionMinutes = Arg("--session-minutes") is { } sm ? float.Parse(sm, CultureInfo.InvariantCulture) : 0f;
 DateTime? firstRow = null;
+// --brake-trainer: the meter along the replay, as the HUD would show it
+var brakeTrainer = Arg("--brake-trainer") is { } btArg ? new BrakeTrainer() : null;
+using var brakeCsv = Arg("--brake-trainer") is { } btPath && btPath != "-" ? new StreamWriter(btPath) : null;
+brakeCsv?.WriteLine("lap,distance,phase,turn,source,pressure,target,low,high,next,progress,score,time");
+var brakeScores = new List<(int Lap, int Turn, BrakeTraceSource Source, float Score)>();
+BrakeMeterState? lastMeter = null;
+// --brake-beeps: the beeps into a WAV, on the replay's own clock (no time to the ear: the third beep on the brake point)
+var beepWav = brakeTrainer != null && Arg("--brake-beeps") is { } bwPath
+    ? new NAudio.Wave.WaveFileWriter(bwPath, new NAudio.Wave.WaveFormat(PitCrewSharp.Services.BrakeBeepVoice.SampleRate, 16, 1)) : null;
+var beepLaps = Arg("--beep-laps") is { } bl ? (From: int.Parse(bl.Split('-')[0]), To: int.Parse(bl.Split('-')[^1])) : (From: 0, To: int.MaxValue);
+var beeper = new BrakeBeeper { Latency = 0f };
+var beepVoice = new PitCrewSharp.Services.BrakeBeepVoice { Volume = 1f };
+float beepClock = 0f, lastBeepFrame = float.NaN;
+long beepSamples = 0;
+const long MaxBeepSamples = PitCrewSharp.Services.BrakeBeepVoice.SampleRate * 60L * 15;
+float? pendingThird = null;   // when the last third beep sounds, on the recording's clock
+var thirdErrors = new List<float>();
+int beepsPlayed = 0;
+// Braking zones without a third beep, by why: Jack counting down to it, already braking, seen too late (a short straight)
+int zonesBeeped = 0, missJack = 0, missBraking = 0, missLate = 0;
+bool approachJack = false, approachBraking = false;
+var lateTurns = new List<int>();
+var dbgRing = new Queue<string>();
+var beepBuffer = new float[4096];
 foreach (var (sample, lap, at, _, _) in Rows(sessionId))
 {
     firstRow ??= at;
@@ -558,6 +625,70 @@ foreach (var (sample, lap, at, _, _) in Rows(sessionId))
         : default;
     var fed = fake.Lap > 0 ? sample with { Traffic = true, TrafficAhead = fake.Ahead } : sample;
     coach.Update(fed);
+    if (brakeTrainer != null && !sample.InPit && coach.Trace is { } btTrace)
+    {
+        var meter = brakeTrainer.Update(coach, sample.LapDistance, sample.Speed, sample.Brake, btTrace.LatestTime);
+        if (meter != null)
+            brakeCsv?.WriteLine(string.Create(CultureInfo.InvariantCulture,
+                $"{btTrace.LapIndex},{sample.LapDistance:F1},{meter.Phase},{meter.Turn},{meter.Source},{meter.Pressure:F3},{meter.Target:F3},{meter.Low:F3},{meter.High:F3},{meter.Next:F3},{meter.Progress:F3},{meter.Score:F3},{btTrace.LatestTime:F3}"));
+        if (meter is { Phase: BrakeMeterPhase.Result } && lastMeter is not { Phase: BrakeMeterPhase.Result })
+        {
+            brakeScores.Add((btTrace.LapIndex, meter.Turn, meter.Source, meter.Score));
+            if (!quiet) Console.WriteLine($"  [brake trainer] lap {btTrace.LapIndex} T{meter.Turn} ({meter.Source}): {meter.Score * 100:F0}% in the green");
+        }
+        if (beepWav != null)
+        {
+            bool inRange = btTrace.LapIndex >= beepLaps.From && btTrace.LapIndex <= beepLaps.To && beepSamples < MaxBeepSamples;
+            if (!inRange) { beeper.Reset(); beepVoice.Stop(); lastBeepFrame = float.NaN; }
+            else
+            {
+                // The sound up to this frame (a pause in the rows counts as at most half a second)
+                float dt = float.IsNaN(lastBeepFrame) ? 0f : Math.Clamp(btTrace.LatestTime - lastBeepFrame, 0f, 0.5f);
+                lastBeepFrame = btTrace.LatestTime;
+                beepClock += dt;
+                long until = (long)(beepClock * PitCrewSharp.Services.BrakeBeepVoice.SampleRate);
+                while (beepSamples < until)
+                {
+                    int n = (int)Math.Min(beepBuffer.Length, until - beepSamples);
+                    beepVoice.Read(beepBuffer, 0, n);
+                    beepWav.WriteSamples(beepBuffer, 0, n);
+                    beepSamples += n;
+                }
+                bool jack = coach.CueWindowActive;
+                var due = beeper.Count(brakeTrainer.NextBrake, sample.Speed, sample.Brake, jack, btTrace.LatestTime);
+                if (brakeTrainer.NextBrake is { } ahead && sample.Speed > 5f && ahead.Gap / sample.Speed < 1.2f)
+                {
+                    approachJack |= jack;
+                    approachBraking |= sample.Brake >= BrakeBeeper.BrakingAlready;
+                }
+                dbgRing.Enqueue($"{beepClock:F2} next={brakeTrainer.NextBrake} v={sample.Speed:F1} b={sample.Brake:F2} jack={jack} due={due.Count} meter={meter?.Phase} T{meter?.Turn}"); if (dbgRing.Count > 50) dbgRing.Dequeue();
+                foreach (var b in due)
+                {
+                    beepVoice.Count(b.Count, b.Delay);
+                    beepsPlayed++;
+                    if (b.Count == BrakeBeeper.Counts) pendingThird = beepClock + b.Delay;
+                }
+                beepVoice.SetRate(BrakeBeeper.Interval(meter));
+                // Into a braking zone: when the car was on the brake point, against when the third beep sounded
+                if (meter is { Phase: BrakeMeterPhase.Braking } && lastMeter is not { Phase: BrakeMeterPhase.Braking })
+                {
+                    if (pendingThird is float third && coach.Map is { } bm && bm.TurnByNumber(meter.Turn) is { } bturn
+                        && brakeTrainer.TraceFor(bturn, bm, coach) is { } btrace && sample.Speed > 5f)
+                    {
+                        float past = bm.Forward(btrace.Start, bm.Normalize(sample.LapDistance));
+                        thirdErrors.Add(third - (beepClock - past / sample.Speed));
+                        zonesBeeped++;
+                    }
+                    else if (approachJack) missJack++;
+                    else if (approachBraking) missBraking++;
+                    else { missLate++; lateTurns.Add(meter.Turn); if (Environment.GetEnvironmentVariable("BEEP_DEBUG") == "1") { Console.WriteLine($"MISS T{meter.Turn} lap {btTrace.LapIndex}"); foreach (var r in dbgRing) Console.WriteLine("   " + r); } }
+                    pendingThird = null;
+                    approachJack = approachBraking = false;
+                }
+            }
+        }
+        lastMeter = meter;
+    }
     if (Arg("--decisions") != null && coach.Trace is { } decisionTrace && decisionTrace.LapIndex != decisionLap)
     {
         decisionLap = decisionTrace.LapIndex;
@@ -605,6 +736,40 @@ if (Arg("--decisions") is { } decisionsPath)
 
 // ── Samenvatting ──
 Console.WriteLine();
+if (brakeTrainer != null)
+{
+    // Per corner: how many braking zones, the share in the green over the first and the second half of them, and the target's source
+    Console.WriteLine($"Brake trainer: {brakeScores.Count} braking zones scored");
+    foreach (var g in brakeScores.GroupBy(b => b.Turn).OrderBy(g => g.Key))
+    {
+        var list = g.ToList();
+        int half = list.Count / 2;
+        string Avg(IEnumerable<(int, int, BrakeTraceSource, float Score)> xs) => xs.Any() ? $"{xs.Average(x => x.Score) * 100:F0}%" : "-";
+        Console.WriteLine($"  T{g.Key,-2} {list.Count,2} passes, {Avg(list)} in the green (first half {Avg(list.Take(half))}, second half {Avg(list.Skip(half))}), " +
+                          $"target from {string.Join("/", list.Select(x => x.Source).Distinct())}" +
+                          // The meter's peak against the number Jack speaks for the corner (CornerTargets.BrakePercent), and his name for it
+                          (coach.Map?.TurnByNumber(g.Key) is { } bt && brakeTrainer.TraceFor(bt, coach.Map, coach) is { } btt
+                              ? $"; meter peak {btt.Peak * 100:F0}%" + (coach.BestRun(g.Key) is { Braked: true } bb
+                                  ? $", Jack says {new CornerTargets { Turn = bt, Best = bb }.BrakePercent}% (his turn {bt.Label})" : "")
+                              : ""));
+    }
+    if (beepWav != null)
+    {
+        Console.WriteLine($"Brake beeps: {beepsPlayed} count-down beeps, {beepSamples / (float)PitCrewSharp.Services.BrakeBeepVoice.SampleRate:F0} s of sound"
+                          + $" to {Arg("--brake-beeps")}");
+        Console.WriteLine($"  braking zones: {zonesBeeped} with the count-down; without: {missJack} Jack counting down himself, "
+                          + $"{missBraking} already on the brakes (30%+), {missLate} brake point in view too late or the zone not in this stretch"
+                          + (lateTurns.Count > 0 ? $" ({string.Join(", ", lateTurns.GroupBy(x => x).Select(g => $"T{g.Key} x{g.Count()}"))})" : ""));
+        if (thirdErrors.Count > 0)
+        {
+            var abs = thirdErrors.Select(MathF.Abs).OrderBy(x => x).ToList();
+            Console.WriteLine($"  third beep against the brake point over {thirdErrors.Count} zones: median {abs[abs.Count / 2] * 1000:F0} ms, "
+                              + $"95% within {abs[(int)(abs.Count * 0.95)] * 1000:F0} ms, mean {thirdErrors.Average() * 1000:+0;-0} ms (+ = late)");
+        }
+        beepWav.Dispose();
+    }
+    Console.WriteLine();
+}
 var finalMap = coach.Map;
 if (finalMap == null) { Console.WriteLine("Geen kaart gebouwd."); return 0; }
 

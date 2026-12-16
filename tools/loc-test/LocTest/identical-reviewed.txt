@@ -722,3 +722,7 @@ nl	ui.setup.section.chassis
 de	ui.setup.section.chassis
 fr	ui.setup.page.suspension
 es	ui.setup.page.general
+nl	ui.coach.jack_cue_shift
+de	ui.coach.countdown
+de	ui.coach.jack_cue_shift
+fr	ui.coach.jack_cue_shift

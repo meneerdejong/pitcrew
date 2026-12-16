@@ -38,8 +38,8 @@ public sealed class RaceTactics
     private TrackCornerMap? _timersMap;
     private float _now;
 
-    private int? _totalLaps;
-    private bool _startSaid, _settledSaid, _formationSaid, _finalLapsSaid;
+    private bool _startSaid, _settledSaid, _formationSaid, _halfwaySaid;
+    private int _markSaid = int.MaxValue;
     private int _lapsDone;
     private float _raceBestLap = float.MaxValue;
     private readonly List<float> _lapTimes = new();
@@ -94,11 +94,14 @@ public sealed class RaceTactics
         _coach.Incident += OnIncident;
     }
 
-    public void StartSession(int? totalLaps)
+    /// <summary>The laps to go for a driver who has completed this many, and whether that is certain (RaceCountdown); null: unknown.</summary>
+    public Func<int, (int Laps, bool Sure)?>? LapsToGo { get; set; }
+
+    public void StartSession()
     {
         _timers.Clear();
-        _totalLaps = totalLaps is > 0 ? totalLaps : null;
-        _startSaid = _settledSaid = _formationSaid = _finalLapsSaid = false;
+        _startSaid = _settledSaid = _formationSaid = _halfwaySaid = false;
+        _markSaid = int.MaxValue;
         _lapsDone = 0;
         _raceBestLap = float.MaxValue;
         _lapTimes.Clear();
@@ -122,7 +125,7 @@ public sealed class RaceTactics
     }
 
     private TrackCornerMap? Map => _coach.Map;
-    private bool Active => _coach.Mode == CoachMode.Race && Map != null;
+    private bool Active => _coach.Mode == CoachMode.Race && Map != null && !_coach.RaceOver;
 
     /// <summary>Opstelronde: banden en remmen op temperatuur.</summary>
     public void OnFormationLap()
@@ -476,6 +479,7 @@ public sealed class RaceTactics
         // had a corner map: in the AC EVO race of 22 October "three to go" came with two to go, and "the first laps are done"
         // after the flag.
         if (_coach.Mode == CoachMode.Race) _lapsDone = lapsCompleted > 0 ? lapsCompleted : _lapsDone + 1;
+        Countdown();
         if (!Active) return;
         var map = Map!;
 
@@ -494,12 +498,6 @@ public sealed class RaceTactics
         {
             _settledSaid = true;
             _coach.Enqueue(new CoachMessage { Priority = 2, Topic = "race-settle" }.Add("rc_settled"));
-        }
-
-        if (_totalLaps is int total && !_finalLapsSaid && total - _lapsDone == 3)
-        {
-            _finalLapsSaid = true;
-            _coach.Enqueue(new CoachMessage { Priority = 5, Topic = "race-final" }.Add("rc_final_laps", 3));
         }
 
         float? ahead = GapTo(_aheadName, otherAhead: true);
@@ -574,7 +572,8 @@ public sealed class RaceTactics
         bool clearAhead = ahead is not float a2 || a2 > 2.5f;
         bool clearBehind = behind is not float b2 || b2 > 2.5f;
         bool noTraffic = _now - _trafficNearAt > 20f;
-        if (clearAhead && clearBehind && noTraffic && _lapsDone >= 3 && _lapsDone - _cleanAirSaidLap >= 5 && HoldTips?.Invoke() != true)
+        // Not while Jack is already working on a corner: two corners at once is none (16 December 2026, corner work in a race)
+        if (_coach.FocusTurn == null && clearAhead && clearBehind && noTraffic && _lapsDone >= 3 && _lapsDone - _cleanAirSaidLap >= 5 && HoldTips?.Invoke() != true)
         {
             var worst = _coach.LossRanking().FirstOrDefault(x => x.Loss >= 0.15f && _coach.DiagnoseTurn(x.Turn).Count > 0);
             if (worst.Turn != null)
@@ -585,6 +584,36 @@ public sealed class RaceTactics
                     .Add("rc_clean_air", new TurnRef(worst.Turn, map), new Seconds(worst.Loss))
                     .Add(CornerCoach.DiagnosisKey(f.Kind), CornerCoach.DiagnosisArgs(f)));
             }
+        }
+    }
+
+    /// <summary>
+    /// Where the race stands, at the line: halfway, ten and five laps to go (in a race long enough for it), three, and the
+    /// last lap. Also without a corner map, and always said: a driver has to know when the race ends, whatever the slider
+    /// says. A clock too close to call (one lap more or less) gets no number: the next lap will tell, and then it may be two.
+    /// </summary>
+    private void Countdown()
+    {
+        if (_coach.Mode != CoachMode.Race || _coach.RaceOver || LapsToGo?.Invoke(_lapsDone) is not var (left, sure) || left <= 0) return;
+        int total = _lapsDone + left;
+        string? key = left switch
+        {
+            1 when sure => "rc_last_lap",
+            2 when sure && _markSaid > 3 && total >= 4 => "rc_two_laps",
+            3 when sure && total >= 5 => "rc_final_laps",
+            5 when sure && total >= 12 => "rc_five_laps",
+            10 when sure && total >= 25 => "rc_ten_laps",
+            _ => null,
+        };
+        if (key != null && left < _markSaid)
+        {
+            _markSaid = left;
+            _coach.Enqueue(new CoachMessage { Priority = 7, Topic = "race-final", MaxDelay = 40f }.Add(key, 3));
+        }
+        else if (!_halfwaySaid && total >= 8 && left > 5 && _lapsDone * 2 >= total)
+        {
+            _halfwaySaid = true;
+            _coach.Enqueue(new CoachMessage { Priority = 3, Topic = "race-pace" }.Add("rc_halfway"));
         }
     }
 

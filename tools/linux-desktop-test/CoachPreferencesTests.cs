@@ -25,6 +25,9 @@ internal static class CoachPreferencesTests
             check("Linux coaching frequencies affect the real engine", host.Engine.GetSessionFrequency("Jack", "Practice") == 30, null);
             check("Linux countdown uses the real corner coach", !host.Engine.CornerCountdownEnabled, null);
             check("Jack's short explanations reach the real corner coach", host.Engine.CornerBriefEnabled, null);
+            check("Without the brake trainer there is no meter and no beep", !host.Engine.BrakeTrainerEnabled && host.BrakeMeterNow == null, null);
+            host.UpdateSettings(s => { s.BrakeBeeps = true; s.BrakeMeter = true; s.BeepVolume = 150; });
+            check("The beeps replace Jack's count-down in the real engine", host.Engine is { BrakeTrainerEnabled: true, BrakeTrainerSound: true, CornerCountdownEnabled: false, BrakeBeepVolume: 1.5f }, null);
             check("An earlier count-down reaches the real corner coach", host.Engine.CornerCueShiftMs == 150, host.Engine.CornerCueShiftMs.ToString());
         }
         await using (var host = new LinuxDesktopHost(root, offline: true))
@@ -33,6 +36,9 @@ internal static class CoachPreferencesTests
             check("Coach prompt survives a sequential host restart", host.GetCoachPrompt("Jack") == "Sequential restart prompt fixture", null);
             check("Countdown preference survives a new host", !host.Settings.JackCountdownEnabled && !host.Engine.CornerCountdownEnabled, null);
             check("Linux writes the Windows-compatible coaching keys", host.Store.GetCoachSetting("ui_jack_practice_freq") == "30" && host.Store.GetCoachSetting("ui_jack_countdown") == "False", null);
+            check("The brake trainer survives a new host, under the keys Windows reads", host.Settings is { BrakeBeeps: true, BrakeMeter: true, BeepVolume: 150 }
+                && host.Store.GetCoachSetting("ui_countdown") == "beeps" && host.Store.GetCoachSetting("ui_brake_trainer") == "True"
+                && host.Store.GetCoachSetting("ui_beep_volume") == "150", host.Store.GetCoachSetting("ui_countdown"));
             check("Short explanations survive a new host, under the key Windows reads", host.Settings.JackBrief && host.Engine.CornerBriefEnabled
                 && host.Store.GetCoachSetting("ui_jack_brief") == "True", null);
             check("The count-down shift survives a new host, under the key Windows reads", host.Settings.JackCueShiftMs == 150 && host.Engine.CornerCueShiftMs == 150

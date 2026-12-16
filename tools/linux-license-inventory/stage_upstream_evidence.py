@@ -15,6 +15,7 @@ import zipfile
 
 from inventory import digest, inventory, regular_within, within
 from stage_file_licenses import regular_zip_entry
+from stage_expression_templates import asset_digest
 
 MANIFEST = Path(__file__).with_name('upstream-evidence.json')
 FIELDS = {'package', 'archiveSha256', 'nuspecSha256', 'asset', 'assetSha256',
@@ -58,7 +59,8 @@ def _records(manifest):
         if not REVISION.fullmatch(entry['sourceRevision']) or len(entry['basis']) not in range(1, 513):
             raise ValueError('Invalid evidence source')
         url = urlsplit(entry['sourceUrl'])
-        allowed_suffixes = tuple('/' + entry['sourceRevision'] + '/' + name for name in ('LICENSE', 'LICENSE.txt', 'license.txt'))
+        allowed_suffixes = tuple('/' + entry['sourceRevision'] + '/' + name
+                                 for name in ('LICENSE', 'LICENSE.txt', 'license.txt', 'License.html'))
         if (url.scheme != 'https' or url.netloc != 'raw.githubusercontent.com' or url.query or url.fragment or
             not url.path.endswith(allowed_suffixes)):
             raise ValueError('Invalid upstream source URL')
@@ -120,8 +122,7 @@ def stage(deps, package_root, bundle, destination, *, manifest=MANIFEST):
             members = [e for e in source.infolist() if e.filename == record['asset']]
             if (len(specs) != 1 or not regular_zip_entry(specs[0]) or
                 hashlib.sha256(source.read(specs[0])).hexdigest() != record['nuspecSha256'] or
-                len(members) != 1 or not regular_zip_entry(members[0]) or
-                hashlib.sha256(source.read(members[0])).hexdigest() != record['assetSha256']):
+                len(members) != 1 or asset_digest(source, members[0]) != record['assetSha256']):
                 raise ValueError('NuGet archive metadata or binary differs from the evidence: ' + record['package'])
         text = regular_within(Path(manifest).parent, record['text'])
         if text.stat().st_size not in range(1, 1048577):

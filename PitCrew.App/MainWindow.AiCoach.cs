@@ -73,12 +73,12 @@ public partial class MainWindow
 
     /// <summary>
     /// The coaches' AI lines in calm moments (layer 2) on or off, as the AI tab says: Jack's and Carlo's through the engine,
-    /// Fred and Ed's in the commentary's quiet spells. Only with the switch on and a provider set, and not with Codex (a new
-    /// process per question is too slow for a line on a straight).
+    /// Fred and Ed's in the commentary's quiet spells. Only with the switch on and a provider set, and not with Codex or
+    /// Antigravity (a new process per question is too slow for a line on a straight).
     /// </summary>
     private void ApplyCalmMoments()
     {
-        bool on = _aiChatService.CalmLines && _aiChatService.IsConfigured && _aiChatService.Provider != AiModelCatalog.Codex;
+        bool on = _aiChatService.CalmLines && _aiChatService.IsConfigured && !AiModelCatalog.IsCli(_aiChatService.Provider);
         if (on && _coachingEngine.Calm == null)
         {
             var calm = new CalmMoments(AskCalmLineAsync);
@@ -129,30 +129,33 @@ public partial class MainWindow
     private string? _codexStatusLogged;
 
     /// <summary>
-    /// The line under the provider for Codex: installed and logged in, or what to do (codex login status, in the background;
-    /// PitCrew never reads the login itself). A newer check, or another provider chosen meanwhile, wins. <paramref name="again"/>:
-    /// a check on coming back (RecheckCodex), without "Checking Codex…" in between.
+    /// The line under the provider for Codex or Antigravity: installed and logged in, or what to do (codex login status, agy
+    /// usage, in the background; PitCrew never reads the login itself). A newer check, or another provider chosen meanwhile,
+    /// wins. <paramref name="again"/>: a check on coming back (RecheckCodex), without "Checking…" in between.
     /// </summary>
     private async void ShowCodexStatus(bool again = false)
     {
         int check = ++_codexStatusCheck;
         _codexCheckedAt = DateTime.UtcNow;
-        if (!again) AiProviderHint.Text = L.Get("ui.ai.codex_checking");
+        var provider = GetSelectedAiProvider();
+        string keys = provider == AiModelCatalog.Antigravity ? "ui.ai.antigravity_" : "ui.ai.codex_";
+        if (!again) AiProviderHint.Text = L.Get(keys + "checking");
         AiProviderHint.Visibility = System.Windows.Visibility.Visible;
-        var state = await CodexCli.StatusAsync(_aiChatService.CodexPath);
-        if (check != _codexStatusCheck || GetSelectedAiProvider() != AiModelCatalog.Codex) return;
-        AiProviderHint.Text = L.Get(!state.Installed ? "ui.ai.codex_not_installed"
-            : !state.LoggedIn ? "ui.ai.codex_not_logged_in" : "ui.ai.codex_ready");
+        var state = provider == AiModelCatalog.Antigravity
+            ? await AntigravityCli.StatusAsync(_aiChatService.AntigravityPath)
+            : await CodexCli.StatusAsync(_aiChatService.CodexPath);
+        if (check != _codexStatusCheck || GetSelectedAiProvider() != provider) return;
+        AiProviderHint.Text = L.Get(keys + (!state.Installed ? "not_installed" : !state.LoggedIn ? "not_logged_in" : "ready"));
         string status = !state.Installed ? "not installed" : state.LoggedIn ? "logged in" : "not logged in";
-        if (!again || status != _codexStatusLogged) LogAction("CodexStatus", status);
+        if (!again || status != _codexStatusLogged) LogAction(provider == AiModelCatalog.Antigravity ? "AntigravityStatus" : "CodexStatus", status);
         _codexStatusLogged = status;
     }
 
-    /// <summary>Codex checked again when the AI tab is in view with Codex picked (at most every few seconds: a window can be
-    /// activated several times in a row).</summary>
+    /// <summary>Codex or Antigravity checked again when the AI tab is in view with it picked (at most every few seconds: a
+    /// window can be activated several times in a row).</summary>
     private void RecheckCodex()
     {
-        if (!TabContent2.IsVisible || GetSelectedAiProvider() != AiModelCatalog.Codex) return;
+        if (!TabContent2.IsVisible || !AiModelCatalog.IsCli(GetSelectedAiProvider())) return;
         if ((DateTime.UtcNow - _codexCheckedAt).TotalSeconds < CodexRecheckSeconds) return;
         ShowCodexStatus(again: true);
     }

@@ -62,8 +62,7 @@ public partial class CoachingEngine
 
     private string JackCorner(CornerAsk ask)
     {
-        if (RaceSessionNow) return JackSays("talk_corner_race");
-        if (_cornerCoach is not { Mode: CoachMode.Technique } coach || coach.Map is not { Provisional: false } map)
+        if (_cornerCoach is not { Teaching: true } coach || coach.Map is not { Provisional: false } map)
             return JackSays("talk_corner_no_map");
         TrackTurn? wanted = null;
         if (ask.Kind != CornerAskKind.Another)

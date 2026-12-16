@@ -83,8 +83,8 @@ public partial class MainWindow
             if (coach.Length > 0)
             {
                 answered = $"asked the AI as {coach}";
-                // Codex takes 10 to 30 s (a run per question): the coach says so first, so the press isn't met with silence
-                if (_aiChatService.Provider == AiModelCatalog.Codex) Dispatcher.Invoke(() => _coachingEngine.SayTalkLine(coach, "talk_ai_wait"));
+                // Codex and Antigravity take 10 to 30 s (a run per question): the coach says so first, so the press isn't met with silence
+                if (AiModelCatalog.IsCli(_aiChatService.Provider)) Dispatcher.Invoke(() => _coachingEngine.SayTalkLine(coach, "talk_ai_wait"));
                 _ = AnswerWithAiAsync(heard, coach);
             }
         }

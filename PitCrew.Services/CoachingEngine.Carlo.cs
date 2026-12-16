@@ -411,7 +411,8 @@ public partial class CoachingEngine
             return;
         }
         var text = _carloPhrases?.Text(next.Msg) ?? "";
-        if (text.Length > 0 && Speak(text, "Carlo", "carlo_" + next.Msg.Phrases[0].Key))
+        if (text.Length > 0 && Speak(text, "Carlo", "carlo_" + next.Msg.Phrases[0].Key,
+                essential: next.Msg.Priority >= 3))   // the call to box and critical fuel: the slider drops them only at 0%
             CalmStrategyCall(next.Msg, text);   // the why in a calm moment, when the AI lines are on (CoachingEngine.CalmMoments)
     }
 

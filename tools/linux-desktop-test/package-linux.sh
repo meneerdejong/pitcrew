@@ -7,6 +7,12 @@ if [[ -e "$destination" ]] && { [[ ! -d "$destination" ]] || [[ -n "$(find "$des
   echo 'Choose an empty output directory; existing files are never packaged or overwritten.' >&2
   exit 1
 fi
+# PITCREW_RELEASE_PACKAGE=1 (9 December 2026, the owner chose signed Linux releases): a Release build with the voices and
+# without the test marker, named PitCrew-<version>-linux-x64.tar.gz, ready for tools/linux-offline-signing `sign`. It is not
+# published by this script: signing (the owner's key) and publishing are separate steps.
+release="${PITCREW_RELEASE_PACKAGE:-0}"
+configuration=Debug
+[[ "$release" == 1 ]] && configuration=Release
 voice_source="${PITCREW_VOICES_SOURCE:-}"
 if [[ -z "$voice_source" ]]; then
   if [[ -d Voices ]]; then voice_source=Voices
@@ -14,13 +20,16 @@ if [[ -z "$voice_source" ]]; then
   fi
 fi
 if [[ -n "$voice_source" ]]; then
-  if [[ "${PITCREW_ALLOW_VOICE_TEST_PACKAGE:-0}" != 1 ]]; then
-    # Since 9 December 2026 PitCrew is GPL-3.0 and the package carries LICENSE.txt and THIRD-PARTY-NOTICES.md; what still
-    # stops a public package is the signed release chain (no independently confirmed public release key yet).
-    echo 'No signed public release chain exists yet (no confirmed release key). Only local non-redistributable tests may set PITCREW_ALLOW_VOICE_TEST_PACKAGE=1.' >&2
+  if [[ "$release" != 1 && "${PITCREW_ALLOW_VOICE_TEST_PACKAGE:-0}" != 1 ]]; then
+    # A package with the voices is either a release (PITCREW_RELEASE_PACKAGE=1, signed afterwards with the owner's key) or an
+    # explicitly local test (PITCREW_ALLOW_VOICE_TEST_PACKAGE=1, marked as not for redistribution).
+    echo 'Choose PITCREW_RELEASE_PACKAGE=1 for a release package to sign, or PITCREW_ALLOW_VOICE_TEST_PACKAGE=1 for a local test package.' >&2
     exit 1
   fi
   python3 tools/linux-desktop-test/stage_voice_assets.py "$voice_source"
+elif [[ "$release" == 1 ]]; then
+  echo 'A release package needs the voices: set PITCREW_VOICES_SOURCE.' >&2
+  exit 1
 elif [[ "${PITCREW_ALLOW_SILENT_PACKAGE:-0}" == 1 ]]; then
   echo 'WARNING: building a silent test package without the public voice models.' >&2
 else
@@ -35,7 +44,7 @@ mkdir -p "$destination/PitCrew"
 (cd tools/linux-vr && sha256sum --check runtime.sha256)
 python3 tools/proton-shm-bridge/verify_inputs.py tools/proton-shm-bridge
 python3 tools/linux-desktop-test/verify_native_inputs.py tools/linux-vr > "$destination/vr-build-inputs-verified.json"
-dotnet publish PitCrew.Linux/PitCrew.Linux.csproj --no-restore -c Debug -r linux-x64 --self-contained true \
+dotnet publish PitCrew.Linux/PitCrew.Linux.csproj --no-restore -c "$configuration" -r linux-x64 --self-contained true \
   -p:PitCrewToolFramework=net10.0 -p:UseSharedCompilation=false -m:1 -o "$destination/PitCrew"
 cp tools/linux-desktop-test/pitcrew "$destination/PitCrew/pitcrew"
 cp tools/linux-desktop-test/pitcrew.desktop "$destination/PitCrew/pitcrew.desktop"
@@ -122,8 +131,14 @@ cut -f 2 "$destination/elf-glibc-requirements.tsv" | grep '^GLIBC_' | sort -Vu |
 # The managed-install fixture checks this identity against the app assembly and ELF header.
 # It is package metadata, not a signature or permission to install automatically.
 printf '{"schema":1,"platform":"linux-x64","version":"%s"}\n' "$version" > "$destination/PitCrew/release-manifest.json"
-printf '%s\n' 'LOCAL TEST PACKAGE ONLY — DO NOT REDISTRIBUTE.' 'The complete third-party distribution notices have not been reviewed, and no signed public release chain exists. This package is unsigned and not a public release.' > "$destination/PitCrew/NON-REDISTRIBUTABLE-TEST-PACKAGE.txt"
-archive="$destination/PitCrew-LOCAL-TEST-DO-NOT-PUBLISH-$version-linux-x64.tar.gz"
-printf '%s\n' 'LOCAL TEST PACKAGE ONLY — DO NOT REDISTRIBUTE OR PUBLISH.' > "$destination/LOCAL-TEST-DO-NOT-PUBLISH.txt"
+if [[ "$release" == 1 ]]; then
+  # The name the app downloads (LinuxSignedPackageDownload: /downloads/PitCrew-X.Y.Z-linux-x64.tar.gz). Unsigned until the
+  # owner runs `sign` on it; only the signed output's package.tar.gz is published.
+  archive="$destination/PitCrew-$version-linux-x64.tar.gz"
+else
+  printf '%s\n' 'LOCAL TEST PACKAGE ONLY — DO NOT REDISTRIBUTE.' 'This is a local test build. Only a release package signed with the PitCrew release key is published.' > "$destination/PitCrew/NON-REDISTRIBUTABLE-TEST-PACKAGE.txt"
+  archive="$destination/PitCrew-LOCAL-TEST-DO-NOT-PUBLISH-$version-linux-x64.tar.gz"
+  printf '%s\n' 'LOCAL TEST PACKAGE ONLY — DO NOT REDISTRIBUTE OR PUBLISH.' > "$destination/LOCAL-TEST-DO-NOT-PUBLISH.txt"
+fi
 tar -C "$destination" -czf "$archive" PitCrew
 sha256sum "$archive" > "$destination/archive-sha256.txt"

@@ -191,7 +191,8 @@ public sealed partial class MainWindow
         }
         panel.Children.Add(CoachResponseTemplates());
         panel.Children.Add(NightProposalsPanel());
-        panel.Children.Add(Section("x.spotter", Check("x.spotter_spoken", () => _host.Settings.SpotterEnabled, value => UpdatePreferences(s => s.SpotterEnabled = value))));
+        panel.Children.Add(Section("x.spotter", Check("x.spotter_spoken", () => _host.Settings.SpotterEnabled, value => UpdatePreferences(s => s.SpotterEnabled = value)),
+            Check("x.carlo_spotter_glow", () => _host.Settings.SpotterGlow, value => UpdatePreferences(s => s.SpotterGlow = value))));
         panel.Children.Add(Section("x.custom_voice", AsyncButton("x.select_onnx_file", async token =>
         {
             var files = await StorageProvider.OpenFilePickerAsync(new FilePickerOpenOptions { Title = L.Get("ui.lang.select_voice_file"), AllowMultiple = false,

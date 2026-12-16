@@ -656,11 +656,11 @@ int Engine()
     Expect(said.Count == 4 && said.All(s => s.Persona == "Carlo"), "every setup reply is Carlo's line");
     File.Delete(overrides);
 
-    // Talking to Jack in a race (23 October 2026): no corner work, a traffic report leaves the lap out of the pace
+    // Talking to Jack in a race (23 October 2026): corner work as in practice since 16 December (here without a corner map), a traffic report leaves the lap out of the pace
     said.Clear();
     var raceCorner = engine.TellJack(new TalkBackRequest(TalkBackAsk.Corner, "Jack", false, "", Corner: new CornerAsk(CornerAskKind.Another)));
     Console.WriteLine($"     Jack, another corner in the race: {raceCorner}");
-    Expect(raceCorner.StartsWith("In the race we race"), "another corner in a race: corner work is for practice");
+    Expect(raceCorner.Length > 0 && !raceCorner.StartsWith("In the race we race"), "another corner in a race: not refused because it is a race");
     var raceTraffic = engine.TellJack(new TalkBackRequest(TalkBackAsk.Traffic, "Jack", false, ""));
     Console.WriteLine($"     Jack on traffic in the race: {raceTraffic}");
     Expect(raceTraffic.Contains("pace") && said.All(s => s.Persona == "Jack"), "traffic in a race: the lap does not count for the pace, said by Jack");

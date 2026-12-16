@@ -62,8 +62,8 @@ public sealed partial class MainWindow
     private Control AiPage()
     {
         _storedKeyLabel = Label("ui.ai.key_stored");
-        var providers = new[] { "none", "openai", "anthropic", "gemini", "openrouter", "ollama", "codex" };
-        _provider = Choices(providers.Select(p => new Choice(p, () => p switch { "none" => L.Get("ui.ai.provider_none"), "ollama" => L.Get("ui.ai.provider_local"), "codex" => L.Get("ui.ai.provider_codex"), _ => p })), id =>
+        var providers = new[] { "none", "openai", "anthropic", "gemini", "openrouter", "ollama", "codex", "antigravity" };
+        _provider = Choices(providers.Select(p => new Choice(p, () => p switch { "none" => L.Get("ui.ai.provider_none"), "ollama" => L.Get("ui.ai.provider_local"), "codex" => L.Get("ui.ai.provider_codex"), "antigravity" => L.Get("ui.ai.provider_antigravity"), _ => p })), id =>
         {
             if (!string.IsNullOrEmpty(_aiKey.Text)) _providerKeyDrafts[_draftProvider] = _aiKey.Text;
             _draftProvider = id; _aiKey.Text = _providerKeyDrafts.GetValueOrDefault(id, "");

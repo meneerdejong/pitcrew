@@ -430,6 +430,7 @@ public partial class MainWindow : Window
     private static readonly string[] AMS2Processes = { "AMS2AVX", "AMS2" };
     private static readonly string[] ACProcesses = { "acs", "acs_x86" };
     private DateTime _lastGameDetectCheck = DateTime.MinValue;
+    private int _noGameChecks;   // game checks in a row without any game process; a frame from the game resets it
     private string _currentGameType = "AMS2"; // Track which reader is active
 
     /// <summary>Korte naam voor het HUD-label.</summary>
@@ -489,8 +490,22 @@ public partial class MainWindow : Window
 
         CheckGameWaiting(detectedGame);
 
-        // No game running or same game — nothing to do
-        if (detectedGame == null || detectedGame == _currentGameType) return;
+        // The game was shut down without going back to its menu (RaceRoom closed from the race result, 13 December 2026): no
+        // frame ever said FrontEnd, and the session stayed "recording" until another game started. Two checks in a row
+        // without any game process (about 4 s) close it, as the Linux host does when its game disappears.
+        if (detectedGame == null)
+        {
+            if (++_noGameChecks >= 2 && (_recordingProfileSwitch.IsDeferred || Recorder.SessionId > 0))
+            {
+                LogAction("Recording", $"{_currentGameType} closed: session ended");
+                Recorder.EndSession();
+            }
+            return;
+        }
+        _noGameChecks = 0;
+
+        // Same game — nothing to do
+        if (detectedGame == _currentGameType) return;
 
         // Different game detected — switch reader
         _debugRecorder.RecordEvent("game_switch", $"Switching from {_currentGameType} to {detectedGame}");
@@ -1686,7 +1701,11 @@ public partial class MainWindow : Window
         {
             AutoDetectGame();
         }
-        else if (string.IsNullOrEmpty(GameLabel.Text))
+        else
+        {
+            _noGameChecks = 0;
+        }
+        if (t != null && string.IsNullOrEmpty(GameLabel.Text))
         {
             // First successful read — show which game we're connected to
             GameLabel.Text = GameLabelFor(_currentGameType);
@@ -1793,6 +1812,7 @@ public partial class MainWindow : Window
         // Tyre info & slip angle
         UpdateTyreInfo(t);
         UpdateSlipAngleCar(t);
+        ShowBrakeMeter();   // the brake trainer's meter on top of the HUD (MainWindow.BrakeTrainer)
     }
 
     private void UpdatePedalGraph(float throttle, float brake)
@@ -7349,9 +7369,10 @@ public partial class MainWindow : Window
     #endregion
 
     /// <summary>
-    /// Carlo as the spotter (Max until 23 October 2026, then Jack; the setting keeps Max's key): one switch since 30 October,
-    /// on is every call spoken and the glow at the window edges. The eight switches before it (spoken, glow, which calls) were
-    /// too much (the owner); what they saved is no longer read.
+    /// Carlo as the spotter (Max until 23 October 2026, then Jack; the setting keeps Max's key): on is every call spoken. The
+    /// eight switches before 30 October (spoken, glow, which calls) were too much (the owner); what they saved is no longer
+    /// read. Since 13 December 2026 the glow at the window edges has a switch of its own (the owner: the glow without asking
+    /// Carlo to spot): the spotter watches the cars when either is on, and speaks only when the calls are.
     /// </summary>
     private void SpotterToggle_Changed(object sender, RoutedEventArgs e)
     {
@@ -7360,14 +7381,22 @@ public partial class MainWindow : Window
         SaveUiSetting("max_spotter", (SpotterCheck.IsChecked ?? true).ToString());
     }
 
+    private void SpotterGlowToggle_Changed(object sender, RoutedEventArgs e)
+    {
+        if (_coachingEngine == null) return; // during InitializeComponent
+        ApplySpotterSettings();
+        SaveUiSetting("spotter_glow", (SpotterGlowCheck.IsChecked ?? true).ToString());
+    }
+
     private void ApplySpotterSettings()
     {
-        bool on = SpotterCheck.IsChecked ?? true;
-        _coachingEngine.SpotterEnabled = on;
-        _coachingEngine.SpotterSpoken = true;
+        bool calls = SpotterCheck.IsChecked ?? true;
+        bool glow = SpotterGlowCheck.IsChecked ?? true;
+        _coachingEngine.SpotterEnabled = calls || glow;
+        _coachingEngine.SpotterSpoken = calls;
         _coachingEngine.SpotterCalls = RaceSpotter.Calls.All;
-        _spotterGlowOn = on;
-        if (!on) HideSpotterGlow();
+        _spotterGlowOn = glow;
+        if (!glow) HideSpotterGlow();
     }
 
     private void PersonaToggle_Changed(object sender, RoutedEventArgs e)
@@ -7376,14 +7405,13 @@ public partial class MainWindow : Window
         _coachingEngine.JackEnabled = JackEnabledCheck.IsChecked ?? true;
         _coachingEngine.CarloEnabled = CarloEnabledCheck.IsChecked ?? true;
         _coachingEngine.FredEnabled = FredEnabledCheck.IsChecked ?? true;
-        _coachingEngine.CornerCountdownEnabled = JackCountdownCheck.IsChecked ?? true;
         _coachingEngine.CornerBriefEnabled = JackBriefCheck.IsChecked ?? false;
 
-        SaveUiSetting("jack_enabled", (JackEnabledCheck.IsChecked ?? true).ToString());
-        SaveUiSetting("jack_countdown", (JackCountdownCheck.IsChecked ?? true).ToString());
-        SaveUiSetting("jack_brief", (JackBriefCheck.IsChecked ?? false).ToString());
-        SaveUiSetting("carlo_enabled", (CarloEnabledCheck.IsChecked ?? true).ToString());
-        SaveUiSetting("fred_enabled", (FredEnabledCheck.IsChecked ?? true).ToString());
+        // Only the one that changed: at startup the saved choices come in one by one, and saving all four at the first wrote
+        // the others' defaults over what the player had chosen (Jack off and Fred off: Fred was back on after a restart).
+        string? key = sender == JackEnabledCheck ? "jack_enabled" : sender == JackBriefCheck ? "jack_brief"
+            : sender == CarloEnabledCheck ? "carlo_enabled" : sender == FredEnabledCheck ? "fred_enabled" : null;
+        if (key != null) SaveUiSetting(key, (((CheckBox)sender).IsChecked == true).ToString());
     }
 
     /// <summary>
@@ -7517,13 +7545,12 @@ public partial class MainWindow : Window
             if (jackEnabled != null)
                 JackEnabledCheck.IsChecked = jackEnabled.Equals("True", StringComparison.OrdinalIgnoreCase);
 
-            var jackCountdown = _localStore.GetCoachSetting("ui_jack_countdown");
-            if (jackCountdown != null)
-                JackCountdownCheck.IsChecked = jackCountdown.Equals("True", StringComparison.OrdinalIgnoreCase);
-
             // Jack's short explanations (off unless the player chose them)
             if (_localStore.GetCoachSetting("ui_jack_brief") is { } jackBrief)
                 JackBriefCheck.IsChecked = jackBrief.Equals("True", StringComparison.OrdinalIgnoreCase);
+
+            // What counts down to the corner, and the brake meter on top of the HUD (off unless the player chose it)
+            RestoreBrakeTrainer();
 
             var carloEnabled = _localStore.GetCoachSetting("ui_carlo_enabled");
             if (carloEnabled != null)
@@ -7545,6 +7572,10 @@ public partial class MainWindow : Window
             var spotter = _localStore.GetCoachSetting("ui_max_spotter");
             if (spotter != null)
                 SpotterCheck.IsChecked = spotter.Equals("True", StringComparison.OrdinalIgnoreCase);
+            // The glow's own switch (13 December 2026): until it is saved it follows the spotter switch, as it did before
+            var spotterGlow = _localStore.GetCoachSetting("ui_spotter_glow") ?? spotter;
+            if (spotterGlow != null)
+                SpotterGlowCheck.IsChecked = spotterGlow.Equals("True", StringComparison.OrdinalIgnoreCase);
 
             // Apply persona enabled states to coaching engine
             if (_coachingEngine != null)
@@ -7552,7 +7583,6 @@ public partial class MainWindow : Window
                 _coachingEngine.JackEnabled = JackEnabledCheck.IsChecked ?? true;
                 _coachingEngine.CarloEnabled = CarloEnabledCheck.IsChecked ?? true;
                 _coachingEngine.FredEnabled = FredEnabledCheck.IsChecked ?? true;
-                _coachingEngine.CornerCountdownEnabled = JackCountdownCheck.IsChecked ?? true;
                 _coachingEngine.CornerBriefEnabled = JackBriefCheck.IsChecked ?? false;
                 ApplySpotterSettings();
             }
@@ -7712,6 +7742,7 @@ public partial class MainWindow : Window
             "openrouter" => "OpenRouter",
             "ollama" => L.Get("ui.ai.provider_local"),
             "codex" => L.Get("ui.ai.provider_codex"),
+            AiModelCatalog.Antigravity => L.Get("ui.ai.provider_antigravity"),
             _ => L.Get("ui.ai.provider_none")
         };
         if (provider != "none" && _aiChatService.Model.Length > 0)   // Codex without a chosen model: its own default
@@ -7755,8 +7786,8 @@ public partial class MainWindow : Window
         AiModelRow.Visibility = modelVis;
         AiModelStatusText.Visibility = modelVis;
 
-        // API Key niet nodig voor Ollama, en niet voor Codex (de eigen ChatGPT-login van de gebruiker in Codex)
-        AiApiKeyBox.IsEnabled = !isOllama && provider != AiModelCatalog.Codex;
+        // No key for Ollama, nor for Codex and Antigravity (the user's own ChatGPT or Google login in the CLI)
+        AiApiKeyBox.IsEnabled = !isOllama && !AiModelCatalog.IsCli(provider);
     }
 
     /// <summary>The small explanatory lines under the provider and key fields.</summary>
@@ -7767,9 +7798,9 @@ public partial class MainWindow : Window
         var provider = GetSelectedAiProvider();
         AiProviderHint.Text = provider == "openrouter" ? L.Get("ui.ai.openrouter_hint") : "";
         AiProviderHint.Visibility = provider == "openrouter" ? Visibility.Visible : Visibility.Collapsed;
-        if (provider == AiModelCatalog.Codex) ShowCodexStatus();   // installed, logged in (MainWindow.AiCoach)
+        if (AiModelCatalog.IsCli(provider)) ShowCodexStatus();   // installed, logged in (MainWindow.AiCoach)
 
-        var keySaved = provider is not ("none" or "ollama" or AiModelCatalog.Codex)
+        var keySaved = provider is not ("none" or "ollama") && !AiModelCatalog.IsCli(provider)
                        && provider == _aiChatService.Provider && _aiChatService.HasApiKey
                        && AiApiKeyBox.Password.Length == 0;
         AiKeyStoredHint.Text = keySaved ? L.Get("ui.ai.key_stored") : "";

@@ -69,6 +69,8 @@ public partial class AiChatService
         string system = BuildSystemPrompt(persona, lang, context) + (tools.Count > 0 ? "\n\n" + ToolRule : "");
         if (_provider == AiModelCatalog.Codex)
             return await ChatWithCodexAsync(persona, userMessage, tools, system, context, guardNumbers, ct, remember);
+        if (_provider == AiModelCatalog.Antigravity)
+            return await ChatWithAntigravityAsync(persona, userMessage, tools, system, context, guardNumbers, ct, remember);
         var history = _conversations[persona];
         var conversation = StartConversation(system, history, userMessage);
         int round = 0;

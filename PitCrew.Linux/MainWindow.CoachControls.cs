@@ -87,7 +87,8 @@ public sealed partial class MainWindow
             }
             panel.Children.Add(Section(key, content));
         }
-        panel.Children.Add(Section("x.spotter", Check("x.spotter_spoken", () => _host.Settings.SpotterEnabled, value => UpdatePreferences(s => s.SpotterEnabled = value))));
+        panel.Children.Add(Section("x.spotter", Check("x.spotter_spoken", () => _host.Settings.SpotterEnabled, value => UpdatePreferences(s => s.SpotterEnabled = value)),
+            Check("x.carlo_spotter_glow", () => _host.Settings.SpotterGlow, value => UpdatePreferences(s => s.SpotterGlow = value))));
         return Scroll(panel);
     }
 }

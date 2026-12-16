@@ -390,6 +390,14 @@ void Run()
         {
             Layout(width, false, false);
             Save(hud, width, hud.ActualHeight, Path.Combine(renderDir, $"{lang}-hud.png"));
+            // The brake trainer on (13 Dec 2026): its row above the HUD, in the bleed-off of a braking zone, on the target
+            var brakeMeter = Named<PitCrewSharp.App.BrakeMeterControl>("BrakeMeter");
+            brakeMeter.State = new PitCrewSharp.Core.Coaching.BrakeMeterState(PitCrewSharp.Core.Coaching.BrakeMeterPhase.Braking, 1,
+                PitCrewSharp.Core.Coaching.BrakeTraceSource.Own, 0.52f, 0.55f, 0.46f, 0.64f, 0.41f, 0.45f, 0.8f);
+            brakeMeter.Visibility = Visibility.Visible;
+            Layout(width, false, false);
+            Save(hud, width, hud.ActualHeight, Path.Combine(renderDir, $"{lang}-hud-brake-trainer.png"));
+            brakeMeter.Visibility = Visibility.Collapsed;
             // The spotter's mirror (28 Oct 2026) with traffic round you: alongside on the left, coming up behind in the next lane
             // on the right, following in your line, fast traffic far back on the left, a car just ahead to the right
             var mirror = Named<Canvas>("SpotterMirror");
