@@ -1,0 +1,4 @@
+# The TalkBack golden file is compared line for line with what the C# gives, and its generator holds the sentences
+# character for character: no line-ending conversion.
+talkback_golden.txt -text
+TalkBackGoldenGenerator.cs -text

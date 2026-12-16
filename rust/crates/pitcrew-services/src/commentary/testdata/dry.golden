@@ -1,0 +1,172 @@
+say	0	Fred	session_intro_full	Welcome, everyone, to Hockenheim, the GP layout! We're live in Automobilista 2. Race day! 16 cars lined up for 12 laps. Evers starts from pole position, Bos alongside on the front row. Plenty to watch today, so let's keep an eye on the timing screens.
+cut	80999999	Fred
+say	80999999	Fred	race_start	The lights go out and they're racing! Evers leads them into the first corner! The first lap is where races are lost, rarely where they are won.
+q	80999999	start-report;6;0;80999999;180999999;330999999;-
+pr	80999999	12	12	16	-
+q	192000000	start-report;6;0;80999999;180999999;330999999;-|battle:Ruben 's-Gravenmade;3;1;192000000;192000000;392000000;-
+say	201000000	Fred	start_clean	A clean getaway at the front: Evers leads, Bos slots in behind, 's-Gravenmade third.
+q	201000000	battle:Ruben 's-Gravenmade;3;1;192000000;192000000;392000000;-
+q	202000000	battle:Ruben 's-Gravenmade;3;1;192000000;192000000;392000000;-|battle:Luuk Zonneveld;3;1;202000000;202000000;402000000;-|battle:Niels Kuipers;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-
+q	212000000	battle:Ruben 's-Gravenmade;3;1;192000000;192000000;392000000;-|battle:Luuk Zonneveld;3;1;202000000;202000000;402000000;-|battle:Niels Kuipers;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-|battle:Sven Bakker;3;1;212000000;212000000;412000000;-|battle:Olav Hermans;3;1;212000000;212000000;412000000;-
+q	222000000	battle:Ruben 's-Gravenmade;3;1;192000000;192000000;392000000;-|battle:Luuk Zonneveld;3;1;202000000;202000000;402000000;-|battle:Niels Kuipers;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-|battle:Sven Bakker;3;1;212000000;212000000;412000000;-|battle:Olav Hermans;3;1;212000000;212000000;412000000;-|overtake:Stijn Meijer;4;1;222000000;222000000;342000000;-|battle:Wouter Bos;5;0;222000000;222000000;422000000;-|battle:Bram van Leeuwen;3;1;222000000;222000000;422000000;-|battle:Joost de Ruiter;3;1;222000000;222000000;422000000;-
+q	232000000	battle:Ruben 's-Gravenmade;3;1;192000000;192000000;392000000;-|battle:Luuk Zonneveld;3;1;202000000;202000000;402000000;-|battle:Niels Kuipers;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-|battle:Sven Bakker;3;1;212000000;212000000;412000000;-|battle:Olav Hermans;3;1;212000000;212000000;412000000;-|overtake:Stijn Meijer;4;1;222000000;222000000;342000000;-|battle:Wouter Bos;5;0;222000000;222000000;422000000;-|battle:Bram van Leeuwen;3;1;222000000;222000000;422000000;-|battle:Joost de Ruiter;3;1;222000000;222000000;422000000;-|battle:André de Jong;3;1;232000000;232000000;432000000;-|battle:Bas Hendriks;3;1;232000000;232000000;432000000;-
+q	242000000	battle:Ruben 's-Gravenmade;3;1;192000000;192000000;392000000;-|battle:Luuk Zonneveld;3;1;202000000;202000000;402000000;-|battle:Niels Kuipers;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-|battle:Sven Bakker;3;1;212000000;212000000;412000000;-|battle:Olav Hermans;3;1;212000000;212000000;412000000;-|overtake:Stijn Meijer;4;1;222000000;222000000;342000000;-|battle:Wouter Bos;5;0;222000000;222000000;422000000;-|battle:Bram van Leeuwen;3;1;222000000;222000000;422000000;-|battle:Joost de Ruiter;3;1;222000000;222000000;422000000;-|battle:André de Jong;3;1;232000000;232000000;432000000;-|battle:Bas Hendriks;3;1;232000000;232000000;432000000;-|overtake:Rens Mulder;4;1;242000000;242000000;362000000;-|overtake:Olav Hermans;4;1;242000000;242000000;362000000;-
+q	282000000	battle:Ruben 's-Gravenmade;3;1;192000000;192000000;392000000;-|battle:Luuk Zonneveld;3;1;202000000;202000000;402000000;-|battle:Niels Kuipers;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-|battle:Sven Bakker;3;1;212000000;212000000;412000000;-|battle:Olav Hermans;3;1;212000000;212000000;412000000;-|overtake:Stijn Meijer;4;1;222000000;222000000;342000000;-|battle:Wouter Bos;5;0;222000000;222000000;422000000;-|battle:Bram van Leeuwen;3;1;222000000;222000000;422000000;-|battle:Joost de Ruiter;3;1;222000000;222000000;422000000;-|battle:André de Jong;3;1;232000000;232000000;432000000;-|battle:Bas Hendriks;3;1;232000000;232000000;432000000;-|overtake:Rens Mulder;4;1;242000000;242000000;362000000;-|overtake:Olav Hermans;4;1;242000000;242000000;362000000;-|battle:Stijn Meijer;3;1;282000000;282000000;482000000;-
+q	302000000	battle:Luuk Zonneveld;3;1;202000000;202000000;402000000;-|battle:Niels Kuipers;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-|battle:Sven Bakker;3;1;212000000;212000000;412000000;-|overtake:Stijn Meijer;4;1;222000000;222000000;342000000;-|battle:Wouter Bos;5;0;222000000;222000000;422000000;-|battle:Bram van Leeuwen;3;1;222000000;222000000;422000000;-|battle:Joost de Ruiter;3;1;222000000;222000000;422000000;-|battle:André de Jong;3;1;232000000;232000000;432000000;-|battle:Bas Hendriks;3;1;232000000;232000000;432000000;-|overtake:Rens Mulder;4;1;242000000;242000000;362000000;-|overtake:Olav Hermans;4;1;242000000;242000000;362000000;-|battle:Stijn Meijer;3;1;282000000;282000000;482000000;-|battle:Rens Mulder;3;1;302000000;302000000;502000000;-|battle:Niek Lindeman;3;1;302000000;302000000;502000000;-|battle:Olav Hermans;3;1;302000000;302000000;502000000;-
+q	312000000	battle:Niels Kuipers;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-|overtake:Stijn Meijer;4;1;222000000;222000000;342000000;-|battle:Wouter Bos;5;0;222000000;222000000;422000000;-|battle:Bram van Leeuwen;3;1;222000000;222000000;422000000;-|battle:Joost de Ruiter;3;1;222000000;222000000;422000000;-|battle:André de Jong;3;1;232000000;232000000;432000000;-|battle:Bas Hendriks;3;1;232000000;232000000;432000000;-|overtake:Rens Mulder;4;1;242000000;242000000;362000000;-|overtake:Olav Hermans;4;1;242000000;242000000;362000000;-|battle:Stijn Meijer;3;1;282000000;282000000;482000000;-|battle:Rens Mulder;3;1;302000000;302000000;502000000;-|battle:Niek Lindeman;3;1;302000000;302000000;502000000;-|battle:Olav Hermans;3;1;302000000;302000000;502000000;-|battle:Thijs Visser;3;1;312000000;312000000;512000000;-|battle:Sven Bakker;3;1;312000000;312000000;512000000;-
+say	321000000	Fred	battle	Can Evers hold off Bos? P1 at stake, three tenths the margin!
+q	321000000	battle:Niels Kuipers;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-|overtake:Stijn Meijer;4;1;222000000;222000000;342000000;-|battle:Bram van Leeuwen;3;1;222000000;222000000;422000000;-|battle:Joost de Ruiter;3;1;222000000;222000000;422000000;-|battle:André de Jong;3;1;232000000;232000000;432000000;-|battle:Bas Hendriks;3;1;232000000;232000000;432000000;-|overtake:Rens Mulder;4;1;242000000;242000000;362000000;-|overtake:Olav Hermans;4;1;242000000;242000000;362000000;-|battle:Stijn Meijer;3;1;282000000;282000000;482000000;-|battle:Rens Mulder;3;1;302000000;302000000;502000000;-|battle:Niek Lindeman;3;1;302000000;302000000;502000000;-|battle:Olav Hermans;3;1;302000000;302000000;502000000;-|battle:Thijs Visser;3;1;312000000;312000000;512000000;-|battle:Sven Bakker;3;1;312000000;312000000;512000000;-
+q	342000000	battle:Niels Kuipers;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-|battle:Bram van Leeuwen;3;1;222000000;222000000;422000000;-|battle:Joost de Ruiter;3;1;222000000;222000000;422000000;-|battle:André de Jong;3;1;232000000;232000000;432000000;-|battle:Bas Hendriks;3;1;232000000;232000000;432000000;-|overtake:Rens Mulder;4;1;242000000;242000000;362000000;-|overtake:Olav Hermans;4;1;242000000;242000000;362000000;-|battle:Stijn Meijer;3;1;282000000;282000000;482000000;-|battle:Rens Mulder;3;1;302000000;302000000;502000000;-|battle:Niek Lindeman;3;1;302000000;302000000;502000000;-|battle:Olav Hermans;3;1;302000000;302000000;502000000;-|battle:Thijs Visser;3;1;312000000;312000000;512000000;-|battle:Sven Bakker;3;1;312000000;312000000;512000000;-
+q	362000000	battle:Niels Kuipers;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-|battle:Bram van Leeuwen;3;1;222000000;222000000;422000000;-|battle:Joost de Ruiter;3;1;222000000;222000000;422000000;-|battle:André de Jong;3;1;232000000;232000000;432000000;-|battle:Bas Hendriks;3;1;232000000;232000000;432000000;-|battle:Stijn Meijer;3;1;282000000;282000000;482000000;-|battle:Rens Mulder;3;1;302000000;302000000;502000000;-|battle:Niek Lindeman;3;1;302000000;302000000;502000000;-|battle:Olav Hermans;3;1;302000000;302000000;502000000;-|battle:Thijs Visser;3;1;312000000;312000000;512000000;-|battle:Sven Bakker;3;1;312000000;312000000;512000000;-
+q	402000000	battle:Bram van Leeuwen;3;1;222000000;222000000;422000000;-|battle:Joost de Ruiter;3;1;222000000;222000000;422000000;-|battle:André de Jong;3;1;232000000;232000000;432000000;-|battle:Bas Hendriks;3;1;232000000;232000000;432000000;-|battle:Stijn Meijer;3;1;282000000;282000000;482000000;-|battle:Rens Mulder;3;1;302000000;302000000;502000000;-|battle:Niek Lindeman;3;1;302000000;302000000;502000000;-|battle:Olav Hermans;3;1;302000000;302000000;502000000;-|battle:Thijs Visser;3;1;312000000;312000000;512000000;-|battle:Sven Bakker;3;1;312000000;312000000;512000000;-
+q	422000000	battle:André de Jong;3;1;232000000;232000000;432000000;-|battle:Bas Hendriks;3;1;232000000;232000000;432000000;-|battle:Stijn Meijer;3;1;282000000;282000000;482000000;-|battle:Rens Mulder;3;1;302000000;302000000;502000000;-|battle:Niek Lindeman;3;1;302000000;302000000;502000000;-|battle:Olav Hermans;3;1;302000000;302000000;502000000;-|battle:Thijs Visser;3;1;312000000;312000000;512000000;-|battle:Sven Bakker;3;1;312000000;312000000;512000000;-
+q	432000000	battle:Stijn Meijer;3;1;282000000;282000000;482000000;-|battle:Rens Mulder;3;1;302000000;302000000;502000000;-|battle:Niek Lindeman;3;1;302000000;302000000;502000000;-|battle:Olav Hermans;3;1;302000000;302000000;502000000;-|battle:Thijs Visser;3;1;312000000;312000000;512000000;-|battle:Sven Bakker;3;1;312000000;312000000;512000000;-
+q	461000000	
+say	471000000	Fred	race_update	Evers still out front, five tenths clear of Bos, and 's-Gravenmade hanging on in third!
+say	621000000	Fred	battle	Visser is filling the mirrors of Mulder! P7 at stake, a tenth between them!
+say	771999999	Fred	player_update	Eyes on André de Jong! P12, with de Ruiter two tenths up the road. Can the gap come down?
+q	812999999	lap-one;6;0;812999999;872999999;1272999999;-
+say	892999999	Fred	lap_one	After the opening lap it's Evers, then Bos, then 's-Gravenmade. A clean opening lap for Evers. Now it becomes a question of pace.
+q	892999999	
+say	1392999999	Fred	battle	A proper duel for P2: Bos defending, 's-Gravenmade attacking, two tenths apart.
+q	1402999999	battle:Luuk Zonneveld;3;1;1402999999;1402999999;1602999999;-|battle:Niels Kuipers;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-
+q	1422999999	battle:Luuk Zonneveld;3;1;1402999999;1402999999;1602999999;-|battle:Niels Kuipers;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-|battle:Wouter Bos;5;0;1422999999;1422999999;1622999999;-|battle:Bram van Leeuwen;3;1;1422999999;1422999999;1622999999;-|battle:Joost de Ruiter;3;1;1422999999;1422999999;1622999999;-
+q	1432999999	battle:Luuk Zonneveld;3;1;1402999999;1402999999;1602999999;-|battle:Niels Kuipers;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-|battle:Wouter Bos;5;0;1422999999;1422999999;1622999999;-|battle:Bram van Leeuwen;3;1;1422999999;1422999999;1622999999;-|battle:Joost de Ruiter;3;1;1422999999;1422999999;1622999999;-|battle:André de Jong;3;1;1432999999;1432999999;1632999999;-|battle:Bas Hendriks;3;1;1432999999;1432999999;1632999999;-
+q	1482999999	battle:Luuk Zonneveld;3;1;1402999999;1402999999;1602999999;-|battle:Niels Kuipers;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-|battle:Wouter Bos;5;0;1422999999;1422999999;1622999999;-|battle:Bram van Leeuwen;3;1;1422999999;1422999999;1622999999;-|battle:Joost de Ruiter;3;1;1422999999;1422999999;1622999999;-|battle:André de Jong;3;1;1432999999;1432999999;1632999999;-|battle:Bas Hendriks;3;1;1432999999;1432999999;1632999999;-|battle:Stijn Meijer;3;1;1482999999;1482999999;1682999999;-
+q	1492999999	battle:Luuk Zonneveld;3;1;1402999999;1402999999;1602999999;-|battle:Niels Kuipers;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-|battle:Wouter Bos;5;0;1422999999;1422999999;1622999999;-|battle:Bram van Leeuwen;3;1;1422999999;1422999999;1622999999;-|battle:Joost de Ruiter;3;1;1422999999;1422999999;1622999999;-|battle:André de Jong;3;1;1432999999;1432999999;1632999999;-|battle:Bas Hendriks;3;1;1432999999;1432999999;1632999999;-|battle:Stijn Meijer;3;1;1482999999;1482999999;1682999999;-|fastest;4;1;1492999999;1492999999;1792999999;-
+q	1502999999	battle:Luuk Zonneveld;3;1;1402999999;1402999999;1602999999;-|battle:Niels Kuipers;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-|battle:Wouter Bos;5;0;1422999999;1422999999;1622999999;-|battle:Bram van Leeuwen;3;1;1422999999;1422999999;1622999999;-|battle:Joost de Ruiter;3;1;1422999999;1422999999;1622999999;-|battle:André de Jong;3;1;1432999999;1432999999;1632999999;-|battle:Bas Hendriks;3;1;1432999999;1432999999;1632999999;-|battle:Stijn Meijer;3;1;1482999999;1482999999;1682999999;-|fastest;4;1;1492999999;1492999999;1792999999;-|battle:Niek Lindeman;3;1;1502999999;1502999999;1702999999;-|battle:Olav Hermans;3;1;1502999999;1502999999;1702999999;-
+q	1512999999	battle:Luuk Zonneveld;3;1;1402999999;1402999999;1602999999;-|battle:Niels Kuipers;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-|battle:Wouter Bos;5;0;1422999999;1422999999;1622999999;-|battle:Bram van Leeuwen;3;1;1422999999;1422999999;1622999999;-|battle:Joost de Ruiter;3;1;1422999999;1422999999;1622999999;-|battle:André de Jong;3;1;1432999999;1432999999;1632999999;-|battle:Bas Hendriks;3;1;1432999999;1432999999;1632999999;-|battle:Stijn Meijer;3;1;1482999999;1482999999;1682999999;-|fastest;4;1;1492999999;1492999999;1792999999;-|battle:Niek Lindeman;3;1;1502999999;1502999999;1702999999;-|battle:Olav Hermans;3;1;1502999999;1502999999;1702999999;-|battle:Thijs Visser;3;1;1512999999;1512999999;1712999999;-|battle:Sven Bakker;3;1;1512999999;1512999999;1712999999;-
+q	1513999999	battle:Luuk Zonneveld;3;1;1402999999;1402999999;1602999999;-|battle:Niels Kuipers;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-|battle:Bram van Leeuwen;3;1;1422999999;1422999999;1622999999;-|battle:Joost de Ruiter;3;1;1422999999;1422999999;1622999999;-|battle:André de Jong;3;1;1432999999;1432999999;1632999999;-|battle:Bas Hendriks;3;1;1432999999;1432999999;1632999999;-|battle:Stijn Meijer;3;1;1482999999;1482999999;1682999999;-|fastest;4;1;1492999999;1492999999;1792999999;-|battle:Niek Lindeman;3;1;1502999999;1502999999;1702999999;-|battle:Olav Hermans;3;1;1502999999;1502999999;1702999999;-|battle:Thijs Visser;3;1;1512999999;1512999999;1712999999;-|battle:Sven Bakker;3;1;1512999999;1512999999;1712999999;-
+say	1532999999	Fred	fastest_lap	Look at that! Kuipers goes purple with a 1:07.0!
+q	1532999999	battle:Luuk Zonneveld;3;1;1402999999;1402999999;1602999999;-|battle:Niels Kuipers;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-|battle:Bram van Leeuwen;3;1;1422999999;1422999999;1622999999;-|battle:Joost de Ruiter;3;1;1422999999;1422999999;1622999999;-|battle:André de Jong;3;1;1432999999;1432999999;1632999999;-|battle:Bas Hendriks;3;1;1432999999;1432999999;1632999999;-|battle:Stijn Meijer;3;1;1482999999;1482999999;1682999999;-|battle:Niek Lindeman;3;1;1502999999;1502999999;1702999999;-|battle:Olav Hermans;3;1;1502999999;1502999999;1702999999;-|battle:Thijs Visser;3;1;1512999999;1512999999;1712999999;-|battle:Sven Bakker;3;1;1512999999;1512999999;1712999999;-
+q	1602999999	battle:Bram van Leeuwen;3;1;1422999999;1422999999;1622999999;-|battle:Joost de Ruiter;3;1;1422999999;1422999999;1622999999;-|battle:André de Jong;3;1;1432999999;1432999999;1632999999;-|battle:Bas Hendriks;3;1;1432999999;1432999999;1632999999;-|battle:Stijn Meijer;3;1;1482999999;1482999999;1682999999;-|battle:Niek Lindeman;3;1;1502999999;1502999999;1702999999;-|battle:Olav Hermans;3;1;1502999999;1502999999;1702999999;-|battle:Thijs Visser;3;1;1512999999;1512999999;1712999999;-|battle:Sven Bakker;3;1;1512999999;1512999999;1712999999;-
+q	1622999999	battle:André de Jong;3;1;1432999999;1432999999;1632999999;-|battle:Bas Hendriks;3;1;1432999999;1432999999;1632999999;-|battle:Stijn Meijer;3;1;1482999999;1482999999;1682999999;-|battle:Niek Lindeman;3;1;1502999999;1502999999;1702999999;-|battle:Olav Hermans;3;1;1502999999;1502999999;1702999999;-|battle:Thijs Visser;3;1;1512999999;1512999999;1712999999;-|battle:Sven Bakker;3;1;1512999999;1512999999;1712999999;-
+q	1632999999	battle:Stijn Meijer;3;1;1482999999;1482999999;1682999999;-|battle:Niek Lindeman;3;1;1502999999;1502999999;1702999999;-|battle:Olav Hermans;3;1;1502999999;1502999999;1702999999;-|battle:Thijs Visser;3;1;1512999999;1512999999;1712999999;-|battle:Sven Bakker;3;1;1512999999;1512999999;1712999999;-
+q	1672999999	
+say	1743999999	Fred	off_track	De Jong runs wide at Turn 3! A trip through the run-off! De Jong will want to put that one behind them.
+q	1800999999	weather-talk;1;1;1800999999;1800999999;2200999999;-
+say	1883999999	Fred	weather_now	Dry out there. 21 degrees in the air, the track at 28.
+q	1883999999	
+taken	2122999999	pit-in:Wouter Bos	Fred	0
+say	2122999999	Fred	driver_pitting_other	In comes Bos from P2.
+claim	2122999999	pit-in:Wouter Bos	Fred
+q	2152999999	call;3;0;2152999999;2152999999;2452999999;-
+pr	2206999999	11	12	16	-
+q	2212999999	call;3;0;2152999999;2152999999;2452999999;-|battle:Ruben 's-Gravenmade;5;0;2212999999;2212999999;2412999999;-
+q	2216999999	call;3;0;2152999999;2152999999;2452999999;-|battle:Ruben 's-Gravenmade;5;0;2212999999;2212999999;2412999999;-|player-position;4;1;2216999999;2216999999;2416999999;-
+say	2243999999	Fred	battle	Here comes 's-Gravenmade, four tenths behind Evers in the fight for P1! Evers is placing the car well. 's-Gravenmade will need a mistake.
+q	2243999999	call;3;0;2152999999;2152999999;2452999999;-|player-position;4;1;2216999999;2216999999;2416999999;-
+q	2271999999	call;3;0;2152999999;2152999999;2452999999;-|player-position;4;1;2216999999;2216999999;2416999999;-|update;2;1;2271999999;2271999999;2471999999;-
+say	2364999999	Fred	call_open	Too close to call at the front. Evers and 's-Gravenmade are on the same pace, a second apart.
+q	2364999999	player-position;4;1;2216999999;2216999999;2416999999;-|update;2;1;2271999999;2271999999;2471999999;-
+q	2416999999	update;2;1;2271999999;2271999999;2471999999;-
+q	2471999999	update;2;1;2471999999;2471999999;2671999999;-
+say	2504999999	Fred	race_update	Evers leads the race by four tenths from 's-Gravenmade; Zonneveld completes the top three. 3 laps in the lead for Evers so far.
+q	2504999999	
+q	2602999999	battle:Luuk Zonneveld;3;1;2602999999;2602999999;2802999999;-|battle:Niels Kuipers;3;1;2602999999;2602999999;2802999999;-
+q	2622999999	battle:Luuk Zonneveld;3;1;2602999999;2602999999;2802999999;-|battle:Niels Kuipers;3;1;2602999999;2602999999;2802999999;-|battle:Joost de Ruiter;3;1;2622999999;2622999999;2822999999;-
+q	2632999999	battle:Luuk Zonneveld;3;1;2602999999;2602999999;2802999999;-|battle:Niels Kuipers;3;1;2602999999;2602999999;2802999999;-|battle:Joost de Ruiter;3;1;2622999999;2622999999;2822999999;-|battle:André de Jong;3;1;2632999999;2632999999;2832999999;-|battle:Bas Hendriks;3;1;2632999999;2632999999;2832999999;-
+q	2644999999	
+say	2702999999	Fred	battle	Lindeman is hunting down Visser for P7! Only two tenths between them! 3 laps of pressure. Sooner or later Visser will run out of answers, or Lindeman will run out of tyres.
+q	2712999999	battle:Thijs Visser;3;1;2712999999;2712999999;2912999999;-|battle:Sven Bakker;3;1;2712999999;2712999999;2912999999;-
+q	2812999999	battle:Thijs Visser;3;1;2712999999;2712999999;2912999999;-|battle:Sven Bakker;3;1;2712999999;2712999999;2912999999;-|pit:Stijn Meijer;3;1;2812999999;2812999999;2962999999;pit-in:Stijn Meijer
+q	2832999999	battle:Thijs Visser;3;1;2712999999;2712999999;2912999999;-|battle:Sven Bakker;3;1;2712999999;2712999999;2912999999;-|pit:Stijn Meijer;3;1;2812999999;2812999999;2962999999;pit-in:Stijn Meijer|pit:Thijs Visser;3;1;2832999999;2832999999;2982999999;pit-in:Thijs Visser
+taken	2842999999	pit-in:Thijs Visser	Fred	0
+say	2842999999	Fred	driver_pitting_other	Visser peels into the pit lane from P7.
+claim	2842999999	pit-in:Thijs Visser	Fred
+q	2842999999	battle:Thijs Visser;3;1;2712999999;2712999999;2912999999;-|battle:Sven Bakker;3;1;2712999999;2712999999;2912999999;-|pit:Stijn Meijer;3;1;2812999999;2812999999;2962999999;pit-in:Stijn Meijer
+pr	2873999999	10	12	16	-
+pr	2882999999	9	12	16	-
+q	2892999999	battle:Thijs Visser;3;1;2712999999;2712999999;2912999999;-|battle:Sven Bakker;3;1;2712999999;2712999999;2912999999;-|pit:Stijn Meijer;3;1;2812999999;2812999999;2962999999;pit-in:Stijn Meijer|player-position;4;1;2892999999;2892999999;3092999999;-
+q	2912999999	pit:Stijn Meijer;3;1;2812999999;2812999999;2962999999;pit-in:Stijn Meijer|player-position;4;1;2892999999;2892999999;3092999999;-
+ret	2917999999	PC	0
+q	2942999999	pit:Stijn Meijer;3;1;2812999999;2812999999;2962999999;pit-in:Stijn Meijer|player-position;4;1;2892999999;2892999999;3092999999;-|battle:Niek Lindeman;3;1;2942999999;2942999999;3142999999;-
+q	2962999999	player-position;4;1;2892999999;2892999999;3092999999;-|battle:Niek Lindeman;3;1;2942999999;2942999999;3142999999;-
+q	2979999999	player-position;4;1;2892999999;2892999999;3092999999;-|battle:Niek Lindeman;3;1;2942999999;2942999999;3142999999;-|flag;6;0;2979999999;3004999999;3084999999;-
+say	2982999999	Fred	player_charge_pits	De Jong moves up 3 places as others pit, now P9.
+q	2982999999	battle:Niek Lindeman;3;1;2942999999;2942999999;3142999999;-|flag;6;0;2979999999;3004999999;3084999999;-
+q	3002999999	battle:Niek Lindeman;3;1;2942999999;2942999999;3142999999;-|flag;6;0;2979999999;3004999999;3084999999;-|incident:Wouter Bos;7;0;3002999999;3002999999;3102999999;-
+q	3085000000	battle:Niek Lindeman;3;1;2942999999;2942999999;3142999999;-|incident:Wouter Bos;7;0;3002999999;3002999999;3102999999;-
+q	3103000000	battle:Niek Lindeman;3;1;2942999999;2942999999;3142999999;-
+q	3123000000	
+say	3433000000	Fred	history_fact	Something for the history books: The old Hockenheim ran deep into the forest on long flat-out straights, broken only by chicanes. And today's drivers are writing the next chapter.
+q	3473000000	pit:Luuk Zonneveld;5;0;3473000000;3473000000;3723000000;pit-in:Luuk Zonneveld
+taken	3553000000	pit-in:Luuk Zonneveld	Fred	0
+say	3553000000	Fred	driver_pitting_other	Pit stop for Zonneveld, running P3.
+claim	3553000000	pit-in:Luuk Zonneveld	Fred
+q	3553000000	
+pr	3571000000	8	12	16	-
+q	3581000000	player-position;4;1;3581000000;3581000000;3781000000;-
+say	3693000000	Fred	position_gained_pit	Zonneveld heads for the pits, and that moves de Jong up to P8.
+q	3693000000	
+q	3823000000	battle:Joost de Ruiter;3;1;3823000000;3823000000;4023000000;-
+say	3833000000	Fred	battle	De Ruiter and de Jong are going at it for P7! Two tenths in it! 5 laps of this already. De Ruiter's tyres won't be enjoying it.
+q	3833000000	battle:Joost de Ruiter;3;1;3823000000;3823000000;4023000000;-|battle:Bas Hendriks;3;1;3833000000;3833000000;4033000000;-
+q	3973000000	
+say	4003000000	Fred	fastest_lap	Bos goes quickest of all with a 1:06.7!
+q	4005000000	update;2;1;4005000000;4005000000;4205000000;-
+say	4143000000	Fred	battle	Pressure on de Jong! Hendriks is there, three tenths behind, for P8!
+q	4143000000	
+q	4163000000	phase;4;0;4163000000;4163000000;4463000000;-
+say	4263000000	Fred	race_halfway	Half distance. Evers leads 's-Gravenmade by two tenths.
+q	4263000000	
+pr	4460000000	7	12	16	-
+say	4463000000	Fred	driver_retired	Heartbreak for Evers! Out of the race from P1! Evers was leading. 's-Gravenmade inherits it, and won't mind one bit.
+q	4463000000	new-leader;7;0;4463000000;4498000000;4698000000;-
+q	4470000000	new-leader;7;0;4463000000;4498000000;4698000000;-|player-position;4;1;4470000000;4470000000;4670000000;-
+q	4583000000	player-position;4;1;4470000000;4470000000;4670000000;-
+say	4603000000	Fred	position_gained	De Jong lunges past Hendriks into the corner at Turn 3! P7! Bold and brilliant!
+q	4603000000	
+q	4673000000	fastest;4;1;4673000000;4673000000;4973000000;-
+q	4743000000	
+say	4843000000	Fred	laps_to_go	5 laps left. It's 's-Gravenmade from Kuipers, and the gap is 1.6 seconds.
+say	5023000000	Fred	battle	The fight for P5 is on! Van Leeuwen under pressure from de Ruiter, five tenths in it! De Ruiter has been stuck there for 7 laps. Patience, or frustration?
+q	5033000000	battle:André de Jong;3;1;5033000000;5033000000;5233000000;-|battle:Bas Hendriks;3;1;5033000000;5033000000;5233000000;-
+q	5163000000	
+say	5473000000	Fred	record_track	The PitCrew lap record here belongs to Bas Hendriks: 1:28.4, in the Porsche 963 GTP. And in today's car, the Panoz Esperante GTR-1, the best is 1:35.1, by Niels Kuipers.
+say	5643000000	Fred	player_update	Let's check on de Jong: P7, two tenths down on de Ruiter. That's 5 places better than where de Jong started. P12 on the grid.
+say	6233000000	Fred	battle	De Ruiter has company: de Jong, two tenths back, with P6 on the line!
+q	6233000000	battle:Bas Hendriks;3;1;6233000000;6233000000;6433000000;-
+q	6373000000	
+say	6565000000	Fred	call_leader	My money is on 's-Gravenmade. The pace is there, and Kuipers hasn't shown enough yet to change that.
+say	7015000000	Fred	mem_last_race	De Jong has been here before: P4 at the flag last time out. Something to improve on. Let's see what de Jong has learned.
+q	7143000000	update;2;1;7143000000;7143000000;7343000000;-
+say	7155000000	Fred	mover_update	What a charge from Hermans! 6 places made up, P10 now!
+q	7155000000	
+say	7343000000	Fred	battle	Nose to tail for P5: de Ruiter behind van Leeuwen, just eight tenths! De Ruiter is close, but van Leeuwen has two tenths a lap in hand.
+q	7433000000	battle:André de Jong;3;1;7433000000;7433000000;7633000000;-|battle:Bas Hendriks;3;1;7433000000;7433000000;7633000000;-
+q	7483000000	
+say	7503000000	Fred	final_lap	Final lap! 's-Gravenmade is 3.5 seconds clear of Kuipers, and one lap from victory!
+say	8173000000	Fred	race_win	And it's 's-Gravenmade! Victory! Kuipers 3.9 seconds adrift in second. A well-managed race from 's-Gravenmade: 6 laps out front.
+q	8263000000	podium;7;0;8263000000;8263000000;8713000000;-|wrap;6;0;8263000000;8343000000;9243000000;-
+say	8293000000	Fred	podium	Kuipers finishes second, and Mulder completes the podium. Kuipers will be thinking about what might have been. Mulder will just be happy to be there.
+q	8293000000	wrap;6;0;8263000000;8343000000;9243000000;-
+q	8325000000	wrap;6;0;8263000000;8343000000;9243000000;-|player-finish;8;0;8325000000;8345000000;8945000000;-
+say	8413000000	Fred	player_finish	De Jong takes the chequered flag in P7. De Jong started P12. 5 places gained is a good result.
+q	8413000000	wrap;6;0;8263000000;8343000000;9243000000;-
+say	8533000000	Fred	race_wrap	Quickest of all today: 's-Gravenmade, with 1:06.4. Drive of the day: Hermans, from P16 on the grid to P10. That is the story of this one. 's-Gravenmade is the winner.
+q	8533000000	
+status	8927000000	's-Gravenmade leads the way, and de Jong runs P3.
+status	8927000000	De Jong sits in P4 right now.
+status	8927000000	De Jong leads the race!
+status	8927000000	
+fastest	8927000000	Fastest lap so far belongs to Bos: 1:06.4.
+fastest	8927000000	De Jong holds the fastest lap of the race, a 1:06.4!
+fastest	8927000000	No lap times on the board yet!
+intro	8927000000	0
+event	8927000000	Observed pass: Meijer passed Visser for P6.
+event	8927000000	Observed pass: Mulder passed Visser for P7.
+event	8927000000	Observed pass: Hermans passed Bakker for P15.
+event	8927000000	Bos entered the pits from P2.
+event	8927000000	Commentator's call: Evers to win (open).
+event	8927000000	Bos returned to the track in P16; 1 observed stops.
+event	8927000000	Meijer entered the pits from P5.
+event	8927000000	Visser entered the pits from P7.
+event	8927000000	Observed spin: Bos.
+event	8927000000	Meijer returned to the track in P14; 1 observed stops.
+event	8927000000	Visser returned to the track in P15; 1 observed stops.
+event	8927000000	Zonneveld entered the pits from P3.
+event	8927000000	Zonneveld returned to the track in P13; 1 observed stops.
+event	8927000000	Evers retired during this observed segment.
+event	8927000000	Observed overall lead changed from Evers to 's-Gravenmade.
+event	8927000000	Commentator's call: 's-Gravenmade to win (leader).

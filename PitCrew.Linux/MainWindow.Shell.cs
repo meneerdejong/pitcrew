@@ -19,7 +19,7 @@ public sealed partial class MainWindow
     private int _drawerState;
     private double _settingsFitHeight;
     private bool _settingsUserSized;
-    private double HudHeight => 140 + (_brakeMeterRow ? BrakeMeterRow : 0);
+    private const double HudHeight = 140;
     private static bool SettingsRoute(string route) => route is "settings" or "account" or "coach-control" or "coaches" or "ai" or "sound" or "voice" or "vr";
 
     private void BuildDesktopShell()

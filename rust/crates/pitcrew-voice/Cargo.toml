@@ -1,0 +1,19 @@
+[package]
+name = "pitcrew-voice"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+pitcrew-services = { path = "../pitcrew-services" }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync", "net"] }
+futures-util = { version = "0.3", features = ["sink"] }
+reqwest = { version = "0.12", default-features = false, features = ["native-tls"] }
+tokio-tungstenite = { version = "0.21", features = ["native-tls"] }
+webrtc = "0.17.1"
+url = "2"
+opus1 = "0.3"

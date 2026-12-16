@@ -1,0 +1,5 @@
+openvr_api.dll and openvr_api.lib are the unmodified Windows x64 client and import library from Valve's OpenVR SDK v2.5.1, commit ae46a8dd0172580648c8922658a100439115d3eb.
+https://github.com/ValveSoftware/openvr/tree/ae46a8dd0172580648c8922658a100439115d3eb
+bin/win64/openvr_api.dll  SHA256 54ad7fe4cdb4d88fa818dbf8eb3d1f8ca2ae3b34d2ff115f87191d7d88e0a009
+lib/win64/openvr_api.lib  SHA256 a0bf57c5920f569e8d21ab3e5bc95bac4b73e2016217f8b5b93495a2a7197bbb
+Header and BSD-3-Clause license: tools/linux-vr/vendor. The build copies the license with the runtime.

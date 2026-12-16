@@ -1,0 +1,25 @@
+[workspace]
+resolver = "2"
+members = ["crates/pitcrew-core", "crates/pitcrew-rust", "crates/pitcrew-services", "crates/pitcrew-voice"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["Andre"]
+
+# Small and fast: one codegen unit with full LTO, no unwinding tables, no symbols.
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
+
+# Debug and test builds: the test build of a crate is one rustc that holds the whole crate, and its debug info was a
+# third of what it needed (2.4 GB for pitcrew-core, with the Station guard at 3 GB). Line tables keep file and line in
+# a panic's backtrace; the variables a debugger would show are left out. Dependencies get no debug info at all.
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false

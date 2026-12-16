@@ -1,0 +1,256 @@
+banter_cockpit	Look at the concentration in those cockpits.
+banter_cockpit_ed	Hands busy, heart rate up. Racing drivers are athletes, whatever people say.
+banter_coffee	Time for a sip of coffee up here in the booth?
+banter_coffee_ed	Only if you keep one eye on the timing screen. It never stays quiet for long.
+banter_crowd	The grandstands at {1} are enjoying every lap of this.
+banter_crowd_ed	The lap charts tell their own story: every tenth counts.
+banter_lapping	The laps tick by. Can anyone stop {0} today?
+banter_lapping_ed	Ask me again in ten minutes. Races have turned on less.
+banter_mirrors	Nobody within striking distance of anybody at the moment.
+banter_mirrors_ed	Don't be fooled. They're all doing the maths on the gaps, lap after lap.
+banter_rhythm	A quieter spell now. {0} leads, and the whole field is settling into a rhythm.
+banter_rhythm_ed	That's when the tyres start to talk. The next stint decides a lot.
+banter_strategy	Somewhere on the pit wall, engineers are staring at numbers right now.
+banter_strategy_ed	Fuel, tyres, gaps. A race is won there as often as on the track.
+banter_track	{1} doesn't forgive much. One lapse here and you're in the run-off.
+banter_track_ed	And concentration is the hardest thing to keep when nothing's happening.
+battle	Great scrap for P{2}: {1} is all over the back of {0}, just {3} between them!	{0} and {1} are going at it for P{2}! {3} in it!	Watch P{2}! {1} is right on the gearbox of {0}, {3} the gap.	A proper duel for P{2}: {0} defending, {1} attacking, {3} apart.	{1} is hunting down {0} for P{2}! Only {3} between them!	{1} is filling the mirrors of {0}! P{2} at stake, {3} between them!	The fight for P{2} is on! {0} under pressure from {1}, {3} in it!	{0} has company: {1}, {3} back, with P{2} on the line!	Nose to tail for P{2}: {1} behind {0}, just {3}!	Can {0} hold off {1}? P{2} at stake, {3} the margin!	{1} is reeling in {0}! P{2} up for grabs, {3} between them!	Pressure on {0}! {1} is there, {3} behind, for P{2}!	It's getting tight for P{2}: {0} ahead, {1} closing, {3}!	Here comes {1}, {3} behind {0} in the fight for P{2}!	Watch this one: {0} and {1}, P{2}, {3} apart!
+battle_ed	{1} needs a better exit onto the straight to have a go.	{0} is placing the car well. {1} will need a mistake.	Watch the braking zones. That's where {1} will try it.	{0} can't afford to look in the mirrors too much. That's when mistakes happen.	Close, but close isn't past. {1} needs a proper run.
+battle_faster_ed	{0} is {2} a lap quicker than {1}. It's a question of when, not if.	The pace is with {0}, {2} a lap. {1} will have to defend every corner.	{2} a lap is a big advantage. {1} is only delaying the inevitable.	{0} is carrying {2} a lap more pace than {1}. The pass should come.	On pace it's clear: {0}, {2} a lap quicker. {1} has no room for error.	{1} is holding on, but {0} is {2} a lap faster.	Give it a lap or two. {0} has {2} a lap over {1}.	{2} a lap. {1} can't defend against {0} forever.
+battle_holding_ed	Interesting: {0} is actually {2} a lap quicker. {1} is only there thanks to the tow.	{0} has the pace, {2} a lap. {1} will struggle to make a move stick.	The pace is actually with {0}, {2} a lap. {1} is living off the tow.	Don't be fooled. {0} is {2} a lap quicker, {1} won't stay there long.	{1} is close, but {0} has {2} a lap in hand.	{0} only has to keep it clean. {2} a lap faster than {1}.	That gap should grow. {0} is {2} a lap quicker than {1}.	{1} is hanging on, but the stopwatch says {0}, by {2} a lap.
+battle_laps_ed	They've been nose to tail for {2} laps now. Something has to give.	{2} laps of this already. {0}'s tyres won't be enjoying it.	{1} has been stuck there for {2} laps. Patience, or frustration?	{2} laps of pressure. Sooner or later {0} will run out of answers, or {1} will run out of tyres.
+call_chaser	Here's my call: {0}. {2} a lap quicker than {1}, and over this distance that adds up.	I'm going with {0} for the win. {2} a lap on {1}, and the laps that are left will do the rest.
+call_holds	I backed {0}, and so far that's exactly how it's going: {1} clear at the front.	My call stands: {0}. {1} up the road and in control.
+call_holds_chasing	I'm sticking with {0}. {1} behind {2} now, and still {3} a lap quicker.	{0} is still coming, just as I expected: {1} to {2}, and {3} a lap faster.
+call_leader	Time for my call: {0} wins this. Nobody behind, {1} included, has shown the pace to stop it.	My money is on {0}. The pace is there, and {1} hasn't shown enough yet to change that.
+call_open	Too close to call at the front. {0} and {1} are on the same pace, a second apart.	I won't pick between {0} and {1} yet. Same pace, a second in it. This one goes to the end.
+call_player_catch	And {0}? {2} a lap quicker than {1}. I expect that gap to be gone within {3} laps.	Keep an eye on {0}: {2} a lap on {1}. Give it {3} laps and they're nose to tail.
+call_player_pressure	{0} needs to watch the mirrors: {1} has {2} a lap more. Expect company within {3} laps.	Pressure is coming for {0}. {1} is {2} a lap quicker and will be right there within {3} laps.
+call_player_steady	As for {0}: P{1}, and on this pace nobody is near enough to change that yet.	{0} looks set for P{1}. Nobody close enough ahead or behind to change it, as it stands.
+call_revised	Time to change my call. I had {0}, but the race has turned: {1} is my pick now.	I'll admit it, I got that one wrong. Not {0}: as it stands, {1} wins this.
+class_win	And the win in {1} goes to {0}!	{0} takes the {1} class victory!	{0} wins in {1}! A superb drive!
+clean_stint_ed	You can feel the confidence building! This is a driver in the zone! Beautiful to watch!	Poetry in motion! Every corner, every braking point, absolutely flawless! Goosebumps!	The concentration is palpable! Not a wheel out of place! This is what pure focus looks like!	I am genuinely moved! This level of consistency takes incredible mental strength!
+collision_major	Big contact between {0} and {1}!	Oh, that's a big hit! {0} and {1} tangle!	Huge moment! {0} and {1} collide!
+collision_major_ed	That looked expensive. The damage report will be interesting.	The stewards may want to look at that one.	{0} will be hoping the car is still in one piece.
+collision_minor	A touch between {0} and {1}! Rubbing is racing!	{0} and {1} trade paint!	Contact! {0} and {1} bump wheels, and both carry on.
+collision_minor_ed	Just racing. Nobody's fault.	A bit of rubbing between {0} and {1}. No harm done, I think.
+driver_disconnected	{0} has left the session, one car fewer out there.	And {0} is gone, disconnected from the server.	We've lost {0}, the car has dropped out of the session.
+driver_pitting_other	{0} peels into the pit lane from P{1}.	Pit stop for {0}, running P{1}.	{0} dives into the pits from P{1}!	In comes {0} from P{1}.	The car in P{1} peels into the pit lane.
+driver_retired	And {0} is out! Retirement from P{1}!	That's the end of the race for {0}, who was running P{1}.	Heartbreak for {0}! Out of the race from P{1}!	And the car that was running P{1} is out of the race!
+endurance_final_hour	The final hour on the race clock! The flag may still require a finishing lap.	Less than an hour remains on the race clock. The clock reaching zero may still leave a lap to finish.
+endurance_final_quarter	The final quarter of an hour on the race clock! Every change now deserves attention.	Under fifteen minutes on the race clock. We are deep into the closing stages!
+endurance_hour	Hour {0} of this race is complete. Time to take stock of the race.	We have reached the end of race hour {0}. Another chapter in this long race.
+endurance_recovery	{0} has fought back {1} places and is up to P{2}. What a recovery!	Back up the order! {0} has regained {1} places and is now P{2}.
+endurance_stint	{0} has completed another {1} laps since the last update and now runs P{2}.	{1} more laps for {0}, who now runs P{2}.
+endurance_track_cooling	The track has cooled to {0} degrees Celsius. That could change the grip available.	A cooler track now: {0} degrees Celsius. That may affect how the tyres work.
+endurance_track_warming	The track has warmed to {0} degrees Celsius. That could change how the tyres work.	The asphalt is warmer now, at {0} degrees Celsius. Grip could change with it.
+fast_lap_ed	YES! That was huge! The crowd is buzzing! What a lap!	The speed! The precision! I am on the edge of my seat here!	Unbelievable pace! This driver is absolutely flying! I love it!	Wow! That lap was something special! You could feel it coming! Pure magic!
+fastest_lap	Fastest lap of the race for {0}: a {1}!	Purple for {0}! A {1}, the quickest lap of the race so far!	{0} goes quickest of all with a {1}!	Look at that! {0} goes purple with a {1}!	A {1}! {0} sets the fastest lap of the race!
+fastest_lap_class	Fastest lap in {2} for {0}: a {1}.	{0} goes quickest in {2} with a {1}.
+fastest_lap_ed	That's {1} better than {2}'s previous best.	{1} quicker than the old benchmark from {2}. Impressive.
+fastest_lap_own_ed	{0} improves on their own benchmark by {1}.	Another {1} found by {0}. The car is coming to them.
+final_lap	White flag! Final lap!	This is it, the final lap!	One lap to go!	The white flag is out! One more lap, and everything is on the line!
+final_lap_clear	White flag! {0} leads by {2}, one more lap to bring it home!	Final lap! {0} is {2} clear of {1}, and one lap from victory!	Last lap, and {0} has {2} in hand over {1}!
+final_lap_close_ed	If {0} is going to try something, it has to be now.	{1} has to place the car perfectly for one more lap. {0} is right there.
+final_lap_ed	{1} is a lot to find in one lap. This is {0}'s to lose.	{2} would need a mistake from {0} now. {1} is too much to find on pace alone.	{0} just has to keep it clean. {1} is enough if nothing goes wrong.
+final_lap_lead	White flag! {0} leads {1} by {2} going into the final lap!	Final lap! {0} out front, {1} {2} behind. Can it be held?	Last lap! {2} is all that separates {0} and {1}!
+final_lap_leader	White flag! Final lap, and {0} leads!	Final lap! {0} is one lap away from victory!
+final_lap_plain_ed	One more lap. Concentration is everything now.	The last lap is always the longest.
+final_lap_safe_ed	Barring a mistake, {0} has this. {1} is a comfortable cushion.	{0} can manage it from here, with {1} in hand.
+flag_blue	Blue flags for {0}: the leaders are coming through to lap them.	Blue flags waving at {0}, with faster cars arriving from behind.
+flag_double_yellow	Double waved yellows! That's a serious incident.	Double yellows! Something big has happened out there.
+flag_double_yellow_ed	Double yellows mean be prepared to stop. Serious stuff.	Hopefully everyone is okay. That's what matters now.
+flag_double_yellow_named	Double waved yellows, for {0}! That looked serious.	Double yellows out for {0}, who was P{1}. A big one!
+flag_green	Green flag! The track is clear again.	Green, green, green! Back to full speed!
+flag_red	Red flag! The session has been stopped!	Red flag! Red flag! Everything stops!
+flag_red_ed	Everyone back to the pit lane. We'll wait for news.	A red flag resets everything. Strategy goes out of the window.
+flag_yellow	Yellow flags! There's trouble somewhere on the circuit.	Yellow flag out! Something's happened up ahead.	Caution! Yellow flags are waving.
+flag_yellow_ed	No overtaking in that sector now. Anyone caught out will get a penalty.	A yellow can shuffle the order, if someone gets caught behind it.
+flag_yellow_named	Yellow flags, and that'll be for {0}, in trouble from P{1}.	Yellows are out for {0}, who was running P{1}.
+gap_closing	Right then! The gap is under a second! This is getting tasty! The hunt is on!	The gap is closing rapidly! This is going to get interesting. Trust me on that one!	Closing in nicely! Brilliant pace! We have got a battle brewing here!	Oh boy. Less than a second now! Right on the gearbox of the car ahead! It is about to kick off!	The chase is on! Almost close enough to smell the exhaust of the car ahead!	The gap is shrinking! This is where it gets exciting! Can the move be made?
+gap_closing_ed	The hunt is ON! I can feel the tension rising! The prey is in sight!	Closer and closer! My pulse is racing! Something is about to happen, I can feel it!	The gap is shrinking and my excitement is growing! This is going to be epic!	Like a predator stalking its prey! The whole crowd is holding their breath!
+history_fact	A bit of history while it's quiet: {0}	While we wait for the next move: {0}	Something for the history books: {0}
+history_fact_ed	And today's drivers are writing the next chapter.	History in every corner here. You can feel it.	Which is exactly why every driver wants to win here.
+improvement_ed	That is the spirit! Never give up! Every lap is a chance to be better! And look at this improvement!	The progression is real! From struggling to confident! This is why we love this sport!	What an adaptation! Earlier it was tough, now look at this! Smooth, confident, quick!	I love a comeback story! And this is one right here! Getting better and better!
+incident_contact	Contact between {0} and {1}! {0} loses ground from P{2}!	They've touched! {0} and {1} make contact!	Wheel to wheel and they bang! {0} and {1} tangle, and {0} is out of shape!	Contact! {1} and {0} come together, P{2} under threat!
+incident_contact_ed	That's racing contact. {1} will have a view on that.	Look at the replay later: {0} just ran out of room.	{0} and {1} will both be checking for damage now.
+incident_crash	Big crash! {0} and {1} are both in trouble!	Chaos! {2} cars caught up, {0} and {1} among them!	It's all gone wrong! {0} and {1} collide!	Carnage! {2} cars involved, {0} and {1} right in the middle of it!
+incident_crash_ed	That's the price of fighting in the pack. {0} and {1} both lose out.	A real mess. Expect a yellow flag there.	Somebody committed too late. {0} and {1} pay the price.
+incident_dropped	{0} tumbles down the order, down to P{1}!	Places lost for {0}! Down to P{1} in a flash!	{0} is going backwards! P{1} now!	Places lost! The car in P{1} tumbles down the order!
+incident_ed	That is going to hurt {0}.	Racing can be cruel. Tough luck for {0}.	And just like that, {0}'s race turns on its head.	A costly moment for {0}. That could be several places.	That is going to hurt the car in P{1}.	That's the price of pushing too hard. {0} will lose a few places.	{0} will need a few laps to rebuild that rhythm.	One mistake and the work of many laps is gone. Hard on {0}.	Tyres and patience. {0} has lost a bit of both there.	{0} will be watching the mirrors now. The pack is coming.
+incident_moment	Huge moment for {0}! Caught it, but that costs time from P{1}!	{0} nearly loses it! Sideways, and gathered up!	Oh, {0} on the edge! A big slide, but still going!	Heart in the mouth for {0}! A massive moment, but P{1} survives!
+incident_moment_ed	Brilliant save from {0}. That could have ended in the wall.	{0} got away with one there. Lucky.	That's car control. {0} caught that beautifully.
+incident_slowing	{0} is slowing! Something's wrong, P{1}.	Problem for {0}! Suddenly off the pace in P{1}!	{0} has a moment! Losing speed, P{1}.	The car in P{1} is slowing! Something is wrong.
+incident_spin	{0} spins! Round they go from P{1}!	Trouble for {0}! A spin from P{1}!	{0} loses it! A spin, and from P{1} that'll cost plenty!	A spin for the car in P{1}!	{0} is round! A spin from P{1}!	Oh, {0} has spun! P{1} under threat!	A half-spin for {0} from P{1}! Can it be caught?	{0} loses the rear and spins from P{1}!	That's a spin for {0}! Costly from P{1}!	Big moment for {0}! Round goes the car from P{1}!
+intro_car	The {0} is out on track.	Our car to watch today: the {0}.
+intro_classes	{0} classes out there: {1}.	A multiclass race, with {1} sharing the track.
+intro_cold	Only {0} degrees on the track, so grip will be hard to find early on.	A cold track, {0} degrees. The tyres will take a while to switch on.
+intro_hot	The track is baking at {0} degrees, so the tyres will suffer.	{0} degrees of track temperature. Hot, hot, hot!
+intro_player	{0} is out there in the {1}.	{0} is driving the {1} today.	{0} takes to the track in the {1}.
+intro_player_grid	{0} lines up in P{1} in the {2}.	{0} starts from P{1}, driving the {2}.	Keep an eye on {0}, P{1} on the grid in the {2}.
+intro_pole	{0} is on pole, with {1} alongside.	{0} starts from pole position, {1} alongside on the front row.	Pole position belongs to {0}; {1} completes the front row.
+intro_pole_player	{0} is on pole in the {2}, with {1} alongside!	Pole position for {0} in the {2}! {1} starts alongside.
+intro_practice	It's practice, with {0} cars out on track.	It's practice, and {0} cars are getting their laps in.
+intro_practice_plain	It's a practice session.	Practice time, a chance to learn the circuit.
+intro_qualify	It's qualifying: {0} cars, and pole position up for grabs.	Qualifying is under way, and {0} cars are chasing pole.
+intro_qualify_plain	It's qualifying, and pole position is up for grabs.
+intro_race	It's race day, with {0} cars on the grid.	Race day! {0} cars are lining up.
+intro_race_laps	It's race day: {0} laps, {1} cars.	Race day! {1} cars lined up for {0} laps.	{0} laps of racing ahead, with {1} cars on the grid.
+intro_race_plain	It's race day!	Race day, and the grid is forming!
+intro_rain	And it's wet out there. This could get messy!	Rain on the circuit: tricky conditions for everyone.
+intro_timetrial	It's a time trial: {0} against the clock in the {1}.	Time trial! Just {0}, the {1} and the stopwatch.
+intro_timetrial_car	It's a time trial: the {0} against the clock.	Time trial! Just the {0} and the stopwatch.
+intro_welcome	Hello and welcome to {0}! We're live in {1}.	Good day, race fans, and welcome to {0}! This is {1}.	Welcome, everyone, to {0}! We're live in {1}.	Right then! We're at {0}, live in {1}.
+lap_one	End of lap one: {0} leads from {1} and {2}.	One lap down! {0} heads {1}, with {2} in third.	After the opening lap it's {0}, then {1}, then {2}.
+lap_one_ed	The order will settle now. Tyres and fuel will do the talking.	{0} will want to break the tow in the next couple of laps.	A clean opening lap for {0}. Now it becomes a question of pace.
+lap_one_loser_ed	Not such a good start for {0}. Down {1} places, P{2}.	Spare a thought for {0}: {1} places lost already, now P{2}.	{0} went backwards. {1} places down on the opening lap.
+lap_one_mover	Big mover: {0}, up {1} places to P{2}!	{0} has already gained {1} places, now P{2}!	And look at {0}: {1} places gained on the opening lap!
+laps_to_go	{0} laps to go. {1} leads {2} by {3}.	{0} laps left. It's {1} from {2}, and the gap is {3}.
+lead_change	{0} takes the lead from {1}!	There's a new leader! {0} is past {1}!	{0} goes through on {1} for the lead of the race!	Change at the front! {0} leads, {1} demoted to second!	{0} into the lead! {1} simply had no answer!
+lead_change_ed	{1} had no answer to that. {0} had been building up to it.	That's a big moment. {0} will want to build a gap straight away.	Now {1} has to follow, and hope {0} makes a mistake.
+lead_inherited	{0} now leads the race!	And {0} is the new leader of the race!	Change at the top: {0} leads the race now!
+lead_inherited_ed	Something happened to {1} there. {0} won't complain.	{0} leads, and {1} has some explaining to do.
+lead_inherited_pit_ed	{1} has pitted, so {0} inherits it. Let's see where {1} comes out.	That's the pit stops shuffling things. {0} leads while {1} is in the box.
+mem_last_race	{0} has been here before: P{1} at the flag last time out.	Last time out at this track, {0} came home in P{1}.
+mem_last_race_class	Last time out here, {0} finished P{1} in {2}.	{0} knows this place: P{1} in {2} the last time out.
+mem_last_race_ed	{0} will want more than that today.	Something to improve on. Let's see what {0} has learned.
+mem_last_race_podium_ed	A podium last time. {0} knows the way to the front here.	So {0} has the pace here. The question is the racecraft.
+mem_last_race_win	And {0} won here last time out. Can it happen again?	{0} took the win here last time out. The pressure is on to repeat it.
+mem_last_race_win_ed	The last winner here is {0}. Everyone will be watching.	Nobody likes giving that up. {0} will fight to keep it.
+minutes_to_go	{0} minutes left on the clock. {1} leads {2} by {3}.	{0} minutes to go. {1} in front, {3} clear of {2}.
+mover_ed	{0} started P{1}. That's a drive worth watching.	From P{1} on the grid. {0} is having a good day.
+mover_update	Biggest mover of the race so far: {0}, up {1} places to P{2}.	Don't overlook {0}: {1} places gained, now P{2}!	{0} has made up {1} places, P{2} now.	What a charge from {0}! {1} places made up, P{2} now!
+off_track	{0} runs wide! A trip through the run-off!	Off goes {0}! A moment there!	{0} drops a wheel off! A bit agricultural!	Wide! {0} is off the circuit, and back on again.
+off_track_ed	That lap won't count. Track limits.	{0} will want to put that one behind them.	A small mistake from {0}, but those add up.
+overtake	{0} passes {1} for P{2}!	{0} is through on {1}! That's P{2}.	Meanwhile, {0} gets by {1} for P{2}.	Position change: {0} ahead of {1}, now P{2}.	{0} makes it stick on {1}! Up to P{2}!	{0} dispatches {1}, into P{2}!	Down the inside goes {0}! {1} can't hold on, P{2}!	{0} pounces! {1} is demoted, and {0} takes P{2}.	That's a pass! {0} on {1}, P{2} changes hands.	{1} had no answer to {0}. P{2} now.	{0} sneaks past {1}! P{2}!	Brave from {0}, around the outside of {1} for P{2}!	{0} out-brakes {1}! P{2} is in the bag.	And {0} gets the job done on {1}. Into P{2}.	{1} drops a place: {0} through for P{2}.	Another one for {0}! {1} the latest victim, P{2}.	{0} finds a way by {1} and climbs to P{2}.	Clean move! {0} past {1}, P{2}.
+overtake_battle	We have got a battle! Wheel to wheel! This is what racing is all about!	Side by side! Oh this is brilliant! Two cars going at it hammer and tongs!	What a fight! The cars are so close! Edge of your seat stuff this is!	Nose to tail for multiple corners now! This battle is heating up! Incredible racing!
+overtake_battle_ed	Wheel to wheel! Heart versus heart! This is the purest form of competition! I cannot look away!	Side by side! The crowd is on their feet! This is what racing dreams are made of!	Two gladiators going at it! Neither giving an inch! This is INCREDIBLE!
+overtake_ed	Nicely done by {0}. {1} left the door just slightly ajar.	{0} set that up a corner earlier. Patient.	Now {1} has to regroup, and stay in {0}'s slipstream.	P{2} for {0}. The question is whether they can pull away.	That had been coming for a few laps. {1} was always defending.	A good exit from {0} made that. The pass was done before the braking zone.	{1} braked a fraction too early, and {0} didn't need asking twice.	Textbook. {0} went for the gap the moment {1} left it.	Now the question is whether {1} can stay in touch with {0}.	That's what a good tow does. {0} had the speed, {1} had nowhere to go.	P{2} for {0}, and on current form that place should stick.	{1} won't be pleased with that. A small mistake with a big price.	Look at the minimum speed. {0} carried more through the corner than {1}.	Calm and clinical from {0}. No drama, just a pass.
+overtake_pace_ed	{0} has been {2} a lap quicker than {1}. That move was coming.	No surprise there. {0} was lapping {2} faster than {1}.	The lap times told the story: {0} was {2} a lap quicker than {1}.	{2} a lap is a lot of pace. {1} could only delay {0}.	{0} had {2} a lap in hand over {1}. That gap was always going to close.	The stopwatch said it first: {0}, {2} a lap faster than {1}.	With {2} a lap more than {1}, {0} only needed one corner.	That's the pace advantage paying off. {0} was {2} a lap quicker than {1}.	{1} was losing {2} a lap to {0}. Sooner or later that tells.	Inevitable. {2} a lap separated {0} and {1} on pace.
+personal_best	{0} improves with a {1}!	A {1} for {0}, their best so far!	Quicker again from {0}: a {1}!	{0} keeps finding time! A {1}, the best so far!
+personal_best_ed	That's {1} better than before. The rhythm is coming.	{1} found on that lap. {0} is getting the hang of this.	{1} quicker. That's the direction {0} wants.
+personal_best_position	That's P{1} on the timesheets.	Up to P{1} on the times.
+pit_entry	{0} dives into the pit lane from P{1}!	Pit stop for {0}, coming in from P{1}.	In comes {0}! The crew are ready.
+pit_entry_ed	{0} gives up P{1} for now. The stop has to be clean.	Let's see how much time {0} loses in the pits.	A few seconds in the box will decide where {0} comes out.
+pit_exit	{0} is back out, P{1}.	Stop done! {0} rejoins in P{1}.	{0} is out of the pits and back in the fight, P{1}.	{0} rejoins in P{1}, and the race is back on!
+pit_exit_ed	P{1} for {0}. Cold tyres for a lap, so watch for mistakes.
+pit_exit_other	{0} is back out, rejoining in P{1}.	{0} rejoins the race in P{1}.	A car is back out on track, rejoining in P{1}.
+pit_other_ed	Now the question is where {0} comes out.	An interesting call from {0}'s team. Let's see if it pays off.	Now the question is where the car in P{1} comes out.
+player_charge	{0} is on the march! {2} places gained, up to P{1}!	{0} is carving through the field, P{1} now, {2} places up!	What a charge from {0}! {2} more places, into P{1}!
+player_charge_ed	{0} started P{2}. {1} places gained already.	{0} is {1} places up on their grid slot. Very impressive.
+player_charge_gift	{0} picks up {2} places in the chaos, up to P{1}.	Trouble ahead, and {0} profits: {2} places, P{1}.
+player_charge_pits	{0} moves up {2} places as others pit, now P{1}.	The pit stops shuffle the order: {0} is up to P{1}.
+player_finish	{0} takes the chequered flag in P{1}.	And there's {0} across the line, P{1}.	{0} brings it home in P{1}.
+player_finish_ed	P{1} for {0}. Right about where the pace was.	A tidy race from {0}, P{1} at the flag.
+player_finish_gained_ed	Up {1} places from P{2} on the grid. Not a bad day for {0}.	{0} started P{2}. {1} places gained is a good result.
+player_finish_lost_ed	{0} started P{2}, so {1} places lost. One to learn from.	{1} places down on where {0} started. Not the result they wanted.
+player_finish_win	Chequered flag, and {0} wins the race!	{0} takes the victory! Brilliant!	Chequered flag! {0} wins the race! What a drive!	Victory for {0}! Absolutely brilliant!
+player_slide	{0} is going backwards: {2} places lost, down to P{1}.	A tough spell for {0}: down {2} places to P{1}.
+player_update	{0} is running P{1}, {3} behind {2}.	Let's check on {0}: P{1}, {3} down on {2}.	{0} holds P{1}, with {2} {3} up the road.	Eyes on {0}! P{1}, with {2} {3} up the road. Can the gap come down?
+player_update_gained_ed	That's {1} places better than where {0} started. P{2} on the grid.	{0} started P{2}. Good progress.
+player_update_lost_ed	{0} started P{2}, so that's {1} places lost.	{0} is {1} places down on their grid slot. Some work to do.
+player_update_plain	{0} is running P{1}.	Let's check on {0}: P{1} right now.	And {0}? P{1}, and still pushing hard!
+podium	{0} finishes second, and {1} completes the podium.	On the podium with the winner: {0} in second and {1} in third.	{0} takes second place, and {1} brings it home in third.
+podium_ed	Solid results for {0} and {1}. Points in the bag.	Both {0} and {1} made the most of what they had today.	{0} will be thinking about what might have been. {1} will just be happy to be there.	A good haul of points for {0} and {1}.
+podium_player_ed	And {0} on the podium from P{1} on the grid. A good day's work.	{0} started P{1}. That podium was earned.
+position_gained	{2} passes {0}! Beautiful move up the inside! That is P{1} for {2}! Lovely stuff!	What a move by {2}! Sent it past {0} and made it stick! P{1} now! Brilliant!	{2} goes around the outside of {0}! The bravery! {2} moves into P{1}!	Overtake on {0} completed! {2} moves into P{1}! Surgical precision!	{2} is through on {0}! Into P{1}! What a move that was!	{2} dispatches {0} with authority! P{1} now!	Position gained! {2} gets past {0} and moves up to P{1}! Incredible racecraft!	And {0} is beaten by {2}! P{1} for {2}! Beautiful overtake! Lovely stuff!	{2} makes the move stick on {0}! Up to P{1}! That was textbook!	{2} lunges past {0} into the corner! P{1}! Bold and brilliant!	{2} dives down the inside of {0}! It sticks! P{1}! Outstanding racecraft!	Clean overtake by {2} on {0}! Into P{1}! Perfectly timed!	The door was open and {2} took it! Past {0} and into P{1}! Clinical!	{0} had no answer to that move by {2}! P{1} now!	Side by side through the corner and {2} comes out ahead of {0}! P{1}! Nerves of steel!	A switchback by {2}! Cuts back on {0} and takes P{1}! Very clever driving!	Late on the brakes! {2} sends it past {0}! P{1}! That was on the absolute limit!
+position_gained_battle	{2} finally gets past {0}! That fight went on for a while. P{1} now!	After all that pressure, {2} makes it stick on {0}! P{1}!
+position_gained_contact	{2} gets past {0}, but not without contact! P{1} for {2}.
+position_gained_contact_ed	The stewards may want a look at that one.	{1} won't be happy about that.
+position_gained_ed	The courage! The absolute courage to take {0} like that! The crowd goes wild!	That was bold! That was beautiful! {0} had no answer! The fans are on their feet!	What a move! The confidence, the commitment — you just love to see it!	Incredible bravery! That is the kind of move that makes legends! Pure racing instinct!	The crowd roars! {0} dispatched in style! Breathtaking stuff!	I am out of my seat! What a move! That is what dreams are made of!
+position_gained_pit	{0} heads for the pits, and that moves {2} up to P{1}.
+position_gained_trouble	{0} is in trouble and {2} goes by. P{1} for {2}.	{2} picks up P{1}: {0} has a problem.
+position_lost	{0} gets past {2}! {2} drops to P{1}.	{0} finds a way through on {2}. P{1} now for {2}.	{2} loses a place to {0}, down to P{1}.	{0} makes the move on {2}! {2} falls to P{1}.	{0} outbrakes {2}! {2} is down to P{1}.	The door was open and {0} took it! {2} drops to P{1}.	{0} with the switchback on {2}! Very clever. {2} is P{1} now.	{0} carries more speed and gets past {2}. P{1} for {2}.
+position_lost_ed	Tough moment. {0} got through. But true racers bounce back. The fire is still burning!	The resilience of these drivers is incredible. This is not over. Not by a long shot!	{0} takes the spot, but the best stories have a comeback chapter. Watch this space!	Heart-breaking, but that is what makes these drivers extraordinary — they never give up!
+practice_intro_ed	Practice, so watch the lap times rather than the positions.	Nobody shows their full hand in practice. The long runs tell us more.
+pressure_behind	Trouble in the mirrors! Car closing fast from behind! Having a little sniff at the rear bumper!	Company arriving! Someone is right there! Terrifying when they are this close!	Pressure from behind! The car in the mirrors is getting dangerously close!	Drama in the mirrors! The chasing car is all over the back! Fighting for survival here!	Incoming! The hunter is on the tail! The inside line needs defending!	The car behind is right there! The pressure is immense! One mistake and the position is gone!
+pressure_behind_ed	Imagine being in that cockpit right now! Mirrors full of car! The pressure is immense!	The walls are closing in! That car behind is relentless! What a psychological battle!	I can feel the tension through the screen! Every corner is a battle for survival!	The hunter becomes the hunted! The drama of this situation is off the charts!
+provisional_pole	{0} goes to the top! A {1}, provisional pole!	Provisional pole for {0} with a {1}!	{0} is fastest! A {1} puts them on top of the timesheets!	Sensational from {0}! A {1}, and that's provisional pole!
+quali_incident	{0} has a moment! That lap is gone.	Trouble for {0}! That's the end of that lap.	{0} is off the pace suddenly. That lap won't count for much.
+quali_incident_ed	That lap is gone for {0}. They'll have to go again.	A costly moment for {0}. Time and tyres are running out in qualifying.	{0} will have to regroup and find another clear lap.
+qualify_intro_ed	In qualifying, the lap time is everything. Traffic is the enemy.	One clean lap is all it takes. Finding the space for it is the trick.
+race_director_kick	Race control has seen enough: {0} is removed from the race!	And {0} is out, sent home by the race director after too many incidents!	Black flag, effectively: {0} is thrown out of the session!
+race_director_kick_ed	Too many incidents. Clean racing is the rule on this server.	That's what the incident points are for. {0} pushed it too far.	Harsh, but fair. The rest of the field can breathe again.
+race_halfway	Half distance. {0} leads {1} by {2}.	We're halfway through this race, and it's {0} in front, {2} clear of {1}.
+race_intro_ed	{1} cars ahead of {0}, and {2} laps to get through them.	From there {0} needs a good start. {1} cars ahead is a lot of work over {2} laps.	{2} laps is enough time for {0} to make progress, if the tyres last.
+race_intro_front_row_ed	Front row for {0}. The run to turn one against {1} will be decisive.	{0} alongside {1}: whoever gets the better launch takes the first corner.
+race_intro_nolaps_ed	{1} cars ahead of {0}. The first lap will tell us a lot.
+race_intro_pole_ed	Pole for {0}, but pole is only half the job. Now it has to be converted.	{0} starts from the best seat in the house. The hard part is keeping it.
+race_start	The lights go out and they're racing! {0} leads them into the first corner!	And they're off! {0} gets away from pole, and the whole field funnels into turn one!	Green light! The race is on, and {0} leads the charge!	Lights out! {0} away cleanly, and behind it's elbows out!
+race_start_ed	And {0}, from P{1}: this is where places are won and lost.	Keep an eye on {0} from P{1}. The first corner is always chaos.	A clean getaway? We'll know in a moment. {0} started from P{1}.
+race_start_plain	The lights go out and they're racing!	And they're off! The race is on!
+race_start_plain_ed	The first lap is where races are lost, rarely where they are won.	Does everyone survive turn one? We'll see.
+race_start_pole_ed	A good launch from {0}. Holding the inside line is what counts now.	{0} away from pole. The first corner will tell us if it was good enough.
+race_update	At the front: {0} leads {1} by {2}, with {3} in third.	The order up top: {0}, then {1} at {2}, then {3}.	{0} heads the field, {2} clear of {1}. {3} runs third.	{0} leads the race by {2} from {1}; {3} completes the top three.	{0} still out front, {2} clear of {1}, and {3} hanging on in third!	Let's look at the front! {0} leads, {1} at {2}, and {3} keeping them honest in third!
+race_update_class	In {3}, {0} leads {1} by {2}.	Over in {3}: {0} heads {1}, {2} the gap.
+race_update_class_plain	In {2}, it's {0} ahead of {1}.	{0} leads the {2} class, from {1}.
+race_update_closing_ed	And {0} is closing: {1} taken out of {2} since we last looked.	The gap is coming down. {0} has found {1} on {2}.
+race_update_ed	{0} has led {1} laps now.	{1} laps in the lead for {0} so far.
+race_update_growing_ed	{0} has pulled out another {1} on {2}.	The gap is growing: {1} more for {0} since we last checked.
+race_update_plain	At the front it's {0}, from {1} and {2}.	{0} leads the way, ahead of {1} and {2}.	It's {0} out in front, with {1} and {2} giving chase!
+race_update_steady_ed	That gap is stable. {1} is matching {0} lap for lap.	Very little in it on pace. {0} and {1} are evenly matched.
+race_win	Chequered flag! {0} wins the race! {1} comes home {2} behind!	{0} takes the win! What a drive! {1} second, {2} back.	And it's {0}! Victory! {1} {2} adrift in second.	{0} wins it! What a race! {1} crosses the line {2} behind!
+race_win_comeback_ed	From P{1} on the grid! That's a proper drive from {0}.	{0} started P{1}. Winning from there takes patience and pace.
+race_win_dominant_ed	Pole, and {1} of {2} laps in the lead. That's a clean sweep.	Complete control from {0}: led {1} of the {2} laps.
+race_win_ed	{0} led {1} laps today, and the ones that mattered.	A well-managed race from {0}: {1} laps out front.
+race_win_plain	Chequered flag! {0} wins the race!	{0} takes the victory! What a drive!	And it's {0}! Winner!
+race_win_plain_ed	A deserved win for {0}.	{0} had the answers all race long.	No mistakes when it mattered. That's how {0} won that.
+race_wrap_end	And that is the race: victory for {0}.	That is the story of this one. {0} is the winner.
+race_wrap_fastest	The fastest lap of the race went to {0}: {1}.	Quickest of all today: {0}, with {1}.
+race_wrap_mover	Drive of the day: {0}, from P{1} on the grid to P{2}.	And a word for {0}: started P{1}, finished P{2}.
+rain_start	And here comes the rain at {0}! This changes everything!	Rain is falling at {0}! The whole race could turn on this!	Spots of rain at {0}! Now it gets interesting!
+rain_start_ed	The question now, is who blinks first and pits for wets.	Slicks in the rain: the lap times will tell us when it's time to change.
+rain_stop	The rain has stopped at {0}. A dry line will appear soon.	It's drying out at {0}! Who gambles on slicks first?
+rain_stop_ed	The first to switch to slicks will gain a lot, if they time it right.	A drying track. The racing line will be quickest by far.
+record_car_ed	And in today's car, the {0}, the best is {1}, by {2}.	In the {0} it's {1}, set by {2}. That's the target today.
+record_same_ed	Set in the very car we're watching today.	Same car as today. So it can be done.
+record_track	The PitCrew lap record here belongs to {0}: {1}, in the {2}.	For the record books: the fastest lap here on PitCrew is {1}, by {0} in the {2}.
+record_track_field	And the PitCrew lap record here? It belongs to someone in this race: {0}, {1} in the {2}.
+replay_braking	Braking starts here from about {0} kilometres an hour.	The brakes come on here at roughly {0} kilometres an hour.
+replay_intro_join	We join the race already under way: {0} cars, and it's {1} leading {2} and {3}.	The race is on! {1} leads {2} and {3}, in a field of {0} cars.	Straight into the action: {1} heads {2} and {3}, with {0} cars out there.
+replay_intro_lap	The leaders are on lap {0} of {1}.	Lap {0} of {1} for the leaders.
+replay_intro_welcome	Hello and welcome to {0}!	Good day, race fans, and welcome to {0}!	Welcome, everyone, to {0}!
+replay_speed	The speed is {0} kilometres an hour here.	At this point the car is travelling at {0} kilometres an hour.
+retired_ed	{0} was running P{1}. A cruel way for it to end.	That's a big loss of points for {0}, from P{1}.	Hard luck for {0}. P{1} was a decent result in the making.
+retired_leader_ed	And that hands the lead to {1}. What a turnaround.	{0} was leading. {1} inherits it, and won't mind one bit.
+session_end	And that is the session! The chequered flag falls! What a performance that was!	Session complete! Time to look at the data and review what happened out there!	That is it! Chequered flag! What a session! Drama, speed, and entertainment! Brilliant!	And we are done! The car comes back to the pits! What an effort that was!
+session_end_ed	What a masterpiece! I am actually speechless! No wait — THAT WAS UNBELIEVABLE!	The emotions are running high! What a session! I need a moment to process all of that!	Take a bow! What a performance! The fans are applauding! I am applauding! Everyone is applauding!	That was something truly special! The kind of session that reminds you why you fell in love with racing!
+session_intro_ed	Plenty to watch today, so let's keep an eye on the timing screens.	Let's see what the data tells us today.	All set. The stopwatch never lies, so let's watch it closely.
+session_intro_full	Ladies and gentlemen, welcome! We are at {0} today. {1}	Hello and welcome everyone! Today we find ourselves at the magnificent {0}. {1}	Good day race fans! We are live from {0}. {1}	Welcome to another exciting session! Here we are at {0}. {1}	Right then! Let me set the scene. We are at {0} and it is looking tasty. {1}	Here we go! {0} is the venue today and I cannot wait to see what happens. {1}
+session_start	And we are underway! This is going to be a good one. The engine is running and the track awaits.	Right, session is live! The car rolls out of the garage and onto the circuit. Here we go!	Session is underway. The track is open and the first flying lap is coming up.	And we are off! The session has started and I am on the edge of my seat already.	The session is live! Engine running, wheels turning. The action is about to begin.	We are underway! The car leaves the pit lane and heads out onto the circuit.
+stall	{0} has stalled! The engine's died!	Oh no, {0} is stationary! Engine off!	{0} has stopped! The engine needs to fire up again!
+stall_ed	Every second is precious now. {0} needs that engine back.	That's a lot of time lost for {0}.
+start_clean	A clean getaway at the front: {0} leads, {1} slots in behind, {2} third.	No drama off the line. {0} heads the field, then {1}, then {2}.
+start_gain	What a getaway from {0}! Up {1} places already, P{2}!	{0} has made a flying start: {1} places gained off the line, now P{2}!
+start_loss	{0} is swallowed up at the start: {1} places gone already, P{2}.	Trouble off the line for {0}. {1} places lost in the first seconds, down to P{2}.
+talk_again	And we're back!	Back with you in the booth.
+talk_ai_wait	Ooh, let me think about that!	Good one. Give me a second.
+talk_fastest_lap	{0} holds the fastest lap of the race, a {1}!	Fastest lap so far belongs to {0}: {1}.
+talk_fastest_lap_none	No lap times on the board yet!	Nobody's set a time yet, it's early days.
+talk_fred_no_race	No race on right now. I'm resting my voice.	Nothing to call yet. Wake me up when the lights go out.
+talk_happy	The crowd loves it!	What a moment!
+talk_mute_cant	That one we have to call, sorry.	That's part of the race, sorry.
+talk_mute_none	We haven't said a thing just now!	Nothing from the booth just now.
+talk_mute_ok	Fair enough, we'll leave that one.	Noted, moving on.
+talk_quiet	We'll keep it down for a lap.	Right, we'll go quiet in the booth for a lap.
+talk_race_status	{0} leads the way, and {1} runs {2}.	It's {0} out front, with {1} in {2}.
+talk_race_status_lead	{0} leads the race!	{0} is out in front!
+talk_race_status_place	{0} is running {1}.	{0} sits in {1} right now.
+talk_radio_check	Loud and clear from the commentary box!	Hearing you loud and clear!
+talk_thanks	Cheers! Back to the action.	My pleasure!
+timesheet_player	{0} is P{1}, {2} off the top.	{0} sits P{1}, {2} away from the quickest.	{0} sits P{1}, {2} off the top. Still plenty to play for!
+timesheet_top	{0} goes quickest with a {1}.	New fastest time: {0}, a {1}.
+timesheet_update	Top of the timesheets: {0} with a {1}, {2} second, {3} off.	{0} leads the way with a {1}; {2} is {3} behind.	{0} sets the benchmark: a {1}! {2} is the nearest challenger, {3} away.
+timetrial_intro_ed	No traffic, no excuses. Just the stopwatch.	Pure pace today. The clock will be honest.
+track_limits_other	Track limits for {0}! That one will be noted by race control.	{0} cuts the track there, and the stewards have seen it.	Too much kerb, too much grass: {0} gets a track limits warning.
+wall_contact_major	{0} is into the barrier! Big impact!	Ooh, {0} hits the wall hard!	{0} slams into the barriers!
+wall_contact_major_ed	The wall always wins. That'll be damage for {0}.	Concrete one, {0} nil.
+wall_contact_minor	{0} brushes the wall!	A kiss with the barrier for {0}.	{0} clips the wall and gets away with it!
+wall_contact_minor_ed	A little too close for comfort.	{0} was using every inch of the track there. Perhaps an inch too many.
+weather_change_ed	Mother nature joins the party! As if this was not dramatic enough already!	The weather is adding another layer of drama! The unpredictability just went through the roof!	Rain or shine, the show goes on! But this weather change is going to spice things up even more!
+weather_commentary	The weather is changing! Dark clouds rolling in over the circuit! This could get very interesting!	Rain drops on the track! The conditions are about to get tricky for everyone out there!	The sun is coming out! Track conditions will improve! Good news for the slick runners!	Weather update! It is looking drier now! The racing line is clearing up nicely!
+weather_cool	A cool track today, {0} degrees. Grip is there, but the tyres need a lap to come in after a stop.	Only {0} degrees on the track. Cold tyres bite, especially after a pit stop.
+weather_hot	The track is hot, {0} degrees. The tyres will be the story late in the stint.	{0} degrees on the asphalt. Whoever looks after the rear tyres now will still have them at the end.
+weather_now	A word on the conditions: dry, {0} degrees in the air and {1} on the track.	Dry out there. {0} degrees in the air, the track at {1}.
+weather_rain	It's still raining. Light, but enough to keep everyone guessing on grip.	The rain keeps coming. Every braking zone is a question now.
+weather_rain_heavy	Heavy rain now. Visibility is down and the standing water is the enemy.	It's pouring. Staying on the road matters as much as going fast now.

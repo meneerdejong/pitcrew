@@ -133,7 +133,7 @@ public partial class CoachingEngine
         if (RaceSessionNow && _talkBackTick is { Position: > 0 } t) m.Add("talk_doing_race", new RacePosition(t.Position), new LapTimeValue(last));
         else if (best <= 0 || last <= best + 0.005f) m.Add("talk_doing_last_best", new LapTimeValue(last));
         else m.Add("talk_doing_best", new LapTimeValue(best), new Seconds(last - best));
-        if (coach?.FocusLine() is { } focus) m.Phrases.AddRange(focus.Phrases);
+        if (!RaceSessionNow && coach?.FocusLine() is { } focus) m.Phrases.AddRange(focus.Phrases);
         return m;
     }
 

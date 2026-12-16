@@ -1,0 +1,1700 @@
+== float R
+34000
+8800
+14.6
+0.35
+75
+100
+1000000
+10000000
+150000000
+123456790
+1E+09
+1E+10
+3.4E+38
+16777216
+1.2345679E-07
+0.0001
+1E-05
+0.00012345
+-0.5
+0
+-0
+0.001
+== double R
+-30
+1.3
+6500
+0
+70
+-3.572262763977051
+100000000000000
+1000000000000000
+10000000000000000
+1E+17
+1.5E+17
+0.001
+0.0001
+1E-05
+1.5E-07
+123456.789
+28
+0.1
+0.3333333333333333
+-0
+== double F
+0.2
+0.3
+0.1
+0.1
+0.5
+2
+0
+2
+4
+-0.0
+-0.1
+0.12
+0.38
+1.00
+12.0
+-3.5
+1000.0
+0.0
+4000
+4000
+4002
+-0
+1.00
+7.2
+7.8
+1000000000000000.00
+== float F
+0.2
+0.3
+0.1
+0.2
+0.4
+2
+0
+2
+4
+-0.0
+-0.1
+0.12
+0.38
+1.00
+12.0
+-3.5
+1000.0
+0.0
+4000
+4000
+4002
+-0
+1.00
+7.2
+7.8
+999999986991104.00
+== capability seed
+BMW M4 GT3 DTM: 39 TyrePressure/Front=Adjustable TyrePressure/Rear=Adjustable Camber/Front=Adjustable Camber/Rear=Adjustable Toe/Front=Adjustable Toe/Rear=Adjustable Springs/Front=Adjustable Springs/Rear=Adjustable AntiRollBar/Front=Adjustable AntiRollBar/Rear=Adjustable SlowBump/Front=Adjustable SlowBump/Rear=Adjustable SlowRebound/Front=Adjustable SlowRebound/Rear=Adjustable FastBump/Front=Adjustable FastBump/Rear=Adjustable FastRebound/Front=Adjustable FastRebound/Rear=Adjustable RideHeight/Front=Adjustable RideHeight/Rear=Adjustable FrontWing/Both=Fixed RearWing/Both=Adjustable BrakeBias/Both=Adjustable BrakePressure/Both=Adjustable DiffPreload/Both=Adjustable FinalDrive/Both=Fixed GearRatios/Both=Fixed TractionControl/Both=Adjustable Abs/Front=Adjustable Abs/Rear=Adjustable EngineBraking/Both=Adjustable EngineMap/Both=Adjustable TyreCompound/Front=Fixed TyreCompound/Rear=Fixed RevLimit/Both=Fixed FfbMultiplier/Both=Adjustable TractionControlCut/Both=Adjustable TractionControlSlip/Both=Adjustable TractionControlLateral/Both=Adjustable
+Formula Ultimate Hybrid Gen3: 48 Camber/Front=Adjustable Camber/Rear=Adjustable Toe/Front=Adjustable Toe/Rear=Adjustable Caster/Both=Adjustable Springs/Front=Adjustable Springs/Rear=Adjustable AntiRollBar/Front=Adjustable AntiRollBar/Rear=Adjustable SlowBump/Front=Adjustable SlowBump/Rear=Adjustable SlowRebound/Front=Adjustable SlowRebound/Rear=Adjustable FastBump/Front=Adjustable FastBump/Rear=Adjustable FastRebound/Front=Adjustable FastRebound/Rear=Adjustable RideHeight/Front=Adjustable RideHeight/Rear=Adjustable Packers/Front=Adjustable Packers/Rear=Adjustable FrontWing/Both=Adjustable RearWing/Both=Adjustable BrakeBias/Both=Adjustable Radiator/Both=Adjustable DiffPower/Both=Adjustable DiffCoast/Both=Adjustable DiffPreload/Both=Adjustable TractionControl/Both=Fixed Abs/Both=Fixed EngineBraking/Both=Adjustable EngineMap/Both=Adjustable ThirdSpring/Front=Adjustable ThirdSpring/Rear=Adjustable ThirdBumpStop/Front=Adjustable ThirdBumpStop/Rear=Adjustable ThirdSlowBump/Front=Adjustable ThirdSlowBump/Rear=Adjustable ThirdSlowRebound/Front=Adjustable ThirdSlowRebound/Rear=Adjustable ThirdFastBump/Front=Adjustable ThirdFastBump/Rear=Adjustable ThirdFastRebound/Front=Adjustable ThirdFastRebound/Rear=Adjustable DiffClutches/Both=Adjustable SteeringLock/Both=Adjustable FuelLevel/Both=Adjustable BoostPressure/Both=Adjustable
+Ginetta G58 Gen2: 46 Camber/Front=Adjustable Camber/Rear=Adjustable Toe/Front=Adjustable Toe/Rear=Adjustable Caster/Both=Fixed Springs/Front=Adjustable Springs/Rear=Adjustable AntiRollBar/Front=Adjustable AntiRollBar/Rear=Adjustable SlowBump/Front=Adjustable SlowBump/Rear=Adjustable SlowRebound/Front=Adjustable SlowRebound/Rear=Adjustable FastBump/Front=Adjustable FastBump/Rear=Adjustable FastRebound/Front=Adjustable FastRebound/Rear=Adjustable RideHeight/Front=Adjustable RideHeight/Rear=Adjustable Packers/Front=Adjustable Packers/Rear=Adjustable BrakeBias/Both=Adjustable Radiator/Both=Adjustable DiffPower/Both=Adjustable DiffCoast/Both=Adjustable DiffPreload/Both=Adjustable TractionControl/Both=Adjustable Abs/Both=Adjustable EngineBraking/Both=Adjustable EngineMap/Both=Adjustable ThirdSpring/Front=Fixed ThirdSpring/Rear=Fixed ThirdBumpStop/Front=Adjustable ThirdBumpStop/Rear=Adjustable ThirdSlowBump/Front=Fixed ThirdSlowBump/Rear=Fixed ThirdSlowRebound/Front=Fixed ThirdSlowRebound/Rear=Fixed ThirdFastBump/Front=Fixed ThirdFastBump/Rear=Fixed ThirdFastRebound/Front=Fixed ThirdFastRebound/Rear=Fixed DiffClutches/Both=Adjustable SteeringLock/Both=Adjustable FuelLevel/Both=Adjustable BoostPressure/Both=Fixed
+Audi R8 LMS GT3: 11 Radiator/Both=Adjustable DiffPower/Both=Fixed DiffCoast/Both=Fixed DiffPreload/Both=Adjustable TractionControl/Both=Adjustable Abs/Both=Adjustable EngineBraking/Both=Adjustable EngineMap/Both=Adjustable DiffClutches/Both=Adjustable FuelLevel/Both=Adjustable BoostPressure/Both=Fixed
+Audi R8 LMS GT3: 0 
+== catalog
+Automobilista 2|GT3: AMS2-klasse GT3 | ui.carlo.src.game_class [AMS2;GT3] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,TractionControl,Abs | carbon false
+AMS2|gt3_gen2: AMS2-klasse gt3_gen2 | ui.carlo.src.game_class [AMS2;gt3_gen2] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,TractionControl,Abs | carbon false
+Automobilista 2|F-Hitech_Gen2_HD: AMS2-klasse F-Hitech_Gen2 | ui.carlo.src.game_class [AMS2;F-Hitech_Gen2] | TyrePressure,Camber,Toe,Caster,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,Packers,FrontWing,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPower,DiffCoast,DiffPreload,FinalDrive,GearRatios,EngineBraking | carbon true
+Automobilista 2|F-Vee: AMS2-klasse F-Vee | ui.carlo.src.game_class [AMS2;F-Vee] | TyrePressure,Camber,Toe,RideHeight,BrakeBias,TractionControl,Abs | carbon false
+Automobilista 2|F-Vee_Gen2: AMS2-klasse F-Vee_Gen2 | ui.carlo.src.game_class [AMS2;F-Vee_Gen2] | TyrePressure,Camber,Toe,RideHeight,BrakeBias | carbon false
+Automobilista 2|F-Ultimate_Gen2: AMS2-klasse F-Ultimate_Gen2 | ui.carlo.src.game_class [AMS2;F-Ultimate_Gen2] | TyrePressure,Camber,Toe,Caster,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,Packers,FrontWing,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPower,DiffCoast,DiffPreload,FinalDrive,GearRatios,EngineBraking | carbon true
+Automobilista 2|F-Classic_Gen1: AMS2-klasse F-Classic_Gen1 | ui.carlo.src.game_class [AMS2;F-Classic_Gen1] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,RideHeight,BrakeBias,GearRatios | carbon false
+Automobilista 2|F-3: AMS2-klasse F-3 | ui.carlo.src.game_class [AMS2;F-3] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,RideHeight,FrontWing,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPower,DiffCoast,GearRatios | carbon false
+Automobilista 2|GT1: AMS2-klasse GT1 | ui.carlo.src.game_class [AMS2;GT1] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,FrontWing,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPower,DiffCoast,DiffPreload,FinalDrive,GearRatios | carbon false
+Automobilista 2|LMDh: AMS2-klasse LMDh | ui.carlo.src.game_class [AMS2;LMDh] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,Packers,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,TractionControl,EngineMap | carbon true
+Automobilista 2|P1Gen2: AMS2-klasse P1Gen2 | ui.carlo.src.game_class [AMS2;P1Gen2] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,Packers,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,TractionControl,EngineMap | carbon true
+Automobilista 2|P1: AMS2-klasse P1 | ui.carlo.src.game_class [AMS2;P1] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,FrontWing,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPower,DiffCoast,FinalDrive,GearRatios | carbon false
+Automobilista 2|Group C: AMS2-klasse Group C | ui.carlo.src.game_class [AMS2;Group C] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,FrontWing,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPower,DiffCoast,FinalDrive,GearRatios | carbon false
+Automobilista 2|StockCarV8_2024: AMS2-klasse StockCarV8_2024 | ui.carlo.src.game_class [AMS2;StockCarV8_2024] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,RideHeight,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,FinalDrive,GearRatios | carbon false
+Automobilista 2|Group A: AMS2-klasse Group A | ui.carlo.src.game_class [AMS2;Group A] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,RideHeight,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,FinalDrive,GearRatios | carbon false
+Automobilista 2|Carrera Cup: AMS2-klasse Carrera Cup | ui.carlo.src.game_class [AMS2;Carrera Cup] | TyrePressure,Camber,Toe,Springs,AntiRollBar,RideHeight,RearWing,BrakeBias,BrakePressure,Abs | carbon false
+Automobilista 2|super trofeo: AMS2-klasse super trofeo | ui.carlo.src.game_class [AMS2;super trofeo] | TyrePressure,Camber,Toe,Springs,AntiRollBar,RideHeight,RearWing,BrakeBias,BrakePressure,TractionControl,Abs | carbon false
+Automobilista 2|G55Supercup: AMS2-klasse G55Supercup | ui.carlo.src.game_class [AMS2;G55Supercup] | TyrePressure,Camber,Toe,Springs,AntiRollBar,RideHeight,RearWing,BrakeBias,BrakePressure | carbon false
+Automobilista 2|SuperKart: AMS2-klasse SuperKart | ui.carlo.src.game_class [AMS2;SuperKart] | TyrePressure,Camber,Toe,FrontWing,RearWing,FinalDrive | carbon false
+Automobilista 2|Kart125cc: AMS2-klasse Kart125cc | ui.carlo.src.game_class [AMS2;Kart125cc] | TyrePressure,Camber,Toe,FinalDrive | carbon false
+Automobilista 2|Hypercars: AMS2-klasse Hypercars | ui.carlo.src.game_class [AMS2;Hypercars] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,RideHeight,BrakeBias,BrakePressure,FinalDrive,TractionControl,Abs | carbon false
+Automobilista 2|RX: AMS2-klasse RX | ui.carlo.src.game_class [AMS2;RX] | TyrePressure,Springs,AntiRollBar,SlowBump,SlowRebound,RideHeight,BrakeBias,DiffPower,DiffCoast,GearRatios | carbon false
+Automobilista 2|Something new: algemeen (klasse onbekend) | ui.carlo.src.generic_unknown_class [] | TyrePressure,Camber,Toe,Springs,AntiRollBar,RideHeight,BrakeBias | carbon false
+Automobilista 2|: algemeen (klasse onbekend) | ui.carlo.src.generic_unknown_class [] | TyrePressure,Camber,Toe,Springs,AntiRollBar,RideHeight,BrakeBias,TractionControl | carbon false
+Le Mans Ultimate|Hypercar: LMU-klasse Hypercar | ui.carlo.src.game_class [LMU;Hypercar] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,Packers,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,TractionControl,EngineMap | carbon true
+LMU|LMP2 (WEC): LMU-klasse LMP2 | ui.carlo.src.game_class [LMU;LMP2] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,Packers,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,TractionControl | carbon true
+Le Mans Ultimate|LMP3: LMU-klasse LMP3 | ui.carlo.src.game_class [LMU;LMP3] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,Packers,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPower,TractionControl | carbon false
+Le Mans Ultimate|LMGT3: LMU-klasse GT | ui.carlo.src.game_class [LMU;GT] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,Packers,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,TractionControl,Abs | carbon false
+Le Mans Ultimate|Safety: algemeen (LMU-klasse onbekend) | ui.carlo.src.generic_unknown_class [] | TyrePressure,Camber,Toe,Springs,AntiRollBar,RideHeight,BrakeBias | carbon false
+Assetto Corsa|: AC algemeen (geen opgeslagen setup) | ui.carlo.src.ac_generic [] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,RideHeight,FrontWing,RearWing,BrakeBias,BrakePressure,DiffPower,DiffCoast,FinalDrive,TractionControl,Abs | carbon false
+AC|street: AC algemeen (geen opgeslagen setup) | ui.carlo.src.ac_generic [] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,RideHeight,FrontWing,RearWing,BrakeBias,BrakePressure,DiffPower,DiffCoast,FinalDrive,TractionControl,Abs | carbon false
+Assetto Corsa Competizione|GT3: algemeen | ui.carlo.src.generic [] | TyrePressure,Camber,Toe,Springs,AntiRollBar,RideHeight,BrakeBias | carbon false
+Assetto Corsa EVO|: algemeen | ui.carlo.src.generic [] | TyrePressure,Camber,Toe,Springs,AntiRollBar,RideHeight,BrakeBias | carbon false
+RaceRoom Racing Experience|GTR 3: RaceRoom-klasse GTR 3 | ui.carlo.src.game_class [RaceRoom;GTR 3] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,TractionControl,Abs | carbon false
+RaceRoom Racing Experience|FR X-22 Cup: RaceRoom-klasse FR X-22 Cup | ui.carlo.src.game_class [RaceRoom;FR X-22 Cup] | TyrePressure,Camber,Toe,Caster,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,Packers,FrontWing,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPower,DiffCoast,DiffPreload,FinalDrive,GearRatios,EngineBraking | carbon true
+RaceRoom Racing Experience|Porsche 992 GT3 Cup: RaceRoom-klasse Porsche 992 GT3 Cup | ui.carlo.src.game_class [RaceRoom;Porsche 992 GT3 Cup] | TyrePressure,Camber,Toe,Springs,AntiRollBar,RideHeight,BrakeBias,BrakePressure | carbon false
+R3E|DTM 2024: RaceRoom-klasse DTM 2024 | ui.carlo.src.game_class [RaceRoom;DTM 2024] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,TractionControl,Abs | carbon false
+RR|DTM 2016: RaceRoom-klasse DTM 2016 | ui.carlo.src.game_class [RaceRoom;DTM 2016] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,FrontWing,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPower,DiffCoast,DiffPreload,FinalDrive,GearRatios | carbon false
+RaceRoom Racing Experience|DTM 1992: RaceRoom-klasse DTM 1992 | ui.carlo.src.game_class [RaceRoom;DTM 1992] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,RideHeight,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,FinalDrive,GearRatios | carbon false
+RaceRoom Racing Experience|DTM Esports 2022: RaceRoom-klasse DTM Esports 2022 | ui.carlo.src.game_class [RaceRoom;DTM Esports 2022] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,TractionControl,Abs | carbon false
+RaceRoom Racing Experience|Touring Cars Cup: RaceRoom-klasse Touring Cars Cup | ui.carlo.src.game_class [RaceRoom;Touring Cars Cup] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,RideHeight,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,FinalDrive,GearRatios | carbon false
+RaceRoom Racing Experience|WTCR 2022: RaceRoom-klasse WTCR 2022 | ui.carlo.src.game_class [RaceRoom;WTCR 2022] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,RideHeight,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,FinalDrive,GearRatios | carbon false
+RaceRoom Racing Experience|Group C: RaceRoom-klasse Group C | ui.carlo.src.game_class [RaceRoom;Group C] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,FrontWing,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPower,DiffCoast,FinalDrive,GearRatios | carbon false
+RaceRoom Racing Experience|P1: RaceRoom-klasse P1 | ui.carlo.src.game_class [RaceRoom;P1] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,Packers,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,TractionControl,EngineMap | carbon true
+RaceRoom Racing Experience|P2: RaceRoom-klasse P2 | ui.carlo.src.game_class [RaceRoom;P2] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,Packers,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,TractionControl,EngineMap | carbon true
+RaceRoom Racing Experience|P3: algemeen (klasse onbekend) | ui.carlo.src.generic_unknown_class [] | TyrePressure,Camber,Toe,Springs,AntiRollBar,RideHeight,BrakeBias | carbon false
+RaceRoom Racing Experience|Daytona Prototype DPi: RaceRoom-klasse Daytona Prototype DPi | ui.carlo.src.game_class [RaceRoom;Daytona Prototype DPi] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,Packers,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,TractionControl,EngineMap | carbon true
+RaceRoom Racing Experience|GTO Classics: RaceRoom-klasse GTO Classics | ui.carlo.src.game_class [RaceRoom;GTO Classics] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,FrontWing,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPower,DiffCoast,DiffPreload,FinalDrive,GearRatios | carbon false
+RaceRoom Racing Experience|ADAC GT Masters 2021: RaceRoom-klasse ADAC GT Masters 2021 | ui.carlo.src.game_class [RaceRoom;ADAC GT Masters 2021] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,TractionControl,Abs | carbon false
+RaceRoom Racing Experience|GT2: RaceRoom-klasse GT2 | ui.carlo.src.game_class [RaceRoom;GT2] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,TractionControl,Abs | carbon false
+RaceRoom Racing Experience|GTE: RaceRoom-klasse GTE | ui.carlo.src.game_class [RaceRoom;GTE] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,TractionControl,Abs | carbon false
+RaceRoom Racing Experience|KTM GTX: RaceRoom-klasse KTM GTX | ui.carlo.src.game_class [RaceRoom;KTM GTX] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,TractionControl,Abs | carbon false
+RaceRoom Racing Experience|Volkswagen ID. R: RaceRoom-klasse Volkswagen ID. R | ui.carlo.src.game_class [RaceRoom;Volkswagen ID. R] | TyrePressure,Camber,Toe,Springs,AntiRollBar,RideHeight,BrakeBias | carbon false
+RaceRoom Racing Experience|Crosslé 90F: RaceRoom-klasse Crosslé 90F | ui.carlo.src.game_class [RaceRoom;Crosslé 90F] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,RideHeight,BrakeBias,GearRatios | carbon false
+RaceRoom Racing Experience|Tatuus F4: RaceRoom-klasse Tatuus F4 | ui.carlo.src.game_class [RaceRoom;Tatuus F4] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,RideHeight,FrontWing,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPower,DiffCoast,GearRatios | carbon false
+RaceRoom Racing Experience|FR US Cup: RaceRoom-klasse FR US Cup | ui.carlo.src.game_class [RaceRoom;FR US Cup] | TyrePressure,Camber,Toe,Caster,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,Packers,FrontWing,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPower,DiffCoast,DiffPreload,FinalDrive,GearRatios,EngineBraking | carbon true
+RaceRoom Racing Experience|Hypercars: RaceRoom-klasse Hypercars | ui.carlo.src.game_class [RaceRoom;Hypercars] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,RideHeight,BrakeBias,BrakePressure,FinalDrive,TractionControl,Abs | carbon false
+RaceRoom Racing Experience|Mercedes-AMG Motorsport 190E: RaceRoom-klasse Mercedes-AMG Motorsport 190E | ui.carlo.src.game_class [RaceRoom;Mercedes-AMG Motorsport 190E] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,RideHeight,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,FinalDrive,GearRatios | carbon false
+RaceRoom Racing Experience|RaceRoom Esports: RaceRoom-klasse RaceRoom Esports | ui.carlo.src.game_class [RaceRoom;RaceRoom Esports] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,TractionControl,Abs | carbon false
+RaceRoom Racing Experience|Praga R1: RaceRoom-klasse Praga R1 | ui.carlo.src.game_class [RaceRoom;Praga R1] | TyrePressure,Camber,Toe,Springs,AntiRollBar,RideHeight,BrakeBias,BrakePressure | carbon false
+RaceRoom Racing Experience|Hillclimb Icons: RaceRoom-klasse Hillclimb Icons | ui.carlo.src.game_class [RaceRoom;Hillclimb Icons] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,FrontWing,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPower,DiffCoast,DiffPreload,FinalDrive,GearRatios | carbon false
+RaceRoom Racing Experience|Truck Racing: RaceRoom-klasse Truck Racing | ui.carlo.src.game_class [RaceRoom;Truck Racing] | TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,RideHeight,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,FinalDrive,GearRatios | carbon false
+RaceRoom Racing Experience|  : algemeen (klasse onbekend) | ui.carlo.src.generic_unknown_class [] | TyrePressure,Camber,Toe,Springs,AntiRollBar,RideHeight,BrakeBias | carbon false
+RaceRoom Racing Experience|Unheard of: algemeen (klasse onbekend) | ui.carlo.src.generic_unknown_class [] | TyrePressure,Camber,Toe,Springs,AntiRollBar,RideHeight,BrakeBias | carbon false
+BeamNG.drive|: algemeen | ui.carlo.src.generic [] | TyrePressure,Camber,Toe,Springs,AntiRollBar,RideHeight,BrakeBias | carbon false
+Richard Burns Rally|WRC: algemeen | ui.carlo.src.generic [] | TyrePressure,Camber,Toe,Springs,AntiRollBar,RideHeight,BrakeBias,TractionControl,Abs | carbon false
+== overrides file
+{
+  "cars": {
+    "Ginetta G58 Gen2": {
+      "add": [
+        "RearWing"
+      ],
+      "remove": [
+        "TractionControl"
+      ],
+      "compounds": [],
+      "limits": {
+        "Camber:Rear": "AtMax",
+        "Camber:Front": "AtMax"
+      },
+      "options": {
+        "AntiRollBar:Rear": "fixed",
+        "TyrePressure:Front": "adjustable",
+        "Toe:Rear": "adjustable"
+      },
+      "lows": {
+        "TyrePressure:Front": "1.40 bar",
+        "Toe:Rear": "-0.5"
+      },
+      "highs": {
+        "TyrePressure:Front": "2.20 bar"
+      }
+    },
+    "F\u00E9rrari \u003C488\u003E \u0026 \u0027co\u0027": {
+      "add": [],
+      "remove": [],
+      "compounds": [],
+      "limits": {},
+      "options": {
+        "Abs:Both": "adjustable"
+      },
+      "lows": {
+        "Abs:Both": "1"
+      },
+      "highs": {
+        "Abs:Both": "9999999999999999999999999999999999999999"
+      }
+    },
+    "GT3": {
+      "add": [
+        "Abs"
+      ],
+      "remove": [],
+      "compounds": [],
+      "limits": {},
+      "options": {},
+      "lows": {},
+      "highs": {}
+    }
+  }
+}
+== overrides applied
+TyrePressure,Camber,Toe,RearWing,Abs
+Camber:Rear=AtMax Camber:Front=AtMax
+AntiRollBar:Rear=Fixed/Own TyrePressure:Front=Adjustable/Own Toe:Rear=Adjustable/Own
+== options rows
+Automobilista 2: 54 rows, pages ui.setup.page.tyres_brakes_chassis ui.setup.page.suspension ui.setup.page.drivetrain
+  TyrePressure/Front ui.setup.param.tyre_pressure | ui.setup.page.tyres_brakes_chassis | ui.setup.section.tyres
+  TyrePressure/Rear ui.setup.param.tyre_pressure | ui.setup.page.tyres_brakes_chassis | ui.setup.section.tyres
+  BrakePressure/Both ui.setup.param.brake_pressure | ui.setup.page.tyres_brakes_chassis | ui.setup.section.brakes
+  BrakeBias/Both ui.setup.param.brake_bias | ui.setup.page.tyres_brakes_chassis | ui.setup.section.brakes
+  BrakeDucts/Front ui.setup.param.brake_ducts | ui.setup.page.tyres_brakes_chassis | ui.setup.section.brakes
+  BrakeDucts/Rear ui.setup.param.brake_ducts | ui.setup.page.tyres_brakes_chassis | ui.setup.section.brakes
+  FrontWing/Both ui.setup.param.front_downforce | ui.setup.page.tyres_brakes_chassis | ui.setup.section.chassis
+  RearWing/Both ui.setup.param.rear_downforce | ui.setup.page.tyres_brakes_chassis | ui.setup.section.chassis
+  SteeringLock/Both ui.setup.param.steering_lock | ui.setup.page.suspension | 
+  Caster/Both ui.setup.param.caster | ui.setup.page.suspension | 
+  Camber/Front ui.setup.param.camber | ui.setup.page.suspension | 
+  Camber/Rear ui.setup.param.camber | ui.setup.page.suspension | 
+  Toe/Front ui.setup.param.toe | ui.setup.page.suspension | 
+  Toe/Rear ui.setup.param.toe | ui.setup.page.suspension | 
+  RideHeight/Front ui.setup.param.ride_height | ui.setup.page.suspension | 
+  RideHeight/Rear ui.setup.param.ride_height | ui.setup.page.suspension | 
+  Springs/Front ui.setup.param.springs | ui.setup.page.suspension | 
+  Springs/Rear ui.setup.param.springs | ui.setup.page.suspension | 
+  AntiRollBar/Front ui.setup.param.anti_roll_bar | ui.setup.page.suspension | 
+  AntiRollBar/Rear ui.setup.param.anti_roll_bar | ui.setup.page.suspension | 
+  Packers/Front ui.setup.param.bump_stop | ui.setup.page.suspension | 
+  Packers/Rear ui.setup.param.bump_stop | ui.setup.page.suspension | 
+  SlowBump/Front ui.setup.param.slow_bump | ui.setup.page.suspension | ui.setup.section.dampers
+  SlowBump/Rear ui.setup.param.slow_bump | ui.setup.page.suspension | ui.setup.section.dampers
+  SlowRebound/Front ui.setup.param.slow_rebound | ui.setup.page.suspension | ui.setup.section.dampers
+  SlowRebound/Rear ui.setup.param.slow_rebound | ui.setup.page.suspension | ui.setup.section.dampers
+  FastBump/Front ui.setup.param.fast_bump | ui.setup.page.suspension | ui.setup.section.dampers
+  FastBump/Rear ui.setup.param.fast_bump | ui.setup.page.suspension | ui.setup.section.dampers
+  FastRebound/Front ui.setup.param.fast_rebound | ui.setup.page.suspension | ui.setup.section.dampers
+  FastRebound/Rear ui.setup.param.fast_rebound | ui.setup.page.suspension | ui.setup.section.dampers
+  ThirdSpring/Front ui.setup.param.third_spring | ui.setup.page.suspension | ui.setup.section.third_spring
+  ThirdSpring/Rear ui.setup.param.third_spring | ui.setup.page.suspension | ui.setup.section.third_spring
+  ThirdBumpStop/Front ui.setup.param.third_bump_stop | ui.setup.page.suspension | ui.setup.section.third_spring
+  ThirdBumpStop/Rear ui.setup.param.third_bump_stop | ui.setup.page.suspension | ui.setup.section.third_spring
+  ThirdSlowBump/Front ui.setup.param.third_slow_bump | ui.setup.page.suspension | ui.setup.section.third_spring
+  ThirdSlowBump/Rear ui.setup.param.third_slow_bump | ui.setup.page.suspension | ui.setup.section.third_spring
+  ThirdSlowRebound/Front ui.setup.param.third_slow_rebound | ui.setup.page.suspension | ui.setup.section.third_spring
+  ThirdSlowRebound/Rear ui.setup.param.third_slow_rebound | ui.setup.page.suspension | ui.setup.section.third_spring
+  ThirdFastBump/Front ui.setup.param.third_fast_bump | ui.setup.page.suspension | ui.setup.section.third_spring
+  ThirdFastBump/Rear ui.setup.param.third_fast_bump | ui.setup.page.suspension | ui.setup.section.third_spring
+  ThirdFastRebound/Front ui.setup.param.third_fast_rebound | ui.setup.page.suspension | ui.setup.section.third_spring
+  ThirdFastRebound/Rear ui.setup.param.third_fast_rebound | ui.setup.page.suspension | ui.setup.section.third_spring
+  DiffPower/Both ui.setup.param.diff_power | ui.setup.page.drivetrain | ui.setup.section.differential
+  DiffCoast/Both ui.setup.param.diff_coast | ui.setup.page.drivetrain | ui.setup.section.differential
+  DiffPreload/Both ui.setup.param.diff_preload | ui.setup.page.drivetrain | ui.setup.section.differential
+  DiffClutches/Both ui.setup.param.diff_clutches | ui.setup.page.drivetrain | ui.setup.section.differential
+  EngineMap/Both ui.setup.param.fuel_map | ui.setup.page.drivetrain | ui.setup.section.engine
+  BoostPressure/Both ui.setup.param.boost_pressure | ui.setup.page.drivetrain | ui.setup.section.engine
+  Radiator/Both ui.setup.param.radiator | ui.setup.page.drivetrain | ui.setup.section.engine
+  EngineBraking/Both ui.setup.param.engine_braking | ui.setup.page.drivetrain | ui.setup.section.engine
+  TractionControl/Both ui.setup.param.traction_control | ui.setup.page.drivetrain | ui.setup.section.electronics
+  Abs/Both ui.setup.param.abs | ui.setup.page.drivetrain | ui.setup.section.electronics
+  FinalDrive/Both ui.setup.param.final_drive | ui.setup.page.drivetrain | ui.setup.section.gears
+  GearRatios/Both ui.setup.param.gear_ratios | ui.setup.page.drivetrain | ui.setup.section.gears
+RaceRoom Racing Experience: 32 rows, pages ui.setup.page.general ui.setup.page.front ui.setup.page.rear ui.setup.page.electronics ui.setup.page.driveline
+  BrakeBias/Both ui.setup.param.brake_bias | ui.setup.page.general | 
+  BrakePressure/Both ui.setup.param.brake_pressure | ui.setup.page.general | 
+  TyrePressure/Front ui.setup.param.tyre_pressure | ui.setup.page.front | 
+  Camber/Front ui.setup.param.camber | ui.setup.page.front | 
+  Toe/Front ui.setup.param.toe | ui.setup.page.front | 
+  Springs/Front ui.setup.param.springs | ui.setup.page.front | 
+  AntiRollBar/Front ui.setup.param.anti_roll_bar | ui.setup.page.front | 
+  RideHeight/Front ui.setup.param.ride_height | ui.setup.page.front | 
+  SlowBump/Front ui.setup.param.slow_bump | ui.setup.page.front | 
+  SlowRebound/Front ui.setup.param.slow_rebound | ui.setup.page.front | 
+  FastBump/Front ui.setup.param.fast_bump | ui.setup.page.front | 
+  FastRebound/Front ui.setup.param.fast_rebound | ui.setup.page.front | 
+  TyrePressure/Rear ui.setup.param.tyre_pressure | ui.setup.page.rear | 
+  Camber/Rear ui.setup.param.camber | ui.setup.page.rear | 
+  Toe/Rear ui.setup.param.toe | ui.setup.page.rear | 
+  Springs/Rear ui.setup.param.springs | ui.setup.page.rear | 
+  AntiRollBar/Rear ui.setup.param.anti_roll_bar | ui.setup.page.rear | 
+  RideHeight/Rear ui.setup.param.ride_height | ui.setup.page.rear | 
+  SlowBump/Rear ui.setup.param.slow_bump | ui.setup.page.rear | 
+  SlowRebound/Rear ui.setup.param.slow_rebound | ui.setup.page.rear | 
+  FastBump/Rear ui.setup.param.fast_bump | ui.setup.page.rear | 
+  FastRebound/Rear ui.setup.param.fast_rebound | ui.setup.page.rear | 
+  FrontWing/Both ui.setup.param.front_downforce | ui.setup.page.front | 
+  RearWing/Both ui.setup.param.wing_angle | ui.setup.page.rear | 
+  TractionControl/Both ui.setup.param.traction_control | ui.setup.page.electronics | 
+  Abs/Front ui.setup.param.abs | ui.setup.page.electronics | 
+  Abs/Rear ui.setup.param.abs | ui.setup.page.electronics | 
+  EngineBraking/Both ui.setup.param.engine_braking | ui.setup.page.driveline | 
+  EngineMap/Both ui.setup.param.engine_map | ui.setup.page.driveline | 
+  DiffPreload/Both ui.setup.param.diff_preload | ui.setup.page.driveline | 
+  FinalDrive/Both ui.setup.param.final_drive | ui.setup.page.driveline | 
+  GearRatios/Both ui.setup.param.gear_ratios | ui.setup.page.driveline | 
+Le Mans Ultimate: 39 rows, pages ui.setup.page.tyres_alignment ui.setup.page.suspension ui.setup.page.aero_brakes ui.setup.page.drivetrain
+  TyrePressure/Front ui.setup.param.tyre_pressure | ui.setup.page.tyres_alignment | 
+  TyrePressure/Rear ui.setup.param.tyre_pressure | ui.setup.page.tyres_alignment | 
+  Camber/Front ui.setup.param.camber | ui.setup.page.tyres_alignment | 
+  Camber/Rear ui.setup.param.camber | ui.setup.page.tyres_alignment | 
+  Toe/Front ui.setup.param.toe | ui.setup.page.tyres_alignment | 
+  Toe/Rear ui.setup.param.toe | ui.setup.page.tyres_alignment | 
+  Caster/Both ui.setup.param.caster | ui.setup.page.tyres_alignment | 
+  Springs/Front ui.setup.param.springs | ui.setup.page.suspension | 
+  Springs/Rear ui.setup.param.springs | ui.setup.page.suspension | 
+  AntiRollBar/Front ui.setup.param.anti_roll_bar | ui.setup.page.suspension | 
+  AntiRollBar/Rear ui.setup.param.anti_roll_bar | ui.setup.page.suspension | 
+  RideHeight/Front ui.setup.param.ride_height | ui.setup.page.suspension | 
+  RideHeight/Rear ui.setup.param.ride_height | ui.setup.page.suspension | 
+  Packers/Front ui.setup.param.packers | ui.setup.page.suspension | 
+  Packers/Rear ui.setup.param.packers | ui.setup.page.suspension | 
+  SlowBump/Front ui.setup.param.slow_bump | ui.setup.page.suspension | ui.setup.section.dampers
+  SlowBump/Rear ui.setup.param.slow_bump | ui.setup.page.suspension | ui.setup.section.dampers
+  SlowRebound/Front ui.setup.param.slow_rebound | ui.setup.page.suspension | ui.setup.section.dampers
+  SlowRebound/Rear ui.setup.param.slow_rebound | ui.setup.page.suspension | ui.setup.section.dampers
+  FastBump/Front ui.setup.param.fast_bump | ui.setup.page.suspension | ui.setup.section.dampers
+  FastBump/Rear ui.setup.param.fast_bump | ui.setup.page.suspension | ui.setup.section.dampers
+  FastRebound/Front ui.setup.param.fast_rebound | ui.setup.page.suspension | ui.setup.section.dampers
+  FastRebound/Rear ui.setup.param.fast_rebound | ui.setup.page.suspension | ui.setup.section.dampers
+  FrontWing/Both ui.setup.param.front_wing | ui.setup.page.aero_brakes | 
+  RearWing/Both ui.setup.param.rear_wing | ui.setup.page.aero_brakes | 
+  BrakeBias/Both ui.setup.param.brake_bias | ui.setup.page.aero_brakes | 
+  BrakePressure/Both ui.setup.param.brake_pressure | ui.setup.page.aero_brakes | 
+  BrakeDucts/Front ui.setup.param.brake_ducts | ui.setup.page.aero_brakes | 
+  BrakeDucts/Rear ui.setup.param.brake_ducts | ui.setup.page.aero_brakes | 
+  Radiator/Both ui.setup.param.radiator | ui.setup.page.aero_brakes | 
+  DiffPower/Both ui.setup.param.diff_power | ui.setup.page.drivetrain | 
+  DiffCoast/Both ui.setup.param.diff_coast | ui.setup.page.drivetrain | 
+  DiffPreload/Both ui.setup.param.diff_preload | ui.setup.page.drivetrain | 
+  FinalDrive/Both ui.setup.param.final_drive | ui.setup.page.drivetrain | 
+  GearRatios/Both ui.setup.param.gear_ratios | ui.setup.page.drivetrain | 
+  TractionControl/Both ui.setup.param.traction_control | ui.setup.page.drivetrain | 
+  Abs/Both ui.setup.param.abs | ui.setup.page.drivetrain | 
+  EngineBraking/Both ui.setup.param.engine_braking | ui.setup.page.drivetrain | 
+  EngineMap/Both ui.setup.param.engine_map | ui.setup.page.drivetrain | 
+== grip envelope
+a: Slow 0 NaN NaN | Medium 6 17.306393 0.033992767 | Fast 6 16.344925 0.032104492 | Braking 6 14.421993 0.028326988
+more: Slow 0 NaN NaN | Medium 6 18.188751 0.04903412 | Fast 6 16.360254 0.04410553 | Braking 6 14.435518 0.03891611
+noisy a: Slow 0 NaN NaN | Medium 6 17.156809 0.49380493 | Fast 6 16.203651 0.4663701 | Braking 6 14.29734 0.4115038
+short: Slow 0 NaN NaN | Medium 3 17.27343 0.029081345 | Fast 3 16.313793 0.027463913 | Braking 3 14.394524 0.02423191
+more: unclear 3.0106084 [Medium 5.0984545 2.0169373]
+little: unclear 3.0111864 []
+same: unclear 3.008692 []
+noisy: unclear 4.445584 []
+brakes, corners only: unclear 2.0094457 []
+brakes: unclear 3.006857 [Braking 9.833404 3.006857]
+short: unclear NaN []
+all better: unclear 3.0157142 [Braking 30.181643 3.0157142; Medium 20.167665 2.0208452; Fast 10.153711 2.0184042]
+all worse: unclear 3.0092824 [Braking -23.184256 3.0092824; Medium -16.78294 2.0144584; Fast -9.217766 2.0151799]
+== tyre grip stats
+camber recht -3.5/-3.4/-2.2/-2.1, belaste wiel in de bocht voor -0.8 achter -0.5; slip midden bocht voor 5.0 achter 3.0
+camber recht -/-/-/-, belaste wiel in de bocht voor - achter -; slip midden bocht voor - achter - (geen belasting) (geen camber)
+camber recht -/-/-/-, belaste wiel in de bocht voor - achter -; slip midden bocht voor 2.2 achter 1.2 (geen belasting) (geen camber)
+== grip channels
+ACC / GT3: slip angle straight FL 0.1 FR 0.1 RL 0.1 RR 0.1, corners FL 4.0/4.0 FR 4.0/4.0 RL 3.0/3.0 RR 3.0/3.0 (size median/95%); load all zeros (not filled by the game); not read: camber, aligning torque, steering torque, slip speed, grip, lateral stiffness
+Automobilista 2 / GT3: slip speed all zeros (not filled by the game); grip all zeros (not filled by the game); lateral stiffness all zeros (not filled by the game); not read: slip angle, load, camber, aligning torque, steering torque
+LMU / GT3: steering torque straight - Nm, corners 9.0/9.0 Nm (size median/95%); not read: slip angle, load, camber, aligning torque, slip speed, grip, lateral stiffness
+Le Mans Ultimate / GT3: slip angle straight FL 2.9 FR -4.0 RL 1.7 RR -2.3, corners FL 2.9/3.2 FR 4.0/4.5 RL 1.7/1.9 RR 2.3/2.6 (size median/95%); load straight FL 4600 FR 4025 RL 5175 RR 4830 N, corners FL 4000..5200 FR 3500..4550 RL 4500..5850 RR 4200..5460 N (5-95%); camber straight FL -4.0 FR -3.7 RL -2.3 RR -2.0 deg, corners FL -4.5..-3.5 FR -4.2..-3.2 RL -2.6..-2.0 RR -2.3..-1.8 deg (5-95%); aligning torque straight FL 14.4 FR -12.6 RL 0.0 RR 0.0 Nm, corners FL 14.4/16.2 FR 12.6/14.3 RL 0.0/0.0 RR 0.0/0.0 Nm (size median/95%); steering torque straight 4.9 Nm, corners 5.3/8.1 Nm (size median/95%); slip speed straight FL 0.14 FR 0.29 RL - RR 0.50 m/s, corners FL 0.14/0.16 FR 0.29/0.32 RL - RR 0.50/0.50 m/s (size median/95%); grip straight FL 1.25 FR 1.72 RL 1.00 RR 0.75, corners FL 1.25..1.25 FR 1.50..1.95 RL 1.00..1.00 RR 0.75..0.75 (5-95%); lateral stiffness straight FL 115000 FR 90000 RL 0 RR 85000, corners FL 100000..130000 FR 90000..90000 RL 0..0 RR 85000..85000 (5-95%)
+== heat colours
+tyre slick: 333333 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3f84d7 50c850 50c850 50c850 50c850 50c850 50c850 50c850 e9be25 efb122 f4a41f fa971c e63946 e63946 e63946 e63946 e63946 e63946
+tyre road: 333333 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3e83d8 47a790 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 e9be25 efb122 f4a41f fa971c e63946 e63946 e63946 e63946 e63946 e63946
+tyre formula: 333333 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3d7ce6 4bb770 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 eabc25 f3a820 fb941c e63946 e63946 e63946
+brake steel rear false: 333333 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3f85d4 4396b3 47a792 4bb770 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 e6c727 ecb824 f2a920 f89a1d e63946 e63946 e63946 e63946 e63946 e63946 e63946 e63946 e63946 e63946 e63946
+brake steel rear true: 333333 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3f85d4 4396b3 47a792 4bb770 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 e6c727 ecb824 f2a920 f89a1d e63946 e63946 e63946 e63946 e63946 e63946 e63946 e63946 e63946 e63946 e63946 e63946 e63946
+brake carbon rear false: 333333 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3f85d4 4396b3 47a792 4bb770 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 e6c727 ecb824 f2a920 f89a1d e63946 e63946 e63946 e63946 e63946
+brake carbon rear true: 333333 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3f85d4 4396b3 47a792 4bb770 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 e6c727 ecb824 f2a920 f89a1d e63946 e63946 e63946 e63946 e63946 e63946 e63946
+brake game rear false: 333333 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3f85d4 4396b3 47a792 4bb770 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 e6c727 eabd25 eeb323 f2a920 f69f1e fa951c e63946 e63946 e63946 e63946 e63946 e63946 e63946 e63946 e63946
+brake game rear true: 333333 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3c78f0 3f85d4 4396b3 47a792 4bb770 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 50c850 e6c727 eabd25 eeb323 f2a920 f69f1e fa951c e63946 e63946 e63946 e63946 e63946 e63946 e63946 e63946 e63946 e63946 e63946
+== stint data
+clean: seconds 370.95 laps 6 max 75 full 130.95001 fraction 0.35301256
+  tyres true flat false avg 86.98256 86.98256 86.98256 86.98256 | inner 89.98256 89.98256 89.98256 89.98256 | centre 87.48256 87.48256 87.48256 87.48256 | outer 83.98256 83.98256 83.98256 83.98256
+  brakes 6 peaks 737 737 657 657
+  ride low 0 0 min 4.5 6.5 at speed 4.5 6.5 | front  | rear 
+  engine water 92 92 limiter 0 top 6 of 6 rpm 0.862375
+  wheels true braking 30 lock 0 0 power 146.00002 spin 0
+  corners 11.700024 72 42 | counter 0 0 0 | fast 0 0 0 | slow 0 0 0 | fast share 0.86873513
+  rain 0 bias 0.56 wings 3 7 tc 4 abs 2 grip 0 NaN 5 15.4973755 5 8.5 5 17.547363 | camber recht -3.2/-3.0/-1.8/-2.0, belaste wiel in de bocht voor -3.1 achter -1.8; slip midden bocht voor 1.6 achter 2.2
+troubled: seconds 370.95 laps 6 max 75 full 130.95001 fraction 0.35301256
+  tyres true flat false avg 97.0016 97.0016 85.0016 85.0016 | inner 105.0016 105.0016 85.2516 85.2516 | centre 97.5016 97.5016 92.0016 92.0016 | outer 89.0016 89.0016 84.7516 84.7516
+  brakes 6 peaks 917 917 877 877
+  ride low 28.29991 3.6000233 min 0.1 0.2 at speed 4.298869 6.4486756 | front 9.000016@1050.0001 3.1499815@525 2.6999855@2525 2.6999855@3025 2.6999855@3525 2.6999836@1525 2.6999836@2025 2.6499887@25 | rear 3.6000233@1025
+  engine water 115.99951 111.98208 limiter 130.95001 top 6 of 6 rpm 0.99375
+  wheels true braking 30 lock 10 0 power 146.00002 spin 8.75
+  corners 11.700024 72 42 | counter 0 0.2104203 0.18571618 | fast 0 0 0.19307117 | slow 0 0.2104203 0.16666856 | fast share 0.2959428
+  rain 0 bias 0.56 wings 3 7 tc -1 abs 2 grip 0 NaN 5 15.569885 5 8.5 5 17.563477 | 
+wet: seconds 250.95 laps 4 max 75 full 90.95 fraction 0.3624228
+  tyres true flat true avg 59.016476 59.016476 59.016476 59.016476 | inner 59.141476 59.141476 59.141476 59.141476 | centre 59.516476 59.516476 59.516476 59.516476 | outer 58.891476 58.891476 58.891476 58.891476
+  brakes 4 peaks 477 477 477 477
+  ride low 0 0 min 4.5 6.5 at speed 4.5 6.5 | front  | rear 
+  engine water 70.99985 68.53256 limiter 0 top 6 of 6 rpm 0.862375
+  wheels true braking 18 lock 0 0 power 92 spin 0
+  corners 7.799999 48 28 | counter 0 0 0 | fast 0 0 0 | slow 0 0 0 | fast share 0.29594266
+  rain 0.50130236 bias 0.56 wings 3 7 tc -1 abs 2 grip 0 NaN 3 15.64093 3 8.5 3 17.6427 | 
+rear: seconds 310.95 laps 5 max 75 full 110.95001 fraction 0.3568098
+  tyres true flat false avg 80.996735 80.996735 91.996735 91.996735 | inner 84.496735 84.496735 95.496735 95.496735 | centre 74.496735 74.496735 92.496735 92.496735 | outer 77.496735 77.496735 88.496735 88.496735
+  brakes 5 peaks 777 777 967 967
+  ride low 0 12.5 min 4.5 0.25 at speed 4.5 6.5 | front  | rear 12.5@2215
+  engine water 92 92 limiter 0 top 6 of 6 rpm 0.825
+  wheels true braking 24 lock 0 9.600403 power 119.000015 spin 0
+  corners 9.750011 60 35 | counter 0 0 0 | fast 0 0 0 | slow 0 0 0 | fast share 0.29594278
+  rain 0 bias 0.56 wings 3 7 tc -1 abs 2 grip 0 NaN 4 15.5937805 4 8.5 4 17.62384 | 
+short: seconds 14.95 laps 0 max 69.95 full 14.95 fraction 1
+  tyres false flat false avg 0 0 0 0 | inner 0 0 0 0 | centre 0 0 0 0 | outer 0 0 0 0
+  brakes 0 peaks 0 0 0 0
+  ride low 0.8499998 0 min 0.1 6.5 at speed 4.3749166 6.5 | front 0.4499998@525 0.4@25 | rear 
+  engine water 115.99487 112.01301 limiter 14.95 top 6 of 6 rpm 0.99375
+  wheels false braking 0 lock 0 0 power 0 spin 0
+  corners 0 0 0 | counter 0 0 0 | fast 0 0 0 | slow 0 0 0 | fast share 0
+  rain 0 bias 0.56 wings 3 7 tc -1 abs 2 grip 0 NaN 0 NaN 0 NaN 0 NaN | 
+== setup advice
+clean | Automobilista 2 GT3 | Spa-Francorchamps | need High: wet false laps 6 enough true car 'AMS2-klasse GT3' not adjustable [TopGearLong] checks [Tyres 87.48256 83.98256 89.98256; Brakes 737 657 0; Balance 0 0 0]
+clean | Automobilista 2 GT3 | Autodromo Nazionale Monza | need Low: wet false laps 6 enough true car 'AMS2-klasse GT3' not adjustable [TopGearLong] checks [Tyres 87.48256 83.98256 89.98256; Brakes 737 657 0; Balance 0 0 0]
+clean | Automobilista 2 GT3 | Circuit Zandvoort | need High: wet false laps 6 enough true car 'AMS2-klasse GT3' not adjustable [TopGearLong] checks [Tyres 87.48256 83.98256 89.98256; Brakes 737 657 0; Balance 0 0 0]
+clean | Automobilista 2 F-Ultimate_Gen2 | Spa-Francorchamps | need High: wet false laps 6 enough true car 'AMS2-klasse F-Ultimate_Gen2' not adjustable [] checks [Tyres 87.48256 83.98256 89.98256; Brakes 737 657 0; Balance 0 0 0]
+  GearRatios Both Down because TopGearLong 86.2375 severity 1 current - verified false spots []
+clean | Automobilista 2 F-Ultimate_Gen2 | Autodromo Nazionale Monza | need Low: wet false laps 6 enough true car 'AMS2-klasse F-Ultimate_Gen2' not adjustable [] checks [Tyres 87.48256 83.98256 89.98256; Brakes 737 657 0; Balance 0 0 0]
+  GearRatios Both Down because TopGearLong 86.2375 severity 1 current - verified false spots []
+clean | Automobilista 2 F-Ultimate_Gen2 | Circuit Zandvoort | need High: wet false laps 6 enough true car 'AMS2-klasse F-Ultimate_Gen2' not adjustable [] checks [Tyres 87.48256 83.98256 89.98256; Brakes 737 657 0; Balance 0 0 0]
+  GearRatios Both Down because TopGearLong 86.2375 severity 1 current - verified false spots []
+clean | Automobilista 2 F-Vee | Spa-Francorchamps | need High: wet false laps 6 enough true car 'AMS2-klasse F-Vee' not adjustable [TopGearLong] checks [Tyres 87.48256 83.98256 89.98256; Brakes 737 657 0; Balance 0 0 0]
+clean | Automobilista 2 F-Vee | Autodromo Nazionale Monza | need Low: wet false laps 6 enough true car 'AMS2-klasse F-Vee' not adjustable [TopGearLong] checks [Tyres 87.48256 83.98256 89.98256; Brakes 737 657 0; Balance 0 0 0]
+clean | Automobilista 2 F-Vee | Circuit Zandvoort | need High: wet false laps 6 enough true car 'AMS2-klasse F-Vee' not adjustable [TopGearLong] checks [Tyres 87.48256 83.98256 89.98256; Brakes 737 657 0; Balance 0 0 0]
+clean | Le Mans Ultimate Hypercar | Spa-Francorchamps | need High: wet false laps 6 enough true car 'LMU-klasse Hypercar' not adjustable [TopGearLong] checks [Tyres 87.48256 83.98256 89.98256; Brakes 737 657 0; Balance 0 0 0]
+clean | Le Mans Ultimate Hypercar | Autodromo Nazionale Monza | need Low: wet false laps 6 enough true car 'LMU-klasse Hypercar' not adjustable [TopGearLong] checks [Tyres 87.48256 83.98256 89.98256; Brakes 737 657 0; Balance 0 0 0]
+clean | Le Mans Ultimate Hypercar | Circuit Zandvoort | need High: wet false laps 6 enough true car 'LMU-klasse Hypercar' not adjustable [TopGearLong] checks [Tyres 87.48256 83.98256 89.98256; Brakes 737 657 0; Balance 0 0 0]
+clean | Assetto Corsa  | Spa-Francorchamps | need High: wet false laps 6 enough true car 'AC algemeen (geen opgeslagen setup)' not adjustable [] checks [Tyres 87.48256 83.98256 89.98256; Brakes 737 657 0; Balance 0 0 0]
+  FinalDrive Both Down because TopGearLong 86.2375 severity 1 current - verified false spots []
+clean | Assetto Corsa  | Autodromo Nazionale Monza | need Low: wet false laps 6 enough true car 'AC algemeen (geen opgeslagen setup)' not adjustable [] checks [Tyres 87.48256 83.98256 89.98256; Brakes 737 657 0; Balance 0 0 0]
+  FinalDrive Both Down because TopGearLong 86.2375 severity 1 current - verified false spots []
+clean | Assetto Corsa  | Circuit Zandvoort | need High: wet false laps 6 enough true car 'AC algemeen (geen opgeslagen setup)' not adjustable [] checks [Tyres 87.48256 83.98256 89.98256; Brakes 737 657 0; Balance 0 0 0]
+  FinalDrive Both Down because TopGearLong 86.2375 severity 1 current - verified false spots []
+troubled | Automobilista 2 GT3 | Spa-Francorchamps | need High: wet false laps 6 enough true car 'AMS2-klasse GT3' not adjustable [OnLimiter] checks []
+  BrakeBias Both Down because FrontLocking 33.333336 severity 3 current - verified false spots []
+  TractionControl Both Up because ExitWheelspin 5.99315 severity 2 current - verified false spots []
+  AntiRollBar Rear Down because MidOversteer 21.04203 severity 2 current - verified false spots []
+  RideHeight Front Up because Bottoming 7.629036 severity 2 current - verified false spots [1050.0001 525 2525]
+  Radiator Both Up because EngineHot 115.99951 severity 2 current - verified false spots []
+  Camber Front Down because CamberTooMuch 16 severity 1 current - verified false spots []
+  TyrePressure Rear Down because PressureHigh 7 severity 1 current - verified false spots []
+  Camber Rear Up because CamberTooLittle 0.5 severity 1 current - verified false spots []
+  BrakeDucts Front Up because BrakesHot 917 severity 1 current - verified false spots []
+  BrakeDucts Rear Up because BrakesHot 877 severity 1 current - verified false spots []
+  Springs Rear Up because Bottoming 0.9704875 severity 1 current - verified false spots [1025]
+troubled | Automobilista 2 GT3 | Autodromo Nazionale Monza | need Low: wet false laps 6 enough true car 'AMS2-klasse GT3' not adjustable [OnLimiter] checks []
+  BrakeBias Both Down because FrontLocking 33.333336 severity 3 current - verified false spots []
+  TractionControl Both Up because ExitWheelspin 5.99315 severity 2 current - verified false spots []
+  AntiRollBar Rear Down because MidOversteer 21.04203 severity 2 current - verified false spots []
+  RideHeight Front Up because Bottoming 7.629036 severity 2 current - verified false spots [1050.0001 525 2525]
+  Radiator Both Up because EngineHot 115.99951 severity 2 current - verified false spots []
+  Camber Front Down because CamberTooMuch 16 severity 1 current - verified false spots []
+  TyrePressure Rear Down because PressureHigh 7 severity 1 current - verified false spots []
+  Camber Rear Up because CamberTooLittle 0.5 severity 1 current - verified false spots []
+  BrakeDucts Front Up because BrakesHot 917 severity 1 current - verified false spots []
+  BrakeDucts Rear Up because BrakesHot 877 severity 1 current - verified false spots []
+  Springs Rear Up because Bottoming 0.9704875 severity 1 current - verified false spots [1025]
+troubled | Automobilista 2 GT3 | Circuit Zandvoort | need High: wet false laps 6 enough true car 'AMS2-klasse GT3' not adjustable [OnLimiter] checks []
+  BrakeBias Both Down because FrontLocking 33.333336 severity 3 current - verified false spots []
+  TractionControl Both Up because ExitWheelspin 5.99315 severity 2 current - verified false spots []
+  AntiRollBar Rear Down because MidOversteer 21.04203 severity 2 current - verified false spots []
+  RideHeight Front Up because Bottoming 7.629036 severity 2 current - verified false spots [1050.0001 525 2525]
+  Radiator Both Up because EngineHot 115.99951 severity 2 current - verified false spots []
+  Camber Front Down because CamberTooMuch 16 severity 1 current - verified false spots []
+  TyrePressure Rear Down because PressureHigh 7 severity 1 current - verified false spots []
+  Camber Rear Up because CamberTooLittle 0.5 severity 1 current - verified false spots []
+  BrakeDucts Front Up because BrakesHot 917 severity 1 current - verified false spots []
+  BrakeDucts Rear Up because BrakesHot 877 severity 1 current - verified false spots []
+  Springs Rear Up because Bottoming 0.9704875 severity 1 current - verified false spots [1025]
+troubled | Automobilista 2 F-Ultimate_Gen2 | Spa-Francorchamps | need High: wet false laps 6 enough true car 'AMS2-klasse F-Ultimate_Gen2' not adjustable [] checks []
+  BrakeBias Both Down because FrontLocking 33.333336 severity 3 current - verified false spots []
+  AntiRollBar Rear Down because ExitWheelspin 5.99315 severity 2 current - verified false spots []
+  DiffPower Both Down because ExitOversteer 18.571619 severity 2 current - verified false spots []
+  RideHeight Front Up because Bottoming 7.629036 severity 2 current - verified false spots [1050.0001 525 2525]
+  Radiator Both Up because EngineHot 115.99951 severity 2 current - verified false spots []
+  Camber Front Down because CamberTooMuch 16 severity 1 current - verified false spots []
+  TyrePressure Rear Down because PressureHigh 7 severity 1 current - verified false spots []
+  Camber Rear Up because CamberTooLittle 0.5 severity 1 current - verified false spots []
+  Packers Rear Up because Bottoming 0.9704875 severity 1 current - verified false spots [1025]
+  FinalDrive Both Up because OnLimiter 21.825003 severity 1 current - verified false spots []
+troubled | Automobilista 2 F-Ultimate_Gen2 | Autodromo Nazionale Monza | need Low: wet false laps 6 enough true car 'AMS2-klasse F-Ultimate_Gen2' not adjustable [] checks []
+  BrakeBias Both Down because FrontLocking 33.333336 severity 3 current - verified false spots []
+  AntiRollBar Rear Down because ExitWheelspin 5.99315 severity 2 current - verified false spots []
+  DiffPower Both Down because ExitOversteer 18.571619 severity 2 current - verified false spots []
+  RideHeight Front Up because Bottoming 7.629036 severity 2 current - verified false spots [1050.0001 525 2525]
+  Radiator Both Up because EngineHot 115.99951 severity 2 current - verified false spots []
+  Camber Front Down because CamberTooMuch 16 severity 1 current - verified false spots []
+  TyrePressure Rear Down because PressureHigh 7 severity 1 current - verified false spots []
+  Camber Rear Up because CamberTooLittle 0.5 severity 1 current - verified false spots []
+  Packers Rear Up because Bottoming 0.9704875 severity 1 current - verified false spots [1025]
+  FinalDrive Both Up because OnLimiter 21.825003 severity 1 current - verified false spots []
+troubled | Automobilista 2 F-Ultimate_Gen2 | Circuit Zandvoort | need High: wet false laps 6 enough true car 'AMS2-klasse F-Ultimate_Gen2' not adjustable [] checks []
+  BrakeBias Both Down because FrontLocking 33.333336 severity 3 current - verified false spots []
+  AntiRollBar Rear Down because ExitWheelspin 5.99315 severity 2 current - verified false spots []
+  DiffPower Both Down because ExitOversteer 18.571619 severity 2 current - verified false spots []
+  RideHeight Front Up because Bottoming 7.629036 severity 2 current - verified false spots [1050.0001 525 2525]
+  Radiator Both Up because EngineHot 115.99951 severity 2 current - verified false spots []
+  Camber Front Down because CamberTooMuch 16 severity 1 current - verified false spots []
+  TyrePressure Rear Down because PressureHigh 7 severity 1 current - verified false spots []
+  Camber Rear Up because CamberTooLittle 0.5 severity 1 current - verified false spots []
+  Packers Rear Up because Bottoming 0.9704875 severity 1 current - verified false spots [1025]
+  FinalDrive Both Up because OnLimiter 21.825003 severity 1 current - verified false spots []
+troubled | Automobilista 2 F-Vee | Spa-Francorchamps | need High: wet false laps 6 enough true car 'AMS2-klasse F-Vee' not adjustable [ExitWheelspin,MidOversteer,ExitOversteer,EngineHot,BrakesHot,BrakesHot,OnLimiter] checks []
+  BrakeBias Both Down because FrontLocking 33.333336 severity 3 current - verified false spots []
+  RideHeight Front Up because Bottoming 7.629036 severity 2 current - verified false spots [1050.0001 525 2525]
+  Camber Front Down because CamberTooMuch 16 severity 1 current - verified false spots []
+  TyrePressure Rear Down because PressureHigh 7 severity 1 current - verified false spots []
+  Camber Rear Up because CamberTooLittle 0.5 severity 1 current - verified false spots []
+  RideHeight Rear Up because Bottoming 0.9704875 severity 1 current - verified false spots [1025]
+troubled | Automobilista 2 F-Vee | Autodromo Nazionale Monza | need Low: wet false laps 6 enough true car 'AMS2-klasse F-Vee' not adjustable [ExitWheelspin,MidOversteer,ExitOversteer,EngineHot,BrakesHot,BrakesHot,OnLimiter] checks []
+  BrakeBias Both Down because FrontLocking 33.333336 severity 3 current - verified false spots []
+  RideHeight Front Up because Bottoming 7.629036 severity 2 current - verified false spots [1050.0001 525 2525]
+  Camber Front Down because CamberTooMuch 16 severity 1 current - verified false spots []
+  TyrePressure Rear Down because PressureHigh 7 severity 1 current - verified false spots []
+  Camber Rear Up because CamberTooLittle 0.5 severity 1 current - verified false spots []
+  RideHeight Rear Up because Bottoming 0.9704875 severity 1 current - verified false spots [1025]
+troubled | Automobilista 2 F-Vee | Circuit Zandvoort | need High: wet false laps 6 enough true car 'AMS2-klasse F-Vee' not adjustable [ExitWheelspin,MidOversteer,ExitOversteer,EngineHot,BrakesHot,BrakesHot,OnLimiter] checks []
+  BrakeBias Both Down because FrontLocking 33.333336 severity 3 current - verified false spots []
+  RideHeight Front Up because Bottoming 7.629036 severity 2 current - verified false spots [1050.0001 525 2525]
+  Camber Front Down because CamberTooMuch 16 severity 1 current - verified false spots []
+  TyrePressure Rear Down because PressureHigh 7 severity 1 current - verified false spots []
+  Camber Rear Up because CamberTooLittle 0.5 severity 1 current - verified false spots []
+  RideHeight Rear Up because Bottoming 0.9704875 severity 1 current - verified false spots [1025]
+troubled | Le Mans Ultimate Hypercar | Spa-Francorchamps | need High: wet false laps 6 enough true car 'LMU-klasse Hypercar' not adjustable [OnLimiter] checks []
+  BrakeBias Both Down because FrontLocking 33.333336 severity 3 current - verified false spots []
+  TractionControl Both Up because ExitWheelspin 5.99315 severity 2 current - verified false spots []
+  AntiRollBar Rear Down because MidOversteer 21.04203 severity 2 current - verified false spots []
+  RideHeight Front Up because Bottoming 7.629036 severity 2 current - verified false spots [1050.0001 525 2525]
+  Radiator Both Up because EngineHot 115.99951 severity 2 current - verified false spots []
+  Camber Front Down because CamberTooMuch 16 severity 1 current - verified false spots []
+  TyrePressure Rear Down because PressureHigh 7 severity 1 current - verified false spots []
+  Camber Rear Up because CamberTooLittle 0.5 severity 1 current - verified false spots []
+  Packers Rear Up because Bottoming 0.9704875 severity 1 current - verified false spots [1025]
+troubled | Le Mans Ultimate Hypercar | Autodromo Nazionale Monza | need Low: wet false laps 6 enough true car 'LMU-klasse Hypercar' not adjustable [OnLimiter] checks []
+  BrakeBias Both Down because FrontLocking 33.333336 severity 3 current - verified false spots []
+  TractionControl Both Up because ExitWheelspin 5.99315 severity 2 current - verified false spots []
+  AntiRollBar Rear Down because MidOversteer 21.04203 severity 2 current - verified false spots []
+  RideHeight Front Up because Bottoming 7.629036 severity 2 current - verified false spots [1050.0001 525 2525]
+  Radiator Both Up because EngineHot 115.99951 severity 2 current - verified false spots []
+  Camber Front Down because CamberTooMuch 16 severity 1 current - verified false spots []
+  TyrePressure Rear Down because PressureHigh 7 severity 1 current - verified false spots []
+  Camber Rear Up because CamberTooLittle 0.5 severity 1 current - verified false spots []
+  Packers Rear Up because Bottoming 0.9704875 severity 1 current - verified false spots [1025]
+troubled | Le Mans Ultimate Hypercar | Circuit Zandvoort | need High: wet false laps 6 enough true car 'LMU-klasse Hypercar' not adjustable [OnLimiter] checks []
+  BrakeBias Both Down because FrontLocking 33.333336 severity 3 current - verified false spots []
+  TractionControl Both Up because ExitWheelspin 5.99315 severity 2 current - verified false spots []
+  AntiRollBar Rear Down because MidOversteer 21.04203 severity 2 current - verified false spots []
+  RideHeight Front Up because Bottoming 7.629036 severity 2 current - verified false spots [1050.0001 525 2525]
+  Radiator Both Up because EngineHot 115.99951 severity 2 current - verified false spots []
+  Camber Front Down because CamberTooMuch 16 severity 1 current - verified false spots []
+  TyrePressure Rear Down because PressureHigh 7 severity 1 current - verified false spots []
+  Camber Rear Up because CamberTooLittle 0.5 severity 1 current - verified false spots []
+  Packers Rear Up because Bottoming 0.9704875 severity 1 current - verified false spots [1025]
+troubled | Assetto Corsa  | Spa-Francorchamps | need High: wet false laps 6 enough true car 'AC algemeen (geen opgeslagen setup)' not adjustable [EngineHot,BrakesHot,BrakesHot] checks []
+  BrakeBias Both Down because FrontLocking 33.333336 severity 3 current - verified false spots []
+  TractionControl Both Up because ExitWheelspin 5.99315 severity 2 current - verified false spots []
+  AntiRollBar Rear Down because MidOversteer 21.04203 severity 2 current - verified false spots []
+  RideHeight Front Up because Bottoming 7.629036 severity 2 current - verified false spots [1050.0001 525 2525]
+  Camber Front Down because CamberTooMuch 16 severity 1 current - verified false spots []
+  TyrePressure Rear Down because PressureHigh 7 severity 1 current - verified false spots []
+  Camber Rear Up because CamberTooLittle 0.5 severity 1 current - verified false spots []
+  Springs Rear Up because Bottoming 0.9704875 severity 1 current - verified false spots [1025]
+  FinalDrive Both Up because OnLimiter 21.825003 severity 1 current - verified false spots []
+troubled | Assetto Corsa  | Autodromo Nazionale Monza | need Low: wet false laps 6 enough true car 'AC algemeen (geen opgeslagen setup)' not adjustable [EngineHot,BrakesHot,BrakesHot] checks []
+  BrakeBias Both Down because FrontLocking 33.333336 severity 3 current - verified false spots []
+  TractionControl Both Up because ExitWheelspin 5.99315 severity 2 current - verified false spots []
+  AntiRollBar Rear Down because MidOversteer 21.04203 severity 2 current - verified false spots []
+  RideHeight Front Up because Bottoming 7.629036 severity 2 current - verified false spots [1050.0001 525 2525]
+  Camber Front Down because CamberTooMuch 16 severity 1 current - verified false spots []
+  TyrePressure Rear Down because PressureHigh 7 severity 1 current - verified false spots []
+  Camber Rear Up because CamberTooLittle 0.5 severity 1 current - verified false spots []
+  Springs Rear Up because Bottoming 0.9704875 severity 1 current - verified false spots [1025]
+  FinalDrive Both Up because OnLimiter 21.825003 severity 1 current - verified false spots []
+troubled | Assetto Corsa  | Circuit Zandvoort | need High: wet false laps 6 enough true car 'AC algemeen (geen opgeslagen setup)' not adjustable [EngineHot,BrakesHot,BrakesHot] checks []
+  BrakeBias Both Down because FrontLocking 33.333336 severity 3 current - verified false spots []
+  TractionControl Both Up because ExitWheelspin 5.99315 severity 2 current - verified false spots []
+  AntiRollBar Rear Down because MidOversteer 21.04203 severity 2 current - verified false spots []
+  RideHeight Front Up because Bottoming 7.629036 severity 2 current - verified false spots [1050.0001 525 2525]
+  Camber Front Down because CamberTooMuch 16 severity 1 current - verified false spots []
+  TyrePressure Rear Down because PressureHigh 7 severity 1 current - verified false spots []
+  Camber Rear Up because CamberTooLittle 0.5 severity 1 current - verified false spots []
+  Springs Rear Up because Bottoming 0.9704875 severity 1 current - verified false spots [1025]
+  FinalDrive Both Up because OnLimiter 21.825003 severity 1 current - verified false spots []
+wet | Automobilista 2 GT3 | Spa-Francorchamps | need High: wet true laps 4 enough true car 'AMS2-klasse GT3' not adjustable [TopGearLong] checks [Brakes 477 477 0; Balance 0 0 0]
+  AntiRollBar Both Down because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RideHeight Both Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RearWing Rear Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  Radiator Both Down because EngineCold 68.53256 severity 1 current - verified false spots []
+wet | Automobilista 2 GT3 | Autodromo Nazionale Monza | need Low: wet true laps 4 enough true car 'AMS2-klasse GT3' not adjustable [TopGearLong] checks [Brakes 477 477 0; Balance 0 0 0]
+  AntiRollBar Both Down because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RideHeight Both Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RearWing Rear Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  Radiator Both Down because EngineCold 68.53256 severity 1 current - verified false spots []
+wet | Automobilista 2 GT3 | Circuit Zandvoort | need High: wet true laps 4 enough true car 'AMS2-klasse GT3' not adjustable [TopGearLong] checks [Brakes 477 477 0; Balance 0 0 0]
+  AntiRollBar Both Down because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RideHeight Both Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RearWing Rear Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  Radiator Both Down because EngineCold 68.53256 severity 1 current - verified false spots []
+wet | Automobilista 2 F-Ultimate_Gen2 | Spa-Francorchamps | need High: wet true laps 4 enough true car 'AMS2-klasse F-Ultimate_Gen2' not adjustable [] checks [Brakes 477 477 0; Balance 0 0 0]
+  AntiRollBar Both Down because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RideHeight Both Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RearWing Rear Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  Radiator Both Down because EngineCold 68.53256 severity 1 current - verified false spots []
+  GearRatios Both Down because TopGearLong 86.2375 severity 1 current - verified false spots []
+wet | Automobilista 2 F-Ultimate_Gen2 | Autodromo Nazionale Monza | need Low: wet true laps 4 enough true car 'AMS2-klasse F-Ultimate_Gen2' not adjustable [] checks [Brakes 477 477 0; Balance 0 0 0]
+  AntiRollBar Both Down because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RideHeight Both Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RearWing Rear Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  Radiator Both Down because EngineCold 68.53256 severity 1 current - verified false spots []
+  GearRatios Both Down because TopGearLong 86.2375 severity 1 current - verified false spots []
+wet | Automobilista 2 F-Ultimate_Gen2 | Circuit Zandvoort | need High: wet true laps 4 enough true car 'AMS2-klasse F-Ultimate_Gen2' not adjustable [] checks [Brakes 477 477 0; Balance 0 0 0]
+  AntiRollBar Both Down because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RideHeight Both Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RearWing Rear Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  Radiator Both Down because EngineCold 68.53256 severity 1 current - verified false spots []
+  GearRatios Both Down because TopGearLong 86.2375 severity 1 current - verified false spots []
+wet | Automobilista 2 F-Vee | Spa-Francorchamps | need High: wet true laps 4 enough true car 'AMS2-klasse F-Vee' not adjustable [EngineCold,TopGearLong] checks [Brakes 477 477 0; Balance 0 0 0]
+  RideHeight Both Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+wet | Automobilista 2 F-Vee | Autodromo Nazionale Monza | need Low: wet true laps 4 enough true car 'AMS2-klasse F-Vee' not adjustable [EngineCold,TopGearLong] checks [Brakes 477 477 0; Balance 0 0 0]
+  RideHeight Both Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+wet | Automobilista 2 F-Vee | Circuit Zandvoort | need High: wet true laps 4 enough true car 'AMS2-klasse F-Vee' not adjustable [EngineCold,TopGearLong] checks [Brakes 477 477 0; Balance 0 0 0]
+  RideHeight Both Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+wet | Le Mans Ultimate Hypercar | Spa-Francorchamps | need High: wet true laps 4 enough true car 'LMU-klasse Hypercar' not adjustable [TopGearLong] checks [Brakes 477 477 0; Balance 0 0 0]
+  AntiRollBar Both Down because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RideHeight Both Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RearWing Rear Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  Radiator Both Down because EngineCold 68.53256 severity 1 current - verified false spots []
+wet | Le Mans Ultimate Hypercar | Autodromo Nazionale Monza | need Low: wet true laps 4 enough true car 'LMU-klasse Hypercar' not adjustable [TopGearLong] checks [Brakes 477 477 0; Balance 0 0 0]
+  AntiRollBar Both Down because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RideHeight Both Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RearWing Rear Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  Radiator Both Down because EngineCold 68.53256 severity 1 current - verified false spots []
+wet | Le Mans Ultimate Hypercar | Circuit Zandvoort | need High: wet true laps 4 enough true car 'LMU-klasse Hypercar' not adjustable [TopGearLong] checks [Brakes 477 477 0; Balance 0 0 0]
+  AntiRollBar Both Down because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RideHeight Both Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RearWing Rear Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  Radiator Both Down because EngineCold 68.53256 severity 1 current - verified false spots []
+wet | Assetto Corsa  | Spa-Francorchamps | need High: wet true laps 4 enough true car 'AC algemeen (geen opgeslagen setup)' not adjustable [EngineCold] checks [Brakes 477 477 0; Balance 0 0 0]
+  AntiRollBar Both Down because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RideHeight Both Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RearWing Rear Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  FinalDrive Both Down because TopGearLong 86.2375 severity 1 current - verified false spots []
+wet | Assetto Corsa  | Autodromo Nazionale Monza | need Low: wet true laps 4 enough true car 'AC algemeen (geen opgeslagen setup)' not adjustable [EngineCold] checks [Brakes 477 477 0; Balance 0 0 0]
+  AntiRollBar Both Down because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RideHeight Both Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RearWing Rear Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  FinalDrive Both Down because TopGearLong 86.2375 severity 1 current - verified false spots []
+wet | Assetto Corsa  | Circuit Zandvoort | need High: wet true laps 4 enough true car 'AC algemeen (geen opgeslagen setup)' not adjustable [EngineCold] checks [Brakes 477 477 0; Balance 0 0 0]
+  AntiRollBar Both Down because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RideHeight Both Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  RearWing Rear Up because WetConditions 0.50130236 severity 2 current - verified false spots []
+  FinalDrive Both Down because TopGearLong 86.2375 severity 1 current - verified false spots []
+rear | Automobilista 2 GT3 | Spa-Francorchamps | need High: wet false laps 5 enough true car 'AMS2-klasse GT3' not adjustable [TopGearLong] checks []
+  BrakeBias Both Up because RearLocking 40.00168 severity 3 current - verified false spots []
+  BrakeDucts Rear Up because BrakesHot 967 severity 2 current - verified false spots []
+  Springs Rear Up because Bottoming 4.019939 severity 2 current - verified false spots [2215]
+  TyrePressure Front Up because PressureLow 6.5 severity 1 current - verified false spots []
+  AntiRollBar Rear Down because RearHotter 11 severity 1 current - verified false spots []
+rear | Automobilista 2 GT3 | Autodromo Nazionale Monza | need Low: wet false laps 5 enough true car 'AMS2-klasse GT3' not adjustable [TopGearLong] checks []
+  BrakeBias Both Up because RearLocking 40.00168 severity 3 current - verified false spots []
+  BrakeDucts Rear Up because BrakesHot 967 severity 2 current - verified false spots []
+  Springs Rear Up because Bottoming 4.019939 severity 2 current - verified false spots [2215]
+  TyrePressure Front Up because PressureLow 6.5 severity 1 current - verified false spots []
+  AntiRollBar Rear Down because RearHotter 11 severity 1 current - verified false spots []
+rear | Automobilista 2 GT3 | Circuit Zandvoort | need High: wet false laps 5 enough true car 'AMS2-klasse GT3' not adjustable [TopGearLong] checks []
+  BrakeBias Both Up because RearLocking 40.00168 severity 3 current - verified false spots []
+  BrakeDucts Rear Up because BrakesHot 967 severity 2 current - verified false spots []
+  Springs Rear Up because Bottoming 4.019939 severity 2 current - verified false spots [2215]
+  TyrePressure Front Up because PressureLow 6.5 severity 1 current - verified false spots []
+  AntiRollBar Rear Down because RearHotter 11 severity 1 current - verified false spots []
+rear | Automobilista 2 F-Ultimate_Gen2 | Spa-Francorchamps | need High: wet false laps 5 enough true car 'AMS2-klasse F-Ultimate_Gen2' not adjustable [] checks []
+  BrakeBias Both Up because RearLocking 40.00168 severity 3 current - verified false spots []
+  Packers Rear Up because Bottoming 4.019939 severity 2 current - verified false spots [2215]
+  TyrePressure Front Up because PressureLow 6.5 severity 1 current - verified false spots []
+  BrakeDucts Rear Up because BrakesHot 967 severity 1 current - verified false spots []
+  AntiRollBar Rear Down because RearHotter 11 severity 1 current - verified false spots []
+  GearRatios Both Down because TopGearLong 82.5 severity 1 current - verified false spots []
+rear | Automobilista 2 F-Ultimate_Gen2 | Autodromo Nazionale Monza | need Low: wet false laps 5 enough true car 'AMS2-klasse F-Ultimate_Gen2' not adjustable [] checks []
+  BrakeBias Both Up because RearLocking 40.00168 severity 3 current - verified false spots []
+  Packers Rear Up because Bottoming 4.019939 severity 2 current - verified false spots [2215]
+  TyrePressure Front Up because PressureLow 6.5 severity 1 current - verified false spots []
+  BrakeDucts Rear Up because BrakesHot 967 severity 1 current - verified false spots []
+  AntiRollBar Rear Down because RearHotter 11 severity 1 current - verified false spots []
+  GearRatios Both Down because TopGearLong 82.5 severity 1 current - verified false spots []
+rear | Automobilista 2 F-Ultimate_Gen2 | Circuit Zandvoort | need High: wet false laps 5 enough true car 'AMS2-klasse F-Ultimate_Gen2' not adjustable [] checks []
+  BrakeBias Both Up because RearLocking 40.00168 severity 3 current - verified false spots []
+  Packers Rear Up because Bottoming 4.019939 severity 2 current - verified false spots [2215]
+  TyrePressure Front Up because PressureLow 6.5 severity 1 current - verified false spots []
+  BrakeDucts Rear Up because BrakesHot 967 severity 1 current - verified false spots []
+  AntiRollBar Rear Down because RearHotter 11 severity 1 current - verified false spots []
+  GearRatios Both Down because TopGearLong 82.5 severity 1 current - verified false spots []
+rear | Automobilista 2 F-Vee | Spa-Francorchamps | need High: wet false laps 5 enough true car 'AMS2-klasse F-Vee' not adjustable [BrakesHot,RearHotter,TopGearLong] checks []
+  BrakeBias Both Up because RearLocking 40.00168 severity 3 current - verified false spots []
+  RideHeight Rear Up because Bottoming 4.019939 severity 2 current - verified false spots [2215]
+  TyrePressure Front Up because PressureLow 6.5 severity 1 current - verified false spots []
+rear | Automobilista 2 F-Vee | Autodromo Nazionale Monza | need Low: wet false laps 5 enough true car 'AMS2-klasse F-Vee' not adjustable [BrakesHot,RearHotter,TopGearLong] checks []
+  BrakeBias Both Up because RearLocking 40.00168 severity 3 current - verified false spots []
+  RideHeight Rear Up because Bottoming 4.019939 severity 2 current - verified false spots [2215]
+  TyrePressure Front Up because PressureLow 6.5 severity 1 current - verified false spots []
+rear | Automobilista 2 F-Vee | Circuit Zandvoort | need High: wet false laps 5 enough true car 'AMS2-klasse F-Vee' not adjustable [BrakesHot,RearHotter,TopGearLong] checks []
+  BrakeBias Both Up because RearLocking 40.00168 severity 3 current - verified false spots []
+  RideHeight Rear Up because Bottoming 4.019939 severity 2 current - verified false spots [2215]
+  TyrePressure Front Up because PressureLow 6.5 severity 1 current - verified false spots []
+rear | Le Mans Ultimate Hypercar | Spa-Francorchamps | need High: wet false laps 5 enough true car 'LMU-klasse Hypercar' not adjustable [TopGearLong] checks []
+  BrakeBias Both Up because RearLocking 40.00168 severity 3 current - verified false spots []
+  Packers Rear Up because Bottoming 4.019939 severity 2 current - verified false spots [2215]
+  TyrePressure Front Up because PressureLow 6.5 severity 1 current - verified false spots []
+  BrakeDucts Rear Up because BrakesHot 967 severity 1 current - verified false spots []
+  AntiRollBar Rear Down because RearHotter 11 severity 1 current - verified false spots []
+rear | Le Mans Ultimate Hypercar | Autodromo Nazionale Monza | need Low: wet false laps 5 enough true car 'LMU-klasse Hypercar' not adjustable [TopGearLong] checks []
+  BrakeBias Both Up because RearLocking 40.00168 severity 3 current - verified false spots []
+  Packers Rear Up because Bottoming 4.019939 severity 2 current - verified false spots [2215]
+  TyrePressure Front Up because PressureLow 6.5 severity 1 current - verified false spots []
+  BrakeDucts Rear Up because BrakesHot 967 severity 1 current - verified false spots []
+  AntiRollBar Rear Down because RearHotter 11 severity 1 current - verified false spots []
+rear | Le Mans Ultimate Hypercar | Circuit Zandvoort | need High: wet false laps 5 enough true car 'LMU-klasse Hypercar' not adjustable [TopGearLong] checks []
+  BrakeBias Both Up because RearLocking 40.00168 severity 3 current - verified false spots []
+  Packers Rear Up because Bottoming 4.019939 severity 2 current - verified false spots [2215]
+  TyrePressure Front Up because PressureLow 6.5 severity 1 current - verified false spots []
+  BrakeDucts Rear Up because BrakesHot 967 severity 1 current - verified false spots []
+  AntiRollBar Rear Down because RearHotter 11 severity 1 current - verified false spots []
+rear | Assetto Corsa  | Spa-Francorchamps | need High: wet false laps 5 enough true car 'AC algemeen (geen opgeslagen setup)' not adjustable [BrakesHot] checks []
+  BrakeBias Both Up because RearLocking 40.00168 severity 3 current - verified false spots []
+  Springs Rear Up because Bottoming 4.019939 severity 2 current - verified false spots [2215]
+  TyrePressure Front Up because PressureLow 6.5 severity 1 current - verified false spots []
+  AntiRollBar Rear Down because RearHotter 11 severity 1 current - verified false spots []
+  FinalDrive Both Down because TopGearLong 82.5 severity 1 current - verified false spots []
+rear | Assetto Corsa  | Autodromo Nazionale Monza | need Low: wet false laps 5 enough true car 'AC algemeen (geen opgeslagen setup)' not adjustable [BrakesHot] checks []
+  BrakeBias Both Up because RearLocking 40.00168 severity 3 current - verified false spots []
+  Springs Rear Up because Bottoming 4.019939 severity 2 current - verified false spots [2215]
+  TyrePressure Front Up because PressureLow 6.5 severity 1 current - verified false spots []
+  AntiRollBar Rear Down because RearHotter 11 severity 1 current - verified false spots []
+  FinalDrive Both Down because TopGearLong 82.5 severity 1 current - verified false spots []
+rear | Assetto Corsa  | Circuit Zandvoort | need High: wet false laps 5 enough true car 'AC algemeen (geen opgeslagen setup)' not adjustable [BrakesHot] checks []
+  BrakeBias Both Up because RearLocking 40.00168 severity 3 current - verified false spots []
+  Springs Rear Up because Bottoming 4.019939 severity 2 current - verified false spots [2215]
+  TyrePressure Front Up because PressureLow 6.5 severity 1 current - verified false spots []
+  AntiRollBar Rear Down because RearHotter 11 severity 1 current - verified false spots []
+  FinalDrive Both Down because TopGearLong 82.5 severity 1 current - verified false spots []
+short | Automobilista 2 GT3 | Spa-Francorchamps | need Medium: wet false laps 0 enough false car 'AMS2-klasse GT3' not adjustable [] checks []
+short | Automobilista 2 GT3 | Autodromo Nazionale Monza | need Low: wet false laps 0 enough false car 'AMS2-klasse GT3' not adjustable [] checks []
+short | Automobilista 2 GT3 | Circuit Zandvoort | need High: wet false laps 0 enough false car 'AMS2-klasse GT3' not adjustable [] checks []
+short | Automobilista 2 F-Ultimate_Gen2 | Spa-Francorchamps | need Medium: wet false laps 0 enough false car 'AMS2-klasse F-Ultimate_Gen2' not adjustable [] checks []
+short | Automobilista 2 F-Ultimate_Gen2 | Autodromo Nazionale Monza | need Low: wet false laps 0 enough false car 'AMS2-klasse F-Ultimate_Gen2' not adjustable [] checks []
+short | Automobilista 2 F-Ultimate_Gen2 | Circuit Zandvoort | need High: wet false laps 0 enough false car 'AMS2-klasse F-Ultimate_Gen2' not adjustable [] checks []
+short | Automobilista 2 F-Vee | Spa-Francorchamps | need Medium: wet false laps 0 enough false car 'AMS2-klasse F-Vee' not adjustable [] checks []
+short | Automobilista 2 F-Vee | Autodromo Nazionale Monza | need Low: wet false laps 0 enough false car 'AMS2-klasse F-Vee' not adjustable [] checks []
+short | Automobilista 2 F-Vee | Circuit Zandvoort | need High: wet false laps 0 enough false car 'AMS2-klasse F-Vee' not adjustable [] checks []
+short | Le Mans Ultimate Hypercar | Spa-Francorchamps | need Medium: wet false laps 0 enough false car 'LMU-klasse Hypercar' not adjustable [] checks []
+short | Le Mans Ultimate Hypercar | Autodromo Nazionale Monza | need Low: wet false laps 0 enough false car 'LMU-klasse Hypercar' not adjustable [] checks []
+short | Le Mans Ultimate Hypercar | Circuit Zandvoort | need High: wet false laps 0 enough false car 'LMU-klasse Hypercar' not adjustable [] checks []
+short | Assetto Corsa  | Spa-Francorchamps | need Medium: wet false laps 0 enough false car 'AC algemeen (geen opgeslagen setup)' not adjustable [] checks []
+short | Assetto Corsa  | Autodromo Nazionale Monza | need Low: wet false laps 0 enough false car 'AC algemeen (geen opgeslagen setup)' not adjustable [] checks []
+short | Assetto Corsa  | Circuit Zandvoort | need High: wet false laps 0 enough false car 'AC algemeen (geen opgeslagen setup)' not adjustable [] checks []
+tried: wet true laps 6 enough true car 'AMS2-klasse F-Ultimate_Gen2' not adjustable [] checks []
+  BrakePressure Both Down because FrontLocking 33.333336 severity 3 current - verified false spots []
+  Springs Rear Down because ExitWheelspin 5.99315 severity 2 current - verified false spots []
+  AntiRollBar Front Up because MidOversteer 21.04203 severity 2 current - verified false spots []
+  DiffPower Both Down because ExitOversteer 18.571619 severity 2 current - verified false spots []
+  Springs Front Up because Bottoming 7.629036 severity 2 current - verified false spots [1050.0001 525 2525]
+  Radiator Both Up because EngineHot 115.99951 severity 2 current - verified false spots []
+  RideHeight Both Up because WetConditions 0 severity 2 current - verified false spots []
+  RearWing Rear Up because WetConditions 0 severity 2 current - verified false spots []
+  Camber Front Down because CamberTooMuch 16 severity 1 current - verified false spots []
+  TyrePressure Rear Down because PressureHigh 7 severity 1 current - verified false spots []
+  Camber Rear Up because CamberTooLittle 0.5 severity 1 current - verified false spots []
+  Packers Rear Up because Bottoming 0.9704875 severity 1 current - verified false spots [1025]
+  FinalDrive Both Up because OnLimiter 21.825003 severity 1 current - verified false spots []
+limited: wet false laps 6 enough true car 'AMS2-klasse F-Ultimate_Gen2' not adjustable [] checks []
+  BrakeBias Both Down because FrontLocking 33.333336 severity 3 current - verified false spots []
+  Springs Rear Down because ExitWheelspin 5.99315 severity 2 current - verified false spots []
+  AntiRollBar Front Up because MidOversteer 21.04203 severity 2 current - verified false spots []
+  DiffPower Both Down because ExitOversteer 18.571619 severity 2 current - verified false spots []
+  RideHeight Front Up because Bottoming 7.629036 severity 2 current - verified false spots [1050.0001 525 2525]
+  TyrePressure Rear Down because PressureHigh 7 severity 1 current 1.70 bar verified false spots []
+  Camber Rear Up because CamberTooLittle 0.5 severity 1 current - verified false spots []
+  Packers Rear Up because Bottoming 0.9704875 severity 1 current - verified false spots [1025]
+  FinalDrive Both Up because OnLimiter 21.825003 severity 1 current - verified false spots []
+limits changed true left 2
+== setup file reader
+lmu: Le Mans Ultimate | Porsche 911 GT3 R | GT3 | verified true | LMU-setupbestand | ui.carlo.src.setup_file [LMU] | compounds Medium,Wet
+  adjustable TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,Packers,RearWing,BrakeBias,BrakePressure,BrakeDucts,Radiator,DiffPreload,GearRatios,TractionControl,Abs,EngineMap
+  current RearWing/Rear=9.4 deg Radiator/Both=25% BrakeDucts/Front=33% BrakeDucts/Rear=66% AntiRollBar/Front=P6 AntiRollBar/Rear=Detached Toe/Front=-0.06 deg Toe/Rear=0.18 deg BrakeBias/Both=54.0:46.0 BrakePressure/Both=120 kgf (100%) TractionControl/Both=6 Abs/Both=9 EngineMap/Both=Race GearRatios/Both=3.154 (14.48) DiffPreload/Both=85 Nm Camber/Front=-3.3 deg TyrePressure/Front=135 kPa Packers/Front=0.5 cm Springs/Front=230 N/mm RideHeight/Front=5.4 cm SlowBump/Front=8 FastBump/Front=5 SlowRebound/Front=7 FastRebound/Front=4 Camber/Rear=-2.3 deg TyrePressure/Rear=138 kPa Packers/Rear=0.9 cm Springs/Rear=200 N/mm RideHeight/Rear=7.4 cm SlowBump/Rear=6 FastBump/Rear=5 SlowRebound/Rear=7
+  steps RearWing/Rear=6 Radiator/Both=1 BrakeDucts/Front=1 BrakeDucts/Rear=2 AntiRollBar/Front=6 AntiRollBar/Rear=0 Toe/Front=6 Toe/Rear=14 BrakeBias/Both=16 BrakePressure/Both=80 TractionControl/Both=6 Abs/Both=9 EngineMap/Both=1 GearRatios/Both=0 DiffPreload/Both=17 Camber/Front=22 TyrePressure/Front=1 Packers/Front=5 Springs/Front=2 RideHeight/Front=4 SlowBump/Front=7 FastBump/Front=4 SlowRebound/Front=6 FastRebound/Front=3 Camber/Rear=17 TyrePressure/Rear=3 Packers/Rear=9 Springs/Rear=1 RideHeight/Rear=24 SlowBump/Rear=5 FastBump/Rear=4 SlowRebound/Rear=6
+  capabilities RearWing/Both=Adjustable/Game Radiator/Both=Adjustable/Game BrakeDucts/Front=Adjustable/Game BrakeDucts/Rear=Adjustable/Game AntiRollBar/Front=Adjustable/Game AntiRollBar/Rear=Adjustable/Game Toe/Front=Adjustable/Game Toe/Rear=Adjustable/Game Caster/Both=Fixed/Game BrakeBias/Both=Adjustable/Game BrakePressure/Both=Adjustable/Game TractionControl/Both=Adjustable/Game Abs/Both=Adjustable/Game Abs/Front=Adjustable/Game Abs/Rear=Adjustable/Game EngineMap/Both=Adjustable/Game EngineBraking/Both=Fixed/Game FinalDrive/Both=Fixed/Game GearRatios/Both=Adjustable/Game DiffPower/Both=Fixed/Game DiffCoast/Both=Fixed/Game DiffPreload/Both=Adjustable/Game Camber/Front=Adjustable/Game Camber/Rear=Adjustable/Game TyrePressure/Front=Adjustable/Game TyrePressure/Rear=Adjustable/Game Packers/Front=Adjustable/Game Packers/Rear=Adjustable/Game Springs/Front=Adjustable/Game Springs/Rear=Adjustable/Game RideHeight/Front=Adjustable/Game RideHeight/Rear=Adjustable/Game SlowBump/Front=Adjustable/Game SlowBump/Rear=Adjustable/Game FastBump/Front=Adjustable/Game FastBump/Rear=Adjustable/Game SlowRebound/Front=Adjustable/Game SlowRebound/Rear=Adjustable/Game FastRebound/Front=Adjustable/Game
+ac: Assetto Corsa | ks_porsche_911_gt3_r_2016 |  | verified true | AC-setupbestand | ui.carlo.src.setup_file [AC] | compounds 
+  adjustable TyrePressure,Camber,Toe,Springs,AntiRollBar,SlowBump,SlowRebound,FastBump,FastRebound,RideHeight,FrontWing,RearWing,BrakeBias,BrakePressure,DiffPreload,GearRatios,TractionControl,Abs,EngineMap
+  current 
+  steps 
+  capabilities Abs/Both=Adjustable/Game Abs/Front=Adjustable/Game Abs/Rear=Adjustable/Game AntiRollBar/Front=Adjustable/Game AntiRollBar/Rear=Adjustable/Game BrakePressure/Both=Adjustable/Game Camber/Front=Adjustable/Game Camber/Rear=Adjustable/Game SlowBump/Front=Adjustable/Game SlowBump/Rear=Adjustable/Game FastBump/Front=Adjustable/Game FastBump/Rear=Adjustable/Game FastRebound/Front=Adjustable/Game FastRebound/Rear=Adjustable/Game SlowRebound/Front=Adjustable/Game SlowRebound/Rear=Adjustable/Game DiffPreload/Both=Adjustable/Game EngineMap/Both=Adjustable/Game BrakeBias/Both=Adjustable/Game GearRatios/Both=Adjustable/Game TyrePressure/Front=Adjustable/Game TyrePressure/Rear=Adjustable/Game RideHeight/Front=Adjustable/Game RideHeight/Rear=Adjustable/Game Springs/Front=Adjustable/Game Springs/Rear=Adjustable/Game Toe/Front=Adjustable/Game Toe/Rear=Adjustable/Game TractionControl/Both=Adjustable/Game FrontWing/Both=Adjustable/Game RearWing/Both=Adjustable/Game
+== setup files
+ac: Assetto Corsa | car 'mclaren_720s_gt3_evo' | 4 values
+  CAMBER_LF=-27 | Number -27 -> Camber Front
+  ARB_FRONT=45000 | Number 45000 -> AntiRollBar Front
+  CAR/MODEL=mclaren_720s_gt3_evo | Text -
+  WING_1=3 | Number 3 -> FrontWing Front
+  changed: 5b43414d4245525f4c465d0d0a56414c55453d2d32370d0a0d0a5b4152425f46524f4e545d0d0a56414c55453d34363030300d0a0d0a5b4341525d0d0a4d4f44454c3d6f746865725f6361720d0a0d0a5b57494e475f315d0d0a56414c55453d350d0a
+ac gt3: Assetto Corsa | car 'ks_porsche_911_gt3_r_2016' | 38 values
+  ABS=4 | Number 4 -> Abs Both
+  ARB_FRONT=3 | Number 3 -> AntiRollBar Front
+  ARB_REAR=2 | Number 2 -> AntiRollBar Rear
+  BRAKE_POWER_MULT=95 | Number 95 -> BrakePressure Both
+  CAMBER_LF=-35 | Number -35 -> Camber Front
+  CAMBER_LR=-28 | Number -28 -> Camber Rear
+  CAMBER_RF=-35 | Number -35 -> Camber Front
+  CAMBER_RR=-28 | Number -28 -> Camber Rear
+  DAMP_BUMP_LF=6 | Number 6 -> SlowBump Front
+  DAMP_BUMP_LR=5 | Number 5 -> SlowBump Rear
+  DAMP_FAST_BUMP_LF=4 | Number 4 -> FastBump Front
+  DAMP_FAST_BUMP_LR=4 | Number 4 -> FastBump Rear
+  DAMP_FAST_REBOUND_LF=7 | Number 7 -> FastRebound Front
+  DAMP_FAST_REBOUND_LR=7 | Number 7 -> FastRebound Rear
+  DAMP_REBOUND_LF=9 | Number 9 -> SlowRebound Front
+  DAMP_REBOUND_LR=8 | Number 8 -> SlowRebound Rear
+  DIFF_PRELOAD=70 | Number 70 -> DiffPreload Both
+  ENGINE_LIMITER=100 | Number 100 -> EngineMap Both
+  FRONT_BIAS=58 | Number 58 -> BrakeBias Both
+  FUEL=45 | Number 45
+  INTERNAL_GEAR_2=3 | Number 3 -> GearRatios Both
+  PRESSURE_LF=26 | Number 26 -> TyrePressure Front
+  PRESSURE_LR=25 | Number 25 -> TyrePressure Rear
+  PRESSURE_RF=26 | Number 26 -> TyrePressure Front
+  PRESSURE_RR=25 | Number 25 -> TyrePressure Rear
+  ROD_LENGTH_LF=12 | Number 12 -> RideHeight Front
+  ROD_LENGTH_LR=30 | Number 30 -> RideHeight Rear
+  SPRING_RATE_LF=5 | Number 5 -> Springs Front
+  SPRING_RATE_LR=4 | Number 4 -> Springs Rear
+  TOE_OUT_LF=8 | Number 8 -> Toe Front
+  TOE_OUT_LR=22 | Number 22 -> Toe Rear
+  TRACTION_CONTROL=6 | Number 6 -> TractionControl Both
+  TYRES=1 | Number 1
+  WING_1=0 | Number 0 -> FrontWing Front
+  WING_2=7 | Number 7 -> RearWing Rear
+  CAR/MODEL=ks_porsche_911_gt3_r_2016 | Text -
+  __EXT_PATCH/VERSION=0.2.4 | Text -
+  __EXT_PATCH/NOTE=has spaces | Text -
+  changed: 5b4142535d0a56414c55453d340a0a5b4152425f46524f4e545d0a56414c55453d330a0a5b4152425f524541525d0a56414c55453d320a0a5b4252414b455f504f5745525f4d554c545d0a56414c55453d39350a0a5b43414d4245525f4c465d0a56414c55453d2d33350a0a5b43414d4245525f4c525d0a56414c55453d2d32380a0a5b43414d4245525f52465d0a56414c55453d2d33350a0a5b43414d4245525f52525d0a56414c55453d2d32380a0a5b44414d505f42554d505f4c465d0a56414c55453d360a0a5b44414d505f42554d505f4c525d0a56414c55453d350a0a5b44414d505f464153545f42554d505f4c465d0a56414c55453d340a0a5b44414d505f464153545f42554d505f4c525d0a56414c55453d340a0a5b44414d505f464153545f5245424f554e445f4c465d0a56414c55453d370a0a5b44414d505f464153545f5245424f554e445f4c525d0a56414c55453d370a0a5b44414d505f5245424f554e445f4c465d0a56414c55453d390a0a5b44414d505f5245424f554e445f4c525d0a56414c55453d380a0a5b444946465f5052454c4f41445d0a56414c55453d37300a0a5b454e47494e455f4c494d495445525d0a56414c55453d3130300a0a5b46524f4e545f424941535d0a56414c55453d35380a0a5b4655454c5d0a56414c55453d34320a0a5b494e5445524e414c5f474541525f325d0a56414c55453d330a0a5b50524553535552455f4c465d0a56414c55453d32370a0a5b50524553535552455f4c525d0a56414c55453d32350a0a5b50524553535552455f52465d0a56414c55453d32360a0a5b50524553535552455f52525d0a56414c55453d32350a0a5b524f445f4c454e4754485f4c465d0a56414c55453d31320a0a5b524f445f4c454e4754485f4c525d0a56414c55453d33300a0a5b535052494e475f524154455f4c465d0a56414c55453d350a0a5b535052494e475f524154455f4c525d0a56414c55453d340a0a5b544f455f4f55545f4c465d0a56414c55453d380a0a5b544f455f4f55545f4c525d0a56414c55453d32320a0a5b5452414354494f4e5f434f4e54524f4c5d0a56414c55453d360a0a5b54595245535d0a56414c55453d310a0a5b57494e475f315d0a56414c55453d300a0a5b57494e475f325d0a56414c55453d370a0a5b4341525d0a4d4f44454c3d6b735f706f72736368655f3931315f6774335f725f323031360a0a5b5f5f4558545f50415443485d0a56455253494f4e3d302e322e340a3b206120636f6d6d656e740a4e4f5445203d20686173207370616365730a
+acc: Assetto Corsa Competizione | car 'bmw_m4_gt3' | 14 values
+  carName=bmw_m4_gt3 | Text -
+  basicSetup.tyres.tyreCompound=0 | Number 0
+  basicSetup.tyres.tyrePressure[0]=73 | Number 73 -> TyrePressure Front
+  basicSetup.tyres.tyrePressure[1]=74 | Number 74 -> TyrePressure Front
+  basicSetup.tyres.tyrePressure[2]=68 | Number 68 -> TyrePressure Rear
+  basicSetup.tyres.tyrePressure[3]=68 | Number 68 -> TyrePressure Rear
+  basicSetup.alignment.staticCamber[0]=-3.5722627639770508 | Number -3.572262763977051
+  basicSetup.alignment.staticCamber[1]=-3.5 | Number -3.5
+  advancedSetup.aeroBalance.brakeDuct[0]=3 | Number 3 -> BrakeDucts Front
+  advancedSetup.aeroBalance.brakeDuct[1]=2 | Number 2 -> BrakeDucts Rear
+  advancedSetup.pitStrategy[0].tyres.tyrePressure[0]=50 | Number 50
+  advancedSetup.pitStrategy[0].tyres.tyrePressure[1]=50 | Number 50
+  advancedSetup.pitStrategy[0].tyres.tyrePressure[2]=52 | Number 52
+  advancedSetup.pitStrategy[0].tyres.tyrePressure[3]=52 | Number 52
+  changed: 7b0a09226361724e616d65223a20226361665c7530304539205c753030334372616365725c7530303345205c7530303236205c7530303237636f5c75303032375c745c5c222c0a092262617369635365747570223a0a097b0a0909227479726573223a0a09097b0a0909092274797265436f6d706f756e64223a20312c0a09090922747972655072657373757265223a205b2037332c2037342c2036382c203638205d0a09097d2c0a090922616c69676e6d656e74223a207b202273746174696343616d626572223a205b202d332e353732323632373633393737303530382c202d332e3235205d207d0a097d2c0a0922616476616e6365645365747570223a207b20226165726f42616c616e6365223a207b20226272616b6544756374223a205b20332c2032205d207d2c20227069745374726174656779223a205b207b20227479726573223a207b2022747972655072657373757265223a205b2035302c2035302c2035322c203532205d207d207d205d207d0a7d
+lmu: Le Mans Ultimate | car '992S_PC' | 5 values
+  VehicleClassSetting="992S_PC" | Text -
+  SUSPENSION/FrontAntiSwaySetting=6 (60 N/mm) [default] | Number 6 -> AntiRollBar Front
+  SUSPENSION/RearAntiSwaySetting=2 (20 N/mm) | Number 2 -> AntiRollBar Rear
+  FRONTLEFT/CamberSetting=30 (-2.5 deg) | Number 30 -> Camber Front
+  GENERAL/Notes="" | Text -
+  changed: 56656869636c65436c61737353657474696e673d22393932535f5043220d0a2f2f5645483d433a5c582e5645480d0a2f2f4e6f74653a2073657474696e677320636f6d6d656e746564206f7574206966207573696e67207468652064656661756c740d0a5b53555350454e53494f4e5d0d0a46726f6e74416e74695377617953657474696e673d360d0a52656172416e74695377617953657474696e673d322f2f3230204e2f6d6d0d0a5b46524f4e544c4546545d0d0a43616d62657253657474696e673d33310d0a5b47454e4552414c5d0d0a4e6f7465733d22647279220d0a
+lmu gt3: Le Mans Ultimate | car 'GT3 Porsche_911_GT3_R_LMGT3' | 128 values
+  VehicleClassSetting="GT3 Porsche_911_GT3_R_LMGT3" | Text -
+  UpgradeSetting=(2,0,0,0) | Text -
+  GENERAL/Notes="" | Text -
+  GENERAL/Symmetric=1 | Number 1
+  GENERAL/CGHeightSetting=0 (Non-adjustable) | Number 0
+  GENERAL/CGRightSetting=0 (Non-adjustable) | Number 0
+  GENERAL/CGRearSetting=0 (Non-adjustable) | Number 0
+  GENERAL/WedgeSetting=0 (N/A) | Number 0
+  GENERAL/FuelSetting=49 (0.50) | Number 49
+  GENERAL/FuelCapacitySetting=0 (100.0l (20.0 laps)) | Number 0
+  GENERAL/VirtualEnergySetting=85 (85% (17.0 laps)) | Number 85
+  GENERAL/NumPitstopsSetting=0 | Number 0
+  GENERAL/Pitstop1Setting=50 (N/A) | Number 50
+  GENERAL/Pitstop2Setting=50 (N/A) | Number 50
+  GENERAL/Pitstop3Setting=50 (N/A) | Number 50
+  LEFTFENDER/FenderFlareSetting=0 (N/A) | Number 0
+  RIGHTFENDER/FenderFlareSetting=0 (N/A) | Number 0
+  FRONTWING/FWSetting=0 (Standard) [default] | Number 0 -> FrontWing Front
+  REARWING/RWSetting=6 (9.4 deg) | Number 6 -> RearWing Rear
+  BODYAERO/WaterRadiatorSetting=1 (25%) | Number 1 -> Radiator Both
+  BODYAERO/OilRadiatorSetting=1 (25%) | Number 1 -> Radiator Both
+  BODYAERO/BrakeDuctSetting=1 (33%) [default] | Number 1 -> BrakeDucts Front
+  BODYAERO/BrakeDuctRearSetting=2 (66%) | Number 2 -> BrakeDucts Rear
+  SUSPENSION/FrontWheelTrackSetting=0 (Non-adjustable) | Number 0
+  SUSPENSION/RearWheelTrackSetting=0 (Non-adjustable) | Number 0
+  SUSPENSION/FrontAntiSwaySetting=6 (P6) [default] | Number 6 -> AntiRollBar Front
+  SUSPENSION/RearAntiSwaySetting=0 (Detached) | Number 0 -> AntiRollBar Rear
+  SUSPENSION/FrontToeInSetting=6 (-0.06 deg) | Number 6 -> Toe Front
+  SUSPENSION/FrontToeOffsetSetting=0 (N/A) | Number 0
+  SUSPENSION/RearToeInSetting=14 (0.18 deg) | Number 14 -> Toe Rear
+  SUSPENSION/RearToeOffsetSetting=0 (N/A) | Number 0
+  SUSPENSION/LeftCasterSetting=0 (Non-adjustable) | Number 0 -> Caster Both
+  SUSPENSION/RightCasterSetting=0 (Non-adjustable) | Number 0 -> Caster Both
+  SUSPENSION/LeftTrackBarSetting=0 (N/A) | Number 0
+  SUSPENSION/RightTrackBarSetting=0 (N/A) | Number 0
+  SUSPENSION/Front3rdPackerSetting=0 (N/A) | Number 0
+  SUSPENSION/Front3rdSpringSetting=0 (N/A) | Number 0
+  SUSPENSION/Rear3rdPackerSetting=0 (N/A) | Number 0
+  SUSPENSION/Rear3rdSpringSetting=0 (N/A) | Number 0
+  SUSPENSION/ChassisAdj00Setting=0 (Alternate) | Number 0
+  CONTROLS/SteerLockSetting=4 (400 (16) deg) | Number 4
+  CONTROLS/RearBrakeSetting=16 (54.0:46.0) | Number 16 -> BrakeBias Both
+  CONTROLS/BrakeMigrationSetting=0 (0.0) | Number 0
+  CONTROLS/BrakePressureSetting=80 (120 kgf (100%)) | Number 80 -> BrakePressure Both
+  CONTROLS/HandfrontbrakePressSetting=0 (N/A) | Number 0
+  CONTROLS/HandbrakePressSetting=0 (N/A) | Number 0
+  CONTROLS/TCSetting=0 (Available) | Number 0 -> TractionControl Both
+  CONTROLS/ABSSetting=0 (Available) | Number 0 -> Abs Both
+  CONTROLS/TractionControlMapSetting=6 (6) | Number 6 -> TractionControl Both
+  CONTROLS/TCPowerCutMapSetting=4 (4) | Number 4
+  CONTROLS/TCSlipAngleMapSetting=7 (7) | Number 7
+  CONTROLS/AntilockBrakeSystemMapSetting=9 (9) | Number 9 -> Abs Both
+  ENGINE/RevLimitSetting=0 (9,250) | Number 0
+  ENGINE/EngineBoostSetting=0 (N/A) | Number 0
+  ENGINE/RegenerationMapSetting=0 (0%) | Number 0
+  ENGINE/ElectricMotorMapSetting=0 (Not Applicable) | Number 0
+  ENGINE/EngineMixtureSetting=1 (Race) | Number 1 -> EngineMap Both
+  ENGINE/EngineBrakingMapSetting=0 (N/A) | Number 0 -> EngineBraking Both
+  DRIVELINE/FinalDriveSetting=0 (Fixed) | Number 0 -> FinalDrive Both
+  DRIVELINE/ReverseSetting=0 (2.846 (13.07)) | Number 0
+  DRIVELINE/Gear1Setting=0 (3.154 (14.48)) | Number 0 -> GearRatios Both
+  DRIVELINE/Gear2Setting=0 (2.294 (10.53)) | Number 0 -> GearRatios Both
+  DRIVELINE/Gear3Setting=0 (1.850 (8.49)) | Number 0 -> GearRatios Both
+  DRIVELINE/Gear4Setting=0 (1.522 (6.99)) | Number 0 -> GearRatios Both
+  DRIVELINE/Gear5Setting=0 (1.273 (5.84)) | Number 0 -> GearRatios Both
+  DRIVELINE/Gear6Setting=0 (1.097 (5.04)) | Number 0 -> GearRatios Both
+  DRIVELINE/RatioSetSetting=0 (Standard) | Number 0
+  DRIVELINE/DiffPumpSetting=0 (N/A) | Number 0
+  DRIVELINE/DiffPowerSetting=0 (N/A) | Number 0 -> DiffPower Both
+  DRIVELINE/DiffCoastSetting=0 (N/A) | Number 0 -> DiffCoast Both
+  DRIVELINE/DiffPreloadSetting=17 (85 Nm) [default] | Number 17 -> DiffPreload Both
+  DRIVELINE/FrontDiffPumpSetting=0 (N/A) | Number 0
+  DRIVELINE/FrontDiffPowerSetting=0 (N/A) | Number 0
+  DRIVELINE/FrontDiffCoastSetting=0 (N/A) | Number 0
+  DRIVELINE/FrontDiffPreloadSetting=0 (N/A) | Number 0
+  DRIVELINE/RearSplitSetting=0 (RWD) | Number 0
+  DRIVELINE/GearAutoUpShiftSetting=0 (Off (manual shifting)) | Number 0
+  DRIVELINE/GearAutoDownShiftSetting=0 (Off (manual shifting)) | Number 0
+  FRONTLEFT/CamberSetting=22 (-3.3 deg) | Number 22 -> Camber Front
+  FRONTLEFT/PressureSetting=0 (135 kPa) | Number 0 -> TyrePressure Front
+  FRONTLEFT/PackerSetting=5 (0.5 cm) | Number 5 -> Packers Front
+  FRONTLEFT/SpringSetting=2 (230 N/mm) | Number 2 -> Springs Front
+  FRONTLEFT/TenderSpringSetting=0 (Detached) | Number 0
+  FRONTLEFT/TenderTravelSetting=0 (Detached) | Number 0
+  FRONTLEFT/SpringRubberSetting=0 (Detached) | Number 0
+  FRONTLEFT/RideHeightSetting=4 (5.4 cm) | Number 4 -> RideHeight Front
+  FRONTLEFT/SlowBumpSetting=7 (8) | Number 7 -> SlowBump Front
+  FRONTLEFT/FastBumpSetting=4 (5) | Number 4 -> FastBump Front
+  FRONTLEFT/SlowReboundSetting=6 (7) | Number 6 -> SlowRebound Front
+  FRONTLEFT/FastReboundSetting=3 (4) | Number 3 -> FastRebound Front
+  FRONTLEFT/BrakeDiscSetting=0 (3.56 cm) | Number 0
+  FRONTLEFT/BrakePadSetting=0 (1) | Number 0
+  FRONTLEFT/CompoundSetting=0 (Medium) | Number 0
+  FRONTRIGHT/CamberSetting=22 (-3.3 deg) | Number 22 -> Camber Front
+  FRONTRIGHT/PressureSetting=1 (136 kPa) | Number 1 -> TyrePressure Front
+  FRONTRIGHT/PackerSetting=5 (0.5 cm) | Number 5 -> Packers Front
+  FRONTRIGHT/SpringSetting=2 (230 N/mm) | Number 2 -> Springs Front
+  FRONTRIGHT/RideHeightSetting=4 (5.4 cm) | Number 4 -> RideHeight Front
+  FRONTRIGHT/SlowBumpSetting=7 (8) | Number 7 -> SlowBump Front
+  FRONTRIGHT/FastBumpSetting=4 (5) | Number 4 -> FastBump Front
+  FRONTRIGHT/SlowReboundSetting=6 (7) | Number 6 -> SlowRebound Front
+  FRONTRIGHT/FastReboundSetting=3 (4) | Number 3 -> FastRebound Front
+  FRONTRIGHT/CompoundSetting=0 (Medium) | Number 0
+  REARLEFT/CamberSetting=17 (-2.3 deg) | Number 17 -> Camber Rear
+  REARLEFT/PressureSetting=3 (138 kPa) | Number 3 -> TyrePressure Rear
+  REARLEFT/PackerSetting=9 (0.9 cm) | Number 9 -> Packers Rear
+  REARLEFT/SpringSetting=1 (200 N/mm) | Number 1 -> Springs Rear
+  REARLEFT/RideHeightSetting=24 (7.4 cm) | Number 24 -> RideHeight Rear
+  REARLEFT/SlowBumpSetting=5 (6) [default] | Number 5 -> SlowBump Rear
+  REARLEFT/FastBumpSetting=4 (5) | Number 4 -> FastBump Rear
+  REARLEFT/SlowReboundSetting=6 (7) | Number 6 -> SlowRebound Rear
+  REARLEFT/FastReboundSetting=0 (1) [default] | Number 0 -> FastRebound Rear
+  REARLEFT/CompoundSetting=1 (Wet) | Number 1
+  REARRIGHT/CamberSetting=17 (-2.3 deg) | Number 17 -> Camber Rear
+  REARRIGHT/PressureSetting=2 (137 kPa) | Number 2 -> TyrePressure Rear
+  REARRIGHT/PackerSetting=9 (0.9 cm) | Number 9 -> Packers Rear
+  REARRIGHT/SpringSetting=1 (200 N/mm) | Number 1 -> Springs Rear
+  REARRIGHT/RideHeightSetting=24 (7.4 cm) | Number 24 -> RideHeight Rear
+  REARRIGHT/SlowBumpSetting=5 (6) [default] | Number 5 -> SlowBump Rear
+  REARRIGHT/FastBumpSetting=4 (5) | Number 4 -> FastBump Rear
+  REARRIGHT/SlowReboundSetting=6 (7) | Number 6 -> SlowRebound Rear
+  REARRIGHT/FastReboundSetting=0 (1) [default] | Number 0 -> FastRebound Rear
+  REARRIGHT/CompoundSetting=1 (Wet) | Number 1
+  BASIC/Downforce=0.500000 | Number 0.5
+  BASIC/Balance=0.500000 | Number 0.5
+  BASIC/Ride=0.500000 | Number 0.5
+  BASIC/Gearing=0.500000 | Number 0.5
+  BASIC/Custom=1 | Number 1
+  changed: 56656869636c65436c61737353657474696e673d2247543320506f72736368655f3931315f4754335f525f4c4d475433220a5570677261646553657474696e673d28322c302c302c30290a2f2f5645483d433a5c50726f6772616d2046696c65732028783836295c537465616d5c737465616d617070735c636f6d6d6f6e5c4c65204d616e7320556c74696d6174655c496e7374616c6c65645c56656869636c65735c506f72736368655f3931315f4754335f525f4c4d4754335f323032345c312e32355c3939325f475433525f32345f39322e5645480a2f2f55706772616465436c6173733d0a2f2f506f736974696f6e206c69676874733d300a2f2f54697265733d302d4d656469756d2c302d4d656469756d0a2f2f4e6f74653a2073657474696e677320636f6d6d656e746564206f7574206966207573696e67207468652064656661756c740a0a5b47454e4552414c5d0a4e6f7465733d22220a53796d6d65747269633d310a434748656967687453657474696e673d302f2f4e6f6e2d61646a75737461626c650a4347526967687453657474696e673d302f2f4e6f6e2d61646a75737461626c650a43475265617253657474696e673d302f2f4e6f6e2d61646a75737461626c650a576564676553657474696e673d302f2f4e2f410a4675656c53657474696e673d36300a4675656c436170616369747953657474696e673d302f2f3130302e306c202832302e30206c617073290a5669727475616c456e6572677953657474696e673d38352f2f383525202831372e30206c617073290a4e756d50697473746f707353657474696e673d302f2f0a50697473746f703153657474696e673d35302f2f4e2f410a50697473746f703253657474696e673d35302f2f4e2f410a50697473746f703353657474696e673d35302f2f4e2f410a0a5b4c45465446454e4445525d0a46656e646572466c61726553657474696e673d302f2f4e2f410a0a5b524947485446454e4445525d0a46656e646572466c61726553657474696e673d302f2f4e2f410a0a5b46524f4e5457494e475d0a2f2f465753657474696e673d302f2f5374616e646172640a0a5b5245415257494e475d0a525753657474696e673d362f2f392e34206465670a0a5b424f44594145524f5d0a57617465725261646961746f7253657474696e673d312f2f3235250a4f696c5261646961746f7253657474696e673d312f2f3235250a2f2f4272616b654475637453657474696e673d312f2f3333250a4272616b65447563745265617253657474696e673d322f2f3636250a0a5b53555350454e53494f4e5d0a46726f6e74576865656c547261636b53657474696e673d302f2f4e6f6e2d61646a75737461626c650a52656172576865656c547261636b53657474696e673d302f2f4e6f6e2d61646a75737461626c650a2f2f46726f6e74416e74695377617953657474696e673d362f2f50360a52656172416e74695377617953657474696e673d302f2f44657461636865640a46726f6e74546f65496e53657474696e673d362f2f2d302e3036206465670a46726f6e74546f654f666673657453657474696e673d302f2f4e2f410a52656172546f65496e53657474696e673d31342f2f302e3138206465670a52656172546f654f666673657453657474696e673d302f2f4e2f410a4c65667443617374657253657474696e673d302f2f4e6f6e2d61646a75737461626c650a526967687443617374657253657474696e673d302f2f4e6f6e2d61646a75737461626c650a4c656674547261636b42617253657474696e673d302f2f4e2f410a5269676874547261636b42617253657474696e673d302f2f4e2f410a46726f6e743372645061636b657253657474696e673d302f2f4e2f410a46726f6e74337264537072696e6753657474696e673d302f2f4e2f410a526561723372645061636b657253657474696e673d302f2f4e2f410a52656172337264537072696e6753657474696e673d302f2f4e2f410a4368617373697341646a303053657474696e673d302f2f416c7465726e6174650a0a5b434f4e54524f4c535d0a53746565724c6f636b53657474696e673d342f2f3430302028313629206465670a526561724272616b6553657474696e673d31320a4272616b654d6967726174696f6e53657474696e673d302f2f20302e300a4272616b65507265737375726553657474696e673d38302f2f313230206b6766202831303025290a48616e6466726f6e746272616b65507265737353657474696e673d302f2f4e2f410a48616e646272616b65507265737353657474696e673d302f2f4e2f410a544353657474696e673d302f2f417661696c61626c650a41425353657474696e673d302f2f417661696c61626c650a5472616374696f6e436f6e74726f6c4d617053657474696e673d362f2f360a5443506f7765724375744d617053657474696e673d342f2f340a5443536c6970416e676c654d617053657474696e673d372f2f370a416e74696c6f636b4272616b6553797374656d4d617053657474696e673d392f2f390a0a5b454e47494e455d0a5265764c696d697453657474696e673d302f2f392c3235300a456e67696e65426f6f737453657474696e673d302f2f4e2f410a526567656e65726174696f6e4d617053657474696e673d302f2f30250a456c6563747269634d6f746f724d617053657474696e673d302f2f4e6f74204170706c696361626c650a456e67696e654d69787475726553657474696e673d312f2f526163650a456e67696e654272616b696e674d617053657474696e673d302f2f4e2f410a0a5b44524956454c494e455d0a46696e616c447269766553657474696e673d302f2f46697865640a5265766572736553657474696e673d302f2f322e383436202831332e3037290a476561723153657474696e673d302f2f332e313534202831342e3438290a476561723253657474696e673d302f2f322e323934202831302e3533290a476561723353657474696e673d302f2f312e3835302028382e3439290a476561723453657474696e673d302f2f312e3532322028362e3939290a476561723553657474696e673d302f2f312e3237332028352e3834290a476561723653657474696e673d302f2f312e3039372028352e3034290a526174696f53657453657474696e673d302f2f5374616e646172640a4469666650756d7053657474696e673d302f2f4e2f410a44696666506f77657253657474696e673d302f2f4e2f410a44696666436f61737453657474696e673d302f2f4e2f410a2f2f446966665072656c6f616453657474696e673d31372f2f3835204e6d0a46726f6e744469666650756d7053657474696e673d302f2f4e2f410a46726f6e7444696666506f77657253657474696e673d302f2f4e2f410a46726f6e7444696666436f61737453657474696e673d302f2f4e2f410a46726f6e74446966665072656c6f616453657474696e673d302f2f4e2f410a5265617253706c697453657474696e673d302f2f5257440a476561724175746f5570536869667453657474696e673d302f2f4f666620286d616e75616c207368696674696e67290a476561724175746f446f776e536869667453657474696e673d302f2f4f666620286d616e75616c207368696674696e67290a0a5b46524f4e544c4546545d0a43616d62657253657474696e673d32322f2f2d332e33206465670a507265737375726553657474696e673d302f2f313335206b50610a5061636b657253657474696e673d352f2f302e3520636d0a537072696e6753657474696e673d322f2f323330204e2f6d6d0a54656e646572537072696e6753657474696e673d302f2f44657461636865640a54656e64657254726176656c53657474696e673d302f2f44657461636865640a537072696e6752756262657253657474696e673d302f2f44657461636865640a5269646548656967687453657474696e673d342f2f352e3420636d0a536c6f7742756d7053657474696e673d372f2f380a4661737442756d7053657474696e673d342f2f350a536c6f775265626f756e6453657474696e673d362f2f370a466173745265626f756e6453657474696e673d332f2f340a4272616b654469736353657474696e673d302f2f332e353620636d0a4272616b6550616453657474696e673d302f2f310a436f6d706f756e6453657474696e673d302f2f4d656469756d0a0a5b46524f4e5452494748545d0a43616d62657253657474696e673d32322f2f2d332e33206465670a507265737375726553657474696e673d312f2f313336206b50610a5061636b657253657474696e673d352f2f302e3520636d0a537072696e6753657474696e673d322f2f323330204e2f6d6d0a5269646548656967687453657474696e673d342f2f352e3420636d0a536c6f7742756d7053657474696e673d372f2f380a4661737442756d7053657474696e673d342f2f350a536c6f775265626f756e6453657474696e673d362f2f370a466173745265626f756e6453657474696e673d332f2f340a436f6d706f756e6453657474696e673d302f2f4d656469756d0a0a5b524541524c4546545d0a43616d62657253657474696e673d31372f2f2d322e33206465670a507265737375726553657474696e673d340a5061636b657253657474696e673d392f2f302e3920636d0a537072696e6753657474696e673d312f2f323030204e2f6d6d0a5269646548656967687453657474696e673d32342f2f372e3420636d0a2f2f536c6f7742756d7053657474696e673d352f2f360a4661737442756d7053657474696e673d342f2f350a536c6f775265626f756e6453657474696e673d362f2f370a2f2f466173745265626f756e6453657474696e673d302f2f310a436f6d706f756e6453657474696e673d312f2f5765740a0a5b5245415252494748545d0a43616d62657253657474696e673d31372f2f2d322e33206465670a507265737375726553657474696e673d322f2f313337206b50610a5061636b657253657474696e673d392f2f302e3920636d0a537072696e6753657474696e673d312f2f323030204e2f6d6d0a5269646548656967687453657474696e673d32342f2f372e3420636d0a2f2f536c6f7742756d7053657474696e673d352f2f360a4661737442756d7053657474696e673d342f2f350a536c6f775265626f756e6453657474696e673d362f2f370a2f2f466173745265626f756e6453657474696e673d302f2f310a436f6d706f756e6453657474696e673d312f2f5765740a0a5b42415349435d0a446f776e666f7263653d302e3530303030300a42616c616e63653d302e3530303030300a526964653d302e3530303030300a47656172696e673d302e3530303030300a437573746f6d3d310a
+rbr: Richard Burns Rally | car '' | 6 values
+  Car/MaxSteeringLock=1.25 | Number 1.25
+  Car/FrontRollBarStiffness=6000 | Number 6000 -> AntiRollBar Front
+  Drive/CenterSpeedMapVelocity_00=0.00 | Number 0
+  Drive/CenterSpeedMapFactor_00=0.0 | Number 0
+  Drive/GearId0=1 | Number 1 -> GearRatios Both
+  SpringDamperLF/SpringStiffness=45000 | Number 45000 -> Springs Front
+  changed: 2828224361725365747570220a20204361720a20202822436172220a2020204d61785374656572696e674c6f636b0909312e32350a20202046726f6e74526f6c6c42617253746966666e65737309363030300a202020290a202044726976650a202028223a2d44220a20202043656e74657253706565644d617056656c6f636974795f30300931322e35090943656e74657253706565644d6170466163746f725f303009302e300a2020204765617249643009320a202020290a2020537072696e6744616d7065724c460a202028223a2d44220a202020537072696e6753746966666e6573730934353030300a202020290a29290a
+beamng: BeamNG.drive | car 'pickup' | 5 values
+  format=2 | Number 2
+  model=pickup | Text -
+  parts.pickup_ABS= | Text -
+  vars.$camber_F=-0.5 | Number -0.5
+  vars.$tirepressure_F=30 | Number 30
+  changed: 7b0a202022666f726d6174223a322c0a2020226d6f64656c223a227069636b7570222c0a2020227061727473223a7b227069636b75705f414253223a227069636b75705f4142535f72616365227d2c0a20202276617273223a7b222463616d6265725f46223a2d312e32352c22247469726570726573737572655f46223a33307d0a7d
+ace: Assetto Corsa EVO | car '' | 8 values
+  1.1[0]=34000 | Number 34000
+  1.1[1]=8800 | Number 8800
+  1.2=14.6 | Number 14.6
+  1.3.1=70 | Number 70
+  1.3.2=100 | Number 100
+  1.4.1=0.35 | Number 0.35
+  1.4.2=0.55 | Number 0.55
+  1.4.3=40 | Number 40
+  changed: 0a2c0a0800d0044700a20c46159a9969411a0a0d00008c42150000c842220f0d3333b33e15cdcc0c3f1d00001842
+  numbers: -0.30000000000000004 1E+17
+== screen readings
+ams2-fultimate-drivetrain Auto: setup screen true adjustable 11
+  DiffPower/Both = 70 deg fixed false [power ramp]
+  DiffCoast/Both = 40 deg fixed false [coast ramp]
+  DiffPreload/Both = 100Nm fixed false [preload]
+  DiffClutches/Both = 6 fixed false [clutches]
+  FuelLevel/Both = 35L (19 laps) fixed false [fuel]
+  EngineMap/Both = 1.00 fixed false [fuel map]
+  BoostPressure/Both = 100% fixed false [boost pressure]
+  Radiator/Both =  fixed false [radiator opening]
+  EngineBraking/Both = 2 fixed false [engine braking]
+  TractionControl/Both =  fixed true [traction control]
+  Abs/Both =  fixed true [anti lock brakes]
+  FinalDrive/Both = 4.900 fixed false [final drive]
+  GearRatios/Both = 2.917 fixed false [1st gear]
+ams2-fultimate-drivetrain Panels: setup screen true adjustable 11
+  DiffPower/Both = 70 deg fixed false [power ramp]
+  DiffCoast/Both = 40 deg fixed false [coast ramp]
+  DiffPreload/Both = 100Nm fixed false [preload]
+  DiffClutches/Both = 6 fixed false [clutches]
+  FuelLevel/Both = 35L (19 laps) fixed false [fuel]
+  EngineMap/Both = 1.00 fixed false [fuel map]
+  BoostPressure/Both = 100% fixed false [boost pressure]
+  Radiator/Both =  fixed false [radiator opening]
+  EngineBraking/Both = 2 fixed false [engine braking]
+  TractionControl/Both =  fixed true [traction control]
+  Abs/Both =  fixed true [anti lock brakes]
+  FinalDrive/Both = 4.900 fixed false [final drive]
+  GearRatios/Both = 2.917 fixed false [1st gear]
+ams2-fultimate-drivetrain Arrows: setup screen true adjustable 10
+  FuelLevel/Both = 35L (19 laps) fixed false [fuel]
+  EngineMap/Both = 1.00 fixed false [fuel map]
+  BoostPressure/Both = 100% fixed false [boost pressure]
+  EngineBraking/Both = 2 fixed false [engine braking]
+  FinalDrive/Both = 4.900 fixed false [final drive]
+  GearRatios/Both = 2.917 fixed false [1st gear]
+  DiffPreload/Both = 100Nm fixed false [preload]
+  DiffClutches/Both = 6 fixed false [clutches]
+  DiffPower/Both = 70 deg fixed false [power ramp]
+  DiffCoast/Both = 40 deg fixed false [coast ramp]
+ams2-fultimate-suspension Auto: setup screen true adjustable 18
+  SteeringLock/Both = 16.0 deg fixed false [steering lock]
+  Toe/Front = -0.2 deg fixed false [toe in angle]
+  AntiRollBar/Front = 12 fixed false [anti roll bar]
+  ThirdSpring/Front = 9 fixed false [3rd spring]
+  ThirdBumpStop/Front = 5mm fixed false [bump stop]
+  ThirdSlowBump/Front = 20 fixed false [slow bump]
+  ThirdSlowRebound/Front = 22 fixed false [slow rebound]
+  ThirdFastBump/Front = 19 fixed false [fast bump]
+  ThirdFastRebound/Front = 20 fixed false [fast rebound]
+  Toe/Rear = 0.2 deg fixed false [toe in angle]
+  AntiRollBar/Rear = 10 fixed false [anti roll bar]
+  ThirdSpring/Rear = 6 fixed false [3rd spring]
+  ThirdBumpStop/Rear = 5mm fixed false [bump stop]
+  ThirdSlowBump/Rear = 15 fixed false [slow bump]
+  ThirdSlowRebound/Rear = 18 fixed false [slow rebound]
+  ThirdFastBump/Rear = 16 fixed false [fast bump]
+  ThirdFastRebound/Rear = 17 fixed false [fast rebound]
+  Caster/Front = 10.0 deg fixed false [caster angle]
+  Camber/Front = -3.5 deg fixed false [camber angle]
+  RideHeight/Front = 30mm fixed false [ride height]
+  Springs/Front = 23 fixed false [spring rate]
+  Packers/Front = 5mm fixed false [bump stop]
+  SlowBump/Front = 22 fixed false [slow bump]
+  SlowRebound/Front = 24 fixed false [slow rebound]
+  FastBump/Front = 20 fixed false [fast bump]
+  FastRebound/Front = 20 fixed false [fast rebound]
+  Camber/Rear = -1.8 deg fixed false [camber angle]
+  RideHeight/Rear = 40mm fixed false [ride height]
+  Springs/Rear = 17 fixed false [spring rate]
+  Packers/Rear = 5mm fixed false [bump stop]
+  SlowBump/Rear = 17 fixed false [slow bump]
+  SlowRebound/Rear = 23 fixed false [slow rebound]
+  FastBump/Rear = 18 fixed false [fast bump]
+  FastRebound/Rear = 19 fixed false [fast rebound]
+ams2-fultimate-suspension Panels: setup screen true adjustable 18
+  SteeringLock/Both = 16.0 deg fixed false [steering lock]
+  Toe/Front = -0.2 deg fixed false [toe in angle]
+  AntiRollBar/Front = 12 fixed false [anti roll bar]
+  ThirdSpring/Front = 9 fixed false [3rd spring]
+  ThirdBumpStop/Front = 5mm fixed false [bump stop]
+  ThirdSlowBump/Front = 20 fixed false [slow bump]
+  ThirdSlowRebound/Front = 22 fixed false [slow rebound]
+  ThirdFastBump/Front = 19 fixed false [fast bump]
+  ThirdFastRebound/Front = 20 fixed false [fast rebound]
+  Toe/Rear = 0.2 deg fixed false [toe in angle]
+  AntiRollBar/Rear = 10 fixed false [anti roll bar]
+  ThirdSpring/Rear = 6 fixed false [3rd spring]
+  ThirdBumpStop/Rear = 5mm fixed false [bump stop]
+  ThirdSlowBump/Rear = 15 fixed false [slow bump]
+  ThirdSlowRebound/Rear = 18 fixed false [slow rebound]
+  ThirdFastBump/Rear = 16 fixed false [fast bump]
+  ThirdFastRebound/Rear = 17 fixed false [fast rebound]
+  Caster/Front = 10.0 deg fixed false [caster angle]
+  Camber/Front = -3.5 deg fixed false [camber angle]
+  RideHeight/Front = 30mm fixed false [ride height]
+  Springs/Front = 23 fixed false [spring rate]
+  Packers/Front = 5mm fixed false [bump stop]
+  SlowBump/Front = 22 fixed false [slow bump]
+  SlowRebound/Front = 24 fixed false [slow rebound]
+  FastBump/Front = 20 fixed false [fast bump]
+  FastRebound/Front = 20 fixed false [fast rebound]
+  Camber/Rear = -1.8 deg fixed false [camber angle]
+  RideHeight/Rear = 40mm fixed false [ride height]
+  Springs/Rear = 17 fixed false [spring rate]
+  Packers/Rear = 5mm fixed false [bump stop]
+  SlowBump/Rear = 17 fixed false [slow bump]
+  SlowRebound/Rear = 23 fixed false [slow rebound]
+  FastBump/Rear = 18 fixed false [fast bump]
+  FastRebound/Rear = 19 fixed false [fast rebound]
+ams2-fultimate-suspension Arrows: setup screen true adjustable 18
+  SteeringLock/Both = 16.0 deg fixed false [steering lock]
+  Toe/Front = -0.2 deg fixed false [toe in angle]
+  AntiRollBar/Front = 12 fixed false [anti roll bar]
+  ThirdSpring/Front = 9 fixed false [3rd spring]
+  ThirdBumpStop/Front = 5mm fixed false [bump stop]
+  ThirdSlowBump/Front = 20 fixed false [slow bump]
+  ThirdSlowRebound/Front = 22 fixed false [slow rebound]
+  ThirdFastBump/Front = 19 fixed false [fast bump]
+  ThirdFastRebound/Front = 20 fixed false [fast rebound]
+  Toe/Rear = 0.2 deg fixed false [toe in angle]
+  AntiRollBar/Rear = 10 fixed false [anti roll bar]
+  ThirdSpring/Rear = 6 fixed false [3rd spring]
+  ThirdBumpStop/Rear = 5mm fixed false [bump stop]
+  ThirdSlowBump/Rear = 15 fixed false [slow bump]
+  ThirdSlowRebound/Rear = 18 fixed false [slow rebound]
+  ThirdFastBump/Rear = 16 fixed false [fast bump]
+  ThirdFastRebound/Rear = 17 fixed false [fast rebound]
+  Caster/Front = 10.0 deg fixed false [caster angle]
+  Camber/Front = -3.5 deg fixed false [camber angle]
+  RideHeight/Front = 30mm fixed false [ride height]
+  Springs/Front = 23 fixed false [spring rate]
+  Packers/Front = 5mm fixed false [bump stop]
+  SlowBump/Front = 22 fixed false [slow bump]
+  SlowRebound/Front = 24 fixed false [slow rebound]
+  FastBump/Front = 20 fixed false [fast bump]
+  FastRebound/Front = 20 fixed false [fast rebound]
+  Camber/Rear = -1.8 deg fixed false [camber angle]
+  RideHeight/Rear = 40mm fixed false [ride height]
+  Springs/Rear = 17 fixed false [spring rate]
+  Packers/Rear = 5mm fixed false [bump stop]
+  SlowBump/Rear = 17 fixed false [slow bump]
+  SlowRebound/Rear = 23 fixed false [slow rebound]
+  FastBump/Rear = 18 fixed false [fast bump]
+  FastRebound/Rear = 19 fixed false [fast rebound]
+ams2-garage-menu Auto: setup screen false adjustable 0
+ams2-garage-menu Panels: setup screen false adjustable 0
+ams2-garage-menu Arrows: setup screen false adjustable 0
+ams2-ginetta-drivetrain Auto: setup screen true adjustable 12
+  DiffPower/Both = 50 deg fixed false [power ramp]
+  DiffCoast/Both = 30 deg fixed false [coast ramp]
+  DiffPreload/Both = 60Nm fixed false [preload]
+  DiffClutches/Both = 6 fixed false [clutches]
+  FuelLevel/Both = 25L (10 laps) fixed false [fuel]
+  EngineMap/Both = 1.00 fixed false [fuel map]
+  BoostPressure/Both =  fixed true [boost pressure]
+  Radiator/Both =  fixed false [radiator opening]
+  EngineBraking/Both = 2 fixed false [engine braking]
+  TractionControl/Both = 8 fixed false [traction control]
+  Abs/Both = 8 fixed false [anti lock brakes]
+  FinalDrive/Both = 2.818 fixed false [final drive]
+  GearRatios/Both = 2.846 fixed false [1st gear]
+ams2-ginetta-drivetrain Panels: setup screen true adjustable 12
+  DiffPower/Both = 50 deg fixed false [power ramp]
+  DiffCoast/Both = 30 deg fixed false [coast ramp]
+  DiffPreload/Both = 60Nm fixed false [preload]
+  DiffClutches/Both = 6 fixed false [clutches]
+  FuelLevel/Both = 25L (10 laps) fixed false [fuel]
+  EngineMap/Both = 1.00 fixed false [fuel map]
+  BoostPressure/Both =  fixed true [boost pressure]
+  Radiator/Both =  fixed false [radiator opening]
+  EngineBraking/Both = 2 fixed false [engine braking]
+  TractionControl/Both = 8 fixed false [traction control]
+  Abs/Both = 8 fixed false [anti lock brakes]
+  FinalDrive/Both = 2.818 fixed false [final drive]
+  GearRatios/Both = 2.846 fixed false [1st gear]
+ams2-ginetta-drivetrain Arrows: setup screen true adjustable 11
+  DiffPreload/Both = 60Nm fixed false [preload]
+  DiffClutches/Both = 6 fixed false [clutches]
+  DiffPower/Both = 50 deg fixed false [power ramp]
+  DiffCoast/Both = 30 deg fixed false [coast ramp]
+  FuelLevel/Both = 25L (10 laps) fixed false [fuel]
+  EngineMap/Both = 1.00 fixed false [fuel map]
+  EngineBraking/Both = 2 fixed false [engine braking]
+  TractionControl/Both = 8 fixed false [traction control]
+  Abs/Both = 8 fixed false [anti lock brakes]
+  FinalDrive/Both = 2.818 fixed false [final drive]
+  GearRatios/Both = 2.846 fixed false [1st gear]
+ams2-ginetta-quick Auto: setup screen true adjustable 10
+  FfbMultiplier/Both = 100% fixed false [vehicle ffb gain]
+  SteeringLock/Both = 16.0 deg fixed false [steering lock]
+  TyreCompound/Front = Automatic by Weather fixed false [front tyres]
+  TyreCompound/Rear = Automatic by Weather fixed false [rear tyres]
+  FuelLevel/Both = 25L (10 laps) fixed false [fuel]
+  BrakeBias/Both = 55.0 / 45.0 fixed false [brake bias]
+  FrontWing/Front = 2.00 fixed false [front downforce]
+  RearWing/Rear = 5.00 fixed false [rear downforce]
+  AntiRollBar/Front = 11 fixed false [anti roll bar]
+  AntiRollBar/Rear = 11 fixed false [anti roll bar]
+  TractionControl/Both =  fixed false [traction control]
+  Abs/Both =  fixed false [anti lock brakes]
+ams2-ginetta-quick Panels: setup screen true adjustable 10
+  FfbMultiplier/Both = 100% fixed false [vehicle ffb gain]
+  SteeringLock/Both = 16.0 deg fixed false [steering lock]
+  TyreCompound/Front = Automatic by Weather fixed false [front tyres]
+  TyreCompound/Rear = Automatic by Weather fixed false [rear tyres]
+  FuelLevel/Both = 25L (10 laps) fixed false [fuel]
+  BrakeBias/Both = 55.0 / 45.0 fixed false [brake bias]
+  FrontWing/Front = 2.00 fixed false [front downforce]
+  RearWing/Rear = 5.00 fixed false [rear downforce]
+  AntiRollBar/Front = 11 fixed false [anti roll bar]
+  AntiRollBar/Rear = 11 fixed false [anti roll bar]
+  TractionControl/Both =  fixed false [traction control]
+  Abs/Both =  fixed false [anti lock brakes]
+ams2-ginetta-quick Arrows: setup screen true adjustable 8
+  FfbMultiplier/Both = 100% fixed false [vehicle ffb gain]
+  SteeringLock/Both = 16.0 deg fixed false [steering lock]
+  TyreCompound/Front = Automatic by Weather fixed false [front tyres]
+  TyreCompound/Rear = Automatic by Weather fixed false [rear tyres]
+  FuelLevel/Both = 25L (10 laps) fixed false [fuel]
+  BrakeBias/Both = 55.0 / 45.0 fixed false [brake bias]
+  FrontWing/Front = 2.00 fixed false [front downforce]
+  RearWing/Rear = 5.00 fixed false [rear downforce]
+  AntiRollBar/Front = 11 fixed false [anti roll bar]
+  AntiRollBar/Rear = 11 fixed false [anti roll bar]
+ams2-ginetta-suspension Auto: setup screen true adjustable 12
+  SteeringLock/Both = 16.0 deg fixed false [steering lock]
+  Toe/Front = -0.2 deg fixed false [toe in angle]
+  AntiRollBar/Front = 11 fixed false [anti roll bar]
+  ThirdSpring/Front =  fixed true [3rd spring]
+  ThirdBumpStop/Front = 5mm fixed false [bump stop]
+  ThirdSlowBump/Front =  fixed true [slow bump]
+  ThirdSlowRebound/Front =  fixed true [slow rebound]
+  ThirdFastBump/Front =  fixed true [fast bump]
+  ThirdFastRebound/Front =  fixed true [fast rebound]
+  Toe/Rear = 0.2 deg fixed false [toe in angle]
+  AntiRollBar/Rear = 11 fixed false [anti roll bar]
+  ThirdSpring/Rear =  fixed true [3rd spring]
+  ThirdBumpStop/Rear = 5mm fixed false [bump stop]
+  ThirdSlowBump/Rear =  fixed true [slow bump]
+  ThirdSlowRebound/Rear =  fixed true [slow rebound]
+  ThirdFastBump/Rear =  fixed true [fast bump]
+  ThirdFastRebound/Rear =  fixed true [fast rebound]
+  Caster/Front =  fixed true [caster angle]
+  Camber/Front = -2.6 deg fixed false [camber angle]
+  RideHeight/Front = 45mm fixed false [ride height]
+  Springs/Front = 8 fixed false [spring rate]
+  Packers/Front = 10mm fixed false [bump stop]
+  SlowBump/Front = 19 fixed false [slow bump]
+  SlowRebound/Front = 19 fixed false [slow rebound]
+  FastBump/Front = 17 fixed false [fast bump]
+  FastRebound/Front = 17 fixed false [fast rebound]
+  Camber/Rear = -2.0 deg fixed false [camber angle]
+  RideHeight/Rear = 63mm fixed false [ride height]
+  Springs/Rear = 8 fixed false [spring rate]
+  Packers/Rear = 10mm fixed false [bump stop]
+  SlowBump/Rear = 24 fixed false [slow bump]
+  SlowRebound/Rear = 30 fixed false [slow rebound]
+  FastBump/Rear = 18 fixed false [fast bump]
+  FastRebound/Rear = 18 fixed false [fast rebound]
+ams2-ginetta-suspension Panels: setup screen true adjustable 12
+  SteeringLock/Both = 16.0 deg fixed false [steering lock]
+  Toe/Front = -0.2 deg fixed false [toe in angle]
+  AntiRollBar/Front = 11 fixed false [anti roll bar]
+  ThirdSpring/Front =  fixed true [3rd spring]
+  ThirdBumpStop/Front = 5mm fixed false [bump stop]
+  ThirdSlowBump/Front =  fixed true [slow bump]
+  ThirdSlowRebound/Front =  fixed true [slow rebound]
+  ThirdFastBump/Front =  fixed true [fast bump]
+  ThirdFastRebound/Front =  fixed true [fast rebound]
+  Toe/Rear = 0.2 deg fixed false [toe in angle]
+  AntiRollBar/Rear = 11 fixed false [anti roll bar]
+  ThirdSpring/Rear =  fixed true [3rd spring]
+  ThirdBumpStop/Rear = 5mm fixed false [bump stop]
+  ThirdSlowBump/Rear =  fixed true [slow bump]
+  ThirdSlowRebound/Rear =  fixed true [slow rebound]
+  ThirdFastBump/Rear =  fixed true [fast bump]
+  ThirdFastRebound/Rear =  fixed true [fast rebound]
+  Caster/Front =  fixed true [caster angle]
+  Camber/Front = -2.6 deg fixed false [camber angle]
+  RideHeight/Front = 45mm fixed false [ride height]
+  Springs/Front = 8 fixed false [spring rate]
+  Packers/Front = 10mm fixed false [bump stop]
+  SlowBump/Front = 19 fixed false [slow bump]
+  SlowRebound/Front = 19 fixed false [slow rebound]
+  FastBump/Front = 17 fixed false [fast bump]
+  FastRebound/Front = 17 fixed false [fast rebound]
+  Camber/Rear = -2.0 deg fixed false [camber angle]
+  RideHeight/Rear = 63mm fixed false [ride height]
+  Springs/Rear = 8 fixed false [spring rate]
+  Packers/Rear = 10mm fixed false [bump stop]
+  SlowBump/Rear = 24 fixed false [slow bump]
+  SlowRebound/Rear = 30 fixed false [slow rebound]
+  FastBump/Rear = 18 fixed false [fast bump]
+  FastRebound/Rear = 18 fixed false [fast rebound]
+ams2-ginetta-suspension Arrows: setup screen true adjustable 12
+  SteeringLock/Both = 16.0 deg fixed false [steering lock]
+  Toe/Front = -0.2 deg fixed false [toe in angle]
+  AntiRollBar/Front = 11 fixed false [anti roll bar]
+  ThirdBumpStop/Front = 5mm fixed false [bump stop]
+  Toe/Rear = 0.2 deg fixed false [toe in angle]
+  AntiRollBar/Rear = 11 fixed false [anti roll bar]
+  ThirdBumpStop/Rear = 5mm fixed false [bump stop]
+  Camber/Front = -2.6 deg fixed false [camber angle]
+  RideHeight/Front = 45mm fixed false [ride height]
+  Springs/Front = 8 fixed false [spring rate]
+  Packers/Front = 10mm fixed false [bump stop]
+  SlowBump/Front = 19 fixed false [slow bump]
+  SlowRebound/Front = 19 fixed false [slow rebound]
+  FastBump/Front = 17 fixed false [fast bump]
+  FastRebound/Front = 17 fixed false [fast rebound]
+  Camber/Rear = -2.0 deg fixed false [camber angle]
+  RideHeight/Rear = 63mm fixed false [ride height]
+  Springs/Rear = 8 fixed false [spring rate]
+  Packers/Rear = 10mm fixed false [bump stop]
+  SlowBump/Rear = 24 fixed false [slow bump]
+  SlowRebound/Rear = 30 fixed false [slow rebound]
+  FastBump/Rear = 18 fixed false [fast bump]
+  FastRebound/Rear = 18 fixed false [fast rebound]
+ams2-ginetta-tyres Auto: setup screen true adjustable 7
+  BrakePressure/Both =  fixed false [brake pressure]
+  BrakeBias/Both = 55.0 / 45.0 fixed false [brake bias]
+  BrakeDucts/Front =  fixed false [duct opening]
+  BrakeDucts/Rear =  fixed false [duct opening]
+  FrontWing/Front = 2.00 fixed false [front downforce]
+  RearWing/Rear = 5.00 fixed false [rear downforce]
+  WeightJacker/Both =  fixed true [weight jacker]
+  TyreCompound/Front = Automatic by Weather fixed false [tyre compound]
+  TyrePressure/Front = 1.70 bar fixed false [tyre pressure]
+  TyreCompound/Rear = Automatic by Weather fixed false [tyre compound]
+  TyrePressure/Rear = 1.68 bar fixed false [tyre pressure]
+ams2-ginetta-tyres Panels: setup screen true adjustable 7
+  BrakePressure/Both =  fixed false [brake pressure]
+  BrakeBias/Both = 55.0 / 45.0 fixed false [brake bias]
+  BrakeDucts/Front =  fixed false [duct opening]
+  BrakeDucts/Rear =  fixed false [duct opening]
+  FrontWing/Front = 2.00 fixed false [front downforce]
+  RearWing/Rear = 5.00 fixed false [rear downforce]
+  WeightJacker/Both =  fixed true [weight jacker]
+  TyreCompound/Front = Automatic by Weather fixed false [tyre compound]
+  TyrePressure/Front = 1.70 bar fixed false [tyre pressure]
+  TyreCompound/Rear = Automatic by Weather fixed false [tyre compound]
+  TyrePressure/Rear = 1.68 bar fixed false [tyre pressure]
+ams2-ginetta-tyres Arrows: setup screen true adjustable 5
+  BrakeBias/Both = 55.0 / 45.0 fixed false [brake bias]
+  FrontWing/Front = 2.00 fixed false [front downforce]
+  RearWing/Rear = 5.00 fixed false [rear downforce]
+  TyreCompound/Front = Automatic by Weather fixed false [tyre compound]
+  TyrePressure/Front = 1.70 bar fixed false [tyre pressure]
+  TyreCompound/Rear = Automatic by Weather fixed false [tyre compound]
+  TyrePressure/Rear = 1.68 bar fixed false [tyre pressure]
+ams2-ligier-suspension Auto: setup screen true adjustable 18
+  SteeringLock/Both = 16.0 deg fixed false [steering lock]
+  Toe/Front = -0.2 deg fixed false [toe in angle]
+  AntiRollBar/Front = 11 fixed false [anti roll bar]
+  ThirdSpring/Front = 15 fixed false [3rd spring]
+  ThirdBumpStop/Front = 5mm fixed false [bump stop]
+  ThirdSlowBump/Front = 7 fixed false [slow bump]
+  ThirdSlowRebound/Front = 8 fixed false [slow rebound]
+  ThirdFastBump/Front = 7 fixed false [fast bump]
+  ThirdFastRebound/Front = 7 fixed false [fast rebound]
+  Toe/Rear = 0.2 deg fixed false [toe in angle]
+  AntiRollBar/Rear = 11 fixed false [anti roll bar]
+  ThirdSpring/Rear = 7 fixed false [3rd spring]
+  ThirdBumpStop/Rear = 5mm fixed false [bump stop]
+  ThirdSlowBump/Rear = 7 fixed false [slow bump]
+  ThirdSlowRebound/Rear = 8 fixed false [slow rebound]
+  ThirdFastBump/Rear = 7 fixed false [fast bump]
+  ThirdFastRebound/Rear = 7 fixed false [fast rebound]
+  Caster/Front = 7.0 deg fixed false [caster angle]
+  Camber/Front = -3.0 deg fixed false [camber angle]
+  RideHeight/Front = 53mm fixed false [ride height]
+  Springs/Front = 13 fixed false [spring rate]
+  Packers/Front = 5mm fixed false [bump stop]
+  SlowBump/Front = 18 fixed false [slow bump]
+  SlowRebound/Front = 21 fixed false [slow rebound]
+  FastBump/Front = 9 fixed false [fast bump]
+  FastRebound/Front = 9 fixed false [fast rebound]
+  Camber/Rear = -2.0 deg fixed false [camber angle]
+  RideHeight/Rear = 78mm fixed false [ride height]
+  Springs/Rear = 11 fixed false [spring rate]
+  Packers/Rear = 5mm fixed false [bump stop]
+  SlowBump/Rear = 23 fixed false [slow bump]
+  SlowRebound/Rear = 24 fixed false [slow rebound]
+  FastBump/Rear = 9 fixed false [fast bump]
+  FastRebound/Rear = 9 fixed false [fast rebound]
+ams2-ligier-suspension Panels: setup screen true adjustable 18
+  SteeringLock/Both = 16.0 deg fixed false [steering lock]
+  Toe/Front = -0.2 deg fixed false [toe in angle]
+  AntiRollBar/Front = 11 fixed false [anti roll bar]
+  ThirdSpring/Front = 15 fixed false [3rd spring]
+  ThirdBumpStop/Front = 5mm fixed false [bump stop]
+  ThirdSlowBump/Front = 7 fixed false [slow bump]
+  ThirdSlowRebound/Front = 8 fixed false [slow rebound]
+  ThirdFastBump/Front = 7 fixed false [fast bump]
+  ThirdFastRebound/Front = 7 fixed false [fast rebound]
+  Toe/Rear = 0.2 deg fixed false [toe in angle]
+  AntiRollBar/Rear = 11 fixed false [anti roll bar]
+  ThirdSpring/Rear = 7 fixed false [3rd spring]
+  ThirdBumpStop/Rear = 5mm fixed false [bump stop]
+  ThirdSlowBump/Rear = 7 fixed false [slow bump]
+  ThirdSlowRebound/Rear = 8 fixed false [slow rebound]
+  ThirdFastBump/Rear = 7 fixed false [fast bump]
+  ThirdFastRebound/Rear = 7 fixed false [fast rebound]
+  Caster/Front = 7.0 deg fixed false [caster angle]
+  Camber/Front = -3.0 deg fixed false [camber angle]
+  RideHeight/Front = 53mm fixed false [ride height]
+  Springs/Front = 13 fixed false [spring rate]
+  Packers/Front = 5mm fixed false [bump stop]
+  SlowBump/Front = 18 fixed false [slow bump]
+  SlowRebound/Front = 21 fixed false [slow rebound]
+  FastBump/Front = 9 fixed false [fast bump]
+  FastRebound/Front = 9 fixed false [fast rebound]
+  Camber/Rear = -2.0 deg fixed false [camber angle]
+  RideHeight/Rear = 78mm fixed false [ride height]
+  Springs/Rear = 11 fixed false [spring rate]
+  Packers/Rear = 5mm fixed false [bump stop]
+  SlowBump/Rear = 23 fixed false [slow bump]
+  SlowRebound/Rear = 24 fixed false [slow rebound]
+  FastBump/Rear = 9 fixed false [fast bump]
+  FastRebound/Rear = 9 fixed false [fast rebound]
+ams2-ligier-suspension Arrows: setup screen true adjustable 18
+  SteeringLock/Both = 16.0 deg fixed false [steering lock]
+  Toe/Front = -0.2 deg fixed false [toe in angle]
+  AntiRollBar/Front = 11 fixed false [anti roll bar]
+  ThirdSpring/Front = 15 fixed false [3rd spring]
+  ThirdBumpStop/Front = 5mm fixed false [bump stop]
+  ThirdSlowBump/Front = 7 fixed false [slow bump]
+  ThirdSlowRebound/Front = 8 fixed false [slow rebound]
+  ThirdFastBump/Front = 7 fixed false [fast bump]
+  ThirdFastRebound/Front = 7 fixed false [fast rebound]
+  Toe/Rear = 0.2 deg fixed false [toe in angle]
+  AntiRollBar/Rear = 11 fixed false [anti roll bar]
+  ThirdSpring/Rear = 7 fixed false [3rd spring]
+  ThirdBumpStop/Rear = 5mm fixed false [bump stop]
+  ThirdSlowBump/Rear = 7 fixed false [slow bump]
+  ThirdSlowRebound/Rear = 8 fixed false [slow rebound]
+  ThirdFastBump/Rear = 7 fixed false [fast bump]
+  ThirdFastRebound/Rear = 7 fixed false [fast rebound]
+  Caster/Front = 7.0 deg fixed false [caster angle]
+  Camber/Front = -3.0 deg fixed false [camber angle]
+  RideHeight/Front = 53mm fixed false [ride height]
+  Springs/Front = 13 fixed false [spring rate]
+  Packers/Front = 5mm fixed false [bump stop]
+  SlowBump/Front = 18 fixed false [slow bump]
+  SlowRebound/Front = 21 fixed false [slow rebound]
+  FastBump/Front = 9 fixed false [fast bump]
+  FastRebound/Front = 9 fixed false [fast rebound]
+  Camber/Rear = -2.0 deg fixed false [camber angle]
+  RideHeight/Rear = 78mm fixed false [ride height]
+  Springs/Rear = 11 fixed false [spring rate]
+  Packers/Rear = 5mm fixed false [bump stop]
+  SlowBump/Rear = 23 fixed false [slow bump]
+  SlowRebound/Rear = 24 fixed false [slow rebound]
+  FastBump/Rear = 9 fixed false [fast bump]
+  FastRebound/Rear = 9 fixed false [fast rebound]
+ams2-session-settings Auto: setup screen false adjustable 0
+  BoostPressure/Both =  fixed true [boost]
+  Abs/Both =  fixed true [abs]
+ams2-session-settings Panels: setup screen false adjustable 0
+  BoostPressure/Both =  fixed true [boost]
+  Abs/Both =  fixed true [abs]
+ams2-session-settings Arrows: setup screen false adjustable 0
+r3e-bmw-driveline Auto: setup screen true adjustable 4
+  RevLimit/Both = 7000 fixed true [rev limit]
+  EngineBraking/Both = 1 click fixed false [engine braking reduction]
+  FfbMultiplier/Both =  fixed false [ffb multiplier]
+  EngineMap/Both = # 5 fixed false [map]
+  GearRatios/Both = 13:37 (2.846) fixed true [1st gear]
+  DiffPreload/Both = 125 fixed false [preload]
+r3e-bmw-driveline Panels: setup screen true adjustable 7
+  RevLimit/Both = 7000 fixed false [rev limit]
+  EngineBraking/Both = 1 click fixed false [engine braking reduction]
+  EngineMap/Both =  fixed false [engine map]
+  FfbMultiplier/Both =  fixed false [ffb multiplier]
+  BrakeBias/Both =  fixed false [brake bias]
+  GearRatios/Both = 13:37 (2.846) fixed false [1st gear]
+  DiffPreload/Both = 125 fixed false [preload]
+r3e-bmw-driveline Arrows: setup screen true adjustable 4
+  RevLimit/Both = 7000 fixed true [rev limit]
+  EngineBraking/Both = 1 click fixed false [engine braking reduction]
+  FfbMultiplier/Both =  fixed false [ffb multiplier]
+  EngineMap/Both = # 5 fixed false [map]
+  GearRatios/Both = 13:37 (2.846) fixed true [1st gear]
+  DiffPreload/Both = 125 fixed false [preload]
+r3e-bmw-electronics Auto: setup screen false adjustable 3
+  Abs/Both = FRONT 1 fixed false [abs]
+  FfbMultiplier/Both =  fixed false [ffb multiplier]
+  TractionControl/Both = CUT 1 fixed false [tc]
+r3e-bmw-electronics Panels: setup screen true adjustable 4
+  Abs/Both =  fixed false [abs]
+  FfbMultiplier/Both =  fixed false [ffb multiplier]
+  TractionControl/Both =  fixed false [traction control]
+  BrakeBias/Both =  fixed false [brake bias]
+r3e-bmw-electronics Arrows: setup screen false adjustable 3
+  Abs/Both = FRONT 1 fixed false [abs]
+  FfbMultiplier/Both =  fixed false [ffb multiplier]
+  TractionControl/Both = CUT 1 fixed false [tc]
+r3e-bmw-front Auto: setup screen true adjustable 11
+  Springs/Front = 280.0 N/mm fixed false [spring rate]
+  TyrePressure/Front = 175.0 fixed false [tyre pressure]
+  RideHeight/Front = 6.5 cm fixed false [ride height]
+  Camber/Front = -3.1 deg fixed false [camber]
+  SlowBump/Front = 10 clicks fixed false [slow bump]
+  SlowRebound/Front = 12 clicks fixed false [slow rebound]
+  FastBump/Front = 5 clicks fixed false [fast bump]
+  FastRebound/Front = 8 clicks fixed false [fast rebound]
+  AntiRollBar/Front = 105.4 N/mm fixed false [roll bar]
+  Toe/Front = -0.30 deg fixed false [toe in]
+  FfbMultiplier/Both =  fixed false [ffb multiplier]
+  FrontWing/Front = 1 fixed true [downforce]
+r3e-bmw-front Panels: setup screen true adjustable 13
+  Springs/Front = 280.0 N/mm fixed false [spring rate]
+  TyrePressure/Front = 175.0 fixed false [tyre pressure]
+  RideHeight/Front = 6.5 cm fixed false [ride height]
+  Camber/Front = -3.1 deg fixed false [camber]
+  SlowBump/Front = 10 clicks fixed false [slow bump]
+  SlowRebound/Front = 12 clicks fixed false [slow rebound]
+  FastBump/Front = 5 clicks fixed false [fast bump]
+  FastRebound/Front = 8 clicks fixed false [fast rebound]
+  AntiRollBar/Front = 105.4 N/mm fixed false [roll bar]
+  Toe/Front = -0.30 deg fixed false [toe in]
+  FfbMultiplier/Both =  fixed false [ffb multiplier]
+  FrontWing/Front = 1 fixed false [downforce]
+  BrakeBias/Both =  fixed false [brake bias]
+r3e-bmw-front Arrows: setup screen true adjustable 11
+  Springs/Front = 280.0 N/mm fixed false [spring rate]
+  TyrePressure/Front = 175.0 fixed false [tyre pressure]
+  RideHeight/Front = 6.5 cm fixed false [ride height]
+  Camber/Front = -3.1 deg fixed false [camber]
+  SlowBump/Front = 10 clicks fixed false [slow bump]
+  SlowRebound/Front = 12 clicks fixed false [slow rebound]
+  FastBump/Front = 5 clicks fixed false [fast bump]
+  FastRebound/Front = 8 clicks fixed false [fast rebound]
+  AntiRollBar/Front = 105.4 N/mm fixed false [roll bar]
+  Toe/Front = -0.30 deg fixed false [toe in]
+  FfbMultiplier/Both =  fixed false [ffb multiplier]
+  FrontWing/Front = 1 fixed true [downforce]
+r3e-bmw-rear Auto: setup screen true adjustable 12
+  AntiRollBar/Rear = 35.3 N/mm fixed false [roll bar]
+  Toe/Rear = 030 deg fixed false [toe in]
+  FfbMultiplier/Both =  fixed false [ffb multiplier]
+  Springs/Rear = 180.0 N/mm fixed false [spring rate]
+  TyrePressure/Rear = 176.0 fixed false [tyre pressure]
+  RideHeight/Rear = 8.8 cm fixed false [ride height]
+  Camber/Rear = -2.5 deg fixed false [camber]
+  SlowBump/Rear = 14 clicks fixed false [slow bump]
+  SlowRebound/Rear = 16 clicks fixed false [slow rebound]
+  FastBump/Rear = 8 clicks fixed false [fast bump]
+  FastRebound/Rear = 7 clicks fixed false [fast rebound]
+  RearWing/Rear = 7 deg fixed false [wing angle]
+r3e-bmw-rear Panels: setup screen true adjustable 13
+  AntiRollBar/Rear = 35.3 N/mm fixed false [roll bar]
+  Toe/Rear = 030 deg fixed false [toe in]
+  FfbMultiplier/Both =  fixed false [ffb multiplier]
+  Springs/Rear = 180.0 N/mm fixed false [spring rate]
+  TyrePressure/Rear = 176.0 fixed false [tyre pressure]
+  RideHeight/Rear = 8.8 cm fixed false [ride height]
+  Camber/Rear = -2.5 deg fixed false [camber]
+  SlowBump/Rear = 14 clicks fixed false [slow bump]
+  SlowRebound/Rear = 16 clicks fixed false [slow rebound]
+  FastBump/Rear = 8 clicks fixed false [fast bump]
+  FastRebound/Rear = 7 clicks fixed false [fast rebound]
+  RearWing/Rear = 7 deg fixed false [wing angle]
+  BrakeBias/Both =  fixed false [brake bias]
+r3e-bmw-rear Arrows: setup screen true adjustable 12
+  AntiRollBar/Rear = 35.3 N/mm fixed false [roll bar]
+  Toe/Rear = 030 deg fixed false [toe in]
+  FfbMultiplier/Both =  fixed false [ffb multiplier]
+  Springs/Rear = 180.0 N/mm fixed false [spring rate]
+  TyrePressure/Rear = 176.0 fixed false [tyre pressure]
+  RideHeight/Rear = 8.8 cm fixed false [ride height]
+  Camber/Rear = -2.5 deg fixed false [camber]
+  SlowBump/Rear = 14 clicks fixed false [slow bump]
+  SlowRebound/Rear = 16 clicks fixed false [slow rebound]
+  FastBump/Rear = 8 clicks fixed false [fast bump]
+  FastRebound/Rear = 7 clicks fixed false [fast rebound]
+  RearWing/Rear = 7 deg fixed false [wing angle]
+r3e-ktm-general Auto: setup screen false adjustable 3
+  FfbMultiplier/Both =  fixed false [ffb multiplier]
+  BrakeBias/Both = 56.00/44.000/ fixed false [brake bias]
+  BrakePressure/Both =  fixed false [brake pressure]
+  TyreCompound/Front = Hard fixed true [front tyre compound]
+  TyreCompound/Rear = Hard fixed true [rear tyre compound]
+r3e-ktm-general Panels: setup screen true adjustable 5
+  FfbMultiplier/Both =  fixed false [ffb multiplier]
+  BrakeBias/Both = 56.00/44.000/ fixed false [brake bias]
+  BrakePressure/Both =  fixed false [brake pressure]
+  TyreCompound/Front = Hard fixed false [front tyre compound]
+  TyreCompound/Rear = Hard fixed false [rear tyre compound]
+  RevLimit/Both =  fixed false [rev limit]
+r3e-ktm-general Arrows: setup screen false adjustable 3
+  FfbMultiplier/Both =  fixed false [ffb multiplier]
+  BrakeBias/Both = 56.00/44.000/ fixed false [brake bias]
+  BrakePressure/Both =  fixed false [brake pressure]
+  TyreCompound/Front = Hard fixed true [front tyre compound]
+  TyreCompound/Rear = Hard fixed true [rear tyre compound]
+[835,94] CENE-RAL
+[1342,94] FRONT [2]
+[1839,94] REAR [3]
+[1805,207] GENERAL
+[2245,94] ELECTRONICS
+[2506,94] [4]
+[2759,94] DRIVELINE [5]
+[3204,113] WHEEL SETTINGS
+[3355,210] FFB MULTIPLIER ox
+[3275,357] CAR STEERING RANGE: 10800
+[3231,497] 180
+[3251,546] STEERING WHEEL RANGE: 10800
+== screen memory file
+{
+  "version": 3,
+  "cars": {
+    "AMS2|Formula Vee": {
+      "settings": {
+        "Springs:Front": {
+          "value": "120 N/mm",
+          "fixed": false,
+          "when": "2026-11-22T14:03:12Z"
+        },
+        "AntiRollBar:Front": {
+          "value": "5",
+          "fixed": false,
+          "when": "2026-11-22T14:03:12Z"
+        },
+        "AntiRollBar:Rear": {
+          "value": "Fixed",
+          "fixed": true,
+          "when": "2026-11-22T14:03:12Z"
+        },
+        "Camber:Front": {
+          "value": "-3.2",
+          "fixed": false,
+          "when": "2026-11-22T14:03:12Z"
+        },
+        "BrakeBias:Both": {
+          "value": "56.0 %",
+          "fixed": false,
+          "when": "2026-11-22T15:00:00"
+        },
+        "TractionControl:Both": {
+          "value": "N/A",
+          "fixed": true,
+          "when": "2026-11-22T15:00:00"
+        },
+        "RearWing:Rear": {
+          "value": "4",
+          "fixed": false,
+          "when": "2026-11-22T15:00:00"
+        },
+        "TyrePressure:Front": {
+          "value": "27.5 psi",
+          "fixed": false,
+          "when": "2026-11-22T15:00:00"
+        }
+      },
+      "readings": 2,
+      "lastSeen": "2026-11-22T15:00:00"
+    }
+  }
+}

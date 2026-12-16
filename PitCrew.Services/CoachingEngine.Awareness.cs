@@ -104,7 +104,7 @@ public partial class CoachingEngine
 
     /// <summary>
     /// Like <see cref="Speak"/>, without the waiting between lines (CanSpeak): a flag is said when it is shown. The coach must
-    /// be on and not silenced for this session; the "how often" slider drops no flag and nothing urgent, only the rest.
+    /// be on and not silenced for this session; the "how often" setting does not drop it.
     /// </summary>
     private bool SpeakAwareness(string message, string voice, string messageType, bool urgent)
     {
@@ -115,7 +115,6 @@ public partial class CoachingEngine
         if (!flag && voice == "Jack" && !JackEnabled) return false;
         if (!flag && voice == "Carlo" && !CarloEnabled) return false;
         if (!flag && GetCurrentFrequency(voice) <= 0) return false;
-        if (!flag && !urgent && LeftOutBySlider(voice)) return false;
         if (SilencedForThisCar(messageType)) return false;
         if (!urgent && IsQuiet(voice)) return false;   // a quiet lap the driver asked for (TalkBack); flags still come
         // The white flag for a slow car: the spotter may just have called it ("slow car ahead"), or the accident it is for. The blue flag

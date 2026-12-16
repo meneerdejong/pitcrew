@@ -8,12 +8,6 @@ public sealed class LinuxDesktopSettings
     public string HudMode { get; set; } = "Auto";
     public bool VoicesEnabled { get; set; } = true;
     public bool JackCountdownEnabled { get; set; } = true;
-    /// <summary>The brake trainer's beeps count down instead of Jack (one choice on the card, as on Windows).</summary>
-    public bool BrakeBeeps { get; set; }
-    /// <summary>The beeps' volume next to the coaches', 10 to 200 percent.</summary>
-    public int BeepVolume { get; set; } = 100;
-    /// <summary>The brake meter on top of the HUD.</summary>
-    public bool BrakeMeter { get; set; }
     /// <summary>Jack's short explanations (CornerCoachOptions.Brief): the corner and the one thing, no background.</summary>
     public bool JackBrief { get; set; }
     /// <summary>Jack's count-down earlier (positive) or later, in milliseconds, -300 to 300 (CornerCoachOptions.CueShift).</summary>

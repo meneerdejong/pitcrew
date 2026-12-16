@@ -215,11 +215,7 @@ public sealed partial class LinuxDesktopHost : IAsyncDisposable, SessionHost.IHo
         if (_gameDucker != null) { _gameDucker.Enabled = Settings.DuckGame; _gameDucker.Depth = Math.Clamp(Settings.DuckDepth, 20, 90) / 100f; }
         Engine.TtsEnabled = Settings.VoicesEnabled;
         Engine.JackEnabled = Settings.JackEnabled;
-        Engine.CornerCountdownEnabled = Settings.JackCountdownEnabled && !Settings.BrakeBeeps;
-        Engine.BrakeBeepVolume = (Settings.BeepVolume = Math.Clamp(Settings.BeepVolume, 10, 200)) / 100f;
-        // Only when it changes: switching it stops the beeps that are sounding
-        if (Engine.BrakeTrainerSound != Settings.BrakeBeeps) Engine.BrakeTrainerSound = Settings.BrakeBeeps;
-        if (Engine.BrakeTrainerEnabled != (Settings.BrakeMeter || Settings.BrakeBeeps)) Engine.BrakeTrainerEnabled = Settings.BrakeMeter || Settings.BrakeBeeps;
+        Engine.CornerCountdownEnabled = Settings.JackCountdownEnabled;
         Engine.CornerBriefEnabled = Settings.JackBrief;
         Engine.CornerCueShiftMs = Settings.JackCueShiftMs = Math.Clamp(Settings.JackCueShiftMs, -300, 300);
         foreach (var coach in new[] { "Jack", "Carlo", "Fred" })

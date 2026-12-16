@@ -1,0 +1,4 @@
+# The golden file is compared line for line with what the C# gives, and its generator holds texts character for
+# character: no line-ending conversion.
+phrases_golden.txt -text
+PhrasesGoldenGenerator.cs -text

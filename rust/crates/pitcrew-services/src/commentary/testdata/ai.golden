@@ -1,0 +1,196 @@
+say	0	Fred	session_intro_full	Good day, race fans, and welcome to Hockenheim, the GP layout! This is Automobilista 2. 14 laps of racing ahead, with 8 cars on the grid. Pole position belongs to Zonneveld; André de Jong completes the front row. De Jong lines up in P2 in the Panoz Esperante GTR-1. Front row for de Jong. The run to turn one against Zonneveld will be decisive.
+cut	80999999	Fred
+say	80999999	Fred	race_start	Green light! The race is on, and Zonneveld leads the charge!
+q	80999999	start-report;6;0;80999999;180999999;330999999;-
+pr	80999999	2	2	8	-
+q	192000000	start-report;6;0;80999999;180999999;330999999;-|battle:Niek Lindeman;3;1;192000000;192000000;392000000;-
+say	201000000	Fred	start_clean	No drama off the line. Zonneveld heads the field, then de Jong, then Lindeman.
+q	201000000	battle:Niek Lindeman;3;1;192000000;192000000;392000000;-
+q	202000000	battle:Niek Lindeman;3;1;192000000;192000000;392000000;-|battle:Thijs Visser;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-
+q	212000000	battle:Niek Lindeman;3;1;192000000;192000000;392000000;-|battle:Thijs Visser;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-|battle:Niels Kuipers;3;1;212000000;212000000;412000000;-|battle:Rens Mulder;3;1;212000000;212000000;412000000;-|battle:Bas Hendriks;3;1;212000000;212000000;412000000;-
+q	222000000	battle:Niek Lindeman;3;1;192000000;192000000;392000000;-|battle:Thijs Visser;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-|battle:Niels Kuipers;3;1;212000000;212000000;412000000;-|battle:Rens Mulder;3;1;212000000;212000000;412000000;-|battle:Bas Hendriks;3;1;212000000;212000000;412000000;-|battle:André de Jong;5;0;222000000;222000000;422000000;-
+say	321000000	Fred	battle	Watch P1! De Jong is right on the gearbox of Zonneveld, two tenths the gap.
+q	321000000	battle:Niek Lindeman;3;1;192000000;192000000;392000000;-|battle:Thijs Visser;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-|battle:Niels Kuipers;3;1;212000000;212000000;412000000;-|battle:Rens Mulder;3;1;212000000;212000000;412000000;-|battle:Bas Hendriks;3;1;212000000;212000000;412000000;-
+q	392000000	battle:Thijs Visser;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-|battle:Niels Kuipers;3;1;212000000;212000000;412000000;-|battle:Rens Mulder;3;1;212000000;212000000;412000000;-|battle:Bas Hendriks;3;1;212000000;212000000;412000000;-
+q	402000000	battle:Niels Kuipers;3;1;212000000;212000000;412000000;-|battle:Rens Mulder;3;1;212000000;212000000;412000000;-|battle:Bas Hendriks;3;1;212000000;212000000;412000000;-
+q	412000000	
+say	471000000	Fred	race_update	Zonneveld heads the field, three tenths clear of de Jong. Lindeman runs third.
+say	621000000	Fred	battle	Mulder is hunting down Kuipers for P6! Only a tenth between them!
+q	822999999	lap-one;6;0;822999999;882999999;1282999999;-
+say	882999999	Fred	lap_one	One lap down! Zonneveld heads de Jong, with Lindeman in third.
+q	882999999	
+say	1402999999	Fred	battle	Here comes van Dieren, four tenths behind Visser in the fight for P4!
+q	1412999999	battle:Niels Kuipers;3;1;1412999999;1412999999;1612999999;-|battle:Rens Mulder;3;1;1412999999;1412999999;1612999999;-|battle:Bas Hendriks;3;1;1412999999;1412999999;1612999999;-
+q	1422999999	battle:Niels Kuipers;3;1;1412999999;1412999999;1612999999;-|battle:Rens Mulder;3;1;1412999999;1412999999;1612999999;-|battle:Bas Hendriks;3;1;1412999999;1412999999;1612999999;-|battle:André de Jong;5;0;1422999999;1422999999;1622999999;-
+q	1523999999	battle:Niels Kuipers;3;1;1412999999;1412999999;1612999999;-|battle:Rens Mulder;3;1;1412999999;1412999999;1612999999;-|battle:Bas Hendriks;3;1;1412999999;1412999999;1612999999;-
+q	1542999999	
+say	1716999999	Fred	off_track	De Jong runs wide at Turn 3! A trip through the run-off!
+q	1800999999	weather-talk;1;1;1800999999;1800999999;2200999999;-
+say	1856999999	Fred	weather_now	Dry out there. 21 degrees in the air, the track at 28.
+q	1856999999	
+say	2121999999	Fred	race_update	At the front: Zonneveld leads de Jong by two tenths, with Lindeman in third.
+q	2152999999	pit:Niek Lindeman;5;0;2152999999;2152999999;2402999999;pit-in:Niek Lindeman
+q	2172999999	pit:Niek Lindeman;5;0;2152999999;2152999999;2402999999;pit-in:Niek Lindeman|call;3;0;2172999999;2172999999;2472999999;-
+q	2182999999	pit:Niek Lindeman;5;0;2152999999;2152999999;2402999999;pit-in:Niek Lindeman|call;3;0;2172999999;2172999999;2472999999;-|pit:Niels Kuipers;3;1;2182999999;2182999999;2332999999;pit-in:Niels Kuipers|pit:Bas Hendriks;3;1;2182999999;2182999999;2332999999;pit-in:Bas Hendriks
+taken	2242999999	pit-in:Niek Lindeman	Fred	0
+say	2242999999	Fred	driver_pitting_other	Pit stop for Lindeman, running P3. An interesting call from Lindeman's team. Let's see if it pays off.
+claim	2242999999	pit-in:Niek Lindeman	Fred
+q	2242999999	call;3;0;2172999999;2172999999;2472999999;-|pit:Niels Kuipers;3;1;2182999999;2182999999;2332999999;pit-in:Niels Kuipers|pit:Bas Hendriks;3;1;2182999999;2182999999;2332999999;pit-in:Bas Hendriks
+q	2332999999	call;3;0;2172999999;2172999999;2472999999;-
+say	2363999999	Fred	call_open	I won't pick between Zonneveld and de Jong yet. Same pace, a second in it. This one goes to the end.
+q	2363999999	call-player;2;0;2363999999;2373999999;2623999999;-
+say	2484999999	Fred	call_player_steady	De Jong looks set for P2. Nobody close enough ahead or behind to change it, as it stands.
+q	2484999999	
+q	2593999999	flag;6;0;2593999999;2618999999;2698999999;-
+pr	2594999999	1	2	8	-
+q	2602999999	flag;6;0;2593999999;2618999999;2698999999;-|battle:Floris van Dieren;3;1;2602999999;2602999999;2802999999;-|new-leader;7;0;2602999999;2637999999;2837999999;-
+say	2604999999	Fred	position_gained_trouble	Zonneveld is in trouble and de Jong goes by. P1 for de Jong.
+q	2622999999	flag;6;0;2593999999;2618999999;2698999999;-|battle:Floris van Dieren;3;1;2602999999;2602999999;2802999999;-|new-leader;7;0;2602999999;2637999999;2837999999;-|incident:Luuk Zonneveld;7;0;2622999999;2622999999;2722999999;-
+q	2642999999	flag;6;0;2593999999;2618999999;2698999999;-|battle:Floris van Dieren;3;1;2602999999;2602999999;2802999999;-|new-leader;7;0;2602999999;2637999999;2837999999;-|incident:Luuk Zonneveld;7;0;2622999999;2622999999;2722999999;-|pit:Niek Lindeman;2;1;2642999999;2642999999;2762999999;pit-out:Niek Lindeman
+q	2698999999	battle:Floris van Dieren;3;1;2602999999;2602999999;2802999999;-|new-leader;7;0;2602999999;2637999999;2837999999;-|incident:Luuk Zonneveld;7;0;2622999999;2622999999;2722999999;-|pit:Niek Lindeman;2;1;2642999999;2642999999;2762999999;pit-out:Niek Lindeman
+q	2722999999	battle:Floris van Dieren;3;1;2602999999;2602999999;2802999999;-|new-leader;7;0;2602999999;2637999999;2837999999;-|pit:Niek Lindeman;2;1;2642999999;2642999999;2762999999;pit-out:Niek Lindeman
+q	2724999999	battle:Floris van Dieren;3;1;2602999999;2602999999;2802999999;-|pit:Niek Lindeman;2;1;2642999999;2642999999;2762999999;pit-out:Niek Lindeman
+say	2744999999	Fred	battle	Can Visser hold off van Dieren? P2 at stake, five tenths the margin!
+q	2744999999	pit:Niek Lindeman;2;1;2642999999;2642999999;2762999999;pit-out:Niek Lindeman
+q	2762999999	
+q	2772999999	battle:Bas Hendriks;3;1;2772999999;2772999999;2972999999;-
+q	2852999999	battle:Bas Hendriks;3;1;2772999999;2772999999;2972999999;-|fastest;4;1;2852999999;2852999999;3152999999;-
+q	2862999999	battle:Bas Hendriks;3;1;2772999999;2772999999;2972999999;-|fastest;4;1;2852999999;2852999999;3152999999;-|pit:Floris van Dieren;5;0;2862999999;2862999999;3112999999;pit-in:Floris van Dieren
+taken	2864999999	pit-in:Floris van Dieren	Fred	0
+say	2864999999	Fred	driver_pitting_other	Van Dieren peels into the pit lane from P3. Now the question is where van Dieren comes out.
+claim	2864999999	pit-in:Floris van Dieren	Fred
+q	2864999999	battle:Bas Hendriks;3;1;2772999999;2772999999;2972999999;-|fastest;4;1;2852999999;2852999999;3152999999;-
+q	2972999999	fastest;4;1;2852999999;2852999999;3152999999;-
+say	3004999999	Fred	fastest_lap	Purple for de Jong! A 1:07.6, the quickest lap of the race so far!
+q	3004999999	
+taken	3353000000	pit-out:Floris van Dieren	Fred	0
+say	3353000000	Fred	pit_exit_other	Van Dieren rejoins the race in P6.
+claim	3353000000	pit-out:Floris van Dieren	Fred
+say	3622000000	Fred	battle	It's getting tight for P7: Kuipers ahead, Hendriks closing, six tenths!
+say	4072000000	Fred	banter_rhythm	A quieter spell now. De Jong leads, and the whole field is settling into a rhythm. That's when the tyres start to talk. The next stint decides a lot.
+say	4883000000	Fred	race_halfway	Half distance. De Jong leads Visser by 5.6 seconds.
+say	5122000000	Fred	mover_update	Don't overlook Mulder: 4 places gained, now P3! Mulder started P7. That's a drive worth watching.
+q	5233000000	battle:Niels Kuipers;3;1;5233000000;5233000000;5433000000;-
+say	5243000000	Fred	driver_retired	Heartbreak for Visser! Out of the race from P2! That's a big loss of points for Visser, from P2.
+say	5383000000	Fred	battle	Pressure on van Dieren! Kuipers is there, eight tenths behind, for P5!
+q	5383000000	
+facts	5833000000	Fred	Hockenheim	9	14	7	André de Jong	0	-	-	00000000	41e00000	Follow up an earlier observed event: what has actually changed for that driver since then?	1,0,André de Jong,-,-,0,0,1,8,42870000;2,0,Mulder,-,411ccccd,0,0,0,8,4289b333;3,0,Zonneveld,-,3fc00000,0,0,0,8,4287999a;4,0,Lindeman,-,42000000,0,1,0,7,4287cccd;5,0,van Dieren,-,40900000,0,1,0,7,4288cccd
+facts-event	5833000000	Lindeman entered the pits from P3.
+facts-event	5833000000	Kuipers entered the pits from P6.
+facts-event	5833000000	Hendriks entered the pits from P8.
+facts-event	5833000000	Commentator's call: Zonneveld to win (open).
+facts-event	5833000000	Observed overall lead changed from Zonneveld to André de Jong.
+facts-event	5833000000	Observed spin: Zonneveld.
+facts-event	5833000000	Lindeman returned to the track in P6; 1 observed stops.
+facts-event	5833000000	Observed pass: Mulder passed Zonneveld for P4.
+facts-event	5833000000	Kuipers returned to the track in P7; 1 observed stops.
+facts-event	5833000000	Hendriks returned to the track in P8; 1 observed stops.
+facts-event	5833000000	van Dieren entered the pits from P3.
+facts-event	5833000000	van Dieren returned to the track in P6; 1 observed stops.
+facts-event	5833000000	Visser retired during this observed segment.
+facts-said	5833000000	De Jong looks set for P2. Nobody close enough ahead or behind to change it, as it stands.
+facts-said	5833000000	Zonneveld is in trouble and de Jong goes by. P1 for de Jong.
+facts-said	5833000000	Can Visser hold off van Dieren? P2 at stake, five tenths the margin!
+facts-said	5833000000	Van Dieren peels into the pit lane from P3. Now the question is where van Dieren comes out.
+facts-said	5833000000	Purple for de Jong! A 1:07.6, the quickest lap of the race so far!
+facts-said	5833000000	Van Dieren rejoins the race in P6.
+facts-said	5833000000	It's getting tight for P7: Kuipers ahead, Hendriks closing, six tenths!
+facts-said	5833000000	A quieter spell now. De Jong leads, and the whole field is settling into a rhythm. That's when the tyres start to talk. The next stint decides a lot.
+facts-said	5833000000	Half distance. De Jong leads Visser by 5.6 seconds.
+facts-said	5833000000	Don't overlook Mulder: 4 places gained, now P3! Mulder started P7. That's a drive worth watching.
+facts-said	5833000000	Heartbreak for Visser! Out of the race from P2! That's a big loss of points for Visser, from P2.
+facts-said	5833000000	Pressure on van Dieren! Kuipers is there, eight tenths behind, for P5!
+facts-background	5833000000	The old Hockenheim ran deep into the forest on long flat-out straights, broken only by chicanes.
+facts-background	5833000000	The track was shortened in 2002, and the forest section was given back to the trees.
+facts-background	5833000000	In the Motodrom, with grandstands all around, the crowd sees most of the action.
+ai	5833000000	Fred, leader lap 9: asked
+ai	5833000000	Fred, leader lap 9: answered after 0.0 s
+say	5833000000	Fred	ai_colour	Zonneveld is 1.5 s behind the car ahead in P3.
+ai	5833000000	Fred: spoken: Zonneveld is 1.5 s behind the car ahead in P3.
+say	6233000000	Fred	fastest_lap	Fastest lap of the race for de Jong: a 1:07.4! Another a tenth found by de Jong. The car is coming to them.
+q	6233000000	phase;4;0;6233000000;6233000000;6533000000;-
+say	6353000000	Fred	laps_to_go	5 laps to go. De Jong leads Mulder by 10.8 seconds.
+q	6353000000	
+q	6423000000	battle:Luuk Zonneveld;3;1;6423000000;6423000000;6623000000;-
+say	6493000000	Fred	battle	Zonneveld is filling the mirrors of Mulder! P2 at stake, six tenths between them! Nine tenths a lap. Mulder can't defend against Zonneveld forever.
+q	6493000000	
+q	6564000000	call;3;0;6564000000;6564000000;6864000000;-
+say	6613000000	Fred	call_leader	My money is on de Jong. The pace is there, and Mulder hasn't shown enough yet to change that.
+q	6613000000	call-player;2;0;6613000000;6623000000;6873000000;-
+q	6622000000	call-player;2;0;6613000000;6623000000;6873000000;-|update;2;1;6622000000;6622000000;6822000000;-
+say	6733000000	Fred	call_player_steady	As for de Jong: P1, and on this pace nobody is near enough to change that yet.
+q	6733000000	update;2;1;6622000000;6622000000;6822000000;-
+q	6822000000	update;2;1;6822000000;6822000000;7022000000;-
+say	6873000000	Fred	race_update	Let's look at the front! De Jong leads, Mulder at 11.8 seconds, and Zonneveld keeping them honest in third! De Jong has led 6 laps now.
+q	6873000000	
+say	7323000000	Fred	history_fact	Something for the history books: The old Hockenheim ran deep into the forest on long flat-out straights, broken only by chicanes.
+say	7573000000	Fred	fastest_lap	De Jong goes quickest of all with a 1:07.2! De Jong improves on their own benchmark by two tenths.
+q	7623000000	battle:Luuk Zonneveld;3;1;7623000000;7623000000;7823000000;-
+q	7713000000	
+facts	8323000000	Fred	Hockenheim	13	14	7	André de Jong	0	-	-	00000000	41e00000	Compare the class leaders' observed pit-stop counts. Different counts do not establish a net race order.	1,0,André de Jong,-,-,0,0,1,12,42868000;2,0,Mulder,-,416e6666,0,0,0,11,42896666;3,0,Zonneveld,-,3e99999a,0,0,0,11,4288e666;4,0,Lindeman,-,41f4cccd,0,1,0,11,4287e666;5,0,van Dieren,-,40cccccd,0,1,0,11,4288cccd
+facts-event	8323000000	Lindeman entered the pits from P3.
+facts-event	8323000000	Kuipers entered the pits from P6.
+facts-event	8323000000	Hendriks entered the pits from P8.
+facts-event	8323000000	Commentator's call: Zonneveld to win (open).
+facts-event	8323000000	Observed overall lead changed from Zonneveld to André de Jong.
+facts-event	8323000000	Observed spin: Zonneveld.
+facts-event	8323000000	Lindeman returned to the track in P6; 1 observed stops.
+facts-event	8323000000	Observed pass: Mulder passed Zonneveld for P4.
+facts-event	8323000000	Kuipers returned to the track in P7; 1 observed stops.
+facts-event	8323000000	Hendriks returned to the track in P8; 1 observed stops.
+facts-event	8323000000	van Dieren entered the pits from P3.
+facts-event	8323000000	van Dieren returned to the track in P6; 1 observed stops.
+facts-event	8323000000	Visser retired during this observed segment.
+facts-event	8323000000	Commentator's call: André de Jong to win (leader).
+facts-said	8323000000	Don't overlook Mulder: 4 places gained, now P3! Mulder started P7. That's a drive worth watching.
+facts-said	8323000000	Heartbreak for Visser! Out of the race from P2! That's a big loss of points for Visser, from P2.
+facts-said	8323000000	Pressure on van Dieren! Kuipers is there, eight tenths behind, for P5!
+facts-said	8323000000	Zonneveld is 1.5 s behind the car ahead in P3.
+facts-said	8323000000	Fastest lap of the race for de Jong: a 1:07.4! Another a tenth found by de Jong. The car is coming to them.
+facts-said	8323000000	5 laps to go. De Jong leads Mulder by 10.8 seconds.
+facts-said	8323000000	Zonneveld is filling the mirrors of Mulder! P2 at stake, six tenths between them! Nine tenths a lap. Mulder can't defend against Zonneveld forever.
+facts-said	8323000000	My money is on de Jong. The pace is there, and Mulder hasn't shown enough yet to change that.
+facts-said	8323000000	As for de Jong: P1, and on this pace nobody is near enough to change that yet.
+facts-said	8323000000	Let's look at the front! De Jong leads, Mulder at 11.8 seconds, and Zonneveld keeping them honest in third! De Jong has led 6 laps now.
+facts-said	8323000000	Something for the history books: The old Hockenheim ran deep into the forest on long flat-out straights, broken only by chicanes.
+facts-said	8323000000	De Jong goes quickest of all with a 1:07.2! De Jong improves on their own benchmark by two tenths.
+facts-background	8323000000	The old Hockenheim ran deep into the forest on long flat-out straights, broken only by chicanes.
+facts-background	8323000000	The track was shortened in 2002, and the forest section was given back to the trees.
+facts-background	8323000000	In the Motodrom, with grandstands all around, the crowd sees most of the action.
+ai	8323000000	Fred, leader lap 13: asked
+ai	8353000000	Fred, leader lap 13: answered after 3.0 s
+say	8353000000	Fred	ai_colour	Zonneveld is 0.3 s behind the car ahead in P3.
+ai	8353000000	Fred: spoken: Zonneveld is 0.3 s behind the car ahead in P3.
+q	8373000000	update;2;1;8373000000;8373000000;8573000000;-
+say	8493000000	Fred	battle	Nose to tail for P2: Zonneveld behind Mulder, just two tenths! Mulder can't afford to look in the mirrors too much. That's when mistakes happen.
+q	8493000000	
+say	8923000000	Fred	final_lap	White flag! De Jong leads by 15.9 seconds, one more lap to bring it home!
+q	9592000000	player-finish;8;0;9592000000;9612000000;10212000000;-
+say	9593000000	Fred	race_win	De Jong takes the win! What a drive! Mulder second, 17.1 seconds back. De Jong led 11 laps today, and the ones that mattered.
+q	9713000000	
+say	9773000000	Fred	podium	Mulder takes second place, and Zonneveld brings it home in third.
+q	9773000000	wrap;6;0;9773000000;9853000000;10753000000;-
+say	9893000000	Fred	race_wrap	The fastest lap of the race went to de Jong: 1:07.2. And a word for Mulder: started P7, finished P2. That is the story of this one. De Jong is the winner.
+q	9893000000	
+status	10415000000	It's de Jong out front, with de Jong in P3.
+status	10415000000	De Jong is running P4.
+status	10415000000	De Jong is out in front!
+status	10415000000	
+fastest	10415000000	Fastest lap so far belongs to de Jong: 1:07.2.
+fastest	10415000000	De Jong holds the fastest lap of the race, a 1:07.2!
+fastest	10415000000	Nobody's set a time yet, it's early days.
+intro	10415000000	0
+event	10415000000	Lindeman entered the pits from P3.
+event	10415000000	Kuipers entered the pits from P6.
+event	10415000000	Hendriks entered the pits from P8.
+event	10415000000	Commentator's call: Zonneveld to win (open).
+event	10415000000	Observed overall lead changed from Zonneveld to André de Jong.
+event	10415000000	Observed spin: Zonneveld.
+event	10415000000	Lindeman returned to the track in P6; 1 observed stops.
+event	10415000000	Observed pass: Mulder passed Zonneveld for P4.
+event	10415000000	Kuipers returned to the track in P7; 1 observed stops.
+event	10415000000	Hendriks returned to the track in P8; 1 observed stops.
+event	10415000000	van Dieren entered the pits from P3.
+event	10415000000	van Dieren returned to the track in P6; 1 observed stops.
+event	10415000000	Visser retired during this observed segment.
+event	10415000000	Commentator's call: André de Jong to win (leader).

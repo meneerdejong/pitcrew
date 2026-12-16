@@ -35,36 +35,6 @@ public sealed partial class MainWindow
 
     private static Border StatusDot() => new() { Width = 8, Height = 8, CornerRadius = new CornerRadius(4), Background = Brushes.Gray, Margin = new Thickness(3, 0) };
     private Views.WindowsSourceLayout _hudLayout = null!;
-    private readonly Views.BrakeMeter _brakeMeter = new();
-    /// <summary>The brake meter's row on top of the HUD: there while the meter is on, so the HUD does not jump at a corner.</summary>
-    private const double BrakeMeterRow = 18;
-    private bool _brakeMeterRow;
-
-    /// <summary>The meter switched on or off (its setting, another profile): the HUD gets or loses its row.</summary>
-    private void ApplyBrakeMeter()
-    {
-        bool on = _host.Settings.BrakeMeter;
-        _brakeMeter.IsVisible = on;
-        _brakeMeter.State = null;
-        _brakeMeter.Opacity = 0;
-        if (on == _brakeMeterRow) return;
-        double before = HudHeight;
-        _brakeMeterRow = on;
-        MinHeight = HudHeight;
-        Height = Math.Max(HudHeight, Height + HudHeight - before);
-        if (_settingsFitHeight > 0) _settingsFitHeight += HudHeight - before;
-    }
-
-    private void ShowBrakeMeter()
-    {
-        if (!_brakeMeterRow) return;
-        var state = _host.BrakeMeterNow;
-#if DEBUG
-        if (_hudDemoTimer is not null) state = HudDemoBrake();
-#endif
-        _brakeMeter.State = state;
-        _brakeMeter.Opacity = state != null ? 1 : 0;   // hidden between braking zones, its row stays
-    }
     private ScrollViewer _hudMessageScroll = null!;
     private Control BuildHudInstruments()
     {
@@ -84,7 +54,6 @@ public sealed partial class MainWindow
             ["TyreCanvasLeft"] = _leftTyres, ["TyreCanvasRight"] = _rightTyres,
             ["PedalCanvas"] = _hudPedals, ["SlipAngleCanvas"] = _slipAngle,
             ["InfoScrollText"] = _status, ["HudButtons"] = _hudButtons,
-            ["BrakeMeter"] = _brakeMeter,
             ["Ams2Dot"] = _gameDot, ["ServerDot"] = _accountDot, ["DataDot"] = _recordingDot
         };
         var root = _hudLayout.Build("MainHudBorder", replacements);
@@ -99,7 +68,6 @@ public sealed partial class MainWindow
         _hudInstruments = (Grid)_hudLayout.Named["HudGrid"];
         _hudStatuses = (StackPanel)_hudLayout.Named["HudStatusPanel"];
         _hudMessageScroll = (ScrollViewer)_hudLayout.Named["InfoScrollViewer"];
-        _profileRefresh.Add(ApplyBrakeMeter);
         _profileRefresh.Add(() => { _hudInfoHistory.Clear(); _latestStatus = ""; _status.Text = ""; });
         _hudMessageScroll.PointerEntered += (_, _) => { _hudInfoHover = true; _hudHoverGeneration++; };
         _hudMessageScroll.PointerExited += async (_, _) =>
@@ -147,8 +115,6 @@ public sealed partial class MainWindow
         _hudLayout.Named["MiniModeBlock"].IsVisible = _miniHudMode;
         Grid.SetColumn(_leftTyres, _miniHudMode ? 5 : 6); Grid.SetColumn(_gearContainer, _miniHudMode ? 6 : 5);
         Grid.SetColumn(_rightTyres, _miniHudMode ? 7 : 8); Grid.SetColumn(_hudLayout.Named["HudCol7"], _miniHudMode ? 8 : 7);
-        _brakeMeter.Margin = _miniHudMode ? new Thickness(8, 4, 6, -3) : new Thickness(12, 6, 12, -4);
-        _brakeMeter.Height = _miniHudMode ? 14 : 16;
         _hudInstruments.Margin = _miniHudMode ? new Thickness(8, 5, 6, 5) : new Thickness(12, 8);
         _gearContainer.Padding = _miniHudMode ? new Thickness(7, 1) : new Thickness(12, 4);
         _gearContainer.Margin = _miniHudMode ? new Thickness(3, 0) : new Thickness(8, 0);
@@ -214,7 +180,6 @@ public sealed partial class MainWindow
         }));
         UpdateHudModePanels(mode);
         UpdateSpotterGlow();
-        ShowBrakeMeter();
         ((TextBlock)_hudLayout.Named["MiniDeltaModeText"]).Text = _compactHud["mode"].Text;
         var miniLap = (TextBlock)_hudLayout.Named["MiniLapText"];
         miniLap.Text = deltaText; miniLap.Foreground = _compactHud["current"].Foreground;

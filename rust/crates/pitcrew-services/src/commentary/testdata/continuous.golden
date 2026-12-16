@@ -1,0 +1,180 @@
+say	0	Fred	session_intro_full	Hello and welcome to Hockenheim, the GP layout! We're live in Automobilista 2. Race day! 12 cars lined up for 6 laps. Hendriks starts from pole position, Visser alongside on the front row. Keep an eye on Dre, P3 on the grid in the Panoz Esperante GTR-1. From there Dre needs a good start. 2 cars ahead is a lot of work over 6 laps.
+cut	80999999	Fred
+q	80999999	start-report;6;0;80999999;180999999;330999999;-|start;9;0;80999999;80999999;160999999;-
+pr	80999999	3	3	12	-
+say	91999999	Fred	race_start	Lights out! Hendriks away cleanly, and behind it's elbows out! A clean getaway? We'll know in a moment. Dre started from P3.
+q	91999999	start-report;6;0;80999999;180999999;330999999;-
+say	184999999	Fred	start_clean	A clean getaway at the front: Hendriks leads, Visser slots in behind, Dre third.
+q	184999999	
+q	192000000	battle:André de Jong;3;1;192000000;192000000;392000000;-
+q	202000000	battle:André de Jong;3;1;192000000;192000000;392000000;-|battle:Ruben 's-Gravenmade;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-
+q	212000000	battle:André de Jong;3;1;192000000;192000000;392000000;-|battle:Ruben 's-Gravenmade;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-|battle:Wouter Bos;3;1;212000000;212000000;412000000;-|battle:Olav Hermans;3;1;212000000;212000000;412000000;-|battle:Rens Mulder;3;1;212000000;212000000;412000000;-
+q	222000000	battle:André de Jong;3;1;192000000;192000000;392000000;-|battle:Ruben 's-Gravenmade;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-|battle:Wouter Bos;3;1;212000000;212000000;412000000;-|battle:Olav Hermans;3;1;212000000;212000000;412000000;-|battle:Rens Mulder;3;1;212000000;212000000;412000000;-|battle:Thijs Visser;5;0;222000000;222000000;422000000;-|battle:Niek Lindeman;3;1;222000000;222000000;422000000;-|battle:Niels Kuipers;3;1;222000000;222000000;422000000;-|battle:Bram van Leeuwen;3;1;222000000;222000000;422000000;-
+say	249000000	Fred	battle	Watch P1! Visser is right on the gearbox of Hendriks, two tenths the gap.
+q	249000000	battle:André de Jong;3;1;192000000;192000000;392000000;-|battle:Ruben 's-Gravenmade;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;202000000;202000000;402000000;-|battle:Wouter Bos;3;1;212000000;212000000;412000000;-|battle:Olav Hermans;3;1;212000000;212000000;412000000;-|battle:Rens Mulder;3;1;212000000;212000000;412000000;-|battle:Niek Lindeman;3;1;222000000;222000000;422000000;-|battle:Niels Kuipers;3;1;222000000;222000000;422000000;-|battle:Bram van Leeuwen;3;1;222000000;222000000;422000000;-
+q	308000000	
+say	309000000	Fred	race_update	Hendriks heads the field, two tenths clear of Visser. Dre runs third.
+q	312000000	battle:Niek Lindeman;3;1;312000000;312000000;512000000;-|battle:Luuk Zonneveld;3;1;312000000;312000000;512000000;-
+q	322000000	battle:Niek Lindeman;3;1;312000000;312000000;512000000;-|battle:Luuk Zonneveld;3;1;312000000;312000000;512000000;-|battle:Olav Hermans;3;1;322000000;322000000;522000000;-
+q	332000000	battle:Niek Lindeman;3;1;312000000;312000000;512000000;-|battle:Luuk Zonneveld;3;1;312000000;312000000;512000000;-|battle:Olav Hermans;3;1;322000000;322000000;522000000;-|battle:Niels Kuipers;3;1;332000000;332000000;532000000;-
+q	365000000	
+say	400000000	Jack	other	(Jack or Carlo talks)
+say	429000000	Fred	battle	Watch this one: Mulder and Hermans, P7, two tenths apart! Mulder is placing the car well. Hermans will need a mistake.
+q	489000000	quiet;1;1;489000000;489000000;639000000;-
+say	518000000	Fred	battle	Pressure on Kuipers! Van Leeuwen is there, two tenths behind, for P11! Kuipers can't afford to look in the mirrors too much. That's when mistakes happen.
+q	518000000	
+q	578000000	quiet;1;1;578000000;578000000;728000000;-
+q	630000000	
+say	800999999	Carlo	other	(Jack or Carlo talks)
+q	812999999	lap-one;6;0;812999999;872999999;1272999999;-
+say	872999999	Fred	lap_one	End of lap one: Hendriks leads from Visser and Dre. And look at Zonneveld: 2 places gained on the opening lap!
+q	872999999	
+q	918999999	update;2;1;918999999;918999999;1118999999;-
+q	956999999	
+say	962999999	Fred	battle	The fight for P10 is on! Zonneveld under pressure from Kuipers, two tenths in it!
+q	1022999999	quiet;1;1;1022999999;1022999999;1172999999;-
+say	1027999999	Fred	banter_coffee	Time for a sip of coffee up here in the booth? Only if you keep one eye on the timing screen. It never stays quiet for long.
+q	1027999999	
+say	1172999999	Fred	history_fact	Something for the history books: The old Hockenheim ran deep into the forest on long flat-out straights, broken only by chicanes. And today's drivers are writing the next chapter.
+q	1226999999	flag;6;0;1226999999;1251999999;1331999999;-
+pr	1241999999	2	3	12	-
+q	1251999999	flag;6;0;1226999999;1251999999;1331999999;-|player-position;5;0;1251999999;1251999999;1451999999;-
+q	1252999999	flag;6;0;1226999999;1251999999;1331999999;-|player-position;5;0;1251999999;1251999999;1451999999;-|incident:Thijs Visser;7;0;1252999999;1252999999;1352999999;-
+say	1302999999	Fred	incident_spin	Visser loses it at the hairpin! A spin, and from P5 that'll cost plenty!
+q	1302999999	flag;6;0;1226999999;1251999999;1331999999;-|player-position;5;0;1251999999;1251999999;1451999999;-
+q	1331999999	player-position;5;0;1251999999;1251999999;1451999999;-
+say	1361999999	Fred	position_gained_trouble	Visser is in trouble and Dre goes by. P2 for Dre.
+q	1361999999	
+q	1362999999	update;2;1;1362999999;1362999999;1562999999;-
+q	1402999999	update;2;1;1362999999;1362999999;1562999999;-|battle:Ruben 's-Gravenmade;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-
+say	1404999999	Carlo	other	(Jack or Carlo talks)
+q	1412999999	update;2;1;1362999999;1362999999;1562999999;-|battle:Ruben 's-Gravenmade;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-|battle:Wouter Bos;3;1;1412999999;1412999999;1612999999;-
+q	1422999999	update;2;1;1362999999;1362999999;1562999999;-|battle:Ruben 's-Gravenmade;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-|battle:Wouter Bos;3;1;1412999999;1412999999;1612999999;-|battle:Bram van Leeuwen;3;1;1422999999;1422999999;1622999999;-
+say	1429999999	Fred	battle	Can Kuipers hold off van Leeuwen? P10 at stake, four tenths the margin!
+q	1429999999	update;2;1;1362999999;1362999999;1562999999;-|battle:Ruben 's-Gravenmade;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-|battle:Wouter Bos;3;1;1412999999;1412999999;1612999999;-
+q	1472999999	update;2;1;1362999999;1362999999;1562999999;-|battle:Ruben 's-Gravenmade;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-|battle:Wouter Bos;3;1;1412999999;1412999999;1612999999;-|pit:Floris van Dieren;3;1;1472999999;1472999999;1622999999;pit-in:Floris van Dieren|pit:Ruben 's-Gravenmade;5;0;1472999999;1472999999;1722999999;pit-in:Ruben 's-Gravenmade
+taken	1487999999	pit-in:Ruben 's-Gravenmade	Fred	0
+say	1487999999	Fred	driver_pitting_other	In comes 's-Gravenmade from P3. Now the question is where 's-Gravenmade comes out.
+claim	1487999999	pit-in:Ruben 's-Gravenmade	Fred
+q	1487999999	update;2;1;1362999999;1362999999;1562999999;-|battle:Ruben 's-Gravenmade;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-|battle:Wouter Bos;3;1;1412999999;1412999999;1612999999;-|pit:Floris van Dieren;3;1;1472999999;1472999999;1622999999;pit-in:Floris van Dieren
+q	1522999999	update;2;1;1362999999;1362999999;1562999999;-|battle:Ruben 's-Gravenmade;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-|battle:Wouter Bos;3;1;1412999999;1412999999;1612999999;-|pit:Floris van Dieren;3;1;1472999999;1472999999;1622999999;pit-in:Floris van Dieren|battle:Olav Hermans;3;1;1522999999;1522999999;1722999999;-
+q	1532999999	update;2;1;1362999999;1362999999;1562999999;-|battle:Ruben 's-Gravenmade;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-|battle:Wouter Bos;3;1;1412999999;1412999999;1612999999;-|pit:Floris van Dieren;3;1;1472999999;1472999999;1622999999;pit-in:Floris van Dieren|battle:Olav Hermans;3;1;1522999999;1522999999;1722999999;-|battle:Niels Kuipers;3;1;1532999999;1532999999;1732999999;-
+taken	1552999999	pit-in:Floris van Dieren	Fred	0
+say	1552999999	Fred	driver_pitting_other	Pit stop for van Dieren, running P4.
+claim	1552999999	pit-in:Floris van Dieren	Fred
+q	1552999999	update;2;1;1362999999;1362999999;1562999999;-|battle:Ruben 's-Gravenmade;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-|battle:Wouter Bos;3;1;1412999999;1412999999;1612999999;-
+q	1562999999	battle:Ruben 's-Gravenmade;3;1;1402999999;1402999999;1602999999;-|battle:Floris van Dieren;3;1;1402999999;1402999999;1602999999;-|battle:Wouter Bos;3;1;1412999999;1412999999;1612999999;-|update;2;1;1562999999;1562999999;1762999999;-
+say	1602999999	Fred	mover_update	Biggest mover of the race so far: Zonneveld, up 5 places to P7.
+q	1602999999	
+say	1662999999	Fred	record_track_field	And the PitCrew lap record here? It belongs to someone in this race: Dre, 1:33.5 in the Panoz Esperante GTR-1. Same car as today. So it can be done.
+q	1706999999	player-off;4;0;1706999999;1706999999;1786999999;-
+pr	1760999999	1	3	12	-
+q	1762999999	player-off;4;0;1706999999;1706999999;1786999999;-|retired:Bas Hendriks;8;0;1762999999;1762999999;2162999999;-|new-leader;7;0;1762999999;1797999999;1997999999;-
+q	1770999999	player-off;4;0;1706999999;1706999999;1786999999;-|retired:Bas Hendriks;8;0;1762999999;1762999999;2162999999;-|new-leader;7;0;1762999999;1797999999;1997999999;-|player-position;8;0;1770999999;1770999999;1970999999;-
+say	1771999999	Fred	lead_change	Dre into the lead! Bos simply had no answer! That's a big moment. Dre will want to build a gap straight away.
+q	1771999999	player-off;4;0;1706999999;1706999999;1786999999;-|retired:Bas Hendriks;8;0;1762999999;1762999999;2162999999;-|new-leader;7;0;1762999999;1797999999;1997999999;-
+q	1786999999	retired:Bas Hendriks;8;0;1762999999;1762999999;2162999999;-|new-leader;7;0;1762999999;1797999999;1997999999;-
+q	1800999999	retired:Bas Hendriks;8;0;1762999999;1762999999;2162999999;-|new-leader;7;0;1762999999;1797999999;1997999999;-|weather-talk;1;1;1800999999;1800999999;2200999999;-
+say	1854999999	Fred	driver_retired	Heartbreak for Hendriks! Out of the race from P1! Hendriks was leading. Dre inherits it, and won't mind one bit.
+q	1854999999	new-leader;7;0;1762999999;1797999999;1997999999;-|weather-talk;1;1;1800999999;1800999999;2200999999;-
+say	1939999999	Fred	weather_now	A word on the conditions: dry, 21 degrees in the air and 28 on the track.
+q	1939999999	
+say	1998999999	Carlo	other	(Jack or Carlo talks)
+q	1999999999	quiet;1;1;1999999999;1999999999;2149999999;-
+q	2002999999	quiet;1;1;1999999999;1999999999;2149999999;-|update;2;1;2002999999;2002999999;2202999999;-
+say	2023999999	Fred	race_update	The order up top: Dre, then Bos at 1.8 seconds, then Mulder.
+q	2023999999	quiet;1;1;1999999999;1999999999;2149999999;-
+say	2074999999	Fred	banter_crowd	The grandstands at Hockenheim are enjoying every lap of this. The lap charts tell their own story: every tenth counts.
+q	2074999999	
+q	2149999999	quiet;1;1;2149999999;2149999999;2299999999;-
+say	2163999999	Fred	history_fact	While we wait for the next move: The track was shortened in 2002, and the forest section was given back to the trees.
+q	2163999999	
+q	2172999999	call;3;0;2172999999;2172999999;2472999999;-
+q	2212999999	call;3;0;2172999999;2172999999;2472999999;-|pit:Luuk Zonneveld;3;1;2212999999;2212999999;2362999999;pit-in:Luuk Zonneveld
+taken	2252999999	pit-in:Luuk Zonneveld	Fred	0
+say	2252999999	Fred	driver_pitting_other	Zonneveld dives into the pits from P6!
+claim	2252999999	pit-in:Luuk Zonneveld	Fred
+q	2252999999	call;3;0;2172999999;2172999999;2472999999;-
+say	2288999999	Fred	call_leader	Time for my call: Dre wins this. Nobody behind, Bos included, has shown the pace to stop it.
+q	2288999999	call-player;2;0;2288999999;2298999999;2548999999;-
+q	2322999999	call-player;2;0;2288999999;2298999999;2548999999;-|battle:Thijs Visser;3;1;2322999999;2322999999;2522999999;-
+say	2360999999	Fred	battle	Great scrap for P7: Visser is all over the back of van Leeuwen, just two tenths between them! Van Leeuwen can't afford to look in the mirrors too much. That's when mistakes happen.
+q	2360999999	call-player;2;0;2288999999;2298999999;2548999999;-
+q	2423999999	call-player;2;0;2288999999;2298999999;2548999999;-|update;2;1;2423999999;2423999999;2623999999;-
+say	2491999999	Fred	battle	Here comes van Leeuwen, two tenths behind Kuipers in the fight for P6! Kuipers is placing the car well. Van Leeuwen will need a mistake.
+q	2491999999	call-player;2;0;2288999999;2298999999;2548999999;-
+q	2548999999	
+q	2551999999	quiet;1;1;2551999999;2551999999;2701999999;-
+say	2592999999	Fred	banter_lapping	The laps tick by. Can anyone stop Dre today? Ask me again in ten minutes. Races have turned on less.
+q	2592999999	
+q	2602999999	battle:Floris van Dieren;3;1;2602999999;2602999999;2802999999;-
+q	2622999999	battle:Floris van Dieren;3;1;2602999999;2602999999;2802999999;-|battle:Bram van Leeuwen;3;1;2622999999;2622999999;2822999999;-
+q	2669999999	
+say	2669999999	Carlo	other	(Jack or Carlo talks)
+say	2701999999	Fred	history_fact	A bit of history while it's quiet: In the Motodrom, with grandstands all around, the crowd sees most of the action. Which is exactly why every driver wants to win here.
+q	2722999999	battle:Olav Hermans;3;1;2722999999;2722999999;2922999999;-
+q	2823999999	
+say	2851999999	Fred	banter_strategy	Somewhere on the pit wall, engineers are staring at numbers right now. Fuel, tyres, gaps. A race is won there as often as on the track.
+q	2891999999	update;2;1;2891999999;2891999999;3091999999;-
+q	2922999999	update;2;1;2891999999;2891999999;3091999999;-|pit:Niels Kuipers;3;1;2922999999;2922999999;3072999999;pit-in:Niels Kuipers
+taken	2951999999	pit-in:Niels Kuipers	Fred	0
+say	2951999999	Fred	driver_pitting_other	Kuipers peels into the pit lane from P6.
+claim	2951999999	pit-in:Niels Kuipers	Fred
+q	2951999999	update;2;1;2891999999;2891999999;3091999999;-
+q	3000999999	
+q	3000999999	update;2;1;3000999999;3000999999;3200999999;-
+say	3001999999	Fred	mover_update	Don't overlook Mulder: 5 places gained, now P3!
+q	3001999999	
+say	3062000000	Fred	banter_track	Hockenheim doesn't forgive much. One lapse here and you're in the run-off. And concentration is the hardest thing to keep when nothing's happening.
+say	3170000000	Carlo	other	(Jack or Carlo talks)
+say	3212000000	Fred	banter_mirrors	Nobody within striking distance of anybody at the moment. Don't be fooled. They're all doing the maths on the gaps, lap after lap.
+say	3362000000	Fred	banter_rhythm	A quieter spell now. Dre leads, and the whole field is settling into a rhythm. That's when the tyres start to talk. The next stint decides a lot.
+q	3402000000	update;2;1;3402000000;3402000000;3602000000;-
+say	3469000000	Fred	race_update	Dre leads the race by 2.2 seconds from Bos; Mulder completes the top three.
+q	3469000000	
+q	3513000000	final-lap;7;0;3513000000;3513000000;3763000000;-
+q	3523000000	final-lap;7;0;3513000000;3513000000;3763000000;-|battle:Thijs Visser;3;1;3523000000;3523000000;3723000000;-
+say	3529000000	Fred	final_lap	White flag! Dre leads by 2.2 seconds, one more lap to bring it home! 2.2 seconds is a lot to find in one lap. This is Dre's to lose.
+q	3529000000	battle:Thijs Visser;3;1;3523000000;3523000000;3723000000;-
+q	3543000000	battle:Thijs Visser;3;1;3523000000;3523000000;3723000000;-|battle:Luuk Zonneveld;3;1;3543000000;3543000000;3743000000;-
+say	3627000000	Fred	battle	Kuipers and Zonneveld are going at it for P10! Three tenths in it! Kuipers can't afford to look in the mirrors too much. That's when mistakes happen.
+q	3627000000	battle:Thijs Visser;3;1;3523000000;3523000000;3723000000;-
+q	3723000000	
+say	3737000000	Carlo	other	(Jack or Carlo talks)
+say	3869000000	Fred	battle	Hermans is hunting down Mulder for P3! Only three tenths between them!
+q	3923000000	battle:Olav Hermans;3;1;3923000000;3923000000;4123000000;-
+q	3926000000	
+say	4137000000	Jack	other	(Jack or Carlo talks)
+q	4184000000	player-finish;8;0;4184000000;4204000000;4804000000;-
+say	4193000000	Fred	race_win	And it's Dre! Victory! Bos 2.7 seconds adrift in second. A well-managed race from Dre: 4 laps out front.
+q	4243000000	player-finish;8;0;4184000000;4204000000;4804000000;-|podium;7;0;4243000000;4243000000;4693000000;-|wrap;6;0;4243000000;4323000000;5223000000;-
+say	4273000000	Fred	podium	Bos finishes second, and Mulder completes the podium.
+q	4273000000	wrap;6;0;4243000000;4323000000;5223000000;-
+say	4323000000	Fred	race_wrap	The fastest lap of the race went to Visser: 1:06.6. And a word for Mulder: started P8, finished P3. That is the story of this one. Dre is the winner.
+q	4323000000	
+say	4537000000	Jack	other	(Jack or Carlo talks)
+say	4937000000	Carlo	other	(Jack or Carlo talks)
+status	5010000000	Dre leads the way, and Dre runs P3.
+status	5010000000	Dre is running P4.
+status	5010000000	Dre leads the race!
+status	5010000000	
+fastest	5010000000	Hendriks holds the fastest lap of the race, a 1:06.4!
+fastest	5010000000	Fastest lap so far belongs to Dre: 1:06.4.
+fastest	5010000000	Nobody's set a time yet, it's early days.
+intro	5010000000	0
+event	5010000000	Observed pass: Mulder passed Hermans for P7.
+event	5010000000	Observed spin: Visser.
+event	5010000000	Observed pass: Bos passed Visser for P5.
+event	5010000000	Observed pass: Lindeman passed Visser for P8.
+event	5010000000	Observed pass: Zonneveld passed Visser for P9.
+event	5010000000	's-Gravenmade entered the pits from P3.
+event	5010000000	van Dieren entered the pits from P5.
+event	5010000000	Hendriks retired during this observed segment.
+event	5010000000	Observed overall lead changed from Hendriks to Dre.
+event	5010000000	's-Gravenmade returned to the track in P10; 1 observed stops.
+event	5010000000	van Dieren returned to the track in P11; 1 observed stops.
+event	5010000000	Zonneveld entered the pits from P6.
+event	5010000000	Commentator's call: Dre to win (leader).
+event	5010000000	Zonneveld returned to the track in P11; 1 observed stops.
+event	5010000000	Kuipers entered the pits from P6.
+event	5010000000	Kuipers returned to the track in P10; 1 observed stops.

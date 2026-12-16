@@ -1,0 +1,98 @@
+@2 0.0625 spot
+spot Spotter: watching, 0 other cars in the game's field, 0 by position only, voices on
+@3 0.0625 start
+aware Engine: none for Automobilista 2 / Parity GT3
+aware Car limit: Automobilista 2 / class GT3 (class): 14 drivers, 73 sessions, High; slow 17.1 medium 18.9 fast 18.2 braking 17.7 m/s²; downforce no (+6% cornering at 200 km/h)
+aware Carlo tyre window from 339 measured laps of this car (front 61-84, rear 61-89): cold under 60, axle hot from 102, overheating over 125
+say Fred: Hello and welcome to Parity Ring, the GP layout! We're live in Automobilista 2. It's a practice session. Player is driving the Parity GT3 today. Nobody shows their full hand in practice. The long runs tell us more.
+log Carlo: Carlo: sessie Practice - Automobilista 2 / Parity Ring / Parity GT3 (GT3). Plan: nog niet ingevuld
+@8 0.1250 spot
+spot Spotter: watching, 0 other cars in the game's field, 0 by position only, voices on
+@43 0.6250 analyze
+aware Fred player spin: player spin at 2213 m
+@292 4.5625 view
+say Jack: Time to explore. Practice is where we build the muscle memory that wins races. Take your time.
+@375 5.8125 analyze
+strategy 00000000 00000000 0 None | Race plan: not set / Fuel use: not measured yet
+@383 5.9375 analyze
+log Jack: ronde 0 niet voor de kaart: niet heel in het spoor
+@484 7.5625 view
+say Carlo: Carlo on the radio. I will be watching your telemetry. Drive a few laps and I will analyze the setup.
+@4204 65.6250 analyze
+measure 401f6000 3f800000 426f4000 426f4000 3c500000 3f800000 
+strategy 401f6000 00000000 0 Measured | Race plan: not set / Fuel use: 2.49 L/lap (measured this session) / Average lap: 0:59.8
+@4212 65.7500 analyze
+log Jack: officiele nummers: 0 van 7 bochten
+log Jack: kaart gebouwd uit ronde 1 (59.84s): 7 bochten (voorlopig)
+@7987 124.7500 lap 426c8000 426c8000 3 1
+say Jack: Get in! New personal best. You felt where that came from, right?
+@7989 124.7500 analyze
+measure 40202800 3f800000 426f4000 426c8000 3c480000 3f800000 
+strategy 40202800 00000000 0 Measured | Race plan: not set / Fuel use: 2.50 L/lap (measured this session) / Average lap: 0:59.8
+say Jack: One more clean lap. Then I know where you're losing time.
+@7993 124.8125 analyze
+log Jack: officiele nummers: 0 van 7 bochten
+log Jack: kaart herbouwd uit ronde 2 (59.11s): 7 bochten (voorlopig)
+@8757 136.7500 analyze
+say Fred: Player improves with a 59.1! Seven tenths found on that lap. Player is getting the hang of this.
+@9336 145.8125 start
+aware Engine: none for Automobilista 2 / Parity GT3
+aware Car limit: Automobilista 2 / class GT3 (class): 14 drivers, 73 sessions, High; slow 17.1 medium 18.9 fast 18.2 braking 17.7 m/s²; downforce no (+6% cornering at 200 km/h)
+aware Carlo tyre window from 339 measured laps of this car (front 61-84, rear 61-89): cold under 60, axle hot from 102, overheating over 125
+say Fred: Good day, race fans, and welcome to Parity Ring, the GP layout! This is Automobilista 2. Practice time, a chance to learn the circuit. Player is out there in the Parity GT3. Practice, so watch the lap times rather than the positions.
+log Jack: officiele nummers: 0 van 7 bochten
+log Jack: voorlopige kaart uit de vorige sessie: 7 bochten, 2 schone ronden
+log Carlo: Carlo: sessie Practice - Automobilista 2 / Parity Ring / Parity GT3 (GT3). Plan: nog niet ingevuld
+@9341 145.8750 spot
+spot Spotter: watching, 0 other cars in the game's field, 0 by position only, voices on
+@9375 146.3750 analyze
+aware Fred player spin: player spin at 2213 m
+@9624 150.3125 view
+say Jack: Practice. Let us build your foundation. Every fast driver started by being consistent first.
+@9707 151.5625 analyze
+strategy 00000000 00000000 0 None | Race plan: not set / Fuel use: not measured yet
+say Jack: Give me another clean lap and I'll show you where the time is.
+@9715 151.6875 analyze
+log Jack: ronde 0 niet voor de kaart: niet heel in het spoor
+@9816 153.3125 view
+say Carlo: Engineer here. I will keep an eye on tyre temps, fuel, and balance. Let us see how the car behaves.
+@11322 176.8125 start
+aware Engine: none for Automobilista 2 / Parity GT3
+aware Car limit: Automobilista 2 / class GT3 (class): 14 drivers, 73 sessions, High; slow 17.1 medium 18.9 fast 18.2 braking 17.7 m/s²; downforce no (+6% cornering at 200 km/h)
+aware Carlo tyre window from 339 measured laps of this car (front 61-84, rear 61-89): cold under 60, axle hot from 102, overheating over 125
+log Jack: officiele nummers: 0 van 7 bochten
+log Jack: voorlopige kaart uit de vorige sessie: 7 bochten, 2 schone ronden
+log Carlo: Carlo: sessie Practice - Automobilista 2 / Parity Ring / Parity GT3 (GT3). Plan: nog niet ingevuld
+@11327 176.8750 spot
+spot Spotter: watching, 0 other cars in the game's field, 0 by position only, voices on
+@11361 177.3750 analyze
+aware Fred player spin: player spin at 2213 m
+say Fred: Trouble for Player at Turn 1! That's the end of that lap.
+@11693 182.5625 analyze
+strategy 00000000 00000000 0 None | Race plan: not set / Fuel use: not measured yet
+say Jack: One more clean lap. Then I know where you're losing time.
+@11701 182.6875 analyze
+log Jack: ronde 0 niet voor de kaart: niet heel in het spoor
+@15522 242.3750 analyze
+measure 4020f000 3f800000 426f4000 426f4000 3c500000 3f800000 
+strategy 4020f000 00000000 0 Measured | Race plan: not set / Fuel use: 2.51 L/lap (measured this session) / Average lap: 0:59.8
+@15530 242.5000 analyze
+map 7 provisional=false 45139000
+  turn 1 45088000 00000000 40800000 false Medium ~
+  turn 2 44138000 44168000 44268000 false Slow ~
+  turn 3 447a0000 447c8000 4493c000 false Medium ~
+  turn 4 44b14000 44b30000 44b54000 true Slow ~
+  turn 5 44b5c000 44b84000 44bb4000 false Slow ~
+  turn 6 44bbc000 44bd4000 44c00000 true Slow ~
+  turn 7 44ddc000 44df8000 44e70000 false Slow ~
+say Jack: Track mapped: 7 corners.
+@19305 301.5000 lap 426c8000 426c8000 3 1
+say Jack: Yes! Entry, rotation, exit. Everything connected. That is the lap we were building towards.
+@19307 301.5000 analyze
+measure 40202800 3f800000 426f4000 426c8000 3c480000 3f800000 
+strategy 40202800 00000000 0 Measured | Race plan: not set / Fuel use: 2.50 L/lap (measured this session) / Average lap: 0:59.8
+focus 4 ExitSlow Line
+aware Jack focus T4 (said as 4) ExitSlow: 0.13 s at stake against own best, 2/2 clean passes
+log Jack: overzicht: 7 bochten; reeksen T4-T6; sleutel T1 (586 m), opzet T-; uitgangen 
+log Jack: beste bochten samen: 59.085 tegen een beste ronde van 59.085 (0.000 s, aansluiten 0.000 s), 5 stukken uit 1 van 2 ronden, dun
+log Jack: focus: rung Line (was -), T4-T6 (chicane) verlies 0.128s; 

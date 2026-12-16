@@ -1,0 +1,73 @@
+{
+  "jsonInput": "{\u0022b\u0022:1.0,\u0022a\u0022:[1e5,-0.25,true,null,\u0022x\u00E9\\n\u0022],\u0022c\u0022:{}}",
+  "jsonOutput": "{\u0022b\u0022:1.0,\u0022a\u0022:[1e5,-0.25,true,null,\u0022x\\u00E9\\n\u0022],\u0022c\u0022:{}}",
+  "encoded": "{\u0022name\u0022:\u0022it\\u0027s \\u003Ca\\u003E \\u0022b\\u0022 \\u002B \\uD83D\\uDE00\u0022,\u0022n\u0022:3,\u0022f\u0022:0.85,\u0022d\u0022:0.2,\u0022big\u0022:3.4028235E\u002B38,\u0022none\u0022:null,\u0022list\u0022:[1,true],\u0022empty\u0022:[]}",
+  "acCars": [
+    {
+      "Id": "demo",
+      "Name": "Demo Racer",
+      "Folder": "Demo",
+      "Available": true
+    }
+  ],
+  "acInfo": {
+    "game": "ac",
+    "id": "demo",
+    "name": "Demo Racer",
+    "folder": "Demo",
+    "texW": 512,
+    "texH": 256,
+    "uvSets": [],
+    "texture": {
+      "name": "body.dds",
+      "w": 512,
+      "h": 256,
+      "format": "DXT5"
+    },
+    "candidates": [
+      {
+        "name": "body.dds",
+        "skins": 0,
+        "tris": 1,
+        "w": 512
+      }
+    ],
+    "skins": [
+      {
+        "id": "01",
+        "name": "01"
+      }
+    ],
+    "baseLiveries": [],
+    "liverySlots": [],
+    "parts": [
+      "body"
+    ],
+    "kn5": "body.kn5"
+  },
+  "acGlb": "bb85e42d9ca476b64c79f70ed9f86b476dd6e9a815fcbe17c48b3a4883c5c62a",
+  "amsCars": [
+    {
+      "Id": "bmw_m1_procar",
+      "Name": "Bmw M1 Procar",
+      "Folder": "BMW_M1_PROCAR",
+      "Available": true
+    }
+  ],
+  "xml": "\u003CUSER_OVERRIDES\u003E\u003C!-- \u003CLIVERY_OVERRIDE LIVERY=\u00221\u0022\u003E --\u003E\u003CLIVERY_OVERRIDE LIVERY=\u002212\u0022 NAME=\u0022Team Blue\u0022 BASELIVERY=\u0022Matte\u0022\u003E\u003C/LIVERY_OVERRIDE\u003E\u003C/USER_OVERRIDES\u003E",
+  "overrides": [
+    {
+      "id": 12,
+      "name": "Team Blue",
+      "base": "Matte"
+    }
+  ],
+  "ranks": [
+    {
+      "Sidx": 2,
+      "Frac": 1,
+      "Area": 1
+    }
+  ],
+  "amsGlb": "ed7b912700faa06529f3e11cc445364ac2f96d6ff20aed606f9e54adab31c5e6"
+}

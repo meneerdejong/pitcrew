@@ -1,0 +1,44 @@
+say	0	Fred	session_intro_full	Good day, race fans, and welcome to Hockenheim, the GP layout! This is Automobilista 2. It's race day! Our car to watch today: the Panoz Esperante GTR-1. The track is baking at 44 degrees, so the tyres will suffer. Plenty to watch today, so let's keep an eye on the timing screens.
+cut	80999999	Fred
+say	80999999	Fred	race_start	The lights go out and they're racing!
+q	80999999	start-report;6;0;80999999;180999999;330999999;-
+pr	80999999	4	4	-	-
+pr	197000000	3	4	-	-
+pr	198000000	4	4	-	-
+q	201000000	
+say	1000999999	Fred	banter_coffee	Time for a sip of coffee up here in the booth? Only if you keep one eye on the timing screen. It never stays quiet for long.
+q	1235999999	flag;6;0;1235999999;1260999999;1340999999;-
+pr	1251999999	3	4	-	-
+say	1260999999	Fred	flag_yellow	Yellow flag out! Something's happened up ahead.
+q	1260999999	
+q	1261999999	player-position;5;0;1261999999;1261999999;1461999999;-
+say	1381999999	Fred	position_gained	The Panoz Esperante GTR-1 goes around the outside of the car ahead at the hairpin! The bravery! The Panoz Esperante GTR-1 moves into P3!
+q	1381999999	
+pr	1504999999	2	4	-	-
+say	1509999999	Fred	rain_start	Spots of rain at Hockenheim! Now it gets interesting!
+q	1514999999	player-position;5;0;1514999999;1514999999;1714999999;-
+q	1535999999	player-position;5;0;1514999999;1514999999;1714999999;-|flag;3;0;1535999999;1535999999;1615999999;-
+q	1615999999	player-position;5;0;1514999999;1514999999;1714999999;-
+say	1630999999	Fred	position_gained	The door was open and the Panoz Esperante GTR-1 took it! Past the car ahead and into P2! Clinical! A good exit from the Panoz Esperante GTR-1 made that. The pass was done before the braking zone.
+q	1630999999	
+q	1732999999	player-off;4;0;1732999999;1732999999;1812999999;-
+say	1751999999	Fred	off_track	Wide at Turn 3! The Panoz Esperante GTR-1 is off the circuit, and back on again. A small mistake from the Panoz Esperante GTR-1, but those add up.
+q	1751999999	
+q	1800999999	weather-talk;1;1;1800999999;1800999999;2200999999;-
+say	1891999999	Fred	weather_rain	The rain keeps coming. Every braking zone is a question now.
+q	1891999999	
+pr	2170999999	1	4	-	-
+say	2180999999	Fred	lead_change	The Panoz Esperante GTR-1 into the lead! The car ahead simply had no answer! Now the car ahead has to follow, and hope the Panoz Esperante GTR-1 makes a mistake.
+say	2630999999	Fred	history_fact	While we wait for the next move: The old Hockenheim ran deep into the forest on long flat-out straights, broken only by chicanes.
+say	2865999999	Fred	final_lap	White flag! Final lap! One more lap. Concentration is everything now.
+q	3541000000	player-finish;8;0;3541000000;3561000000;4161000000;-
+say	3561000000	Fred	player_finish	The Panoz Esperante GTR-1 takes the victory! Brilliant! A deserved win for the Panoz Esperante GTR-1.
+q	3561000000	
+status	4250000000	It's de Jong out front, with the Panoz Esperante GTR-1 in P3.
+status	4250000000	The Panoz Esperante GTR-1 sits in P4 right now.
+status	4250000000	The Panoz Esperante GTR-1 is out in front!
+status	4250000000	
+fastest	4250000000	Fastest lap so far belongs to Visser: 1:07.1.
+fastest	4250000000	The Panoz Esperante GTR-1 holds the fastest lap of the race, a 1:07.1!
+fastest	4250000000	No lap times on the board yet!
+intro	4250000000	0

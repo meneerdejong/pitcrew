@@ -1,0 +1,27 @@
+say	0	Fred	session_intro_full	Good day, race fans, and welcome to Hockenheim, the GP layout! This is Automobilista 2. Qualifying is under way, and 10 cars are chasing pole. André de Jong is driving the Panoz Esperante GTR-1 today. One clean lap is all it takes. Finding the space for it is the trick.
+say	1102999999	Fred	provisional_pole	Provisional pole for Zonneveld with a 1:06.9! Two tenths quicker than the old benchmark from van Dieren. Impressive.
+say	1800999999	Fred	timesheet_update	Zonneveld leads the way with a 1:06.9; van Dieren is a tenth behind. De Jong sits P4, six tenths away from the quickest.
+q	2271999999	player-pb;5;0;2271999999;2286999999;2486999999;-
+say	2286999999	Fred	personal_best	De Jong keeps finding time! A 1:07.4, the best so far! That's P4 on the timesheets. A tenth quicker. That's the direction de Jong wants.
+q	2286999999	
+q	2484999999	flag;6;0;2484999999;2509999999;2589999999;-
+say	2487999999	Fred	off_track	De Jong runs wide at Turn 3! A trip through the run-off!
+q	2512999999	flag;6;0;2484999999;2509999999;2589999999;-|incident:Wouter Bos;7;0;2512999999;2512999999;2612999999;-
+q	2589999999	incident:Wouter Bos;7;0;2512999999;2512999999;2612999999;-
+say	2607999999	Fred	quali_incident	Trouble for Bos at the hairpin! That's the end of that lap. That lap is gone for Bos. They'll have to go again.
+q	2607999999	
+ret	2709999999	PI	1
+ret	2709999999	PI	1
+ret	2709999999	PI	0
+q	2709999999	player-off;5;0;2709999999;2709999999;2809999999;-
+say	2727999999	Fred	quali_incident	De Jong has a moment! That lap is gone. De Jong will have to regroup and find another clear lap.
+q	2727999999	
+status	3600000000	It's Zonneveld out front, with de Jong in P3.
+status	3600000000	De Jong is running P4.
+status	3600000000	De Jong is out in front!
+status	3600000000	
+fastest	3600000000	Fastest lap so far belongs to Zonneveld: 1:06.9.
+fastest	3600000000	De Jong holds the fastest lap of the race, a 1:06.9!
+fastest	3600000000	Nobody's set a time yet, it's early days.
+intro	3600000000	0
+event	3600000000	Observed spin: Bos.

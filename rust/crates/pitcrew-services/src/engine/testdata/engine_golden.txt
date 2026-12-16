@@ -1,0 +1,15 @@
+said Jack: Ready.
+broadcast false
+repeat disabled false
+broadcast true
+broadcast false
+practice 0
+practice 100
+-- driver --
+said Jack: Quiet now.
+quiet true
+said Jack: Driver requested repeat.
+before full lap true
+after full lap false
+said Carlo: Radio check.
+reply with TTS off true

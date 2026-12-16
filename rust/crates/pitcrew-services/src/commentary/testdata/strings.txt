@@ -1,0 +1,97 @@
+speech.a_second	a second
+speech.after_apex	{0} after the apex
+speech.after_line	after the start-finish line
+speech.after_straight	at the end of the long straight
+speech.at_corner	at {0}
+speech.axle_front	front
+speech.axle_rear	rear
+speech.before_apex	{0} before the apex
+speech.car_ahead	the car ahead
+speech.car_behind	the car behind
+speech.car_other	another car
+speech.change_one	one change
+speech.changes	{0} changes
+speech.chicane_exit	the exit of the chicane
+speech.chicane_first	the chicane
+speech.chicane_middle	the middle of the chicane
+speech.chicane_second	the second part of the chicane
+speech.class_pos	{0} in {1}
+speech.fast_left	the fast left-hander
+speech.fast_right	the fast right-hander
+speech.fuel_of	{0} of fuel
+speech.fuel_splash	a splash of fuel
+speech.hairpin_left	the left-hand hairpin
+speech.hairpin_right	the right-hand hairpin
+speech.half_tenth	half a tenth
+speech.kink_left	the fast left kink
+speech.kink_right	the fast right kink
+speech.kph	{0} kilometres an hour
+speech.lap_n	lap {0}
+speech.lap_one	one lap
+speech.laps	{0} laps
+speech.laps_less	less than a lap
+speech.litre_one	one litre
+speech.litres	{0} litres
+speech.medium_left	the left-hander
+speech.medium_right	the right-hander
+speech.meters	{0} metres
+speech.minutes	{0} minutes
+speech.num.0	zero
+speech.num.1	one
+speech.num.10	ten
+speech.num.2	two
+speech.num.3	three
+speech.num.4	four
+speech.num.5	five
+speech.num.6	six
+speech.num.7	seven
+speech.num.8	eight
+speech.num.9	nine
+speech.once	once
+speech.one_tenth	a tenth
+speech.ord.1	first
+speech.ord.2	second
+speech.ord.3	third
+speech.ord.4	fourth
+speech.ord.5	fifth
+speech.ord.6	sixth
+speech.ord.7	seventh
+speech.ord.8	eighth
+speech.ord.n	{0}th
+speech.percent	{0} percent
+speech.plenty_of_time	plenty of time
+speech.seconds	{0} seconds
+speech.setup_dampers	dampers
+speech.setup_diff	differential
+speech.setup_gearing	gearing
+speech.setup_on_axle	{1} {0}
+speech.slow_left	the slow left-hander
+speech.slow_right	the slow right-hander
+speech.stop_one	one stop
+speech.stops	{0} stops
+speech.tenths	{0} tenths
+speech.the_car	the car
+speech.the_car_named	the {0}
+speech.the_circuit	the circuit
+speech.time_left	{0} minutes {1} seconds
+speech.times	{0} times
+speech.track_layout	{0}, the {1} layout
+speech.traffic_many	{0} {1} cars
+speech.traffic_one	a {0} car
+speech.turn_lower	turn {0}
+speech.turn_short	Turn {0}
+speech.twice	twice
+speech.tyre_fl	front left
+speech.tyre_fr	front right
+speech.tyre_fresh	fresh tyres
+speech.tyre_hard	a fresh set of hards
+speech.tyre_inter	inters
+speech.tyre_medium	a fresh set of mediums
+speech.tyre_rl	rear left
+speech.tyre_rr	rear right
+speech.tyre_soft	a fresh pair of softs
+speech.tyre_wet	wets
+speech.work_and	{0} and {1}
+speech.work_fuel_only	{0}, the tyres stay on
+speech.work_mandatory	just the mandatory stop, no fuel and no tyres
+speech.work_tyres_only	{0}, no fuel needed

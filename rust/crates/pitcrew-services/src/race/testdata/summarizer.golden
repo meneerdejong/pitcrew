@@ -1,0 +1,181 @@
+== summary
+=== DRIVER PROFILE ===
+Total sessions: 3
+Tracks driven: 1
+
+=== RECENT SESSIONS ===
+- Brands Hatch / Ginetta G55 / TimeAttack
+  Date: <date>
+- Brands Hatch / Ginetta G55 / Race
+  Date: <date>
+  Laps: 2, Best: 32.000, Avg: 32.000
+- Brands Hatch / Ginetta G55 / Practice
+  Date: <date>
+
+=== BEST TIMES PER TRACK ===
+  Brands Hatch: 32.000 (2 valid laps)
+
+==
+== track
+=== ANALYSIS: Brands Hatch ===
+Number of sessions: 3
+
+- Ginetta G55 / TimeAttack
+  Date: <date>
+
+- Ginetta G55 / Race
+  Date: <date>
+  Laps: 2 (valid: 2)
+  Best: 32.000, Avg: 32.000, Worst: 32.000
+  Consistency (MAD): 0.000s
+
+- Ginetta G55 / Practice
+  Date: <date>
+
+==
+== no track
+No session data found for Nowhere.
+==
+== before Jack
+=== DRIVING STYLE DATA ===
+
+=== RECENT SESSIONS ===
+
+Brands Hatch (Race):
+  Laps: 2, Best: 32.000, Worst: 32.000
+  Average: 32.000, MAD: 0.000s → Consistency: ELITE (sub-tenth, alien-level)
+
+==
+== before Carlo
+=== TECHNICAL DATA ===
+No active session. Start a session to see live data.
+=== DRIVER PROFILE ===
+Total sessions: 3
+Tracks driven: 1
+
+=== RECENT SESSIONS ===
+- Brands Hatch / Ginetta G55 / TimeAttack
+  Date: <date>
+- Brands Hatch / Ginetta G55 / Race
+  Date: <date>
+  Laps: 2, Best: 32.000, Avg: 32.000
+- Brands Hatch / Ginetta G55 / Practice
+  Date: <date>
+
+=== BEST TIMES PER TRACK ===
+  Brands Hatch: 32.000 (2 valid laps)
+
+
+==
+== before Fred
+=== RACE OVERVIEW ===
+
+Total sessions: 3
+Tracks driven: Brands Hatch
+Cars used: Ginetta G55
+
+==
+== before Someone
+=== DRIVER PROFILE ===
+Total sessions: 3
+Tracks driven: 1
+
+=== RECENT SESSIONS ===
+- Brands Hatch / Ginetta G55 / TimeAttack
+  Date: <date>
+- Brands Hatch / Ginetta G55 / Race
+  Date: <date>
+  Laps: 2, Best: 32.000, Avg: 32.000
+- Brands Hatch / Ginetta G55 / Practice
+  Date: <date>
+
+=== BEST TIMES PER TRACK ===
+  Brands Hatch: 32.000 (2 valid laps)
+
+==
+live	track_name=Brands Hatch	track_variation=Indy	car_name=Ginetta G55	car_class=GT4	track_length=44fa0000	lap_distance=44023333	current_lap_time=41000002	world_fastest_sector1=4121999a	world_fastest_sector2=41233333	world_fastest_sector3=4124cccd	split_time_ahead=3fa00000	split_time_behind=bf400000	session_time_remaining=443c8000	throttle=3eb4213f	brake=3d5426eb	steering=bdc6c480	speed=42780000	rpm=45cbc666	max_rpm=46002000	boost_amount=3dcccccd	engine_torque=439b4000	turbo_boost_pressure=3f8ccccd	brake_bias=3f147ae1	fuel_level=3f4b777d	fuel_capacity=42b40000	clutch_temp=43d20000	clutch_wear=3c23d70a	oil_temp=42d20000	water_temp=42b00000	ambient_temp=41ac0000	track_temp=41f20000	aero_damage=3d4ccccd	rain_density=3ee66666	wind_speed=40e00000	position=4	num_participants=3	current_lap=1	gear=4	num_gears=6	anti_lock_setting=3	traction_control_setting=2	electric_motor_state=2	num_sectors=3	version=14	sequence_number=658	laps_in_event=25	game_state=2	session_state=5	race_state=2	highest_flag=1	ers_deployment_mode=3	tyre_temp=42820000,429e0000,42d80000,43020000	tyre_temp_left=42a00000,42a20000,42a40000,42a60000	tyre_temp_center=42aa0000,42ac0000,42ae0000,42b00000	tyre_temp_right=42b40000,42b60000,42b80000,42ba0000	tyre_wear=3f666666,3f333333,3f000000,3dcccccd	tyre_pressure=43340000,43350000,432f0000,43300000	brake_temp=43160000,43f00000,44228000,44548000	brake_damage=00000000,3dcccccd,00000000,00000000	suspension_damage=00000000,00000000,3e4ccccd,00000000	suspension_travel=3d4ccccd,3d75c28f,3d8f5c29,3da3d70a	ride_height=3d4ccccd,3d50e560,3d8f5c29,3d916873	tyre_rps=433e0000,433f0000,43400000,43410000	tyre_height_above_ground=00000000,00000000,3c23d70a,00000000	tyre_tread_temp=43af0000,43af8000,43b00000,43b08000	tyre_layer_temp=43aa0000,43aa8000,43ab0000,43ab8000	tyre_carcass_temp=43a50000,43a58000,43a60000,43a68000	tyre_rim_temp=43a00000,43a08000,43a10000,43a18000	tyre_internal_air_temp=439b0000,439b8000,439c0000,439c8000	wheel_local_position_y=3e99999a,3e9eb852,3ea3d70a,3ea8f5c3	orientation=3c23d70a,3f055326,3ca3d70a	local_velocity=3ecccccd,3f000000,c2780000	angular_velocity=3dcccccd,3e4ccccd,3e99999a	local_acceleration=3fc00000,be4ccccd,40500000	world_position=44023333,41480000,c3823333	wings=40800000,41100000	terrain=0,1,2,3	tyre_compound=Soft|Soft|Medium|Medium	tyre_slip_angle=3f800000,40000000,40400000,40800000	tyre_load=453b8000,4541c000,45480000,454e4000	participants=4	p0=|1|Second||2|0|00000000|00000000|0|0|00000000|00000000	p1=|1|First||1|0|00000000|00000000|0|0|00000000|00000000	p2=|0|Gone||3|0|00000000|00000000|0|0|00000000|00000000	p3=|1|Third||3|0|00000000|00000000|0|0|00000000|00000000
+== live Jack
+=== DRIVING STYLE DATA ===
+
+Current session: Brands Hatch with Ginetta G55
+  Session type: Race
+  Lap: 1, Speed: 223 km/h
+  Best lap: --:--.---, Last lap: --:--.---
+  Session time remaining: 13 minutes
+  Session laps: 1/25
+
+=== RECENT SESSIONS ===
+
+Brands Hatch (Race):
+  Laps: 2, Best: 32.000, Worst: 32.000
+  Average: 32.000, MAD: 0.000s → Consistency: ELITE (sub-tenth, alien-level)
+
+==
+== live Carlo
+=== TECHNICAL DATA ===
+
+Current session: Brands Hatch with Ginetta G55
+  Session type: Race
+  Lap: 1
+  Remaining session time: 12.6 minutes
+  Laps in event: 1/25
+
+--- TYRE TEMPERATURES (degrees C) ---
+  FL: 65°C (COLD (grip circle reduced, be careful))
+  FR: 79°C (warming up (almost in operating window))
+  RL: 108°C (warm (edge of operating window))
+  RR: 130°C (CRITICAL OVERHEATED (blistering risk, rubber breaking down))
+  ⚠ Temperature asymmetry: front L-R delta 14°C, rear L-R delta 22°C
+    → Possible camber/pressure issue — check setup
+
+--- TYRE WEAR ---
+  FL: 10% worn (new)
+  FR: 30% worn (good)
+  RL: 50% worn (monitor (cliff approaching for soft compounds))
+  RR: 90% worn (DANGEROUS (tyre may fail, pit now))
+  ⚠ Uneven wear: front delta 20%, rear delta 40%
+
+--- BRAKE TEMPERATURES ---
+  FL: 150°C (cold (brake efficiency reduced))
+  FR: 480°C (OPTIMAL (best braking performance))
+  RL: 650°C (HIGH (fade beginning, brake performance dropping))
+  RR: 850°C (DANGER (above 800°C, brake fluid may boil, failure possible))
+  Brake bias analysis: front avg 315°C, rear avg 750°C → rear brakes working harder — shift bias forward
+
+--- FUEL ---
+  Current level: 71.5L (79%)
+  Tank capacity: 90L
+
+--- SUSPENSION / RIDE HEIGHT ---
+  FL: 50.0mm
+  FR: 51.0mm
+  RL: 70.0mm
+  RR: 71.0mm
+
+--- SETUP ---
+  Brake bias: 58%
+  Wings: front 4, rear 9
+  ABS: 3, TC: 2
+
+--- CONDITIONS ---
+  Ambient temperature: 22°C
+  Track temperature: 30°C
+  Rain: 45% — heavy rain (40-60% grip reduction, aquaplaning risk)
+  Wind: 7 m/s (noticeable on straights)
+
+==
+== live Fred
+=== RACE OVERVIEW ===
+
+Live: Brands Hatch with Ginetta G55
+  Position: P4/3
+  Lap: 1, Speed: 223 km/h
+  Best lap: --:--.---
+  Number of drivers: 3
+  Top 3: P1 First, P2 Second, P3 Third
+
+Total sessions: 3
+Tracks driven: Brands Hatch
+Cars used: Ginetta G55
+
+==

@@ -107,7 +107,6 @@ public partial class CoachingEngine
         _spotterCues = cues;
         AttachBrakeBeeps(cues);
         _cornerCoach = new CornerCoach(_cornerVoice);
-        _cornerCoach.LeaveOut = () => LeftOutBySlider("Jack");
         ApplyJackCountdown();
         // The coach measures a corner a little after it, sometimes after the line: count back from its own lap to the game's.
         _cornerCoach.LapSpoiled += traceLap =>
@@ -118,7 +117,6 @@ public partial class CoachingEngine
         _raceTactics = new RaceTactics(_cornerCoach);
         _raceTactics.WhyPassed = names => _participantTracker?.WhyLostPlaces(names);
         _raceTactics.HoldTips = () => HoldRaceTips;
-        _raceTactics.LapsToGo = _raceCountdown.LapsToGo;
         _raceTactics.FasterBehindBySpotter = () => SpotterEnabled && SpotterSpoken && TtsEnabled
             && _spotter.Enabled.HasFlag(RaceSpotter.Calls.FasterBehind);
         // Calm laps asked, or the proef of the week running in its corner (CoachingEngine.Experiment)
@@ -139,7 +137,7 @@ public partial class CoachingEngine
     /// the corner coach had nothing to say and the general tips stayed silent too. After <see cref="CornerCoachQuietSeconds"/>
     /// without a corner line (and from the start of a session until its first one) they are allowed again.
     /// </summary>
-    private bool CornerCoachTeaching => _cornerCoach is { Teaching: true, Map: { Provisional: false } }
+    private bool CornerCoachTeaching => _cornerCoach is { Mode: CoachMode.Technique, Map: { Provisional: false } }
         && _cornerVoice != null && (SpeechNow - _cornerVoice.LastLine).TotalSeconds < CornerCoachQuietSeconds;
 
     /// <summary>How long the corner coach may be quiet (traffic, offs) before Jack's general tips come back.</summary>
@@ -162,8 +160,7 @@ public partial class CoachingEngine
         // The track, so a provisional corner map carries over to the next session of the weekend (CornerCoach.StartSession)
         _cornerCoach.StartSession(t.TrackLength, null, DriftMode ? CoachMode.Off : CornerModeFor(t.SessionState),
             trackKey: $"{t.TrackName}|{t.TrackVariation}");
-        _raceTactics?.StartSession();
-        ResetRaceEnd();
+        _raceTactics?.StartSession(t.LapsInEvent > 0 ? (int)t.LapsInEvent : null);
         _raceTactics?.SetPlayer(t.PlayerName);
         _cornerVoice?.PrepareCues();
     }

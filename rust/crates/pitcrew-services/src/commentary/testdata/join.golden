@@ -1,0 +1,109 @@
+q	805999999	watch-intro;10;0;805999999;805999999;1205999999;-
+say	806999999	Fred	replay_intro	Welcome, everyone, to Hockenheim, the GP layout! Straight into the action: van Leeuwen heads Lindeman and Kuipers, with 12 cars out there. The leaders are on lap 2 of 6.
+q	806999999	
+q	895999999	battle:Niels Kuipers;3;1;895999999;895999999;1095999999;-|battle:Bas Hendriks;3;1;895999999;895999999;1095999999;-|battle:André de Jong;3;1;895999999;895999999;1095999999;-|battle:Wouter Bos;3;1;895999999;895999999;1095999999;-|battle:Ruben 's-Gravenmade;3;1;895999999;895999999;1095999999;-|battle:Olav Hermans;3;1;895999999;895999999;1095999999;-
+q	905999999	battle:Niels Kuipers;3;1;895999999;895999999;1095999999;-|battle:Bas Hendriks;3;1;895999999;895999999;1095999999;-|battle:André de Jong;3;1;895999999;895999999;1095999999;-|battle:Wouter Bos;3;1;895999999;895999999;1095999999;-|battle:Ruben 's-Gravenmade;3;1;895999999;895999999;1095999999;-|battle:Olav Hermans;3;1;895999999;895999999;1095999999;-|battle:Niek Lindeman;5;0;905999999;905999999;1105999999;-|battle:Rens Mulder;3;1;905999999;905999999;1105999999;-|battle:Luuk Zonneveld;3;1;905999999;905999999;1105999999;-|battle:Floris van Dieren;3;1;905999999;905999999;1105999999;-
+say	927999999	Fred	battle	Van Leeuwen and Lindeman are going at it for P1! Four tenths in it! Van Leeuwen can't afford to look in the mirrors too much. That's when mistakes happen.
+q	927999999	battle:Niels Kuipers;3;1;895999999;895999999;1095999999;-|battle:Bas Hendriks;3;1;895999999;895999999;1095999999;-|battle:André de Jong;3;1;895999999;895999999;1095999999;-|battle:Wouter Bos;3;1;895999999;895999999;1095999999;-|battle:Ruben 's-Gravenmade;3;1;895999999;895999999;1095999999;-|battle:Olav Hermans;3;1;895999999;895999999;1095999999;-|battle:Rens Mulder;3;1;905999999;905999999;1105999999;-|battle:Luuk Zonneveld;3;1;905999999;905999999;1105999999;-|battle:Floris van Dieren;3;1;905999999;905999999;1105999999;-
+q	1067999999	
+q	1220999999	flag;6;0;1220999999;1245999999;1325999999;-
+q	1225999999	flag;6;0;1220999999;1245999999;1325999999;-|new-leader;7;0;1225999999;1260999999;1460999999;-
+say	1245999999	Fred	lead_change	There's a new leader at the hairpin! Lindeman is past van Leeuwen! That's a big moment. Lindeman will want to build a gap straight away.
+q	1265999999	flag;6;0;1220999999;1245999999;1325999999;-|new-leader;7;0;1225999999;1260999999;1460999999;-|overtake:Luuk Zonneveld;4;0;1265999999;1265999999;1385999999;-|incident:Bram van Leeuwen;6;0;1265999999;1265999999;1365999999;-
+q	1325999999	new-leader;7;0;1225999999;1260999999;1460999999;-|overtake:Luuk Zonneveld;4;0;1265999999;1265999999;1385999999;-|incident:Bram van Leeuwen;6;0;1265999999;1265999999;1365999999;-
+q	1365999999	new-leader;7;0;1225999999;1260999999;1460999999;-|overtake:Luuk Zonneveld;4;0;1265999999;1265999999;1385999999;-
+say	1366999999	Fred	overtake	Zonneveld dispatches van Leeuwen, into P4 at the hairpin!
+q	1366999999	
+q	1485999999	fastest;4;1;1485999999;1485999999;1785999999;-
+say	1506999999	Fred	fastest_lap	A 1:06.8! Lindeman sets the fastest lap of the race! That's two tenths better than Kuipers's previous best.
+q	1506999999	
+q	1515999999	pit:Ruben 's-Gravenmade;3;1;1515999999;1515999999;1665999999;pit-in:Ruben 's-Gravenmade
+taken	1646999999	pit-in:Ruben 's-Gravenmade	Fred	0
+say	1646999999	Fred	driver_pitting_other	Pit stop for 's-Gravenmade, running P10.
+claim	1646999999	pit-in:Ruben 's-Gravenmade	Fred
+q	1646999999	
+say	1855999999	Fred	driver_retired	And Hermans is out! Retirement from P10! Hard luck for Hermans. P10 was a decent result in the making.
+say	2095999999	Fred	battle	Van Dieren has company: de Jong, three tenths back, with P6 on the line!
+q	2095999999	battle:Wouter Bos;3;1;2095999999;2095999999;2295999999;-
+q	2105999999	battle:Wouter Bos;3;1;2095999999;2095999999;2295999999;-|battle:Rens Mulder;3;1;2105999999;2105999999;2305999999;-|battle:Luuk Zonneveld;3;1;2105999999;2105999999;2305999999;-
+q	2115999999	battle:Wouter Bos;3;1;2095999999;2095999999;2295999999;-|battle:Rens Mulder;3;1;2105999999;2105999999;2305999999;-|battle:Luuk Zonneveld;3;1;2105999999;2105999999;2305999999;-|pit:Niek Lindeman;6;0;2115999999;2115999999;2365999999;pit-in:Niek Lindeman
+q	2155999999	battle:Wouter Bos;3;1;2095999999;2095999999;2295999999;-|battle:Rens Mulder;3;1;2105999999;2105999999;2305999999;-|battle:Luuk Zonneveld;3;1;2105999999;2105999999;2305999999;-|pit:Niek Lindeman;6;0;2115999999;2115999999;2365999999;pit-in:Niek Lindeman|new-leader;7;0;2155999999;2190999999;2390999999;-
+q	2165999999	battle:Wouter Bos;3;1;2095999999;2095999999;2295999999;-|battle:Rens Mulder;3;1;2105999999;2105999999;2305999999;-|battle:Luuk Zonneveld;3;1;2105999999;2105999999;2305999999;-|pit:Niek Lindeman;6;0;2115999999;2115999999;2365999999;pit-in:Niek Lindeman|new-leader;7;0;2155999999;2190999999;2390999999;-|call;3;0;2165999999;2165999999;2465999999;-
+say	2216999999	Fred	lead_inherited	And Kuipers is the new leader of the race! Lindeman has pitted, so Kuipers inherits it. Let's see where Lindeman comes out.
+q	2216999999	battle:Wouter Bos;3;1;2095999999;2095999999;2295999999;-|battle:Rens Mulder;3;1;2105999999;2105999999;2305999999;-|battle:Luuk Zonneveld;3;1;2105999999;2105999999;2305999999;-|pit:Niek Lindeman;6;0;2115999999;2115999999;2365999999;pit-in:Niek Lindeman|call;3;0;2165999999;2165999999;2465999999;-
+q	2245999999	battle:Wouter Bos;3;1;2095999999;2095999999;2295999999;-|battle:Rens Mulder;3;1;2105999999;2105999999;2305999999;-|battle:Luuk Zonneveld;3;1;2105999999;2105999999;2305999999;-|pit:Niek Lindeman;6;0;2115999999;2115999999;2365999999;pit-in:Niek Lindeman|call;3;0;2165999999;2165999999;2465999999;-|fastest;4;1;2245999999;2245999999;2545999999;-
+q	2295999999	battle:Rens Mulder;3;1;2105999999;2105999999;2305999999;-|battle:Luuk Zonneveld;3;1;2105999999;2105999999;2305999999;-|pit:Niek Lindeman;6;0;2115999999;2115999999;2365999999;pit-in:Niek Lindeman|call;3;0;2165999999;2165999999;2465999999;-|fastest;4;1;2245999999;2245999999;2545999999;-
+q	2305999999	pit:Niek Lindeman;6;0;2115999999;2115999999;2365999999;pit-in:Niek Lindeman|call;3;0;2165999999;2165999999;2465999999;-|fastest;4;1;2245999999;2245999999;2545999999;-|update;2;1;2305999999;2305999999;2505999999;-
+taken	2337999999	pit-in:Niek Lindeman	Fred	0
+say	2337999999	Fred	driver_pitting_other	Lindeman peels into the pit lane from P1. Now the question is where Lindeman comes out.
+claim	2337999999	pit-in:Niek Lindeman	Fred
+q	2337999999	call;3;0;2165999999;2165999999;2465999999;-|fastest;4;1;2245999999;2245999999;2545999999;-|update;2;1;2305999999;2305999999;2505999999;-
+say	2458999999	Fred	call_open	I won't pick between Kuipers and Mulder yet. Same pace, a second in it. This one goes to the end.
+q	2458999999	fastest;4;1;2245999999;2245999999;2545999999;-|update;2;1;2305999999;2305999999;2505999999;-
+q	2505999999	fastest;4;1;2245999999;2245999999;2545999999;-|update;2;1;2505999999;2505999999;2705999999;-
+q	2545999999	update;2;1;2505999999;2505999999;2705999999;-
+say	2598999999	Fred	race_update	Let's look at the front! Kuipers leads, Mulder at two tenths, and Zonneveld keeping them honest in third!
+q	2598999999	
+q	2605999999	battle:Bram van Leeuwen;3;1;2605999999;2605999999;2805999999;-|weather-talk;1;1;2605999999;2605999999;3005999999;-
+say	2738999999	Fred	battle	The fight for P8 is on! Visser under pressure from van Leeuwen, two tenths in it!
+q	2738999999	weather-talk;1;1;2605999999;2605999999;3005999999;-
+q	2805999999	weather-talk;1;1;2605999999;2605999999;3005999999;-|pit:Niels Kuipers;6;0;2805999999;2805999999;3055999999;pit-in:Niels Kuipers
+q	2815999999	weather-talk;1;1;2605999999;2605999999;3005999999;-|pit:Niels Kuipers;6;0;2805999999;2805999999;3055999999;pit-in:Niels Kuipers|new-leader;7;0;2815999999;2850999999;3050999999;-
+say	2858999999	Fred	lead_inherited	Mulder now leads the race! That's the pit stops shuffling things. Mulder leads while Kuipers is in the box.
+q	2858999999	weather-talk;1;1;2605999999;2605999999;3005999999;-|pit:Niels Kuipers;6;0;2805999999;2805999999;3055999999;pit-in:Niels Kuipers
+q	2885999999	weather-talk;1;1;2605999999;2605999999;3005999999;-|pit:Niels Kuipers;6;0;2805999999;2805999999;3055999999;pit-in:Niels Kuipers|pit:Thijs Visser;3;1;2885999999;2885999999;3035999999;pit-in:Thijs Visser
+taken	2978999999	pit-in:Niels Kuipers	Fred	0
+say	2978999999	Fred	driver_pitting_other	Kuipers dives into the pits from P1! An interesting call from Kuipers's team. Let's see if it pays off.
+claim	2978999999	pit-in:Niels Kuipers	Fred
+q	2978999999	weather-talk;1;1;2605999999;2605999999;3005999999;-|pit:Thijs Visser;3;1;2885999999;2885999999;3035999999;pit-in:Thijs Visser
+q	3005999999	pit:Thijs Visser;3;1;2885999999;2885999999;3035999999;pit-in:Thijs Visser
+q	3036000000	
+say	3206000000	Fred	weather_now	A word on the conditions: dry, 21 degrees in the air and 28 on the track.
+q	3296000000	battle:André de Jong;3;1;3296000000;3296000000;3496000000;-|battle:Wouter Bos;3;1;3296000000;3296000000;3496000000;-
+q	3306000000	battle:André de Jong;3;1;3296000000;3296000000;3496000000;-|battle:Wouter Bos;3;1;3296000000;3296000000;3496000000;-|battle:Luuk Zonneveld;5;0;3306000000;3306000000;3506000000;-
+say	3326000000	Fred	battle	Can Mulder hold off Zonneveld? P1 at stake, three tenths the margin! 3 laps of this already. Mulder's tyres won't be enjoying it.
+q	3326000000	battle:André de Jong;3;1;3296000000;3296000000;3496000000;-|battle:Wouter Bos;3;1;3296000000;3296000000;3496000000;-
+q	3346000000	battle:André de Jong;3;1;3296000000;3296000000;3496000000;-|battle:Wouter Bos;3;1;3296000000;3296000000;3496000000;-|incident:Niek Lindeman;6;0;3346000000;3346000000;3446000000;-
+q	3396000000	battle:André de Jong;3;1;3296000000;3296000000;3496000000;-|battle:Wouter Bos;3;1;3296000000;3296000000;3496000000;-|incident:Niek Lindeman;6;0;3346000000;3346000000;3446000000;-|battle:Niels Kuipers;3;1;3396000000;3396000000;3596000000;-
+q	3446000000	battle:André de Jong;3;1;3296000000;3296000000;3496000000;-|battle:Wouter Bos;3;1;3296000000;3296000000;3496000000;-|battle:Niels Kuipers;3;1;3396000000;3396000000;3596000000;-
+q	3466000000	
+say	3506000000	Fred	final_lap	Final lap! Mulder out front, Zonneveld four tenths behind. Can it be held? If Zonneveld is going to try something, it has to be now.
+q	3536000000	battle:Ruben 's-Gravenmade;3;1;3536000000;3536000000;3736000000;-
+q	3646000000	
+say	4099000000	Fred	battle	De Jong is filling the mirrors of van Dieren! P4 at stake, three tenths between them! Van Dieren is placing the car well. De Jong will need a mistake.
+q	4186000000	win;9;0;4186000000;4186000000;4586000000;-
+q	4206000000	win;9;0;4186000000;4186000000;4586000000;-|podium;7;0;4206000000;4206000000;4656000000;-|wrap;6;0;4206000000;4286000000;5186000000;-
+say	4219000000	Fred	race_win	Chequered flag! Mulder wins the race! Zonneveld comes home four tenths behind!
+q	4219000000	podium;7;0;4206000000;4206000000;4656000000;-|wrap;6;0;4206000000;4286000000;5186000000;-
+say	4339000000	Fred	podium	Zonneveld takes second place, and Hendriks brings it home in third. Solid results for Zonneveld and Hendriks. Points in the bag.
+q	4339000000	wrap;6;0;4206000000;4286000000;5186000000;-
+say	4459000000	Fred	race_wrap	The fastest lap of the race went to van Leeuwen: 1:06.7. That is the story of this one. Mulder is the winner.
+q	4459000000	
+status	4951000000	It's Mulder out front, with the Panoz Esperante GTR-1 in P3.
+status	4951000000	The Panoz Esperante GTR-1 is running P4.
+status	4951000000	The Panoz Esperante GTR-1 leads the race!
+status	4951000000	
+fastest	4951000000	Van Leeuwen holds the fastest lap of the race, a 1:06.7!
+fastest	4951000000	Fastest lap so far belongs to the Panoz Esperante GTR-1: 1:06.7.
+fastest	4951000000	No lap times on the board yet!
+intro	4951000000	1
+event	4951000000	Observed overall lead changed from van Leeuwen to Lindeman.
+event	4951000000	Observed pass: Lindeman passed van Leeuwen for P1.
+event	4951000000	Observed pass: Zonneveld passed van Leeuwen for P4.
+event	4951000000	Observed dropped: van Leeuwen.
+event	4951000000	Observed pass: Hendriks passed van Leeuwen for P5.
+event	4951000000	Observed pass: Hermans passed van Leeuwen for P11.
+event	4951000000	's-Gravenmade entered the pits from P10.
+event	4951000000	Hermans retired during this observed segment.
+event	4951000000	's-Gravenmade returned to the track in P11; 1 observed stops.
+event	4951000000	Lindeman entered the pits from P1.
+event	4951000000	Observed overall lead changed from Lindeman to Kuipers.
+event	4951000000	Commentator's call: Kuipers to win (open).
+event	4951000000	Lindeman returned to the track in P10; 1 observed stops.
+event	4951000000	Kuipers entered the pits from P1.
+event	4951000000	Observed overall lead changed from Kuipers to Mulder.
+event	4951000000	Visser entered the pits from P8.
+event	4951000000	Kuipers returned to the track in P8; 1 observed stops.
+event	4951000000	Observed pass: Lindeman passed Kuipers for P8.
+event	4951000000	Observed moment: Lindeman.
+event	4951000000	Visser returned to the track in P10; 1 observed stops.

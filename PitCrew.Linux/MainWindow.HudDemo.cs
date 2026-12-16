@@ -23,9 +23,7 @@ public sealed partial class MainWindow
         if (index < 0 || Program.Option("--smoke-test") != null) return;
         var requested = index + 1 < Program.Arguments.Length ? Program.Arguments[index + 1].ToLowerInvariant() : "";
         _hudDemoOnly = requested is "race" or "drift" or "destruction" or "rally" ? requested : null;
-        // --hud-demo race --full: the whole HUD; --brake-meter: with the brake trainer's meter (nothing is saved)
-        if (!_miniHudMode && !Program.Arguments.Contains("--full")) ToggleMiniHud();
-        if (Program.Arguments.Contains("--brake-meter")) { _host.Settings.BrakeMeter = true; ApplyBrakeMeter(); }
+        if (!_miniHudMode) ToggleMiniHud();
         _hudDemoClock.Start();
         _hudDemoTimer = new DispatcherTimer(DispatcherPriority.Render) { Interval = TimeSpan.FromMilliseconds(33) };
         _hudDemoTimer.Tick += (_, _) => UpdateCompactHud(null);
@@ -49,15 +47,6 @@ public sealed partial class MainWindow
             frame.BrakeTemp[w] = (float)(380 + 220 * Math.Max(0, Math.Sin(t * 1.3 + w)));
         }
         return frame;
-    }
-
-    /// <summary>A braking zone of two seconds in every four: the peak, the bleed-off, then how much was in the green.</summary>
-    private PitCrewSharp.Core.Coaching.BrakeMeterState HudDemoBrake()
-    {
-        double at = HudDemoLocal % 4;
-        float target = (float)Math.Clamp(0.9 - Math.Max(0, at - 0.6) * 0.5, 0.1, 0.9), pedal = (float)Math.Clamp(target + 0.1 * Math.Sin(at * 5), 0, 1);
-        var phase = at < 2 ? PitCrewSharp.Core.Coaching.BrakeMeterPhase.Braking : PitCrewSharp.Core.Coaching.BrakeMeterPhase.Result;
-        return new(phase, 1, PitCrewSharp.Core.Coaching.BrakeTraceSource.Own, pedal, target, target - 0.08f, target + 0.08f, target - 0.08f, (float)(at / 2), 0.82f);
     }
 
     private DesktopModeSnapshot HudDemoMode(DesktopModeSnapshot basis)

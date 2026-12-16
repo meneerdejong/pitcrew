@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Replays simulated sessions through the C# coaching engine with its clock replaced (rewrite_clock.py) and writes the
+       frames and the transcript the Rust engine is held to (see ..\README.md). Build it outside the repository, with
+       PitCrewCopy pointing at the folder rewrite_clock.py made. Plain net10.0: no DirectInput, no Windows audio. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="$(PitCrewCopy)\PitCrew.Core\PitCrew.Core.csproj" />
+    <ProjectReference Include="$(PitCrewCopy)\PitCrew.Services\PitCrew.Services.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="VirtualClock.cs;VirtualAudio.cs" />
+  </ItemGroup>
+</Project>

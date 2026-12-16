@@ -1,0 +1,10 @@
+{"date": "2026-11-01", "status": "voorgesteld", "debrief": "Een rustige nacht.",
+ "aandachtspunten": [{"game": "AMS2", "baan": "Monza", "auto": "GT1", "punt": "Later remmen", "waarom": "4 herhalingen"},
+                     {"game": "AMS2", "baan": "Spa", "punt": "  "}, 12],
+ "tekstvoorstellen": [
+   {"coach": "Jack", "trigger": "cc_instr_brake", "taal": "nl", "huidige_tekst": "{0}. {1} op de rem.", "voorstel": "{0}. Rem {1}.", "waarom": "korter"},
+   {"coach": "Max", "trigger": "spot_clear", "taal": "EN", "huidige_tekst": "Clear.", "voorstel": "Clear.", "waarom": "gelijk: valt weg"},
+   {"coach": "Fred", "trigger": "", "taal": "nl", "huidige_tekst": "a", "voorstel": "b", "waarom": "geen trigger: valt weg"},
+   "geen voorstel",
+   {"coach": " Ed ", "trigger": "fred_quiet", "taal": "PT-BR", "huidige_tekst": " Calma. ", "voorstel": "Tudo calmo.\u00a0", "waarom": 3}],
+ "afgewezen": [], "observaties": ["Carlo zei niets.", "  ", 4, " Jack sprak 12 keer. "]}

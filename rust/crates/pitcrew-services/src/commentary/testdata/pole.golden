@@ -1,0 +1,138 @@
+say	0	Fred	session_intro_full	Right then! We're at Hockenheim, the GP layout, live in Automobilista 2. Race day! 6 cars lined up for 4 laps. André de Jong is on pole in the Panoz Esperante GTR-1, with Zonneveld alongside! Pole for de Jong, but pole is only half the job. Now it has to be converted.
+cut	80999999	Fred
+say	80999999	Fred	race_start	Green light! The race is on, and de Jong leads the charge! A good launch from de Jong. Holding the inside line is what counts now.
+q	80999999	start-report;6;0;80999999;180999999;330999999;-
+pr	80999999	1	1	6	-
+q	192000000	start-report;6;0;80999999;180999999;330999999;-|battle:Bas Hendriks;3;1;192000000;192000000;392000000;-
+say	201000000	Fred	start_clean	No drama off the line. De Jong heads the field, then Zonneveld, then Hendriks.
+q	201000000	battle:Bas Hendriks;3;1;192000000;192000000;392000000;-
+q	202000000	battle:Bas Hendriks;3;1;192000000;192000000;392000000;-|battle:Rens Mulder;3;1;202000000;202000000;402000000;-
+q	222000000	battle:Bas Hendriks;3;1;192000000;192000000;392000000;-|battle:Rens Mulder;3;1;202000000;202000000;402000000;-|overtake:Floris van Dieren;4;0;222000000;222000000;342000000;-|battle:Luuk Zonneveld;5;0;222000000;222000000;422000000;-
+q	282000000	battle:Bas Hendriks;3;1;192000000;192000000;392000000;-|battle:Rens Mulder;3;1;202000000;202000000;402000000;-|overtake:Floris van Dieren;4;0;222000000;222000000;342000000;-|battle:Luuk Zonneveld;5;0;222000000;222000000;422000000;-|battle:Floris van Dieren;3;1;282000000;282000000;482000000;-
+q	292000000	battle:Bas Hendriks;3;1;192000000;192000000;392000000;-|battle:Rens Mulder;3;1;202000000;202000000;402000000;-|overtake:Floris van Dieren;4;0;222000000;222000000;342000000;-|battle:Luuk Zonneveld;5;0;222000000;222000000;422000000;-|battle:Floris van Dieren;3;1;282000000;282000000;482000000;-|battle:Niels Kuipers;3;1;292000000;292000000;492000000;-
+say	321000000	Fred	battle	Can de Jong hold off Zonneveld? P1 at stake, three tenths the margin!
+q	321000000	battle:Bas Hendriks;3;1;192000000;192000000;392000000;-|battle:Rens Mulder;3;1;202000000;202000000;402000000;-|overtake:Floris van Dieren;4;0;222000000;222000000;342000000;-|battle:Floris van Dieren;3;1;282000000;282000000;482000000;-|battle:Niels Kuipers;3;1;292000000;292000000;492000000;-
+q	342000000	battle:Bas Hendriks;3;1;192000000;192000000;392000000;-|battle:Rens Mulder;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;282000000;282000000;482000000;-|battle:Niels Kuipers;3;1;292000000;292000000;492000000;-
+q	392000000	battle:Rens Mulder;3;1;202000000;202000000;402000000;-|battle:Floris van Dieren;3;1;282000000;282000000;482000000;-|battle:Niels Kuipers;3;1;292000000;292000000;492000000;-
+q	402000000	battle:Floris van Dieren;3;1;282000000;282000000;482000000;-|battle:Niels Kuipers;3;1;292000000;292000000;492000000;-
+q	461000000	
+say	471000000	Fred	race_update	At the front: de Jong leads Zonneveld by four tenths, with Hendriks in third.
+q	560000000	flag;6;0;560000000;585000000;665000000;-
+q	582000000	flag;6;0;560000000;585000000;665000000;-|incident:Luuk Zonneveld;7;0;582000000;582000000;682000000;-
+say	591000000	Fred	incident_spin	Zonneveld spins at the hairpin! Round they go from P6! Racing can be cruel. Tough luck for Zonneveld.
+q	591000000	flag;6;0;560000000;585000000;665000000;-
+q	652000000	flag;6;0;560000000;585000000;665000000;-|battle:Bas Hendriks;5;0;652000000;652000000;852000000;-
+q	665000000	battle:Bas Hendriks;5;0;652000000;652000000;852000000;-
+say	712000000	Fred	battle	Pressure on de Jong! Hendriks is there, six tenths behind, for P1! De Jong can't afford to look in the mirrors too much. That's when mistakes happen.
+q	712000000	
+q	812999999	lap-one;6;0;812999999;872999999;1272999999;-
+say	872999999	Fred	lap_one	One lap down! De Jong heads Hendriks, with Mulder in third. Van Dieren has already gained 2 places, now P4!
+q	872999999	
+say	1453999999	Fred	pit_entry	Pit stop for de Jong, coming in from P1. A few seconds in the box will decide where de Jong comes out.
+q	1462999999	pit:Bas Hendriks;5;0;1462999999;1462999999;1712999999;pit-in:Bas Hendriks
+q	1472999999	pit:Bas Hendriks;5;0;1462999999;1462999999;1712999999;pit-in:Bas Hendriks|pit:Rens Mulder;5;0;1472999999;1472999999;1722999999;pit-in:Rens Mulder
+q	1492999999	pit:Bas Hendriks;5;0;1462999999;1462999999;1712999999;pit-in:Bas Hendriks|pit:Rens Mulder;5;0;1472999999;1472999999;1722999999;pit-in:Rens Mulder|battle:Niels Kuipers;3;1;1492999999;1492999999;1692999999;-
+pr	1510999999	2	1	6	-
+q	1512999999	pit:Bas Hendriks;5;0;1462999999;1462999999;1712999999;pit-in:Bas Hendriks|pit:Rens Mulder;5;0;1472999999;1472999999;1722999999;pit-in:Rens Mulder|battle:Niels Kuipers;3;1;1492999999;1492999999;1692999999;-|new-leader;7;0;1512999999;1547999999;1747999999;-
+pr	1514999999	3	1	6	-
+q	1522999999	pit:Bas Hendriks;5;0;1462999999;1462999999;1712999999;pit-in:Bas Hendriks|pit:Rens Mulder;5;0;1472999999;1472999999;1722999999;pit-in:Rens Mulder|battle:Niels Kuipers;3;1;1492999999;1492999999;1692999999;-|new-leader;7;0;1512999999;1547999999;1747999999;-|fastest;4;1;1522999999;1522999999;1822999999;-
+say	1574999999	Fred	lead_inherited	Change at the top: van Dieren leads the race now! De Jong has pitted, so van Dieren inherits it. Let's see where de Jong comes out.
+q	1574999999	pit:Bas Hendriks;5;0;1462999999;1462999999;1712999999;pit-in:Bas Hendriks|pit:Rens Mulder;5;0;1472999999;1472999999;1722999999;pit-in:Rens Mulder|battle:Niels Kuipers;3;1;1492999999;1492999999;1692999999;-|fastest;4;1;1522999999;1522999999;1822999999;-
+q	1582999999	pit:Bas Hendriks;5;0;1462999999;1462999999;1712999999;pit-in:Bas Hendriks|pit:Rens Mulder;5;0;1472999999;1472999999;1722999999;pit-in:Rens Mulder|battle:Niels Kuipers;3;1;1492999999;1492999999;1692999999;-|fastest;4;1;1582999999;1582999999;1882999999;-
+pr	1597999999	4	1	6	-
+pr	1610999999	5	1	6	-
+pr	1620999999	6	1	6	-
+q	1692999999	pit:Bas Hendriks;5;0;1462999999;1462999999;1712999999;pit-in:Bas Hendriks|pit:Rens Mulder;5;0;1472999999;1472999999;1722999999;pit-in:Rens Mulder|fastest;4;1;1582999999;1582999999;1882999999;-
+taken	1695999999	pit-in:Rens Mulder	Fred	0
+say	1695999999	Fred	driver_pitting_other	In comes Mulder from P3. Now the question is where Mulder comes out.
+claim	1695999999	pit-in:Rens Mulder	Fred
+q	1695999999	pit:Bas Hendriks;5;0;1462999999;1462999999;1712999999;pit-in:Bas Hendriks|fastest;4;1;1582999999;1582999999;1882999999;-
+q	1712999999	fastest;4;1;1582999999;1582999999;1882999999;-
+q	1800999999	fastest;4;1;1582999999;1582999999;1882999999;-|weather-talk;1;1;1800999999;1800999999;2200999999;-
+pr	1805999999	5	1	6	-
+pr	1809999999	4	1	6	-
+pr	1824999999	3	1	6	-
+say	1832999999	Fred	driver_retired	Heartbreak for Kuipers! Out of the race from P2! Kuipers was running P2. A cruel way for it to end.
+q	1882999999	weather-talk;1;1;1800999999;1800999999;2200999999;-
+q	1944999999	weather-talk;1;1;1800999999;1800999999;2200999999;-|player-pit;5;0;1944999999;1944999999;2094999999;-
+q	1952999999	weather-talk;1;1;1800999999;1800999999;2200999999;-|player-pit;5;0;1944999999;1944999999;2094999999;-|pit:Bas Hendriks;2;1;1952999999;1952999999;2072999999;pit-out:Bas Hendriks
+say	1953999999	Fred	pit_exit	De Jong rejoins in P3, and the race is back on! P3 for de Jong. Cold tyres for a lap, so watch for mistakes.
+q	1953999999	weather-talk;1;1;1800999999;1800999999;2200999999;-|pit:Bas Hendriks;2;1;1952999999;1952999999;2072999999;pit-out:Bas Hendriks
+q	1962999999	weather-talk;1;1;1800999999;1800999999;2200999999;-|pit:Bas Hendriks;2;1;1952999999;1952999999;2072999999;pit-out:Bas Hendriks|pit:Rens Mulder;2;1;1962999999;1962999999;2082999999;pit-out:Rens Mulder
+q	1971999999	weather-talk;1;1;1800999999;1800999999;2200999999;-|pit:Bas Hendriks;2;1;1952999999;1952999999;2072999999;pit-out:Bas Hendriks|pit:Rens Mulder;2;1;1962999999;1962999999;2082999999;pit-out:Rens Mulder|update;2;1;1971999999;1971999999;2171999999;-
+q	1972999999	weather-talk;1;1;1800999999;1800999999;2200999999;-|pit:Bas Hendriks;2;1;1952999999;1952999999;2072999999;pit-out:Bas Hendriks|pit:Rens Mulder;2;1;1962999999;1962999999;2082999999;pit-out:Rens Mulder|update;2;1;1971999999;1971999999;2171999999;-|battle:Bas Hendriks;3;1;1972999999;1972999999;2172999999;-
+q	2002999999	weather-talk;1;1;1800999999;1800999999;2200999999;-|pit:Bas Hendriks;2;1;1952999999;1952999999;2072999999;pit-out:Bas Hendriks|pit:Rens Mulder;2;1;1962999999;1962999999;2082999999;pit-out:Rens Mulder|update;2;1;1971999999;1971999999;2171999999;-|battle:Bas Hendriks;3;1;1972999999;1972999999;2172999999;-|battle:Rens Mulder;3;1;2002999999;2002999999;2202999999;-
+q	2072999999	weather-talk;1;1;1800999999;1800999999;2200999999;-|pit:Rens Mulder;2;1;1962999999;1962999999;2082999999;pit-out:Rens Mulder|update;2;1;1971999999;1971999999;2171999999;-|battle:Bas Hendriks;3;1;1972999999;1972999999;2172999999;-|battle:Rens Mulder;3;1;2002999999;2002999999;2202999999;-
+q	2082999999	weather-talk;1;1;1800999999;1800999999;2200999999;-|update;2;1;1971999999;1971999999;2171999999;-|battle:Bas Hendriks;3;1;1972999999;1972999999;2172999999;-|battle:Rens Mulder;3;1;2002999999;2002999999;2202999999;-
+say	2093999999	Fred	battle	It's getting tight for P4: Hendriks ahead, Mulder closing, seven tenths! 2 laps of this already. Hendriks's tyres won't be enjoying it.
+q	2093999999	weather-talk;1;1;1800999999;1800999999;2200999999;-|update;2;1;1971999999;1971999999;2171999999;-|battle:Bas Hendriks;3;1;1972999999;1972999999;2172999999;-
+q	2114999999	weather-talk;1;1;1800999999;1800999999;2200999999;-|update;2;1;1971999999;1971999999;2171999999;-|battle:Bas Hendriks;3;1;1972999999;1972999999;2172999999;-|player-off;4;0;2114999999;2114999999;2194999999;-
+q	2171999999	weather-talk;1;1;1800999999;1800999999;2200999999;-|battle:Bas Hendriks;3;1;1972999999;1972999999;2172999999;-|player-off;4;0;2114999999;2114999999;2194999999;-|update;2;1;2171999999;2171999999;2371999999;-
+q	2172999999	weather-talk;1;1;1800999999;1800999999;2200999999;-|player-off;4;0;2114999999;2114999999;2194999999;-|update;2;1;2171999999;2171999999;2371999999;-|pit:Floris van Dieren;6;0;2172999999;2172999999;2422999999;pit-in:Floris van Dieren
+q	2194999999	weather-talk;1;1;1800999999;1800999999;2200999999;-|update;2;1;2171999999;2171999999;2371999999;-|pit:Floris van Dieren;6;0;2172999999;2172999999;2422999999;pit-in:Floris van Dieren
+q	2200999999	update;2;1;2171999999;2171999999;2371999999;-|pit:Floris van Dieren;6;0;2172999999;2172999999;2422999999;pit-in:Floris van Dieren
+taken	2214999999	pit-in:Floris van Dieren	Fred	0
+say	2214999999	Fred	driver_pitting_other	Van Dieren peels into the pit lane from P1.
+claim	2214999999	pit-in:Floris van Dieren	Fred
+q	2214999999	update;2;1;2171999999;2171999999;2371999999;-
+q	2222999999	update;2;1;2171999999;2171999999;2371999999;-|pit:Luuk Zonneveld;5;0;2222999999;2222999999;2472999999;pit-in:Luuk Zonneveld
+q	2252999999	update;2;1;2171999999;2171999999;2371999999;-|pit:Luuk Zonneveld;5;0;2222999999;2222999999;2472999999;pit-in:Luuk Zonneveld|final-lap;7;0;2252999999;2252999999;2502999999;-
+say	2335999999	Fred	final_lap	White flag! Final lap, and van Dieren leads!
+q	2335999999	update;2;1;2171999999;2171999999;2371999999;-|pit:Luuk Zonneveld;5;0;2222999999;2222999999;2472999999;pit-in:Luuk Zonneveld
+q	2371999999	pit:Luuk Zonneveld;5;0;2222999999;2222999999;2472999999;pit-in:Luuk Zonneveld|update;2;1;2371999999;2371999999;2571999999;-
+q	2372999999	pit:Luuk Zonneveld;5;0;2222999999;2222999999;2472999999;pit-in:Luuk Zonneveld|update;2;1;2371999999;2371999999;2571999999;-|new-leader;7;0;2372999999;2407999999;2607999999;-
+say	2456999999	Fred	lead_inherited	And Zonneveld is the new leader of the race! That's the pit stops shuffling things. Zonneveld leads while van Dieren is in the box.
+q	2456999999	pit:Luuk Zonneveld;5;0;2222999999;2222999999;2472999999;pit-in:Luuk Zonneveld|update;2;1;2371999999;2371999999;2571999999;-
+q	2472999999	update;2;1;2371999999;2371999999;2571999999;-
+q	2522999999	update;2;1;2371999999;2371999999;2571999999;-|new-leader;7;0;2522999999;2557999999;2757999999;-
+q	2571999999	new-leader;7;0;2522999999;2557999999;2757999999;-|update;2;1;2571999999;2571999999;2771999999;-
+say	2577999999	Fred	lead_inherited	Van Dieren now leads the race! That's the pit stops shuffling things. Van Dieren leads while Zonneveld is in the box.
+q	2577999999	update;2;1;2571999999;2571999999;2771999999;-
+pr	2602999999	2	1	6	-
+q	2612999999	update;2;1;2571999999;2571999999;2771999999;-|player-position;5;0;2612999999;2612999999;2812999999;-
+pr	2624999999	1	1	6	-
+q	2632999999	update;2;1;2571999999;2571999999;2771999999;-|player-position;5;0;2612999999;2612999999;2812999999;-|new-leader;7;0;2632999999;2667999999;2867999999;-
+q	2634999999	update;2;1;2571999999;2571999999;2771999999;-|new-leader;7;0;2632999999;2667999999;2867999999;-|player-position;8;0;2634999999;2634999999;2834999999;-
+q	2662999999	update;2;1;2571999999;2571999999;2771999999;-|new-leader;7;0;2632999999;2667999999;2867999999;-|player-position;8;0;2634999999;2634999999;2834999999;-|pit:Floris van Dieren;2;1;2662999999;2662999999;2782999999;pit-out:Floris van Dieren
+say	2697999999	Fred	player_charge_pits	The pit stops shuffle the order: de Jong is up to P1.
+q	2697999999	update;2;1;2571999999;2571999999;2771999999;-|new-leader;7;0;2632999999;2667999999;2867999999;-|pit:Floris van Dieren;2;1;2662999999;2662999999;2782999999;pit-out:Floris van Dieren
+q	2702999999	update;2;1;2571999999;2571999999;2771999999;-|new-leader;7;0;2632999999;2667999999;2867999999;-|pit:Floris van Dieren;2;1;2662999999;2662999999;2782999999;pit-out:Floris van Dieren|pit:Luuk Zonneveld;2;1;2702999999;2702999999;2822999999;pit-out:Luuk Zonneveld
+q	2771999999	new-leader;7;0;2632999999;2667999999;2867999999;-|pit:Floris van Dieren;2;1;2662999999;2662999999;2782999999;pit-out:Floris van Dieren|pit:Luuk Zonneveld;2;1;2702999999;2702999999;2822999999;pit-out:Luuk Zonneveld|update;2;1;2771999999;2771999999;2971999999;-
+q	2782999999	new-leader;7;0;2632999999;2667999999;2867999999;-|pit:Luuk Zonneveld;2;1;2702999999;2702999999;2822999999;pit-out:Luuk Zonneveld|update;2;1;2771999999;2771999999;2971999999;-
+q	2817999999	pit:Luuk Zonneveld;2;1;2702999999;2702999999;2822999999;pit-out:Luuk Zonneveld|update;2;1;2771999999;2771999999;2971999999;-
+q	2822999999	update;2;1;2771999999;2771999999;2971999999;-
+say	2837999999	Fred	battle	De Jong has company: Hendriks, three tenths back, with P1 on the line!
+q	2837999999	
+q	3247000000	player-finish;8;0;3247000000;3267000000;3867000000;-
+say	3253000000	Fred	race_win	And it's de Jong! Victory! Hendriks three tenths adrift in second.
+q	3263000000	player-finish;8;0;3247000000;3267000000;3867000000;-|podium;7;0;3263000000;3263000000;3713000000;-|wrap;6;0;3263000000;3343000000;4243000000;-
+ret	3309000000	PC	0
+say	3373000000	Fred	podium	Hendriks takes second place, and Mulder brings it home in third. A good haul of points for Hendriks and Mulder.
+q	3373000000	wrap;6;0;3263000000;3343000000;4243000000;-
+say	3493000000	Fred	race_wrap	The fastest lap of the race went to Zonneveld: 1:06.4. And that is the race: victory for de Jong.
+q	3493000000	
+status	3572000000	De Jong leads the way, and de Jong runs P3.
+status	3572000000	De Jong sits in P4 right now.
+status	3572000000	De Jong is out in front!
+status	3572000000	
+fastest	3572000000	Fastest lap so far belongs to Zonneveld: 1:06.4.
+fastest	3572000000	De Jong holds the fastest lap of the race, a 1:06.4!
+fastest	3572000000	No lap times on the board yet!
+intro	3572000000	0
+event	3572000000	Observed pass: van Dieren passed Kuipers for P5.
+event	3572000000	Observed spin: Zonneveld.
+event	3572000000	André de Jong entered the pits from P1.
+event	3572000000	Hendriks entered the pits from P2.
+event	3572000000	Mulder entered the pits from P3.
+event	3572000000	Observed overall lead changed from André de Jong to van Dieren.
+event	3572000000	Kuipers retired during this observed segment.
+event	3572000000	André de Jong returned to the track in P3; 0 observed stops.
+event	3572000000	Hendriks returned to the track in P4; 1 observed stops.
+event	3572000000	Mulder returned to the track in P5; 1 observed stops.
+event	3572000000	van Dieren entered the pits from P1.
+event	3572000000	Zonneveld entered the pits from P2.
+event	3572000000	Observed overall lead changed from van Dieren to Zonneveld.
+event	3572000000	Observed overall lead changed from Zonneveld to van Dieren.
+event	3572000000	Observed overall lead changed from van Dieren to André de Jong.
+event	3572000000	van Dieren returned to the track in P4; 1 observed stops.
+event	3572000000	Zonneveld returned to the track in P5; 1 observed stops.

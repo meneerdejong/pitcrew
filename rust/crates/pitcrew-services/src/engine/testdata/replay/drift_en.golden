@@ -1,0 +1,13 @@
+@2 0.0625 spot
+spot Spotter: watching, 0 other cars in the game's field, 0 by position only, voices on
+@3 0.0625 start
+aware Engine: none for Assetto Corsa / Parity GT3
+aware Car limit: none for Assetto Corsa / Parity GT3 (GT3); 395 cars known, set of 2026-11-11T11:07:33Z
+say Fred: Hello and welcome to Parity Ring, the GP layout! We're live in Assetto Corsa. It's a practice session. Player is driving the Parity GT3 today. Nobody shows their full hand in practice. The long runs tell us more.
+log Carlo: Carlo: sessie Practice - Assetto Corsa / Parity Ring / Parity GT3 (GT3). Plan: nog niet ingevuld
+@364 4.5625 view
+say Jack: We are drifting today. Commit to the angle, stay on the throttle, and keep the chain alive.
+@604 7.5625 view
+say Carlo: Carlo on the radio. I will be watching your telemetry. Drive a few laps and I will analyze the setup.
+@13900 173.6875 drift 3d800000
+say Jack: Do not come off the gas in the slide. Modulate, but keep feeding it.

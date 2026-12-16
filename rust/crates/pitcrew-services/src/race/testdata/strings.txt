@@ -1,0 +1,127 @@
+race.abs_tc	  ABS: {0}, TC: {1}
+race.ambient_temp	  Ambient temperature: {0}°C
+race.avg_mad_consistency	  Average: {0}, MAD: {1}s → Consistency: {2}
+race.best_avg_worst	  Best: {0}, Avg: {1}, Worst: {2}
+race.best_lap_last_lap	  Best lap: {0}, Last lap: {1}
+race.best_times_header	\n=== BEST TIMES PER TRACK ===
+race.brake_bias_analysis	  Brake bias analysis: front avg {0}°C, rear avg {1}°C → {2}
+race.brake_bias_front	front brakes working harder — normal, check if difference is not too large
+race.brake_bias_rear	rear brakes working harder — shift bias forward
+race.brake_cold	cold (brake efficiency reduced)
+race.brake_critical	CRITICAL (severe fade, disc warping risk)
+race.brake_danger	DANGER (above 800°C, brake fluid may boil, failure possible)
+race.brake_distribution	  Brake bias: {0}%
+race.brake_high	HIGH (fade beginning, brake performance dropping)
+race.brake_optimal	OPTIMAL (best braking performance)
+race.brake_temp_value	  {0}: {1}°C ({2})
+race.brake_temps_header	\n--- BRAKE TEMPERATURES ---
+race.brake_warm	warm (still acceptable)
+race.brake_warming	warming up
+race.camber_pressure_issue	    → Possible camber/pressure issue — check setup
+race.can_finish_no	  Can finish session without pit: NO — pit needed
+race.can_finish_yes	  Can finish session without pit: YES
+race.cars_list	Cars used: {0}
+race.commentator_best_lap	  Best lap: {0}
+race.commentator_lap_speed	  Lap: {0}, Speed: {1} km/h
+race.commentator_total_sessions	\nTotal sessions: {0}
+race.conditions_header	\n--- CONDITIONS ---
+race.consistency_average	Average (room for improvement)
+race.consistency_elite	ELITE (sub-tenth, alien-level)
+race.consistency_good	Good (solid race pace)
+race.consistency_mad	  Consistency (MAD): {0}s
+race.consistency_very_weak	Very weak (drive slower, build rhythm)
+race.consistency_weak	Weak (focus on repeatability)
+race.corner_advice	    Advice: {0}
+race.corner_analysis_loading	  Corner analysis loading... (drive 3 laps for analysis)
+race.corner_braking	    Brake point: average {0}m, optimal {1}m (delta: {2}m)
+race.corner_issue	    Issue: {0}
+race.corner_summary	    Corner {0}: {1} (time loss: {2}s)
+race.corner_times	    Best time: {0}s, Average: {1}s, Time loss: {2}s
+race.corners_analysis_header	\n=== CORNER ANALYSIS ({0} corners) ===
+race.current_session	\nCurrent session: {0} with {1}
+race.driver_count	  Number of drivers: {0}
+race.driver_profile_header	=== DRIVER PROFILE ===
+race.driving_style_header	=== DRIVING STYLE DATA ===
+race.engineer_lap	  Lap: {0}
+race.engineer_session_type	  Session type: {0}
+race.focus_corner	\n  FOCUS Corner {0} ({1}, {2}):
+race.fuel_current_level	  Current level: {0}L ({1}%)
+race.fuel_header	\n--- FUEL ---
+race.fuel_per_lap	  Consumption per lap: {0}L ({1}%)
+race.fuel_remaining_laps	  Estimated remaining laps on fuel: {0}
+race.fuel_tank_capacity	  Tank capacity: {0}L
+race.lap_speed	  Lap: {0}, Speed: {1} km/h
+race.laps_best_avg	  Laps: {0}, Best: {1}, Avg: {2}
+race.laps_best_worst	  Laps: {0}, Best: {1}, Worst: {2}
+race.laps_in_event	  Laps in event: {0}/{1}
+race.laps_total_valid	  Laps: {0} (valid: {1})
+race.live_session	\nLive: {0} with {1}
+race.no_active_session	No active session. Start a session to see live data.
+race.no_data	No data available.
+race.no_sessions_for_track	No session data found for {0}.
+race.other_corners	\n  Other corners:
+race.position	  Position: P{0}/{1}
+race.race_overview_header	=== RACE OVERVIEW ===
+race.rain_extreme	extreme rain (>60% grip reduction, very dangerous)
+race.rain_heavy	heavy rain (40-60% grip reduction, aquaplaning risk)
+race.rain_light	slightly damp (10-15% grip reduction)
+race.rain_value	  Rain: {0}% — {1}
+race.rain_wet	wet (25-40% grip reduction, braking distance +30%)
+race.recent_sessions_driving_header	\n=== RECENT SESSIONS ===
+race.recent_sessions_header	\n=== RECENT SESSIONS ===
+race.remaining_session_time	  Remaining session time: {0} minutes
+race.ride_height_header	\n--- SUSPENSION / RIDE HEIGHT ---
+race.ride_height_value	  {0}: {1}mm
+race.session_count	Number of sessions: {0}
+race.session_date	  Date: {0}
+race.session_laps	  Session laps: {0}/{1}
+race.session_remaining_laps	  Session remaining laps: {0}
+race.session_time_remaining	  Session time remaining: {0} minutes
+race.session_type	  Session type: {0}
+race.setup_header	\n--- SETUP ---
+race.technical_data_header	=== TECHNICAL DATA ===
+race.temp_asymmetry	  ⚠ Temperature asymmetry: front L-R delta {0}°C, rear L-R delta {1}°C
+race.top_3	  Top 3: {0}
+race.total_sessions	Total sessions: {0}
+race.track_analysis_header	=== ANALYSIS: {0} ===
+race.track_best_time	  {0}: {1} ({2} valid laps)
+race.track_temp	  Track temperature: {0}°C
+race.tracks_driven	Tracks driven: {0}
+race.tracks_list	Tracks driven: {0}
+race.tyre_cold	COLD (grip circle reduced, be careful)
+race.tyre_critical_overheated	CRITICAL OVERHEATED (blistering risk, rubber breaking down)
+race.tyre_optimal	OPTIMAL (maximum grip)
+race.tyre_overheated	OVERHEATED (grip loss, degradation accelerated)
+race.tyre_pos_fl	FL
+race.tyre_pos_fr	FR
+race.tyre_pos_rl	RL
+race.tyre_pos_rr	RR
+race.tyre_temp_value	  {0}: {1}°C ({2})
+race.tyre_temps_header	\n--- TYRE TEMPERATURES (degrees C) ---
+race.tyre_warm	warm (edge of operating window)
+race.tyre_warming	warming up (almost in operating window)
+race.tyre_wear_header	\n--- TYRE WEAR ---
+race.tyre_wear_value	  {0}: {1}% worn ({2})
+race.uneven_wear	  ⚠ Uneven wear: front delta {0}%, rear delta {1}%
+race.wear_cliff_zone	CLIFF ZONE (grip loss accelerating, soft compounds fall off here)
+race.wear_dangerous	DANGEROUS (tyre may fail, pit now)
+race.wear_good	good
+race.wear_monitor	monitor (cliff approaching for soft compounds)
+race.wear_new	new
+race.wear_past_cliff	PAST CLIFF (exponential grip loss, pit stop recommended)
+race.wear_per_lap	  Wear per lap:
+race.wear_per_lap_value	    {0}: {1}% per lap
+race.wind_noticeable	 (noticeable on straights)
+race.wind_value	  Wind: {0} m/s
+race.wings	  Wings: front {0}, rear {1}
+ui.debug.rec_local	🔴 Recording to {0}
+ui.debug.rec_upload	🔴 Recording + uploading to server ({0})
+ui.debug.record	⏺ Record debug log
+ui.debug.recording	Recording debug log — race normally, then click Stop to save.
+ui.debug.saved	Debug log saved: {0}\nLocation: {1}
+ui.debug.saved_file	⏹️ Debug saved: {0}
+ui.debug.segment_saved	💾 Debug log segment {0} saved — recording continues
+ui.debug.stop	⏹ Stop recording
+ui.debug.upload_error	⚠️ Debug upload error: {0}
+ui.debug.upload_failed	⚠️ Debug upload failed ({0} frames)
+ui.debug.write_failed	❌ Failed to write debug log: {0}

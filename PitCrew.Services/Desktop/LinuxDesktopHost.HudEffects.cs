@@ -11,9 +11,6 @@ public sealed partial class LinuxDesktopHost
         get { lock (_state) return Settings.SpotterGlow ? Engine.SpotterMirror.ToArray() : Array.Empty<RaceSpotter.MirrorCar>(); }
     }
 
-    /// <summary>What the brake meter shows now; null outside a braking zone, or with the meter off.</summary>
-    public BrakeMeterState? BrakeMeterNow => Settings.BrakeMeter ? Engine.BrakeMeterNow : null;
-
     public (float X, float Y) SpotterPoint(float lon, float lat) { lock (_state) return Engine.SpotterMirrorPoint(lon, lat); }
 
     public IReadOnlyList<object> TakeHudEvents() { lock (_state) return _modes.TakeHudEvents(); }

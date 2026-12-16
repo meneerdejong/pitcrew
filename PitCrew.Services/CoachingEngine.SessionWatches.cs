@@ -67,7 +67,8 @@ public partial class CoachingEngine
         foreach (var w in _watchLines.ToList())
         {
             // Jack working corner by corner: his general tips stay silent (as the coasting tip does)
-            if (w.Coach == "Jack" && CornerCoachTeaching) { _watchLines.Remove(w); continue; }
+            // And none of them in a race (SessionPolicy)
+            if (w.Coach == "Jack" && (CornerCoachTeaching || RacingNow)) { _watchLines.Remove(w); continue; }
             if (!CanSpeak(w.Trigger)) return;
             var text = _responseManager.GetRandomResponse(w.Coach, w.Trigger);
             _watchLines.Remove(w);

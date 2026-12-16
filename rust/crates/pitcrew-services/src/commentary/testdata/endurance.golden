@@ -1,0 +1,488 @@
+q	0	watch-intro;10;0;0;0;400000000;-
+say	0	Fred	replay_intro	Right then! We're at Spa, live in Automobilista 2. We join the race already under way: 10 cars, and it's A leading B and C. A multiclass race, with GT3 and GT4 sharing the track.
+q	0	
+say	150000000	Fred	race_update	A heads the field, 6.0 seconds clear of B. C runs third.
+say	300000000	Fred	race_update_class	G leads the GT4 class, from H.
+say	450000000	Fred	race_update_class	Over in GT4: G heads H, 6.2 seconds the gap.
+q	1000000000	lap-one;6;0;1000000000;1060000000;1460000000;-
+say	1060000000	Fred	lap_one	End of lap one: A leads from B and C.
+q	1060000000	
+say	1800000000	Fred	weather_now	Dry out there. 19 degrees in the air, the track at 32.
+say	1950000000	Fred	race_update	A leads the race by 6.4 seconds from B; C completes the top three.
+say	2400000000	Fred	banter_track	Spa doesn't forgive much. One lapse here and you're in the run-off. And concentration is the hardest thing to keep when nothing's happening.
+say	3070000000	Fred	call_leader	My money is on A. The pace is there, and B hasn't shown enough yet to change that.
+say	3450000000	Fred	race_update_class	In GT4, G leads H by 6.8 seconds.
+facts	3900000000	Fred	Spa	4	0	10		1	40a5cc0000000000	40b13a0000000000	00000000	42000000	Follow up an earlier observed event: what has actually changed for that driver since then?	1,1,A,GT3,-,0,0,0,3,42c80000;2,2,B,GT3,40d9999a,0,0,0,3,42c86666;3,3,C,GT3,40d9999a,0,0,0,3,42c8cccd;4,4,D,GT3,40d9999a,0,0,0,3,42c93333;5,5,E,GT3,40d9999a,0,0,0,3,42c99eb8;6,6,F,GT3,40d9999a,0,0,0,3,42ca051f;7,1,G,GT4,40d9999a,0,0,0,3,42ca6b85;8,2,H,GT4,40dccccd,0,0,0,3,42cad70a
+facts-event	3900000000	Commentator's call: A to win (leader).
+facts-said	3900000000	Right then! We're at Spa, live in Automobilista 2. We join the race already under way: 10 cars, and it's A leading B and C. A multiclass race, with GT3 and GT4 sharing the track.
+facts-said	3900000000	A heads the field, 6.0 seconds clear of B. C runs third.
+facts-said	3900000000	G leads the GT4 class, from H.
+facts-said	3900000000	Over in GT4: G heads H, 6.2 seconds the gap.
+facts-said	3900000000	End of lap one: A leads from B and C.
+facts-said	3900000000	Dry out there. 19 degrees in the air, the track at 32.
+facts-said	3900000000	A leads the race by 6.4 seconds from B; C completes the top three.
+facts-said	3900000000	Spa doesn't forgive much. One lapse here and you're in the run-off. And concentration is the hardest thing to keep when nothing's happening.
+facts-said	3900000000	My money is on A. The pace is there, and B hasn't shown enough yet to change that.
+facts-said	3900000000	In GT4, G leads H by 6.8 seconds.
+facts-background	3900000000	Spa-Francorchamps first hosted a race in the 1920s, on a triangle of public roads about 15 kilometres long.
+facts-background	3900000000	Eau Rouge and Raidillon are the most famous climb in racing: about 40 metres from the bottom of the dip to the top.
+facts-background	3900000000	The weather here can be dry at one end of the lap and wet at the other.
+ai	3900000000	Fred, leader lap 4: asked
+ai	3900000000	Fred, leader lap 4: answered after 0.0 s
+say	3900000000	Fred	ai_colour	B is 6.8 s behind the car ahead in P2.
+ai	3900000000	Fred: spoken: B is 6.8 s behind the car ahead in P2.
+say	4900000000	Fred	history_fact	While we wait for the next move: Spa-Francorchamps first hosted a race in the 1920s, on a triangle of public roads about 15 kilometres long. Which is exactly why every driver wants to win here.
+q	4950000000	update;2;1;4950000000;4950000000;5150000000;-
+say	5040000000	Fred	race_update	The order up top: A, then B at 7.0 seconds, then C. The gap is growing: six tenths more for A since we last checked.
+q	5040000000	
+facts	5900000000	Fred	Spa	6	0	10		1	40a75c0000000000	40b0720000000000	00000000	42000000	Compare the class leaders' observed pit-stop counts. Different counts do not establish a net race order.	1,1,A,GT3,-,0,0,0,5,42c80000;2,2,B,GT3,40e66666,0,0,0,5,42c86666;3,3,C,GT3,40e66666,0,0,0,5,42c8cccd;4,4,D,GT3,40e66666,0,0,0,5,42c93333;5,5,E,GT3,40e66666,0,0,0,5,42c99eb8;7,1,G,GT4,40e9999a,0,0,0,5,42ca6b85;8,2,H,GT4,40e9999a,0,0,0,5,42cad70a
+facts-event	5900000000	Commentator's call: A to win (leader).
+facts-said	5900000000	A heads the field, 6.0 seconds clear of B. C runs third.
+facts-said	5900000000	G leads the GT4 class, from H.
+facts-said	5900000000	Over in GT4: G heads H, 6.2 seconds the gap.
+facts-said	5900000000	End of lap one: A leads from B and C.
+facts-said	5900000000	Dry out there. 19 degrees in the air, the track at 32.
+facts-said	5900000000	A leads the race by 6.4 seconds from B; C completes the top three.
+facts-said	5900000000	Spa doesn't forgive much. One lapse here and you're in the run-off. And concentration is the hardest thing to keep when nothing's happening.
+facts-said	5900000000	My money is on A. The pace is there, and B hasn't shown enough yet to change that.
+facts-said	5900000000	In GT4, G leads H by 6.8 seconds.
+facts-said	5900000000	B is 6.8 s behind the car ahead in P2.
+facts-said	5900000000	While we wait for the next move: Spa-Francorchamps first hosted a race in the 1920s, on a triangle of public roads about 15 kilometres long. Which is exactly why every driver wants to win here.
+facts-said	5900000000	The order up top: A, then B at 7.0 seconds, then C. The gap is growing: six tenths more for A since we last checked.
+facts-background	5900000000	Spa-Francorchamps first hosted a race in the 1920s, on a triangle of public roads about 15 kilometres long.
+facts-background	5900000000	Eau Rouge and Raidillon are the most famous climb in racing: about 40 metres from the bottom of the dip to the top.
+facts-background	5900000000	The weather here can be dry at one end of the lap and wet at the other.
+ai	5900000000	Fred, leader lap 6: asked
+ai	5930000000	Fred, leader lap 6: answered after 3.0 s
+say	5930000000	Fred	ai_colour	B is 7.2 s behind the car ahead in P2.
+ai	5930000000	Fred: spoken: B is 7.2 s behind the car ahead in P2.
+q	6000000000	incident:Driver B;6;0;6000000000;6000000000;6100000000;-
+say	6010000000	Fred	incident_dropped	B tumbles down the order, down to P6 in GT3!
+q	6010000000	
+q	6020000000	story-stint;2;1;6020000000;6020000000;6320000000;-
+q	6030000000	story-stint;2;1;6030000000;6030000000;6330000000;-
+q	6040000000	story-stint;2;1;6040000000;6040000000;6340000000;-
+q	6050000000	story-stint;2;1;6050000000;6050000000;6350000000;-
+q	6060000000	story-stint;2;1;6060000000;6060000000;6360000000;-
+q	6070000000	story-stint;2;1;6070000000;6070000000;6370000000;-
+q	6080000000	story-stint;2;1;6080000000;6080000000;6380000000;-
+q	6090000000	story-stint;2;1;6090000000;6090000000;6390000000;-
+q	6100000000	story-stint;2;1;6100000000;6100000000;6400000000;-
+q	6110000000	story-stint;2;1;6110000000;6110000000;6410000000;-
+q	6120000000	story-stint;2;1;6120000000;6120000000;6420000000;-
+q	6130000000	story-stint;2;1;6130000000;6130000000;6430000000;-
+q	6140000000	story-stint;2;1;6140000000;6140000000;6440000000;-
+say	6150000000	Fred	endurance_stint	A has completed another 6 laps since the last update and now runs P1 in GT3.
+q	6150000000	
+say	6540000000	Fred	race_update_class	In GT4, G leads H by 7.4 seconds.
+say	6990000000	Fred	banter_strategy	Somewhere on the pit wall, engineers are staring at numbers right now. Fuel, tyres, gaps. A race is won there as often as on the track.
+say	7270000000	Fred	call_holds	I backed A, and so far that's exactly how it's going: 14.9 seconds clear at the front.
+facts	7990000000	Fred	Spa	8	0	10		1	40a8fe0000000000	40af420000000000	00000000	42000000	Pick a midfield driver who has not just been discussed; explain their observed progress.	1,1,A,GT3,-,0,0,0,7,42c80000;2,2,C,GT3,41733333,0,0,0,7,42c8cccd;3,3,D,GT3,40f33333,0,0,0,7,42c93333;4,4,E,GT3,40f33333,0,0,0,7,42c99eb8;5,5,F,GT3,40f66666,0,0,0,7,42ca051f;7,1,G,GT4,42186666,0,0,0,7,42ca6b85;8,2,H,GT4,40f66666,0,0,0,7,42cad70a;10,4,J,GT4,40f66666,0,0,0,7,42cba8f6
+facts-event	7990000000	Commentator's call: A to win (leader).
+facts-event	7990000000	Observed dropped: B.
+facts-event	7990000000	A completed 6 laps since the previous observed checkpoint; now class P1.
+facts-event	7990000000	Commentator's call: A to win (leader).
+facts-said	7990000000	Spa doesn't forgive much. One lapse here and you're in the run-off. And concentration is the hardest thing to keep when nothing's happening.
+facts-said	7990000000	My money is on A. The pace is there, and B hasn't shown enough yet to change that.
+facts-said	7990000000	In GT4, G leads H by 6.8 seconds.
+facts-said	7990000000	B is 6.8 s behind the car ahead in P2.
+facts-said	7990000000	While we wait for the next move: Spa-Francorchamps first hosted a race in the 1920s, on a triangle of public roads about 15 kilometres long. Which is exactly why every driver wants to win here.
+facts-said	7990000000	The order up top: A, then B at 7.0 seconds, then C. The gap is growing: six tenths more for A since we last checked.
+facts-said	7990000000	B is 7.2 s behind the car ahead in P2.
+facts-said	7990000000	B tumbles down the order, down to P6 in GT3!
+facts-said	7990000000	A has completed another 6 laps since the last update and now runs P1 in GT3.
+facts-said	7990000000	In GT4, G leads H by 7.4 seconds.
+facts-said	7990000000	Somewhere on the pit wall, engineers are staring at numbers right now. Fuel, tyres, gaps. A race is won there as often as on the track.
+facts-said	7990000000	I backed A, and so far that's exactly how it's going: 14.9 seconds clear at the front.
+facts-background	7990000000	Spa-Francorchamps first hosted a race in the 1920s, on a triangle of public roads about 15 kilometres long.
+facts-background	7990000000	Eau Rouge and Raidillon are the most famous climb in racing: about 40 metres from the bottom of the dip to the top.
+facts-background	7990000000	The weather here can be dry at one end of the lap and wet at the other.
+ai	7990000000	Fred, leader lap 8: asked
+say	8040000000	Fred	race_update	At the front: A leads C by 15.2 seconds, with D in third. 8 laps in the lead for A so far.
+ai	8110000000	Fred, leader lap 8: answer expired after 12.0 s, a line of the rules instead
+q	8110000000	quiet;1;1;8110000000;8110000000;8260000000;-
+say	8180000000	Fred	history_fact	Something for the history books: Eau Rouge and Raidillon are the most famous climb in racing: about 40 metres from the bottom of the dip to the top. History in every corner here. You can feel it.
+q	8180000000	
+say	8990000000	Fred	banter_mirrors	Nobody within striking distance of anybody at the moment. Don't be fooled. They're all doing the maths on the gaps, lap after lap.
+say	9540000000	Fred	race_update_class	Over in GT4: G heads H, 8.0 seconds the gap.
+facts	9990000000	Fred	Spa	10	0	10		1	40aa8e0000000000	40adb20000000000	00000000	42000000	Explain how the current measured weather could affect the racing; mark consequences as possibilities.	1,1,A,GT3,-,0,0,0,9,42c80000;2,2,C,GT3,41800000,0,0,0,9,42c8cccd;3,3,D,GT3,41000000,0,0,0,9,42c93333;4,4,E,GT3,41000000,0,0,0,9,42c99eb8;5,5,F,GT3,4101999a,0,0,0,9,42ca051f;7,1,G,GT4,42206666,0,0,0,9,42ca6b85;8,2,H,GT4,4101999a,0,0,0,9,42cad70a
+facts-event	9990000000	Commentator's call: A to win (leader).
+facts-event	9990000000	Observed dropped: B.
+facts-event	9990000000	A completed 6 laps since the previous observed checkpoint; now class P1.
+facts-event	9990000000	Commentator's call: A to win (leader).
+facts-said	9990000000	While we wait for the next move: Spa-Francorchamps first hosted a race in the 1920s, on a triangle of public roads about 15 kilometres long. Which is exactly why every driver wants to win here.
+facts-said	9990000000	The order up top: A, then B at 7.0 seconds, then C. The gap is growing: six tenths more for A since we last checked.
+facts-said	9990000000	B is 7.2 s behind the car ahead in P2.
+facts-said	9990000000	B tumbles down the order, down to P6 in GT3!
+facts-said	9990000000	A has completed another 6 laps since the last update and now runs P1 in GT3.
+facts-said	9990000000	In GT4, G leads H by 7.4 seconds.
+facts-said	9990000000	Somewhere on the pit wall, engineers are staring at numbers right now. Fuel, tyres, gaps. A race is won there as often as on the track.
+facts-said	9990000000	I backed A, and so far that's exactly how it's going: 14.9 seconds clear at the front.
+facts-said	9990000000	At the front: A leads C by 15.2 seconds, with D in third. 8 laps in the lead for A so far.
+facts-said	9990000000	Something for the history books: Eau Rouge and Raidillon are the most famous climb in racing: about 40 metres from the bottom of the dip to the top. History in every corner here. You can feel it.
+facts-said	9990000000	Nobody within striking distance of anybody at the moment. Don't be fooled. They're all doing the maths on the gaps, lap after lap.
+facts-said	9990000000	Over in GT4: G heads H, 8.0 seconds the gap.
+facts-background	9990000000	Spa-Francorchamps first hosted a race in the 1920s, on a triangle of public roads about 15 kilometres long.
+facts-background	9990000000	Eau Rouge and Raidillon are the most famous climb in racing: about 40 metres from the bottom of the dip to the top.
+facts-background	9990000000	The weather here can be dry at one end of the lap and wet at the other.
+ai	9990000000	Fred, leader lap 10: asked
+ai	9990000000	Fred, leader lap 10: the AI failed: no model
+ai	9990000000	Fred, leader lap 10: nothing to say after 0.0 s, a line of the rules instead
+say	9990000000	Fred	history_fact	A bit of history while it's quiet: The weather here can be dry at one end of the lap and wet at the other. And today's drivers are writing the next chapter.
+say	10990000000	Fred	banter_crowd	The grandstands at Spa are enjoying every lap of this. The lap charts tell their own story: every tenth counts.
+q	11040000000	update;2;1;11040000000;11040000000;11240000000;-
+say	11130000000	Fred	race_update	A heads the field, 16.4 seconds clear of C. D runs third.
+q	11130000000	
+say	11300000000	Fred	endurance_recovery	B has fought back 4 places and is up to P2 in GT3. What a recovery!
+say	11470000000	Fred	call_holds	My call stands: A. 8.3 seconds up the road and in control.
+facts	11990000000	Fred	Spa	12	0	10		1	40ac1e0000000000	40ac220000000000	00000000	42000000	Connect one supplied circuit background fact to the present race, only when relevant.	1,1,A,GT3,-,0,0,0,11,42c80000;2,2,B,GT3,41066666,0,0,0,11,42c86666;3,3,C,GT3,41066666,0,0,0,11,42c8cccd;4,4,D,GT3,41066666,0,0,0,11,42c93333;5,5,E,GT3,41066666,0,0,0,11,42c99eb8;7,1,G,GT4,41080000,0,0,0,11,42ca6b85;8,2,H,GT4,41080000,0,0,0,11,42cad70a
+facts-event	11990000000	Commentator's call: A to win (leader).
+facts-event	11990000000	Observed dropped: B.
+facts-event	11990000000	A completed 6 laps since the previous observed checkpoint; now class P1.
+facts-event	11990000000	Commentator's call: A to win (leader).
+facts-event	11990000000	B recovered from class P6 to P2 during this observed segment.
+facts-event	11990000000	Commentator's call: A to win (leader).
+facts-said	11990000000	In GT4, G leads H by 7.4 seconds.
+facts-said	11990000000	Somewhere on the pit wall, engineers are staring at numbers right now. Fuel, tyres, gaps. A race is won there as often as on the track.
+facts-said	11990000000	I backed A, and so far that's exactly how it's going: 14.9 seconds clear at the front.
+facts-said	11990000000	At the front: A leads C by 15.2 seconds, with D in third. 8 laps in the lead for A so far.
+facts-said	11990000000	Something for the history books: Eau Rouge and Raidillon are the most famous climb in racing: about 40 metres from the bottom of the dip to the top. History in every corner here. You can feel it.
+facts-said	11990000000	Nobody within striking distance of anybody at the moment. Don't be fooled. They're all doing the maths on the gaps, lap after lap.
+facts-said	11990000000	Over in GT4: G heads H, 8.0 seconds the gap.
+facts-said	11990000000	A bit of history while it's quiet: The weather here can be dry at one end of the lap and wet at the other. And today's drivers are writing the next chapter.
+facts-said	11990000000	The grandstands at Spa are enjoying every lap of this. The lap charts tell their own story: every tenth counts.
+facts-said	11990000000	A heads the field, 16.4 seconds clear of C. D runs third.
+facts-said	11990000000	B has fought back 4 places and is up to P2 in GT3. What a recovery!
+facts-said	11990000000	My call stands: A. 8.3 seconds up the road and in control.
+facts-background	11990000000	Spa-Francorchamps first hosted a race in the 1920s, on a triangle of public roads about 15 kilometres long.
+facts-background	11990000000	Eau Rouge and Raidillon are the most famous climb in racing: about 40 metres from the bottom of the dip to the top.
+facts-background	11990000000	The weather here can be dry at one end of the lap and wet at the other.
+ai	11990000000	Fred, leader lap 12: asked
+ai	11990000000	Fred, leader lap 12: nothing to say after 0.0 s, a line of the rules instead
+say	11990000000	Fred	banter_cockpit	Look at the concentration in those cockpits. Hands busy, heart rate up. Racing drivers are athletes, whatever people say.
+q	12000000000	story-hour;3;1;12000000000;12000000000;12400000000;-|story-closing;6;0;12000000000;12000000000;12300000000;-
+say	12070000000	Fred	endurance_final_hour	Less than an hour remains on the race clock. The clock reaching zero may still leave a lap to finish.
+q	12070000000	story-hour;3;1;12000000000;12000000000;12400000000;-
+q	12150000000	story-hour;3;1;12000000000;12000000000;12400000000;-|story-stint;2;1;12150000000;12150000000;12450000000;-
+q	12160000000	story-hour;3;1;12000000000;12000000000;12400000000;-|story-stint;2;1;12160000000;12160000000;12460000000;-
+q	12170000000	story-hour;3;1;12000000000;12000000000;12400000000;-|story-stint;2;1;12170000000;12170000000;12470000000;-
+q	12180000000	story-hour;3;1;12000000000;12000000000;12400000000;-|story-stint;2;1;12180000000;12180000000;12480000000;-
+q	12190000000	story-hour;3;1;12000000000;12000000000;12400000000;-|story-stint;2;1;12190000000;12190000000;12490000000;-
+q	12200000000	story-hour;3;1;12000000000;12000000000;12400000000;-|story-stint;2;1;12200000000;12200000000;12500000000;-
+say	12210000000	Fred	endurance_hour	We have reached the end of race hour 1. Another chapter in this long race.
+q	12210000000	story-stint;2;1;12210000000;12210000000;12510000000;-
+q	12220000000	story-stint;2;1;12220000000;12220000000;12520000000;-
+q	12230000000	story-stint;2;1;12230000000;12230000000;12530000000;-
+q	12240000000	story-stint;2;1;12240000000;12240000000;12540000000;-
+q	12250000000	story-stint;2;1;12250000000;12250000000;12550000000;-
+q	12260000000	story-stint;2;1;12260000000;12260000000;12560000000;-
+q	12270000000	story-stint;2;1;12270000000;12270000000;12570000000;-
+q	12280000000	story-stint;2;1;12280000000;12280000000;12580000000;-
+q	12290000000	story-stint;2;1;12290000000;12290000000;12590000000;-
+q	12300000000	story-stint;2;1;12300000000;12300000000;12600000000;-
+q	12310000000	story-stint;2;1;12310000000;12310000000;12610000000;-
+q	12320000000	story-stint;2;1;12320000000;12320000000;12620000000;-
+q	12330000000	story-stint;2;1;12330000000;12330000000;12630000000;-
+q	12340000000	story-stint;2;1;12340000000;12340000000;12640000000;-
+say	12350000000	Fred	endurance_stint	12 more laps for B, who now runs P2 in GT3.
+q	12350000000	
+say	12630000000	Fred	race_update_class	Over in GT4: G heads H, 8.6 seconds the gap.
+say	13080000000	Fred	banter_coffee	Time for a sip of coffee up here in the booth? Only if you keep one eye on the timing screen. It never stays quiet for long.
+facts	14080000000	Fred	Spa	15	0	10		1	40adc00000000000	40aa800000000000	00000000	42000000	Describe a current close contest and what is at stake in that class, without predicting its outcome.	1,1,A,GT3,-,0,0,0,14,42c80000;2,2,B,GT3,410ccccd,0,0,0,13,42c86666;3,3,C,GT3,410ccccd,0,0,0,13,42c8cccd;4,4,D,GT3,410ccccd,0,0,0,13,42c93333;5,5,E,GT3,410e6666,0,0,0,13,42c99eb8;7,1,G,GT4,410e6666,0,0,0,13,42ca6b85;8,2,H,GT4,410e6666,0,0,0,13,42cad70a
+facts-event	14080000000	Commentator's call: A to win (leader).
+facts-event	14080000000	Observed dropped: B.
+facts-event	14080000000	A completed 6 laps since the previous observed checkpoint; now class P1.
+facts-event	14080000000	Commentator's call: A to win (leader).
+facts-event	14080000000	B recovered from class P6 to P2 during this observed segment.
+facts-event	14080000000	Commentator's call: A to win (leader).
+facts-event	14080000000	Race clock passed 1 completed hours.
+facts-event	14080000000	Race clock: at most 60 minutes remain, plus any finishing lap.
+facts-event	14080000000	B completed 12 laps since the previous observed checkpoint; now class P2.
+facts-said	14080000000	Over in GT4: G heads H, 8.0 seconds the gap.
+facts-said	14080000000	A bit of history while it's quiet: The weather here can be dry at one end of the lap and wet at the other. And today's drivers are writing the next chapter.
+facts-said	14080000000	The grandstands at Spa are enjoying every lap of this. The lap charts tell their own story: every tenth counts.
+facts-said	14080000000	A heads the field, 16.4 seconds clear of C. D runs third.
+facts-said	14080000000	B has fought back 4 places and is up to P2 in GT3. What a recovery!
+facts-said	14080000000	My call stands: A. 8.3 seconds up the road and in control.
+facts-said	14080000000	Look at the concentration in those cockpits. Hands busy, heart rate up. Racing drivers are athletes, whatever people say.
+facts-said	14080000000	Less than an hour remains on the race clock. The clock reaching zero may still leave a lap to finish.
+facts-said	14080000000	We have reached the end of race hour 1. Another chapter in this long race.
+facts-said	14080000000	12 more laps for B, who now runs P2 in GT3.
+facts-said	14080000000	Over in GT4: G heads H, 8.6 seconds the gap.
+facts-said	14080000000	Time for a sip of coffee up here in the booth? Only if you keep one eye on the timing screen. It never stays quiet for long.
+facts-background	14080000000	Spa-Francorchamps first hosted a race in the 1920s, on a triangle of public roads about 15 kilometres long.
+facts-background	14080000000	Eau Rouge and Raidillon are the most famous climb in racing: about 40 metres from the bottom of the dip to the top.
+facts-background	14080000000	The weather here can be dry at one end of the lap and wet at the other.
+ai	14080000000	Fred, leader lap 15: asked
+ai	14080000000	Fred, leader lap 15: answered after 0.0 s
+say	14080000000	Fred	ai_colour	B is 8.8 s behind the car ahead in P2.
+ai	14080000000	Fred: spoken: B is 8.8 s behind the car ahead in P2.
+q	14130000000	update;2;1;14130000000;14130000000;14330000000;-
+say	14220000000	Fred	race_update	Let's look at the front! A leads, B at 8.8 seconds, and C keeping them honest in third! A has led 14 laps now.
+q	14220000000	
+taken	15000000000	pit-in:Driver D	Fred	0
+say	15000000000	Fred	driver_pitting_other	D dives into the pits from P4 in GT3! Now the question is where D comes out.
+claim	15000000000	pit-in:Driver D	Fred
+taken	15400000000	pit-out:Driver D	Fred	0
+say	15400000000	Fred	pit_exit_other	D rejoins the race in P4 in GT3.
+claim	15400000000	pit-out:Driver D	Fred
+say	15720000000	Fred	race_update_class	In GT4, G leads H by 9.3 seconds.
+say	16170000000	Fred	banter_lapping	The laps tick by. Can anyone stop A today? Ask me again in ten minutes. Races have turned on less.
+facts	17170000000	Fred	Spa	18	0	10		1	40b0150000000000	40a8160000000000	00000000	42000000	Recap the race phase and an unresolved contest, using only the supplied clock and events.	1,1,A,GT3,-,0,0,0,17,42c80000;2,2,B,GT3,41166666,0,0,0,17,42c86666;3,3,C,GT3,41180000,0,0,0,16,42c8cccd;4,4,D,GT3,41180000,0,1,0,16,42c93333;5,5,E,GT3,41180000,0,0,0,16,42c99eb8;7,1,G,GT4,41180000,0,0,0,16,42ca6b85;8,2,H,GT4,41180000,0,0,0,16,42cad70a;9,3,I,GT4,4119999a,0,0,0,16,42cb428f
+facts-event	17170000000	Commentator's call: A to win (leader).
+facts-event	17170000000	Observed dropped: B.
+facts-event	17170000000	A completed 6 laps since the previous observed checkpoint; now class P1.
+facts-event	17170000000	Commentator's call: A to win (leader).
+facts-event	17170000000	B recovered from class P6 to P2 during this observed segment.
+facts-event	17170000000	Commentator's call: A to win (leader).
+facts-event	17170000000	Race clock passed 1 completed hours.
+facts-event	17170000000	Race clock: at most 60 minutes remain, plus any finishing lap.
+facts-event	17170000000	B completed 12 laps since the previous observed checkpoint; now class P2.
+facts-event	17170000000	D entered the pits from class P4 in GT3.
+facts-event	17170000000	D returned to the track in class P4 in GT3; 1 observed stops.
+facts-said	17170000000	Look at the concentration in those cockpits. Hands busy, heart rate up. Racing drivers are athletes, whatever people say.
+facts-said	17170000000	Less than an hour remains on the race clock. The clock reaching zero may still leave a lap to finish.
+facts-said	17170000000	We have reached the end of race hour 1. Another chapter in this long race.
+facts-said	17170000000	12 more laps for B, who now runs P2 in GT3.
+facts-said	17170000000	Over in GT4: G heads H, 8.6 seconds the gap.
+facts-said	17170000000	Time for a sip of coffee up here in the booth? Only if you keep one eye on the timing screen. It never stays quiet for long.
+facts-said	17170000000	B is 8.8 s behind the car ahead in P2.
+facts-said	17170000000	Let's look at the front! A leads, B at 8.8 seconds, and C keeping them honest in third! A has led 14 laps now.
+facts-said	17170000000	D dives into the pits from P4 in GT3! Now the question is where D comes out.
+facts-said	17170000000	D rejoins the race in P4 in GT3.
+facts-said	17170000000	In GT4, G leads H by 9.3 seconds.
+facts-said	17170000000	The laps tick by. Can anyone stop A today? Ask me again in ten minutes. Races have turned on less.
+facts-background	17170000000	Spa-Francorchamps first hosted a race in the 1920s, on a triangle of public roads about 15 kilometres long.
+facts-background	17170000000	Eau Rouge and Raidillon are the most famous climb in racing: about 40 metres from the bottom of the dip to the top.
+facts-background	17170000000	The weather here can be dry at one end of the lap and wet at the other.
+ai	17170000000	Fred, leader lap 18: asked
+ai	17200000000	Fred, leader lap 18: answered after 3.0 s
+say	17200000000	Fred	ai_colour	B is 9.4 s behind the car ahead in P2.
+ai	17200000000	Fred: spoken: B is 9.4 s behind the car ahead in P2.
+q	17220000000	update;2;1;17220000000;17220000000;17420000000;-
+say	17340000000	Fred	race_update	A leads the race by 9.5 seconds from B; C completes the top three. A has pulled out another six tenths on B.
+q	17340000000	
+say	18170000000	Fred	banter_rhythm	A quieter spell now. A leads, and the whole field is settling into a rhythm. That's when the tyres start to talk. The next stint decides a lot.
+say	18350000000	Fred	endurance_stint	18 more laps for C, who now runs P3 in GT3.
+say	18840000000	Fred	race_update_class	In GT4, G leads H by 9.9 seconds.
+facts	19290000000	Fred	Spa	20	0	10		1	40b0e90000000000	40a66e0000000000	00000000	42000000	Describe the latest observed stint or recovery. A pit stop does not prove new tyres or refuelling.	1,1,A,GT3,-,0,0,0,19,42c80000;2,2,B,GT3,411e6666,0,0,0,19,42c86666;3,3,C,GT3,411e6666,0,0,0,19,42c8cccd;4,4,D,GT3,411e6666,0,1,0,18,42c93333;5,5,E,GT3,411e6666,0,0,0,18,42c99eb8;6,6,F,GT3,411e6666,0,0,0,18,42ca051f;7,1,G,GT4,41200000,0,0,0,18,42ca6b85;8,2,H,GT4,41200000,0,0,0,18,42cad70a
+facts-event	19290000000	Commentator's call: A to win (leader).
+facts-event	19290000000	Observed dropped: B.
+facts-event	19290000000	A completed 6 laps since the previous observed checkpoint; now class P1.
+facts-event	19290000000	Commentator's call: A to win (leader).
+facts-event	19290000000	B recovered from class P6 to P2 during this observed segment.
+facts-event	19290000000	Commentator's call: A to win (leader).
+facts-event	19290000000	Race clock passed 1 completed hours.
+facts-event	19290000000	Race clock: at most 60 minutes remain, plus any finishing lap.
+facts-event	19290000000	B completed 12 laps since the previous observed checkpoint; now class P2.
+facts-event	19290000000	D entered the pits from class P4 in GT3.
+facts-event	19290000000	D returned to the track in class P4 in GT3; 1 observed stops.
+facts-event	19290000000	C completed 18 laps since the previous observed checkpoint; now class P3.
+facts-said	19290000000	Time for a sip of coffee up here in the booth? Only if you keep one eye on the timing screen. It never stays quiet for long.
+facts-said	19290000000	B is 8.8 s behind the car ahead in P2.
+facts-said	19290000000	Let's look at the front! A leads, B at 8.8 seconds, and C keeping them honest in third! A has led 14 laps now.
+facts-said	19290000000	D dives into the pits from P4 in GT3! Now the question is where D comes out.
+facts-said	19290000000	D rejoins the race in P4 in GT3.
+facts-said	19290000000	In GT4, G leads H by 9.3 seconds.
+facts-said	19290000000	The laps tick by. Can anyone stop A today? Ask me again in ten minutes. Races have turned on less.
+facts-said	19290000000	B is 9.4 s behind the car ahead in P2.
+facts-said	19290000000	A leads the race by 9.5 seconds from B; C completes the top three. A has pulled out another six tenths on B.
+facts-said	19290000000	A quieter spell now. A leads, and the whole field is settling into a rhythm. That's when the tyres start to talk. The next stint decides a lot.
+facts-said	19290000000	18 more laps for C, who now runs P3 in GT3.
+facts-said	19290000000	In GT4, G leads H by 9.9 seconds.
+facts-background	19290000000	Spa-Francorchamps first hosted a race in the 1920s, on a triangle of public roads about 15 kilometres long.
+facts-background	19290000000	Eau Rouge and Raidillon are the most famous climb in racing: about 40 metres from the bottom of the dip to the top.
+facts-background	19290000000	The weather here can be dry at one end of the lap and wet at the other.
+ai	19290000000	Fred, leader lap 20: asked
+ai	19410000000	Fred, leader lap 20: answer expired after 12.0 s, a line of the rules instead
+say	19800000000	Fred	weather_now	A word on the conditions: dry, 19 degrees in the air and 32 on the track.
+q	19870000000	call;3;0;19870000000;19870000000;20170000000;-
+say	19880000000	Fred	call_holds	My call stands: A. 10.0 seconds up the road and in control.
+q	19880000000	
+say	20000000000	Fred	rain_start	And here comes the rain at Spa! This changes everything! Slicks in the rain: the lap times will tell us when it's time to change.
+say	20340000000	Fred	race_update	At the front: A leads B by 10.1 seconds, with C in third. A has pulled out another six tenths on B.
+say	21840000000	Fred	race_update_class	Over in GT4: G heads H, 10.5 seconds the gap.
+say	23340000000	Fred	race_update	A heads the field, 10.7 seconds clear of B. C runs third. The gap is growing: six tenths more for A since we last checked.
+say	24350000000	Fred	endurance_stint	D has completed another 24 laps since the last update and now runs P4 in GT3.
+say	24840000000	Fred	race_update_class	Over in GT4: G heads H, 11.1 seconds the gap.
+say	25800000000	Fred	weather_rain	The rain keeps coming. Every braking zone is a question now.
+q	25800000000	quiet;1;1;25800000000;25800000000;25950000000;-
+q	25940000000	
+say	26000000000	Fred	rain_stop	The rain has stopped at Spa. A dry line will appear soon.
+say	26340000000	Fred	race_update	Let's look at the front! A leads, B at 11.3 seconds, and C keeping them honest in third! The gap is growing: six tenths more for A since we last checked.
+say	27840000000	Fred	race_update_class	In GT4, G leads H by 11.7 seconds.
+say	28280000000	Fred	call_holds	I backed A, and so far that's exactly how it's going: 11.7 seconds clear at the front.
+say	29340000000	Fred	race_update	The order up top: A, then B at 11.9 seconds, then C. A has pulled out another six tenths on B.
+say	30000000000	Fred	endurance_track_cooling	A cooler track now: 25 degrees Celsius. That may affect how the tyres work.
+say	30350000000	Fred	endurance_stint	E has completed another 29 laps since the last update and now runs P5 in GT3.
+say	30840000000	Fred	race_update_class	In GT4, G leads H by 12.3 seconds.
+say	31800000000	Fred	weather_now	A word on the conditions: dry, 19 degrees in the air and 25 on the track.
+q	31800000000	quiet;1;1;31800000000;31800000000;31950000000;-
+q	31940000000	
+say	32340000000	Fred	race_update	At the front: A leads B by 12.5 seconds, with C in third. A has pulled out another six tenths on B.
+say	33840000000	Fred	race_update_class	Over in GT4: G heads H, 12.9 seconds the gap.
+say	35340000000	Fred	race_update	A leads the race by 13.1 seconds from B; C completes the top three.
+say	36350000000	Fred	endurance_stint	35 more laps for F, who now runs P6 in GT3.
+say	36680000000	Fred	call_holds	I backed A, and so far that's exactly how it's going: 13.3 seconds clear at the front.
+say	36840000000	Fred	race_update_class	Over in GT4: G heads H, 13.5 seconds the gap.
+say	38340000000	Fred	race_update	A still out front, 13.7 seconds clear of B, and C hanging on in third! The gap is growing: six tenths more for A since we last checked.
+say	39000000000	Fred	endurance_final_quarter	Under fifteen minutes on the race clock. We are deep into the closing stages!
+say	39840000000	Fred	race_update_class	In GT4, G leads H by 14.1 seconds.
+say	41340000000	Fred	race_update	Let's look at the front! A leads, B at 14.3 seconds, and C keeping them honest in third! The gap is growing: six tenths more for A since we last checked.
+facts	41790000000	Fred	Spa	42	0	10		1	40b9b30000000000	4083680000000000	00000000	41c80000	Follow up an earlier observed event: what has actually changed for that driver since then?	1,1,A,GT3,-,0,0,0,41,42c80000;2,2,B,GT3,41666666,0,0,0,41,42c86666;3,3,C,GT3,41666666,0,0,0,41,42c8cccd;4,4,D,GT3,41666666,0,1,0,41,42c93333;5,5,E,GT3,41666666,0,0,0,41,42c99eb8;7,1,G,GT4,41680000,0,0,0,40,42ca6b85;8,2,H,GT4,41680000,0,0,0,40,42cad70a
+facts-event	41790000000	Commentator's call: A to win (leader).
+facts-event	41790000000	Observed dropped: B.
+facts-event	41790000000	A completed 6 laps since the previous observed checkpoint; now class P1.
+facts-event	41790000000	Commentator's call: A to win (leader).
+facts-event	41790000000	B recovered from class P6 to P2 during this observed segment.
+facts-event	41790000000	Commentator's call: A to win (leader).
+facts-event	41790000000	Race clock passed 1 completed hours.
+facts-event	41790000000	Race clock: at most 60 minutes remain, plus any finishing lap.
+facts-event	41790000000	B completed 12 laps since the previous observed checkpoint; now class P2.
+facts-event	41790000000	D entered the pits from class P4 in GT3.
+facts-event	41790000000	D returned to the track in class P4 in GT3; 1 observed stops.
+facts-event	41790000000	C completed 18 laps since the previous observed checkpoint; now class P3.
+facts-event	41790000000	Commentator's call: A to win (leader).
+facts-event	41790000000	D completed 24 laps since the previous observed checkpoint; now class P4.
+facts-event	41790000000	Commentator's call: A to win (leader).
+facts-event	41790000000	Measured track temperature changed from 32 to 25 C.
+facts-event	41790000000	E completed 29 laps since the previous observed checkpoint; now class P5.
+facts-event	41790000000	F completed 35 laps since the previous observed checkpoint; now class P6.
+facts-event	41790000000	Commentator's call: A to win (leader).
+facts-event	41790000000	Race clock: at most 15 minutes remain, plus any finishing lap.
+facts-said	41790000000	In GT4, G leads H by 12.3 seconds.
+facts-said	41790000000	A word on the conditions: dry, 19 degrees in the air and 25 on the track.
+facts-said	41790000000	At the front: A leads B by 12.5 seconds, with C in third. A has pulled out another six tenths on B.
+facts-said	41790000000	Over in GT4: G heads H, 12.9 seconds the gap.
+facts-said	41790000000	A leads the race by 13.1 seconds from B; C completes the top three.
+facts-said	41790000000	35 more laps for F, who now runs P6 in GT3.
+facts-said	41790000000	I backed A, and so far that's exactly how it's going: 13.3 seconds clear at the front.
+facts-said	41790000000	Over in GT4: G heads H, 13.5 seconds the gap.
+facts-said	41790000000	A still out front, 13.7 seconds clear of B, and C hanging on in third! The gap is growing: six tenths more for A since we last checked.
+facts-said	41790000000	Under fifteen minutes on the race clock. We are deep into the closing stages!
+facts-said	41790000000	In GT4, G leads H by 14.1 seconds.
+facts-said	41790000000	Let's look at the front! A leads, B at 14.3 seconds, and C keeping them honest in third! The gap is growing: six tenths more for A since we last checked.
+facts-background	41790000000	Spa-Francorchamps first hosted a race in the 1920s, on a triangle of public roads about 15 kilometres long.
+facts-background	41790000000	Eau Rouge and Raidillon are the most famous climb in racing: about 40 metres from the bottom of the dip to the top.
+facts-background	41790000000	The weather here can be dry at one end of the lap and wet at the other.
+ai	41790000000	Fred, leader lap 42: asked
+ai	41790000000	Fred, leader lap 42: the AI failed: no model
+ai	41790000000	Fred, leader lap 42: nothing to say after 0.0 s, a line of the rules instead
+say	42350000000	Fred	endurance_stint	41 more laps for G, who now runs P1 in GT4.
+say	42840000000	Fred	race_update_class	In GT4, G leads H by 14.7 seconds.
+facts	43800000000	Fred	Spa	44	0	10		1	40ba7c0000000000	407a400000000000	00000000	41c80000	Compare the class leaders' observed pit-stop counts. Different counts do not establish a net race order.	1,1,A,GT3,-,0,0,0,43,42c80000;2,2,B,GT3,416ccccd,0,0,0,43,42c86666;3,3,C,GT3,416ccccd,0,0,0,43,42c8cccd;4,4,D,GT3,416ccccd,0,1,0,43,42c93333;5,5,E,GT3,416ccccd,0,0,0,43,42c99eb8;7,1,G,GT4,416e6666,0,0,0,42,42ca6b85;8,2,H,GT4,416e6666,0,0,0,42,42cad70a;9,3,I,GT4,41700000,0,0,0,42,42cb428f;10,4,J,GT4,41700000,0,0,0,42,42cba8f6
+facts-event	43800000000	Commentator's call: A to win (leader).
+facts-event	43800000000	Observed dropped: B.
+facts-event	43800000000	A completed 6 laps since the previous observed checkpoint; now class P1.
+facts-event	43800000000	Commentator's call: A to win (leader).
+facts-event	43800000000	B recovered from class P6 to P2 during this observed segment.
+facts-event	43800000000	Commentator's call: A to win (leader).
+facts-event	43800000000	Race clock passed 1 completed hours.
+facts-event	43800000000	Race clock: at most 60 minutes remain, plus any finishing lap.
+facts-event	43800000000	B completed 12 laps since the previous observed checkpoint; now class P2.
+facts-event	43800000000	D entered the pits from class P4 in GT3.
+facts-event	43800000000	D returned to the track in class P4 in GT3; 1 observed stops.
+facts-event	43800000000	C completed 18 laps since the previous observed checkpoint; now class P3.
+facts-event	43800000000	Commentator's call: A to win (leader).
+facts-event	43800000000	D completed 24 laps since the previous observed checkpoint; now class P4.
+facts-event	43800000000	Commentator's call: A to win (leader).
+facts-event	43800000000	Measured track temperature changed from 32 to 25 C.
+facts-event	43800000000	E completed 29 laps since the previous observed checkpoint; now class P5.
+facts-event	43800000000	F completed 35 laps since the previous observed checkpoint; now class P6.
+facts-event	43800000000	Commentator's call: A to win (leader).
+facts-event	43800000000	Race clock: at most 15 minutes remain, plus any finishing lap.
+facts-event	43800000000	G completed 41 laps since the previous observed checkpoint; now class P1.
+facts-said	43800000000	At the front: A leads B by 12.5 seconds, with C in third. A has pulled out another six tenths on B.
+facts-said	43800000000	Over in GT4: G heads H, 12.9 seconds the gap.
+facts-said	43800000000	A leads the race by 13.1 seconds from B; C completes the top three.
+facts-said	43800000000	35 more laps for F, who now runs P6 in GT3.
+facts-said	43800000000	I backed A, and so far that's exactly how it's going: 13.3 seconds clear at the front.
+facts-said	43800000000	Over in GT4: G heads H, 13.5 seconds the gap.
+facts-said	43800000000	A still out front, 13.7 seconds clear of B, and C hanging on in third! The gap is growing: six tenths more for A since we last checked.
+facts-said	43800000000	Under fifteen minutes on the race clock. We are deep into the closing stages!
+facts-said	43800000000	In GT4, G leads H by 14.1 seconds.
+facts-said	43800000000	Let's look at the front! A leads, B at 14.3 seconds, and C keeping them honest in third! The gap is growing: six tenths more for A since we last checked.
+facts-said	43800000000	41 more laps for G, who now runs P1 in GT4.
+facts-said	43800000000	In GT4, G leads H by 14.7 seconds.
+facts-background	43800000000	Spa-Francorchamps first hosted a race in the 1920s, on a triangle of public roads about 15 kilometres long.
+facts-background	43800000000	Eau Rouge and Raidillon are the most famous climb in racing: about 40 metres from the bottom of the dip to the top.
+facts-background	43800000000	The weather here can be dry at one end of the lap and wet at the other.
+ai	43800000000	Fred, leader lap 44: asked
+ai	43800000000	Fred, leader lap 44: nothing to say after 0.0 s, a line of the rules instead
+say	44340000000	Fred	race_update	The order up top: A, then B at 14.9 seconds, then C. A has pulled out another six tenths on B.
+say	45080000000	Fred	call_holds	My call stands: A. 15.0 seconds up the road and in control.
+facts	45800000000	Fred	Spa	46	0	10		1	40bb440000000000	406b800000000000	00000000	41c80000	Pick a midfield driver who has not just been discussed; explain their observed progress.	1,1,A,GT3,-,0,0,0,45,42c80000;2,2,B,GT3,41733333,0,0,0,45,42c86666;3,3,C,GT3,41733333,0,0,0,45,42c8cccd;4,4,D,GT3,41733333,0,1,0,45,42c93333;5,5,E,GT3,41733333,0,0,0,45,42c99eb8;6,6,F,GT3,4174cccd,0,0,0,45,42ca051f;7,1,G,GT4,4174cccd,0,0,0,44,42ca6b85;8,2,H,GT4,4174cccd,0,0,0,44,42cad70a
+facts-event	45800000000	Commentator's call: A to win (leader).
+facts-event	45800000000	Observed dropped: B.
+facts-event	45800000000	A completed 6 laps since the previous observed checkpoint; now class P1.
+facts-event	45800000000	Commentator's call: A to win (leader).
+facts-event	45800000000	B recovered from class P6 to P2 during this observed segment.
+facts-event	45800000000	Commentator's call: A to win (leader).
+facts-event	45800000000	Race clock passed 1 completed hours.
+facts-event	45800000000	Race clock: at most 60 minutes remain, plus any finishing lap.
+facts-event	45800000000	B completed 12 laps since the previous observed checkpoint; now class P2.
+facts-event	45800000000	D entered the pits from class P4 in GT3.
+facts-event	45800000000	D returned to the track in class P4 in GT3; 1 observed stops.
+facts-event	45800000000	C completed 18 laps since the previous observed checkpoint; now class P3.
+facts-event	45800000000	Commentator's call: A to win (leader).
+facts-event	45800000000	D completed 24 laps since the previous observed checkpoint; now class P4.
+facts-event	45800000000	Commentator's call: A to win (leader).
+facts-event	45800000000	Measured track temperature changed from 32 to 25 C.
+facts-event	45800000000	E completed 29 laps since the previous observed checkpoint; now class P5.
+facts-event	45800000000	F completed 35 laps since the previous observed checkpoint; now class P6.
+facts-event	45800000000	Commentator's call: A to win (leader).
+facts-event	45800000000	Race clock: at most 15 minutes remain, plus any finishing lap.
+facts-event	45800000000	G completed 41 laps since the previous observed checkpoint; now class P1.
+facts-event	45800000000	Commentator's call: A to win (leader).
+facts-said	45800000000	A leads the race by 13.1 seconds from B; C completes the top three.
+facts-said	45800000000	35 more laps for F, who now runs P6 in GT3.
+facts-said	45800000000	I backed A, and so far that's exactly how it's going: 13.3 seconds clear at the front.
+facts-said	45800000000	Over in GT4: G heads H, 13.5 seconds the gap.
+facts-said	45800000000	A still out front, 13.7 seconds clear of B, and C hanging on in third! The gap is growing: six tenths more for A since we last checked.
+facts-said	45800000000	Under fifteen minutes on the race clock. We are deep into the closing stages!
+facts-said	45800000000	In GT4, G leads H by 14.1 seconds.
+facts-said	45800000000	Let's look at the front! A leads, B at 14.3 seconds, and C keeping them honest in third! The gap is growing: six tenths more for A since we last checked.
+facts-said	45800000000	41 more laps for G, who now runs P1 in GT4.
+facts-said	45800000000	In GT4, G leads H by 14.7 seconds.
+facts-said	45800000000	The order up top: A, then B at 14.9 seconds, then C. A has pulled out another six tenths on B.
+facts-said	45800000000	My call stands: A. 15.0 seconds up the road and in control.
+facts-background	45800000000	Spa-Francorchamps first hosted a race in the 1920s, on a triangle of public roads about 15 kilometres long.
+facts-background	45800000000	Eau Rouge and Raidillon are the most famous climb in racing: about 40 metres from the bottom of the dip to the top.
+facts-background	45800000000	The weather here can be dry at one end of the lap and wet at the other.
+ai	45800000000	Fred, leader lap 46: asked
+ai	45800000000	Fred, leader lap 46: answered after 0.0 s
+say	45800000000	Fred	ai_colour	B is 15.2 s behind the car ahead in P2.
+ai	45800000000	Fred: spoken: B is 15.2 s behind the car ahead in P2.
+q	45840000000	update;2;1;45840000000;45840000000;46040000000;-
+say	45940000000	Fred	race_update_class	Over in GT4: G heads H, 15.4 seconds the gap.
+q	45940000000	
+status	47000000000	A leads the way, and the car runs P3.
+status	47000000000	The car sits in P4 right now.
+status	47000000000	The car leads the race!
+status	47000000000	
+fastest	47000000000	C holds the fastest lap of the race, a 1:40.2!
+fastest	47000000000	Fastest lap so far belongs to the car: 1:40.2.
+fastest	47000000000	Nobody's set a time yet, it's early days.
+intro	47000000000	1
+event	47000000000	Commentator's call: A to win (leader).
+event	47000000000	Observed dropped: B.
+event	47000000000	A completed 6 laps since the previous observed checkpoint; now class P1.
+event	47000000000	Commentator's call: A to win (leader).
+event	47000000000	B recovered from class P6 to P2 during this observed segment.
+event	47000000000	Commentator's call: A to win (leader).
+event	47000000000	Race clock passed 1 completed hours.
+event	47000000000	Race clock: at most 60 minutes remain, plus any finishing lap.
+event	47000000000	B completed 12 laps since the previous observed checkpoint; now class P2.
+event	47000000000	D entered the pits from class P4 in GT3.
+event	47000000000	D returned to the track in class P4 in GT3; 1 observed stops.
+event	47000000000	C completed 18 laps since the previous observed checkpoint; now class P3.
+event	47000000000	Commentator's call: A to win (leader).
+event	47000000000	D completed 24 laps since the previous observed checkpoint; now class P4.
+event	47000000000	Commentator's call: A to win (leader).
+event	47000000000	Measured track temperature changed from 32 to 25 C.
+event	47000000000	E completed 29 laps since the previous observed checkpoint; now class P5.
+event	47000000000	F completed 35 laps since the previous observed checkpoint; now class P6.
+event	47000000000	Commentator's call: A to win (leader).
+event	47000000000	Race clock: at most 15 minutes remain, plus any finishing lap.
+event	47000000000	G completed 41 laps since the previous observed checkpoint; now class P1.
+event	47000000000	Commentator's call: A to win (leader).

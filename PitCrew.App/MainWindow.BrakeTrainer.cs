@@ -32,7 +32,7 @@ public partial class MainWindow
         if (_coachingEngine == null || _isRestoringSettings) return;   // during InitializeComponent, or RestoreBrakeTrainer
         ApplyBrakeTrainer();
         SaveUiSetting("countdown", CountdownChoice);
-        // Also read by a Linux app of before 0.8.9, which had Jack's words only
+        // Also read by the Linux app, which has Jack's words only
         SaveUiSetting("jack_countdown", (CountdownChoice == CountdownJack).ToString());
     }
 

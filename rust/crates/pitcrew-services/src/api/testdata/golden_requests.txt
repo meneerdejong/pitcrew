@@ -1,0 +1,304 @@
+# TestConnection
+GET /health | auth=- | src=app | ver=- | ct=- | enc=- | 
+# Register
+POST /api/register | auth=- | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"username":"ann","email":"ann@example.test","password":"pw-1"}
+# Login
+POST /api/login | auth=- | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"username":"ann","password":"pw-1"}
+# CheckForUpdate
+GET /api/update/check?version=0.8.8 | auth=Bearer tok-abc123 | src=app | ver=0.8.8 | ct=- | enc=- | 
+# GetRatings
+GET /api/ratings | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# RunAnalysisAll
+POST /api/analysis/run-all | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# GetStats
+GET /api/stats | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# GetProfile
+GET /api/profile | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# GetTrackCarCombos
+GET /api/track-car-combos | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# GetSessionsList
+GET /api/sessions | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# GetAnalysis
+GET /api/analysis/12 | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# RunAnalysis
+POST /api/analysis/run/12 | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# GetCoachAdvice
+GET /api/coach/jack/12?lang=en | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# GetCornerAnalysis screenshots
+GET /api/analysis/12/corners?screenshots=true | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# GetCornerAnalysis
+GET /api/analysis/12/corners | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# GetCornerTraces
+GET /api/analysis/12/corner/3/traces?laps=best | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# CreateSession
+POST /api/sessions | auth=Bearer tok-abc123 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"track":"Spa-Francorchamps","car":"Porsche 963 \u0026 Co","session_type":"Race","game_name":"AMS2","car_class":"LMDh","track_length":7004.5,"setup_brake_bias":56.5,"setup_tyre_pressure_fl":0,"setup_tyre_pressure_fr":0,"setup_tyre_pressure_rl":0,"setup_tyre_pressure_rr":0,"setup_anti_lock":3,"setup_traction_control":0,"setup_wing_front":0,"setup_wing_rear":0,"setup_fuel_capacity":0,"setup_fuel_start":0,"setup_tyre_compound_fl":"Soft","setup_ride_height_fl":0,"setup_ride_height_fr":0,"setup_ride_height_rl":0,"setup_ride_height_rr":0,"setup_ers_mode":0,"setup_max_rpm":10000000,"setup_num_gears":0,"weather_ambient_temp":12345678,"weather_track_temp":1E-05,"weather_rain_density":123456790,"weather_wind_speed":0,"weather_avg_rain":0,"weather_max_rain":0,"weather_avg_ambient_temp":0,"weather_min_ambient_temp":0,"weather_max_ambient_temp":0,"weather_avg_track_temp":0,"weather_avg_wind_speed":0,"started_at":"2026-10-15T15:18:49.693Z","client_session_id":"c-1"}
+# SendTelemetry
+POST /api/telemetry | auth=Bearer tok-abc123 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"session_id":41,"timestamp":"2026-10-15T15:19:00Z","lap":3,"lap_distance":1234.5,"current_sector":1,"lap_invalidated":0,"position":4,"tyres_out":2,"lap_time":61.25,"sector1_time":20.5,"throttle":0.75,"brake":0,"steering":-0.125,"speed":71.25,"rpm":7250,"gear":4,"fuel_level":0.5}
+# SendTelemetryBatch payloads
+POST /api/telemetry/batch | auth=Bearer tok-abc123 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=gzip | {"session_id":41,"data":[{"session_id":0,"timestamp":"2026-10-15T15:19:00Z","lap":3,"lap_distance":1234.5,"current_sector":1,"lap_invalidated":0,"position":4,"tyres_out":2,"lap_time":61.25,"sector1_time":20.5,"throttle":0.75,"brake":0,"steering":-0.125,"speed":71.25,"rpm":7250,"gear":4,"fuel_level":0.5},{"session_id":0,"lap":3,"lap_distance":1240,"current_sector":0,"lap_invalidated":0,"position":0,"lap_time":0,"throttle":1,"brake":0,"steering":0,"speed":16777216,"rpm":0,"gear":0,"fuel_level":0}],"client_batch_id":"21a069e6959485bd08e5079e822d620e8529d1d63701121fd9f70bf82c686983"}
+# SendTelemetryBatch rows
+POST /api/telemetry/batch | auth=Bearer tok-abc123 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=gzip | {"session_id":41,"data":[{"session_id":41,"timestamp":"2026-10-15T15:19:00.0000000Z","lap":1,"lap_distance":5.25,"current_sector":0,"lap_invalidated":0,"position":0,"tyres_out":0,"lap_time":0,"sector1_time":0,"sector2_time":0,"sector3_time":0,"split_ahead":0,"split_behind":0,"throttle":0,"brake":0,"steering":0,"clutch":0,"handbrake":0,"speed":0,"rpm":0,"gear":0,"boost_amount":0,"engine_torque":0,"turbo_boost":0,"brake_bias":0,"fuel_level":0,"local_accel_x":0,"local_accel_y":0,"local_accel_z":0,"orientation_x":0,"orientation_y":0,"orientation_z":0,"world_pos_x":0,"world_pos_y":0,"world_pos_z":0,"angular_vel_x":0,"angular_vel_y":0,"angular_vel_z":0,"local_vel_x":0,"local_vel_y":0,"local_vel_z":0,"tyre_temp_fl":0,"tyre_temp_fr":0,"tyre_temp_rl":0,"tyre_temp_rr":0,"tyre_temp_left_fl":0,"tyre_temp_left_fr":0,"tyre_temp_left_rl":0,"tyre_temp_left_rr":0,"tyre_temp_center_fl":0,"tyre_temp_center_fr":0,"tyre_temp_center_rl":0,"tyre_temp_center_rr":0,"tyre_temp_right_fl":0,"tyre_temp_right_fr":0,"tyre_temp_right_rl":0,"tyre_temp_right_rr":0,"tyre_wear_fl":0,"tyre_wear_fr":0,"tyre_wear_rl":0,"tyre_wear_rr":0,"tyre_pressure_fl":0,"tyre_pressure_fr":0,"tyre_pressure_rl":0,"tyre_pressure_rr":0,"brake_temp_fl":0,"brake_temp_fr":0,"brake_temp_rl":0,"brake_temp_rr":0,"brake_damage_fl":0,"brake_damage_fr":0,"brake_damage_rl":0,"brake_damage_rr":0,"suspension_damage_fl":0,"suspension_damage_fr":0,"suspension_damage_rl":0,"suspension_damage_rr":0,"suspension_travel_fl":0,"suspension_travel_fr":0,"suspension_travel_rl":0,"suspension_travel_rr":0,"ride_height_fl":0,"ride_height_fr":0,"ride_height_rl":0,"ride_height_rr":0,"tyre_rps_fl":0,"tyre_rps_fr":0,"tyre_rps_rl":0,"tyre_rps_rr":0,"terrain_fl":0,"terrain_fr":0,"terrain_rl":0,"terrain_rr":0,"tyre_tread_temp_fl":0,"tyre_tread_temp_fr":0,"tyre_tread_temp_rl":0,"tyre_tread_temp_rr":0,"tyre_layer_temp_fl":0,"tyre_layer_temp_fr":0,"tyre_layer_temp_rl":0,"tyre_layer_temp_rr":0,"tyre_carcass_temp_fl":0,"tyre_carcass_temp_fr":0,"tyre_carcass_temp_rl":0,"tyre_carcass_temp_rr":0,"tyre_rim_temp_fl":0,"tyre_rim_temp_fr":0,"tyre_rim_temp_rl":0,"tyre_rim_temp_rr":0,"tyre_air_temp_fl":0,"tyre_air_temp_fr":0,"tyre_air_temp_rl":0,"tyre_air_temp_rr":0,"tyre_height_fl":0,"tyre_height_fr":0,"tyre_height_rl":0,"tyre_height_rr":0,"wheel_pos_y_fl":0,"wheel_pos_y_fr":0,"wheel_pos_y_rl":0,"wheel_pos_y_rr":0,"oil_temp":0,"water_temp":0,"ambient_temp":0,"track_temp":0,"aero_damage":0,"engine_damage":0,"crash_state":0,"clutch_temp":0,"clutch_wear":0,"pit_mode":0,"pit_schedule":0,"flag_colour":0,"flag_reason":0,"yellow_flag_state":0,"drs_state":0,"ers_mode":0,"rain_density":0,"snow_density":0,"wind_speed":0,"wing_front":0,"wing_rear":0,"world_fastest_s1":0,"world_fastest_s2":0,"world_fastest_s3":0,"num_sectors":0},{"session_id":41,"timestamp":"2026-10-15T15:19:00.1000000Z","lap":1,"lap_distance":10.5,"current_sector":0,"lap_invalidated":0,"position":0,"lap_time":0,"sector1_time":0,"sector2_time":0,"sector3_time":0,"split_ahead":0,"split_behind":0,"throttle":0,"brake":0,"steering":0,"clutch":0,"handbrake":0,"speed":50,"rpm":0,"gear":0,"boost_amount":0,"engine_torque":0,"turbo_boost":0,"brake_bias":0,"fuel_level":0,"local_accel_x":0,"local_accel_y":0,"local_accel_z":0,"orientation_x":0,"orientation_y":0,"orientation_z":0,"world_pos_x":0,"world_pos_y":0,"world_pos_z":0,"angular_vel_x":0,"angular_vel_y":0,"angular_vel_z":0,"local_vel_x":0,"local_vel_y":0,"local_vel_z":0,"tyre_temp_fl":0,"tyre_temp_fr":0,"tyre_temp_rl":0,"tyre_temp_rr":0,"tyre_temp_left_fl":0,"tyre_temp_left_fr":0,"tyre_temp_left_rl":0,"tyre_temp_left_rr":0,"tyre_temp_center_fl":0,"tyre_temp_center_fr":0,"tyre_temp_center_rl":0,"tyre_temp_center_rr":0,"tyre_temp_right_fl":0,"tyre_temp_right_fr":0,"tyre_temp_right_rl":0,"tyre_temp_right_rr":0,"tyre_wear_fl":0,"tyre_wear_fr":0,"tyre_wear_rl":0,"tyre_wear_rr":0,"tyre_pressure_fl":0,"tyre_pressure_fr":0,"tyre_pressure_rl":0,"tyre_pressure_rr":0,"brake_temp_fl":0,"brake_temp_fr":0,"brake_temp_rl":0,"brake_temp_rr":0,"brake_damage_fl":0,"brake_damage_fr":0,"brake_damage_rl":0,"brake_damage_rr":0,"suspension_damage_fl":0,"suspension_damage_fr":0,"suspension_damage_rl":0,"suspension_damage_rr":0,"suspension_travel_fl":0,"suspension_travel_fr":0,"suspension_travel_rl":0,"suspension_travel_rr":0,"ride_height_fl":0,"ride_height_fr":0,"ride_height_rl":0,"ride_height_rr":0,"tyre_rps_fl":0,"tyre_rps_fr":0,"tyre_rps_rl":0,"tyre_rps_rr":0,"terrain_fl":0,"terrain_fr":0,"terrain_rl":0,"terrain_rr":0,"tyre_tread_temp_fl":0,"tyre_tread_temp_fr":0,"tyre_tread_temp_rl":0,"tyre_tread_temp_rr":0,"tyre_layer_temp_fl":0,"tyre_layer_temp_fr":0,"tyre_layer_temp_rl":0,"tyre_layer_temp_rr":0,"tyre_carcass_temp_fl":0,"tyre_carcass_temp_fr":0,"tyre_carcass_temp_rl":0,"tyre_carcass_temp_rr":0,"tyre_rim_temp_fl":0,"tyre_rim_temp_fr":0,"tyre_rim_temp_rl":0,"tyre_rim_temp_rr":0,"tyre_air_temp_fl":0,"tyre_air_temp_fr":0,"tyre_air_temp_rl":0,"tyre_air_temp_rr":0,"tyre_height_fl":0,"tyre_height_fr":0,"tyre_height_rl":0,"tyre_height_rr":0,"wheel_pos_y_fl":0,"wheel_pos_y_fr":0,"wheel_pos_y_rl":0,"wheel_pos_y_rr":0,"oil_temp":0,"water_temp":0,"ambient_temp":0,"track_temp":0,"aero_damage":0,"engine_damage":0,"crash_state":0,"clutch_temp":0,"clutch_wear":0,"pit_mode":0,"pit_schedule":0,"flag_colour":0,"flag_reason":0,"yellow_flag_state":0,"drs_state":0,"ers_mode":0,"rain_density":0,"snow_density":0,"wind_speed":0,"wing_front":0,"wing_rear":0,"world_fastest_s1":0,"world_fastest_s2":0,"world_fastest_s3":0,"num_sectors":0}],"client_batch_id":"4949753c197b103ea8f546976874a3d66c016249949d61319252d2418cabab85"}
+# SendPreparedTelemetryBatch
+POST /api/telemetry/batch | auth=Bearer tok-abc123 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=gzip | {"session_id":41,"data":[{"session_id":41,"timestamp":"2026-10-15T15:19:00.0000000Z","lap":1,"lap_distance":5.25,"current_sector":0,"lap_invalidated":0,"position":0,"tyres_out":0,"lap_time":0,"sector1_time":0,"sector2_time":0,"sector3_time":0,"split_ahead":0,"split_behind":0,"throttle":0,"brake":0,"steering":0,"clutch":0,"handbrake":0,"speed":0,"rpm":0,"gear":0,"boost_amount":0,"engine_torque":0,"turbo_boost":0,"brake_bias":0,"fuel_level":0,"local_accel_x":0,"local_accel_y":0,"local_accel_z":0,"orientation_x":0,"orientation_y":0,"orientation_z":0,"world_pos_x":0,"world_pos_y":0,"world_pos_z":0,"angular_vel_x":0,"angular_vel_y":0,"angular_vel_z":0,"local_vel_x":0,"local_vel_y":0,"local_vel_z":0,"tyre_temp_fl":0,"tyre_temp_fr":0,"tyre_temp_rl":0,"tyre_temp_rr":0,"tyre_temp_left_fl":0,"tyre_temp_left_fr":0,"tyre_temp_left_rl":0,"tyre_temp_left_rr":0,"tyre_temp_center_fl":0,"tyre_temp_center_fr":0,"tyre_temp_center_rl":0,"tyre_temp_center_rr":0,"tyre_temp_right_fl":0,"tyre_temp_right_fr":0,"tyre_temp_right_rl":0,"tyre_temp_right_rr":0,"tyre_wear_fl":0,"tyre_wear_fr":0,"tyre_wear_rl":0,"tyre_wear_rr":0,"tyre_pressure_fl":0,"tyre_pressure_fr":0,"tyre_pressure_rl":0,"tyre_pressure_rr":0,"brake_temp_fl":0,"brake_temp_fr":0,"brake_temp_rl":0,"brake_temp_rr":0,"brake_damage_fl":0,"brake_damage_fr":0,"brake_damage_rl":0,"brake_damage_rr":0,"suspension_damage_fl":0,"suspension_damage_fr":0,"suspension_damage_rl":0,"suspension_damage_rr":0,"suspension_travel_fl":0,"suspension_travel_fr":0,"suspension_travel_rl":0,"suspension_travel_rr":0,"ride_height_fl":0,"ride_height_fr":0,"ride_height_rl":0,"ride_height_rr":0,"tyre_rps_fl":0,"tyre_rps_fr":0,"tyre_rps_rl":0,"tyre_rps_rr":0,"terrain_fl":0,"terrain_fr":0,"terrain_rl":0,"terrain_rr":0,"tyre_tread_temp_fl":0,"tyre_tread_temp_fr":0,"tyre_tread_temp_rl":0,"tyre_tread_temp_rr":0,"tyre_layer_temp_fl":0,"tyre_layer_temp_fr":0,"tyre_layer_temp_rl":0,"tyre_layer_temp_rr":0,"tyre_carcass_temp_fl":0,"tyre_carcass_temp_fr":0,"tyre_carcass_temp_rl":0,"tyre_carcass_temp_rr":0,"tyre_rim_temp_fl":0,"tyre_rim_temp_fr":0,"tyre_rim_temp_rl":0,"tyre_rim_temp_rr":0,"tyre_air_temp_fl":0,"tyre_air_temp_fr":0,"tyre_air_temp_rl":0,"tyre_air_temp_rr":0,"tyre_height_fl":0,"tyre_height_fr":0,"tyre_height_rl":0,"tyre_height_rr":0,"wheel_pos_y_fl":0,"wheel_pos_y_fr":0,"wheel_pos_y_rl":0,"wheel_pos_y_rr":0,"oil_temp":0,"water_temp":0,"ambient_temp":0,"track_temp":0,"aero_damage":0,"engine_damage":0,"crash_state":0,"clutch_temp":0,"clutch_wear":0,"pit_mode":0,"pit_schedule":0,"flag_colour":0,"flag_reason":0,"yellow_flag_state":0,"drs_state":0,"ers_mode":0,"rain_density":0,"snow_density":0,"wind_speed":0,"wing_front":0,"wing_rear":0,"world_fastest_s1":0,"world_fastest_s2":0,"world_fastest_s3":0,"num_sectors":0},{"session_id":41,"timestamp":"2026-10-15T15:19:00.1000000Z","lap":1,"lap_distance":10.5,"current_sector":0,"lap_invalidated":0,"position":0,"lap_time":0,"sector1_time":0,"sector2_time":0,"sector3_time":0,"split_ahead":0,"split_behind":0,"throttle":0,"brake":0,"steering":0,"clutch":0,"handbrake":0,"speed":50,"rpm":0,"gear":0,"boost_amount":0,"engine_torque":0,"turbo_boost":0,"brake_bias":0,"fuel_level":0,"local_accel_x":0,"local_accel_y":0,"local_accel_z":0,"orientation_x":0,"orientation_y":0,"orientation_z":0,"world_pos_x":0,"world_pos_y":0,"world_pos_z":0,"angular_vel_x":0,"angular_vel_y":0,"angular_vel_z":0,"local_vel_x":0,"local_vel_y":0,"local_vel_z":0,"tyre_temp_fl":0,"tyre_temp_fr":0,"tyre_temp_rl":0,"tyre_temp_rr":0,"tyre_temp_left_fl":0,"tyre_temp_left_fr":0,"tyre_temp_left_rl":0,"tyre_temp_left_rr":0,"tyre_temp_center_fl":0,"tyre_temp_center_fr":0,"tyre_temp_center_rl":0,"tyre_temp_center_rr":0,"tyre_temp_right_fl":0,"tyre_temp_right_fr":0,"tyre_temp_right_rl":0,"tyre_temp_right_rr":0,"tyre_wear_fl":0,"tyre_wear_fr":0,"tyre_wear_rl":0,"tyre_wear_rr":0,"tyre_pressure_fl":0,"tyre_pressure_fr":0,"tyre_pressure_rl":0,"tyre_pressure_rr":0,"brake_temp_fl":0,"brake_temp_fr":0,"brake_temp_rl":0,"brake_temp_rr":0,"brake_damage_fl":0,"brake_damage_fr":0,"brake_damage_rl":0,"brake_damage_rr":0,"suspension_damage_fl":0,"suspension_damage_fr":0,"suspension_damage_rl":0,"suspension_damage_rr":0,"suspension_travel_fl":0,"suspension_travel_fr":0,"suspension_travel_rl":0,"suspension_travel_rr":0,"ride_height_fl":0,"ride_height_fr":0,"ride_height_rl":0,"ride_height_rr":0,"tyre_rps_fl":0,"tyre_rps_fr":0,"tyre_rps_rl":0,"tyre_rps_rr":0,"terrain_fl":0,"terrain_fr":0,"terrain_rl":0,"terrain_rr":0,"tyre_tread_temp_fl":0,"tyre_tread_temp_fr":0,"tyre_tread_temp_rl":0,"tyre_tread_temp_rr":0,"tyre_layer_temp_fl":0,"tyre_layer_temp_fr":0,"tyre_layer_temp_rl":0,"tyre_layer_temp_rr":0,"tyre_carcass_temp_fl":0,"tyre_carcass_temp_fr":0,"tyre_carcass_temp_rl":0,"tyre_carcass_temp_rr":0,"tyre_rim_temp_fl":0,"tyre_rim_temp_fr":0,"tyre_rim_temp_rl":0,"tyre_rim_temp_rr":0,"tyre_air_temp_fl":0,"tyre_air_temp_fr":0,"tyre_air_temp_rl":0,"tyre_air_temp_rr":0,"tyre_height_fl":0,"tyre_height_fr":0,"tyre_height_rl":0,"tyre_height_rr":0,"wheel_pos_y_fl":0,"wheel_pos_y_fr":0,"wheel_pos_y_rl":0,"wheel_pos_y_rr":0,"oil_temp":0,"water_temp":0,"ambient_temp":0,"track_temp":0,"aero_damage":0,"engine_damage":0,"crash_state":0,"clutch_temp":0,"clutch_wear":0,"pit_mode":0,"pit_schedule":0,"flag_colour":0,"flag_reason":0,"yellow_flag_state":0,"drs_state":0,"ers_mode":0,"rain_density":0,"snow_density":0,"wind_speed":0,"wing_front":0,"wing_rear":0,"world_fastest_s1":0,"world_fastest_s2":0,"world_fastest_s3":0,"num_sectors":0}],"client_batch_id":"4949753c197b103ea8f546976874a3d66c016249949d61319252d2418cabab85"}
+# CompleteSessionUpload
+POST /api/sync/session/41/complete | auth=Bearer tok-abc123 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {}
+# SendDebugBatch
+POST /api/debug/upload | auth=Bearer tok-abc123 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"session_key":"key-1","frames":[{"lap_invalidated":false,"tyres_out":-1,"frame_type":"telemetry","wall_clock":"2026-10-15T15:19:00","elapsed_seconds":1.5,"track_name":"Spa","speed_kph":120.5,"rpm":7000,"max_rpm":0,"gear":4,"throttle":0,"brake":0,"steering":0,"laps_completed":0,"lap_distance":0,"current_lap_time":0,"last_lap_time":0,"best_lap_time":0,"position":0,"num_participants":0,"fuel_level":0,"fuel_capacity":0,"tyre_temp":[80,81.5,79,78],"is_racing":true,"version":7,"diag_message":"hi"}]}
+# SubmitBugReport
+POST /api/bug-reports | auth=Bearer tok-abc123 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=gzip | {"kind":"bug","area":"ui","title":"Knop \u003Ckapot\u003E","description":"Regel 1\nRegel 2","steps":"","app_version":"0.8.8","os_info":"Windows 11","language":"nl","game":"AMS2","context":{"laps":3,"wet":true,"note":null,"ratio":1.5,"name":"\u00E9"},"crash":{"type":"System.Exception","message":"boom","stack":"at X","at":"2026-10-15 15:00:00","version":"0.8.7"},"logs":{"sync.log":"a\nb"},"screenshot_jpeg":"/9gAAQ=="}
+# SyncSession
+POST /api/sessions | auth=Bearer tok-abc123 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"track":"Monza","car":"BMW M4","session_type":"Practice","game_name":"LMU","track_length":5793,"setup_brake_bias":0,"setup_tyre_pressure_fl":0,"setup_tyre_pressure_fr":0,"setup_tyre_pressure_rl":0,"setup_tyre_pressure_rr":0,"setup_anti_lock":0,"setup_traction_control":0,"setup_wing_front":0,"setup_wing_rear":0,"setup_fuel_capacity":0,"setup_fuel_start":40.25,"setup_ride_height_fl":0,"setup_ride_height_fr":0,"setup_ride_height_rl":0,"setup_ride_height_rr":0,"setup_ers_mode":0,"setup_max_rpm":0,"setup_num_gears":0,"weather_ambient_temp":0,"weather_track_temp":0,"weather_rain_density":0,"weather_wind_speed":0,"weather_avg_rain":0,"weather_max_rain":0,"weather_avg_ambient_temp":0,"weather_min_ambient_temp":0,"weather_max_ambient_temp":0,"weather_avg_track_temp":0,"weather_avg_wind_speed":0,"started_at":"2026-10-16T10:00:00.000Z","ended_at":"2026-10-16T08:30:00.500Z","client_session_id":"c-2"}
+POST /api/telemetry/batch | auth=Bearer tok-abc123 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=gzip | {"session_id":42,"data":[{"session_id":42,"timestamp":"2026-10-15T15:19:00.0000000Z","lap":1,"lap_distance":5.25,"current_sector":0,"lap_invalidated":0,"position":0,"tyres_out":0,"lap_time":0,"sector1_time":0,"sector2_time":0,"sector3_time":0,"split_ahead":0,"split_behind":0,"throttle":0,"brake":0,"steering":0,"clutch":0,"handbrake":0,"speed":0,"rpm":0,"gear":0,"boost_amount":0,"engine_torque":0,"turbo_boost":0,"brake_bias":0,"fuel_level":0,"local_accel_x":0,"local_accel_y":0,"local_accel_z":0,"orientation_x":0,"orientation_y":0,"orientation_z":0,"world_pos_x":0,"world_pos_y":0,"world_pos_z":0,"angular_vel_x":0,"angular_vel_y":0,"angular_vel_z":0,"local_vel_x":0,"local_vel_y":0,"local_vel_z":0,"tyre_temp_fl":0,"tyre_temp_fr":0,"tyre_temp_rl":0,"tyre_temp_rr":0,"tyre_temp_left_fl":0,"tyre_temp_left_fr":0,"tyre_temp_left_rl":0,"tyre_temp_left_rr":0,"tyre_temp_center_fl":0,"tyre_temp_center_fr":0,"tyre_temp_center_rl":0,"tyre_temp_center_rr":0,"tyre_temp_right_fl":0,"tyre_temp_right_fr":0,"tyre_temp_right_rl":0,"tyre_temp_right_rr":0,"tyre_wear_fl":0,"tyre_wear_fr":0,"tyre_wear_rl":0,"tyre_wear_rr":0,"tyre_pressure_fl":0,"tyre_pressure_fr":0,"tyre_pressure_rl":0,"tyre_pressure_rr":0,"brake_temp_fl":0,"brake_temp_fr":0,"brake_temp_rl":0,"brake_temp_rr":0,"brake_damage_fl":0,"brake_damage_fr":0,"brake_damage_rl":0,"brake_damage_rr":0,"suspension_damage_fl":0,"suspension_damage_fr":0,"suspension_damage_rl":0,"suspension_damage_rr":0,"suspension_travel_fl":0,"suspension_travel_fr":0,"suspension_travel_rl":0,"suspension_travel_rr":0,"ride_height_fl":0,"ride_height_fr":0,"ride_height_rl":0,"ride_height_rr":0,"tyre_rps_fl":0,"tyre_rps_fr":0,"tyre_rps_rl":0,"tyre_rps_rr":0,"terrain_fl":0,"terrain_fr":0,"terrain_rl":0,"terrain_rr":0,"tyre_tread_temp_fl":0,"tyre_tread_temp_fr":0,"tyre_tread_temp_rl":0,"tyre_tread_temp_rr":0,"tyre_layer_temp_fl":0,"tyre_layer_temp_fr":0,"tyre_layer_temp_rl":0,"tyre_layer_temp_rr":0,"tyre_carcass_temp_fl":0,"tyre_carcass_temp_fr":0,"tyre_carcass_temp_rl":0,"tyre_carcass_temp_rr":0,"tyre_rim_temp_fl":0,"tyre_rim_temp_fr":0,"tyre_rim_temp_rl":0,"tyre_rim_temp_rr":0,"tyre_air_temp_fl":0,"tyre_air_temp_fr":0,"tyre_air_temp_rl":0,"tyre_air_temp_rr":0,"tyre_height_fl":0,"tyre_height_fr":0,"tyre_height_rl":0,"tyre_height_rr":0,"wheel_pos_y_fl":0,"wheel_pos_y_fr":0,"wheel_pos_y_rl":0,"wheel_pos_y_rr":0,"oil_temp":0,"water_temp":0,"ambient_temp":0,"track_temp":0,"aero_damage":0,"engine_damage":0,"crash_state":0,"clutch_temp":0,"clutch_wear":0,"pit_mode":0,"pit_schedule":0,"flag_colour":0,"flag_reason":0,"yellow_flag_state":0,"drs_state":0,"ers_mode":0,"rain_density":0,"snow_density":0,"wind_speed":0,"wing_front":0,"wing_rear":0,"world_fastest_s1":0,"world_fastest_s2":0,"world_fastest_s3":0,"num_sectors":0},{"session_id":42,"timestamp":"2026-10-15T15:19:00.1000000Z","lap":1,"lap_distance":10.5,"current_sector":0,"lap_invalidated":0,"position":0,"lap_time":0,"sector1_time":0,"sector2_time":0,"sector3_time":0,"split_ahead":0,"split_behind":0,"throttle":0,"brake":0,"steering":0,"clutch":0,"handbrake":0,"speed":50,"rpm":0,"gear":0,"boost_amount":0,"engine_torque":0,"turbo_boost":0,"brake_bias":0,"fuel_level":0,"local_accel_x":0,"local_accel_y":0,"local_accel_z":0,"orientation_x":0,"orientation_y":0,"orientation_z":0,"world_pos_x":0,"world_pos_y":0,"world_pos_z":0,"angular_vel_x":0,"angular_vel_y":0,"angular_vel_z":0,"local_vel_x":0,"local_vel_y":0,"local_vel_z":0,"tyre_temp_fl":0,"tyre_temp_fr":0,"tyre_temp_rl":0,"tyre_temp_rr":0,"tyre_temp_left_fl":0,"tyre_temp_left_fr":0,"tyre_temp_left_rl":0,"tyre_temp_left_rr":0,"tyre_temp_center_fl":0,"tyre_temp_center_fr":0,"tyre_temp_center_rl":0,"tyre_temp_center_rr":0,"tyre_temp_right_fl":0,"tyre_temp_right_fr":0,"tyre_temp_right_rl":0,"tyre_temp_right_rr":0,"tyre_wear_fl":0,"tyre_wear_fr":0,"tyre_wear_rl":0,"tyre_wear_rr":0,"tyre_pressure_fl":0,"tyre_pressure_fr":0,"tyre_pressure_rl":0,"tyre_pressure_rr":0,"brake_temp_fl":0,"brake_temp_fr":0,"brake_temp_rl":0,"brake_temp_rr":0,"brake_damage_fl":0,"brake_damage_fr":0,"brake_damage_rl":0,"brake_damage_rr":0,"suspension_damage_fl":0,"suspension_damage_fr":0,"suspension_damage_rl":0,"suspension_damage_rr":0,"suspension_travel_fl":0,"suspension_travel_fr":0,"suspension_travel_rl":0,"suspension_travel_rr":0,"ride_height_fl":0,"ride_height_fr":0,"ride_height_rl":0,"ride_height_rr":0,"tyre_rps_fl":0,"tyre_rps_fr":0,"tyre_rps_rl":0,"tyre_rps_rr":0,"terrain_fl":0,"terrain_fr":0,"terrain_rl":0,"terrain_rr":0,"tyre_tread_temp_fl":0,"tyre_tread_temp_fr":0,"tyre_tread_temp_rl":0,"tyre_tread_temp_rr":0,"tyre_layer_temp_fl":0,"tyre_layer_temp_fr":0,"tyre_layer_temp_rl":0,"tyre_layer_temp_rr":0,"tyre_carcass_temp_fl":0,"tyre_carcass_temp_fr":0,"tyre_carcass_temp_rl":0,"tyre_carcass_temp_rr":0,"tyre_rim_temp_fl":0,"tyre_rim_temp_fr":0,"tyre_rim_temp_rl":0,"tyre_rim_temp_rr":0,"tyre_air_temp_fl":0,"tyre_air_temp_fr":0,"tyre_air_temp_rl":0,"tyre_air_temp_rr":0,"tyre_height_fl":0,"tyre_height_fr":0,"tyre_height_rl":0,"tyre_height_rr":0,"wheel_pos_y_fl":0,"wheel_pos_y_fr":0,"wheel_pos_y_rl":0,"wheel_pos_y_rr":0,"oil_temp":0,"water_temp":0,"ambient_temp":0,"track_temp":0,"aero_damage":0,"engine_damage":0,"crash_state":0,"clutch_temp":0,"clutch_wear":0,"pit_mode":0,"pit_schedule":0,"flag_colour":0,"flag_reason":0,"yellow_flag_state":0,"drs_state":0,"ers_mode":0,"rain_density":0,"snow_density":0,"wind_speed":0,"wing_front":0,"wing_rear":0,"world_fastest_s1":0,"world_fastest_s2":0,"world_fastest_s3":0,"num_sectors":0}],"client_batch_id":"718b0d12bcd8f45435c180e2f8fb00025fe1397fcbdd306fe37573c5fcf7dbf5"}
+POST /api/laptimes | auth=Bearer tok-abc123 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"session_id":42,"lap_number":1,"lap_time":83.457,"sector1":27.5,"valid":true}
+POST /api/laptimes | auth=Bearer tok-abc123 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"session_id":42,"lap_number":2,"lap_time":84,"valid":false}
+# SendLapTime
+POST /api/laptimes | auth=Bearer tok-abc123 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"session_id":42,"lap_number":1,"lap_time":83.457,"sector1":27.5,"valid":true}
+# PullSessions
+GET /api/sync/sessions | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# PullTelemetry
+GET /api/sync/session/42/telemetry?offset=0&limit=200 | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# PullTelemetry cursor
+GET /api/sync/session/42/telemetry?offset=400&limit=100&after_id=9000000000 | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# PullLapTimes
+GET /api/sync/session/42/laps | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# SyncCornerPasses
+POST /api/telemetry/corner-batch | auth=Bearer tok-abc123 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"session_id":42,"data":[{"lap_number":2,"corner_number":5,"entry_time":10.5,"apex_time":12.25,"exit_time":14,"brake_point_distance":105.5,"max_brake_pressure":0.9,"entry_speed":210,"apex_speed":95.5,"exit_speed":130,"min_speed":94,"trail_braking":true,"throttle_on_apex":0.2,"max_steering":0.6,"coasting_duration":0.1,"screenshot_brake":null,"screenshot_turnin":null,"screenshot_throttle":null,"screenshot_exit":null}]}
+# SendCornerPasses
+POST /api/telemetry/corner-batch | auth=Bearer tok-abc123 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"session_id":42,"data":[{"lap_number":2,"corner_number":5,"entry_time":10.5,"apex_time":12.25,"exit_time":14,"brake_point_distance":105.5,"max_brake_pressure":0.9,"entry_speed":210,"apex_speed":95.5,"exit_speed":130,"min_speed":94,"trail_braking":true,"throttle_on_apex":0.2,"max_steering":0.6,"entry_gear":6,"apex_gear":3,"exit_gear":4}]}
+# DeleteSession
+DELETE /api/sessions/42 | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# GetJson
+GET /api/betting/books?open=1 | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# GetJsonWithStatus
+GET /api/betting/wallet | auth=Bearer tok-abc123 | src=app | ver=- | ct=- | enc=- | 
+# PostJsonWithStatus
+POST /api/betting/bets | auth=Bearer tok-abc123 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"amount":5,"note":null,"odds":1.5,"big":1000000000000000,"name":"x"}
+# PostJson
+POST /api/championship/enter | auth=Bearer tok-abc123 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"rounds":[1,2],"wet":true}
+# ChangeUsername
+POST /api/profile/username | auth=Bearer tok-abc123 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"username":"ann2"}
+# SetDisplayName
+POST /api/profile/display_name | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"display_name":"Ann Two"}
+# GetRecoveryCodesLeft
+GET /api/account/recovery-codes | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# MakeRecoveryCodes
+POST /api/account/recovery-codes | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"password":"pw-1"}
+# RefreshDisplayName
+GET /api/profile | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetSteamLinkUrl
+POST /api/steam/link-ticket | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"lang":"nl"}
+# GetSteamName
+GET /api/steam/link | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# UnlinkSteam
+DELETE /api/steam/link | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetCoachPrompt
+GET /api/coach/jack/prompt | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# SaveCoachPrompt
+POST /api/coach/jack/prompt | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"prompt":"Be \u0022kind\u0022 \u003Cb\u003E"}
+# GetCoachResponses
+GET /api/coach/carlo/responses | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# SaveCoachResponses
+POST /api/coach/carlo/responses | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"responses":{"nl":["Goed zo","Rem later"]}}
+# GetSetupAdvice
+GET /api/setup-advice/12?lang=en | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetLapPositions
+GET /api/telemetry/12/lap/best/positions | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetGlobalFastestLap all
+GET /api/track/Spa%20Francorchamps/fastest-lap?variation=Grand%20Prix&car=Porsche%20963&game=AMS2&others=1&wet=0 | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetGlobalFastestLap
+GET /api/track/Spa/fastest-lap | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetReferenceLap
+GET /api/reference/lap?game=AMS2&track=Spa&variation=GP&car=Porsche%20963 | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetCarLimitsJson
+GET /api/reference/car-limits | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetTrackInsights
+GET /api/track-insights?src=AMS2%7CSpa%7CGP&src=LMU%7CSpa%7C | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetAllTracks
+GET /api/all-tracks | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetTrackLaps
+GET /api/track-laps?track=Spa&variation=GP&car=Porsche%20963 | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetComboLaps
+GET /api/combo-laps?track=Spa&car=Porsche%20963&game=AMS2 | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetTrackCorridor
+GET /api/session/12/track-corridor | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetSessionLaps
+GET /api/session/12/laps | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetTracksList
+GET /api/tracks/list | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetTrackShape
+GET /api/tracks/Spa/shape?variation=GP&game=AMS2 | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetTrackLeaderboard
+GET /api/leaderboard/track/Spa?variation=GP&car=Porsche%20963&class=LMDh | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetLiveries
+GET /api/liveries?page=2&limit=20&game=AMS2 | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetLiveries mine
+GET /api/liveries/mine?page=1&limit=10 | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetLiveryThumb
+GET /api/liveries/5/thumb?w=640 | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# DeleteLivery
+DELETE /api/liveries/5 | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetRatingHistory
+GET /api/ratings/history | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetCommunityProfiles
+GET /api/community/profiles | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetCommunityUserProfile
+GET /api/community/profile/9 | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetCommunityUserSessions
+GET /api/community/profile/9/sessions | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetCommunitySessionReport
+GET /api/community/profile/9/session/12/report | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetCommunityLapTrace
+GET /api/community/profile/9/session/12/lap-trace?lap=best | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetRealRaces
+GET /api/real-races?series=f1&season=2026 | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetRealRaceReport
+GET /api/real-races/2026%2F5?lang=nl | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetRealRaceReport plain
+GET /api/real-races/x | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetTrackBenchmark
+GET /api/benchmarks/track/Spa/Porsche%20963?game=AMS2 | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetCornerBenchmarks
+GET /api/benchmarks/corners/Spa/Porsche%20963 | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetSetupBenchmark
+GET /api/benchmarks/setup/Spa/Porsche%20963?game=AMS2&weather=wet | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetPlayerPercentile
+GET /api/benchmarks/track/Spa/Porsche%20963/percentile?lap_time=83.457&game=AMS2 | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetIceConfig
+GET /api/voice/ice-config | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# UnlockVoiceChannel
+POST /api/voice/channels/3/unlock | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"password":"s3cret"}
+# JoinTeamRoom
+POST /api/voice/team-room | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"name":"Team Rood","password":"s3cret"}
+# GetPublicRoom
+GET /api/voice/public-room | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# CreateVoiceChannel
+POST /api/voice/channels | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"name":"Kanaal"}
+# CreateVoiceChannel password
+POST /api/voice/channels | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"name":"Kanaal","password":"pw"}
+# GetVoiceChannels
+GET /api/voice/channels | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# UpdateRacePresence
+POST /api/voice/race-presence | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"player_name":"Ann","track_name":"Spa","session_type":"Race","participant_names":["Ann","Bob"]}
+# UpdateRacePresence lobby
+POST /api/voice/race-presence | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"player_name":"Ann","track_name":"Spa","session_type":"Race","participant_names":["Ann","Bob"],"lobby_id":"lobby-1"}
+# ClearRacePresence
+DELETE /api/voice/race-presence | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetAudioSettings
+GET /api/voice/audio-settings | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# SaveAudioSettings
+PUT /api/voice/audio-settings | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"mic_gain":1.5,"noise_gate":true}
+# GetAvailableLanguages
+GET /api/coaching/available-languages | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetLanguagePackInfo
+GET /api/coaching/lang-pack-info?lang=nl | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetTranslations
+GET /api/coaching/translations?lang=nl | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# SyncResponses since
+GET /api/coaching/responses/sync?lang=nl&since=1700000000 | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# SyncResponses
+GET /api/coaching/responses/sync?lang=pt-br | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# SubmitResponses
+POST /api/coaching/responses/submit | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"responses":[{"coach":"jack","trigger_type":"brake_late","lang":"nl","response_text":"Rem later, \u00E9\u00E9n keer"}]}
+# DownloadAudioPack
+GET /api/coaching/audio-batch/nl | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetOnlineUsers
+GET /api/users/online | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetConversations
+GET /api/conversations | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# CreateConversation
+POST /api/conversations | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"user_id":9}
+# GetMessages
+GET /api/conversations/4/messages | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# SendMessage
+POST /api/conversations/4/messages | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"body":"hoi"}
+# MarkConversationRead
+POST /api/conversations/4/read | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {}
+# GetRelationships
+GET /api/users/relationships | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# AddRelationship
+POST /api/users/relationships | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"target_user_id":9,"type":"friend"}
+# RemoveRelationship
+DELETE /api/users/relationships/9 | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetLeaderboardXp
+GET /api/leaderboard/xp | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetLeaderboardSafety
+GET /api/leaderboard/safety | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetOtherPlayersBestLap
+GET /api/combo-best-lap?track=Spa&car=Porsche%20963 | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetQuizCountries
+GET /api/quiz/countries | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetQuizCategories
+GET /api/quiz/categories/NL | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# StartQuiz
+POST /api/quiz/start | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"country_code":"NL","category":"Voorrang","language":"nl"}
+# StartQuiz plain
+POST /api/quiz/start | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"country_code":"NL"}
+# GetQuizQuestion
+GET /api/quiz/question/77?lang=nl | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# AnswerQuiz
+POST /api/quiz/answer | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"session_id":5,"question_id":77,"answer":"B"}
+# CompleteQuiz
+POST /api/quiz/complete | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"session_id":5}
+# GetQuizStats
+GET /api/quiz/stats | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# GetQuizLeaderboard
+GET /api/quiz/leaderboard/all | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# ReportQuizQuestion
+POST /api/quiz/report | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"question_id":77,"report_type":"wrong","description":"fout antwoord","language":"nl"}
+# ReportQuizQuestion plain
+POST /api/quiz/report | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"question_id":77,"report_type":"wrong","description":"x","language":null}
+# SetupCapabilities read
+GET /api/setup-capabilities?game=AMS2&car=Porsche%20963&car_class=LMDh | auth=Bearer tok-cap | src=app | ver=- | ct=- | enc=- | 
+# SetupCapabilities edit
+PUT /api/setup-capabilities | auth=Bearer tok-cap | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"game":"AMS2","car":"Porsche 963","car_class":"LMDh","parameter":"RearWing","axle":"Rear","state":"fixed"}
+# ExportMyData
+GET /api/profile/export | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+GET /api/profile/export/sessions/12/telemetry.csv | auth=Bearer tok-def456 | src=app | ver=- | ct=- | enc=- | 
+# DeleteAccount
+DELETE /api/profile | auth=Bearer tok-def456 | src=app | ver=- | ct=application/json; charset=utf-8 | enc=- | {"password":"pw-1"}
+# Social.FindPlayers
+GET /api/users/search?q=an%20n | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 
+# Social.Friends
+GET /api/users/friends | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 
+# Social.FriendRequests
+GET /api/friends/requests | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 
+# Social.AskFriend
+POST /api/friends/requests | auth=Bearer tok-social | src=- | ver=- | ct=application/json; charset=utf-8 | enc=- | {"target_user_id":9}
+# Social.AcceptFriend
+POST /api/friends/requests/31/accept | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 
+# Social.DropFriendRequest
+DELETE /api/friends/requests/31 | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 
+# Social.RemoveFriend
+DELETE /api/friends/9 | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 
+# Social.MyTeams
+GET /api/teams/mine | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 
+# Social.FindTeams
+GET /api/teams?q=rood%20%26%20wit | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 
+# Social.TeamMembers
+GET /api/teams/6 | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 
+# Social.CreateTeam
+POST /api/teams | auth=Bearer tok-social | src=- | ver=- | ct=application/json; charset=utf-8 | enc=- | {"name":"Team Rood","description":"Snel \u0022en\u0022 eerlijk"}
+# Social.Invite
+POST /api/teams/6/invite | auth=Bearer tok-social | src=- | ver=- | ct=application/json; charset=utf-8 | enc=- | {"user_id":9}
+# Social.AskToJoin
+POST /api/teams/6/join | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 
+# Social.JoinTeam
+POST /api/teams/6/join | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 
+# Social.AcceptTeam
+POST /api/teams/invites/15/accept | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 
+# Social.DropTeamInvite
+DELETE /api/teams/invites/15 | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 
+# Social.Leave
+POST /api/teams/6/leave | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 
+# Social.RemoveMember
+DELETE /api/teams/6/members/9 | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 
+# Social.DeleteTeam
+DELETE /api/teams/6 | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 
+# Social.Player
+GET /api/players/9 | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 
+# Social.MyPrivacy
+GET /api/players/me/privacy | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 
+# Social.SetMyPrivacy
+PUT /api/players/me/privacy | auth=Bearer tok-social | src=- | ver=- | ct=application/json; charset=utf-8 | enc=- | {"show":{"stats":true,"teams":false}}
+# Social.TeamVoice
+POST /api/teams/6/voice | auth=Bearer tok-social | src=- | ver=- | ct=- | enc=- | 

@@ -1,0 +1,3 @@
+*.gz binary
+# An empty last field in the C# transcript retains its separating space.
+*.golden -text whitespace=-blank-at-eol

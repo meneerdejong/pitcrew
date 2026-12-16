@@ -1,0 +1,37602 @@
+CFG	seed=7	dt=3fb999999999999a	air=0	continuous=0	replay=0	spoken=	ai=0	corners=1	take=0
+TS	46
+T	gs=2	ss=5	rs=1	voc=0	tn=Hockenheim	tv=GP	ttn=	ttv=	cn=Panoz Esperante GTR-1	cdn=	cc=GT1	pos=4	np=8	cl=1	lc=0	li=0	pn=André de Jong	str=44360000	sd=44340000	rpm=00000000	cf=2	wx=00000000	wz=00000000	at=41a80000	tt=41e00000	lci=-1	pm=0	hf=1	rd=00000000	lie=0	lf=0
+N	8
+p	0	a=1	n=Niels Kuipers	c=GT1	r=5	l=0
+p	1	a=1	n=Luuk Zonneveld	c=GT1	r=8	l=0
+p	2	a=1	n=Rens Mulder	c=GT1	r=6	l=0
+p	3	a=1	n=Floris van Dieren	c=GT1	r=1	l=0
+p	4	a=1	n=Bas Hendriks	c=GT1	r=3	l=0
+p	5	a=1	n=Thijs Visser	c=GT1	r=7	l=0
+p	6	a=1	n=Niek Lindeman	c=GT1	r=2	l=0
+p	7	a=1	n=André de Jong	c=GT1	r=4	l=0
+SS	Automobilista 2	0	0	458eb800	00000000
+F
+G	1	0	1
+C	GT1
+P	André de Jong
+DC	8
+DN	0	André de Jong
+d	0	po=4	gr=4	la=0	bl=00000000	pa=-	ip=0	st=0	ll=0	fi=0	cl=GT1	rk=4	vi=	ac=1	re=0
+l	0	45
+DN	1	Niels Kuipers
+d	1	po=5	gr=5	la=0	bl=00000000	pa=-	ip=0	st=0	ll=0	fi=0	cl=GT1	rk=5	vi=	ac=1	re=0
+l	1	45
+DN	2	Luuk Zonneveld
+d	2	po=8	gr=8	la=0	bl=00000000	pa=-	ip=0	st=0	ll=0	fi=0	cl=GT1	rk=8	vi=	ac=1	re=0
+l	2	45
+DN	3	Rens Mulder
+d	3	po=6	gr=6	la=0	bl=00000000	pa=-	ip=0	st=0	ll=0	fi=0	cl=GT1	rk=6	vi=	ac=1	re=0
+l	3	45
+DN	4	Floris van Dieren
+d	4	po=1	gr=1	la=0	bl=00000000	pa=-	ip=0	st=0	ll=0	fi=0	cl=GT1	rk=1	vi=	ac=1	re=0
+l	4	45
+DN	5	Bas Hendriks
+d	5	po=3	gr=3	la=0	bl=00000000	pa=-	ip=0	st=0	ll=0	fi=0	cl=GT1	rk=3	vi=	ac=1	re=0
+l	5	45
+DN	6	Thijs Visser
+d	6	po=7	gr=7	la=0	bl=00000000	pa=-	ip=0	st=0	ll=0	fi=0	cl=GT1	rk=7	vi=	ac=1	re=0
+l	6	45
+DN	7	Niek Lindeman
+d	7	po=2	gr=2	la=0	bl=00000000	pa=-	ip=0	st=0	ll=0	fi=0	cl=GT1	rk=2	vi=	ac=1	re=0
+l	7	45
+o
+;
++	1
+T	str=4435f99a
+o
+;
++	1
+T	str=4435f333
+o
+;
++	1
+T	str=4435eccd
+o
+;
++	1
+T	str=4435e666
+o
+;
++	1
+T	str=4435e000
+o
+;
++	1
+T	str=4435d99a
+o
+;
++	1
+T	str=4435d333
+o
+;
++	1
+T	str=4435cccd
+o
+;
++	1
+T	str=4435c666
+o
+;
++	1
+T	str=4435c000
+o
+;
++	1
+T	str=4435b99a
+F
+o
+;
++	1
+T	str=4435b333
+o
+;
++	1
+T	str=4435accd
+o
+;
++	1
+T	str=4435a666
+o
+;
++	1
+T	str=4435a000
+o
+;
++	1
+T	str=4435999a
+o
+;
++	1
+T	str=44359333
+o
+;
++	1
+T	str=44358ccd
+o
+;
++	1
+T	str=44358666
+o
+;
++	1
+T	str=44358000
+o
+;
++	1
+T	str=4435799a
+F
+o
+;
++	1
+T	str=44357333
+o
+;
++	1
+T	str=44356ccd
+o
+;
++	1
+T	str=44356666
+o
+;
++	1
+T	str=44356000
+o
+;
++	1
+T	str=4435599a
+o
+;
++	1
+T	str=44355333
+o
+;
++	1
+T	str=44354ccd
+o
+;
++	1
+T	str=44354666
+o
+;
++	1
+T	str=44354000
+o
+;
++	1
+T	str=4435399a
+F
+o
+;
++	1
+T	str=44353333
+o
+;
++	1
+T	str=44352ccd
+o
+;
++	1
+T	str=44352666
+o
+;
++	1
+T	str=44352000
+o
+;
++	1
+T	str=4435199a
+o
+;
++	1
+T	str=44351333
+o
+;
++	1
+T	str=44350ccd
+o
+;
++	1
+T	str=44350666
+o
+;
++	1
+T	str=44350000
+o
+;
++	1
+T	str=4434f99a
+F
+o
+;
++	1
+T	str=4434f333
+o
+;
++	1
+T	str=4434eccd
+o
+;
++	1
+T	str=4434e666
+o
+;
++	1
+T	str=4434e000
+o
+;
++	1
+T	str=4434d99a
+o
+;
++	1
+T	str=4434d333
+o
+;
++	1
+T	str=4434cccd
+o
+;
++	1
+T	str=4434c666
+o
+;
++	1
+T	str=4434c000
+o
+;
++	1
+T	str=4434b99a
+o
+;
++	1
+T	str=4434b333
+F
+o
+;
++	1
+T	str=4434accd
+o
+;
++	1
+T	str=4434a666
+o
+;
++	1
+T	str=4434a000
+o
+;
++	1
+T	str=4434999a
+o
+;
++	1
+T	str=44349333
+o
+;
++	1
+T	str=44348ccd
+o
+;
++	1
+T	str=44348666
+o
+;
++	1
+T	str=44348000
+o
+;
++	1
+T	str=4434799a
+o
+;
++	1
+T	str=44347333
+F
+o
+;
++	1
+T	str=44346ccd
+o
+;
++	1
+T	str=44346666
+o
+;
++	1
+T	str=44346000
+o
+;
++	1
+T	str=4434599a
+o
+;
++	1
+T	str=44345333
+o
+;
++	1
+T	str=44344ccd
+o
+;
++	1
+T	str=44344666
+o
+;
++	1
+T	str=44344000
+o
+;
++	1
+T	str=4434399a
+o
+;
++	1
+T	str=44343333
+F
+o
+;
++	1
+T	str=44342ccd
+o
+;
++	1
+T	str=44342666
+o
+;
++	1
+T	str=44342000
+o
+;
++	1
+T	str=4434199a
+o
+;
++	1
+T	str=44341333
+o
+;
++	1
+T	str=44340ccd
+o
+;
++	1
+T	str=44340666
+o
+;
++	1
+T	str=44340000
+o
+;
++	1
+T	rs=2	str=4433f99a
+o
+;
++	1
+T	str=4433f333
+F
+o	458eb87b	3f19a43f
+;
++	1
+T	str=4433eccd
+o	458eb971	3f99a43f
+;
++	1
+T	str=4433e666
+o	458ebae1	3fe6765e
+;
++	1
+T	str=4433e000
+o	458ebccd	4019a43f
+;
++	1
+T	str=4433d99a
+o	458ebf34	40400d50
+;
++	1
+T	str=4433d333
+o	458ec215	4066765e
+;
++	1
+T	str=4433cccd
+o	458ec572	40866fb7
+;
++	1
+T	str=4433c666
+o	458ec949	4099a43f
+;
++	1
+T	str=4433c000
+o	458ecd9b	40acd8c6
+;
++	1
+T	str=4433b99a
+o	458ed268	40c00d4e
+;
++	1
+T	str=4433b333
+F
+o	458ed7b0	40d341d5
+;
++	1
+T	str=4433accd
+x	4	0	4114263c
+o	458edd81	40e88983
+;
++	1
+T	str=4433a666
+o	458ee3e0	40feefe9
+;
++	1
+T	str=4433a000
+o	458eeacf	410aab28
+;
++	1
+T	str=4433999a
+o	458ef24d	4115de5b
+;
++	1
+T	str=44339333
+o	458efa5b	4121118e
+;
++	1
+T	str=44338ccd
+o	458f02f8	412c44c1
+;
++	1
+T	str=44338666
+o	458f0c24	413777f4
+;
++	1
+T	str=44338000
+o	458f15e0	4142ab27
+;
++	1
+T	str=4433799a
+x	7	0	4120fb0a
+o	458f202b	414dde5a
+;
++	1
+T	str=44337333
+F
+o	458f2b06	4159118d
+;
++	1
+T	str=44336ccd
+o	458f3670	416444c0
+;
++	1
+T	str=44336666
+o	458f4269	416f77f3
+;
++	1
+T	str=44336000
+o	458f4ef1	417aab26
+;
++	1
+T	str=4433599a
+o	458f5c09	4182ef2d
+;
++	1
+T	str=44335333
+o	458f69b1	418888c7
+;
++	1
+T	str=44334ccd
+x	5	0	412c1660
+o	458f77e7	418e2261
+;
++	1
+T	str=44334666
+o	458f86ad	4193bbfb
+;
++	1
+T	str=44334000
+o	458f9603	41995595
+;
++	1
+T	str=4433399a
+o	458fa5e7	419eef2f
+;
++	1
+T	str=44333333
+F
+o	458fb65b	41a488c9
+;
++	1
+T	str=44332ccd
+x	0	0	41341b5d
+o	3f6bdbd5	41aa2263
+;
++	1
+T	str=44332666
+o	40478d59	41afbbfd
+;
++	1
+T	str=44332000
+o	40ac4f4f	41b55597
+;
++	1
+T	str=4433199a
+o	40f71563	41baef31
+;
++	1
+T	str=44331333
+o	41220c74	41c088cb
+;
++	1
+T	str=44330ccd
+x	1	0	413cc916
+o	4149acee	41c62265
+;
++	1
+T	str=44330666
+o	41726c21	41cbbbff
+;
++	1
+T	str=44330000
+o	418e2506	41d15599
+;
++	1
+T	str=4432f99a
+o	41a3a358	41d6ef33
+;
++	1
+T	str=4432f333
+F
+o	41b9b106	41dc88cd
+;
++	1
+T	str=4432eccd
+x	3	0	41434006
+o	41d04e11	41e22267
+;
++	1
+T	str=4432e666
+o	41e77a77	41e7bc01
+;
++	1
+T	str=4432e000
+o	41ff363a	41ed559b
+;
++	1
+T	str=4432d99a
+x	6	0	41493587
+o	420bc0ac	41f2ef35
+;
++	1
+T	str=4432d333
+o	42182dea	41f888cf
+;
++	1
+T	str=4432cccd
+o	4224e2d6	41fe2269
+;
++	1
+T	str=4432c666
+o	4231df6f	4201de01
+;
++	1
+T	str=4432c000
+o	423f23b7	4204aace
+;
++	1
+T	str=4432b99a
+x	2	0	41506e4e
+o	424cafad	4207779b
+;
++	1
+T	str=4432b333
+F
+o	425a8351	420a4468
+;
++	1
+T	str=4432accd
+o	42689ea3	420d1135
+;
++	1
+T	str=4432a666
+o	427701a3	420fde02
+;
++	1
+T	str=4432a000
+x	4	1	4157407f
+o	4282d629	4212aacf
+;
++	1
+T	str=4432999a
+o	428a4f57	4215779c
+;
++	1
+T	str=44329333
+o	4291ec5c	42184469
+;
++	1
+T	str=44328ccd
+x	7	1	415bb6ca
+o	4299ad39	421b1136
+;
++	1
+T	str=44328666
+o	42a191ec	421dde03
+;
++	1
+T	str=44328000
+o	42a99a76	4220aad0
+;
++	1
+T	str=4432799a
+o	42b1c6d8	4223779d
+;
++	1
+T	str=44327333
+F
+x	5	1	41619c70
+o	42ba1710	4226446a
+;
++	1
+T	str=44326ccd
+o	42c28b20	42291137
+;
++	1
+T	str=44326666
+x	0	1	4165d0e2
+o	42cb2306	422bde04
+;
++	1
+T	str=44326000
+o	42d3dec4	422eaad1
+;
++	1
+T	str=4432599a
+o	42dcbe59	4231779e
+;
++	1
+T	str=44325333
+o	42e5c1c4	4234446b
+;
++	1
+T	str=44324ccd
+x	1	1	416b7b6e
+o	42eee907	42371138
+;
++	1
+T	str=44324666
+o	42f83421	4239de05
+;
++	1
+T	str=44324000
+x	3	1	416f7b52
+o	4300d189	423caad2
+;
++	1
+T	str=4432399a
+o	43059aed	423f779f
+;
++	1
+T	str=44323333
+F
+o	430a763c	4242446c
+;
++	1
+T	str=44322ccd
+x	6	1	41735bcf
+o	430f6378	42451139
+;
++	1
+T	str=44322666
+o	4314629e	4247de06
+;
++	1
+T	str=44322000
+o	431973b0	424aaad3
+;
++	1
+T	str=4432199a
+x	2	1	4178c893
+o	431e96ae	424d77a0
+;
++	1
+T	str=44321333
+x	4	2	4179f343
+o	4323cb97	4250446d
+;
++	1
+T	str=44320ccd
+o	4329126c	4253113a
+;
++	1
+T	str=44320666
+x	7	2	417d6c73
+o	432e6b2c	4255de07
+;
++	1
+T	str=44320000
+o	4333d5d7	4258aad4
+;
++	1
+T	str=4431f99a
+o	4339526f	425b77a1
+;
++	1
+T	str=4431f333
+F
+x	5	2	41813469
+o	433ee0f1	425e446e
+;
++	1
+T	str=4431eccd
+o	43448160	4261113b
+;
++	1
+T	str=4431e666
+x	0	2	4182e409
+o	434a33b9	4263de08
+;
++	1
+T	str=4431e000
+o	434ff7ff	4266aad5
+;
++	1
+T	str=4431d99a
+o	4355ce30	426977a2
+;
++	1
+T	str=4431d333
+x	1	2	418555db
+o	435bb64c	426c446f
+;
++	1
+T	str=4431cccd
+o	4361b054	426f113c
+;
++	1
+T	str=4431c666
+x	3	2	4186f9c3
+o	4367bc47	4271de09
+;
++	1
+T	str=4431c000
+o	436dda26	4274aad6
+;
++	1
+T	str=4431b99a
+x	6	2	41889399
+o	437409f1	427777a3
+;
++	1
+T	str=4431b333
+F
+o	437a4ba7	427a4470
+;
++	1
+T	str=4431accd
+o	43804fa4	427d113d
+;
++	1
+T	str=4431a666
+x	2	2	418af9af
+x	4	3	418a7d1c
+o	4383826b	427fde0a
+;
++	1
+T	str=4431a000
+x	7	3	418bfc85
+o	4386be27	4281556b
+;
++	1
+T	str=4431999a
+o	438a02d9	4282bbd1
+;
++	1
+T	str=44319333
+o	438d5081	42842237
+;
++	1
+T	str=44318ccd
+o	43908c3d	4281556a
+;
++	1
+T	str=44318666
+x	5	3	418e6bbc
+o	4393b60e	427d113a
+;
++	1
+T	str=44318000
+x	0	3	418fcabd
+o	4396cdf3	427777a0
+;
++	1
+T	str=4431799a
+o	4399d3ed	4271de06
+;
++	1
+T	str=44317333
+F
+o	439cc7fb	426c446c
+;
++	1
+T	str=44316ccd
+x	1	3	41921049
+o	439faa1d	4266aad2
+;
++	1
+T	str=44316666
+o	43a27a54	42611138
+;
++	1
+T	str=44316000
+x	3	3	41938ba3
+o	43a538a0	425b779e
+;
++	1
+T	str=4431599a
+o	43a7e500	4255de04
+;
++	1
+T	str=44315333
+x	6	3	4194fecc
+o	43aa7f75	4250446a
+;
++	1
+T	str=44314ccd
+o	43ad07fe	424aaad0
+;
++	1
+T	str=44314666
+o	43af7e9b	42451136
+;
++	1
+T	str=44314000
+x	2	3	4197720f
+o	43b1e34d	423f779c
+;
++	1
+T	str=4431399a
+o	43b43613	4239de02
+;
++	1
+T	str=44313333
+F
+E	battle	Niek Lindeman	Bas Hendriks	2		3e9bcdc0	43bffa56	0	-	0
+F
+o	43b676ee	42344468
+;
++	1
+T	str=44312ccd
+o	43b8a5de	422eaace
+;
++	1
+T	str=44312666
+o	43bac2e2	42291134
+;
++	1
+T	str=44312000
+x	4	4	419b99a9
+o	43bccdfa	4223779a
+;
++	1
+T	str=4431199a
+o	43bec727	421dde00
+;
++	1
+T	str=44311333
+x	7	4	419ccf5c
+o	43c0c949	4220aacd
+;
++	1
+T	str=44310ccd
+o	43c2d462	4223779a
+;
++	1
+T	str=44310666
+o	43c4e870	42264467
+;
++	1
+T	str=44310000
+o	43c70574	42291134
+;
++	1
+T	str=4430f99a
+x	0	4	41a05d4d
+x	5	4	41a03fc3
+o	43c92b6d	422bde01
+;
++	1
+T	str=4430f333
+F
+w	5	battle
+E	battle	Bas Hendriks	André de Jong	3		3c6c5000	43cb8605	0	-	1
+F
+E	battle	André de Jong	Niels Kuipers	4		3e916300	43cb5a5d	0	-	1
+F
+o	43cb5a5d	422eaace
+;
++	1
+T	str=4430eccd
+o	43cd9242	4231779b
+;
++	1
+T	str=4430e666
+x	1	4	41a28ba8
+o	43cfd31d	42344468
+;
++	1
+T	pos=3	str=4430e000
+p	4	r=4
+p	7	r=3
+o	43d21ced	42371135
+;
++	1
+T	str=4430d99a
+x	3	4	41a406b7
+o	43d46fb4	4239de02
+;
++	1
+T	str=4430d333
+x	6	4	41a56013
+o	43d6cb70	423caacf
+;
++	1
+T	str=4430cccd
+o	43d91540	42371135
+;
++	1
+T	str=4430c666
+o	43db4d26	4231779b
+;
++	1
+T	str=4430c000
+o	43dd731f	422bde01
+;
++	1
+T	str=4430b99a
+o	43df872d	42264467
+;
++	1
+T	str=4430b333
+F
+d	0	po=3	rk=3
+x	2	4	41a903ac
+d	5	po=4	rk=4
+w	5	
+E	battle	Niels Kuipers	Rens Mulder	5		3e3d8780	43db193c	0	-	0
+F
+E	battle	Rens Mulder	Thijs Visser	6		3e2cae00	43d70504	0	-	0
+F
+E	battle	Thijs Visser	Luuk Zonneveld	7		3ee8e640	43d34970	0	-	0
+F
+o	43e18950	4220aacd
+;
++	1
+T	str=4430accd
+o	43e37987	421b1133
+;
++	1
+T	str=4430a666
+o	43e557d2	42157799
+;
++	1
+T	str=4430a000
+x	4	5	41abc6be
+o	43e72432	420fddff
+;
++	1
+T	str=4430999a
+o	43e8dea7	420a4465
+;
++	1
+T	str=44309333
+x	7	5	41ad45c3
+o	43ea8730	4204aacb
+;
++	1
+T	str=44308ccd
+o	43ec1dcd	41fe2263
+;
++	1
+T	str=44308666
+o	43eda27f	41f2ef30
+;
++	1
+T	str=44308000
+o	43ef1546	41e7bbfd
+;
++	1
+T	str=4430799a
+o	43f07620	41dc88ca
+;
++	1
+T	str=44307333
+F
+E	battle	Floris van Dieren	Niek Lindeman	1		3e3f8280	4407c01d	0	-	0
+F
+o	43f1c510	41d15597
+;
++	1
+T	str=44306ccd
+o	43f30214	41c62264
+;
++	1
+T	str=44306666
+o	43f42d2c	41baef31
+;
++	1
+T	str=44306000
+o	43f54659	41afbbfe
+;
++	1
+T	str=4430599a
+o	43f64d9a	41a488cb
+;
++	1
+T	str=44305333
+o	43f742f0	41995598
+;
++	1
+T	str=44304ccd
+o	43f8265a	418e2265
+;
++	1
+T	str=44304666
+o	43f8f7d9	4182ef32
+;
++	1
+T	str=44304000
+o	43f9b76c	416f77fe
+;
++	1
+T	str=4430399a
+x	0	5	41b85599
+x	4	6	41b8a54f
+o	43fa6513	41591198
+;
++	1
+T	str=44303333
+F
+w	0	incident
+w	1	incident
+w	2	incident
+w	3	incident
+w	5	incident
+x	5	5	41b901ca
+w	6	incident
+E	incident	André de Jong	3	crash	1		Niels Kuipers	0	6	43fb01cd
+o	43fb01cd	4143e78f
+;
++	1
+T	str=44302ccd
+x	7	6	41ba48b8
+o	43fb8f3e	4130cdc8
+;
++	1
+T	str=44302666
+o	43fc0ee5	411f90c2
+;
++	1
+T	str=44302000
+o	43fc9782	412ac3f5
+;
++	1
+T	str=4430199a
+o	43fd2914	4135f728
+;
++	1
+T	str=44301333
+o	43fdc39d	41412a5b
+;
++	1
+T	str=44300ccd
+o	43fe671b	414c5d8e
+;
++	1
+T	str=44300666
+o	43ff138f	415790c1
+;
++	1
+T	str=44300000
+x	1	5	41bfe0e0
+o	43ffc8f8	4162c3f4
+;
++	1
+T	str=442ff99a
+o	440043ac	416df727
+;
++	1
+T	str=442ff333
+F
+o	4400a756	41792a5a
+;
++	1
+T	str=442feccd
+o	44010f7c	41822ec7
+;
++	1
+T	str=442fe666
+o	44017c1c	4187c861
+;
++	1
+T	str=442fe000
+x	4	7	41c3a99d
+o	4401ed37	418d61fb
+;
++	1
+T	str=442fd99a
+o	440262cd	4192fb95
+;
++	1
+T	str=442fd333
+x	3	5	41c50226
+x	7	7	41c563a0
+o	4402dcde	4198952f
+;
++	1
+T	str=442fcccd
+o	44035b6a	419e2ec9
+;
++	1
+T	str=442fc666
+o	4403de71	41a3c863
+;
++	1
+T	str=442fc000
+o	440465f2	41a961fd
+;
++	1
+T	str=442fb99a
+o	4404f1ef	41aefb97
+;
++	1
+T	str=442fb333
+F
+x	6	5	41c90fd1
+o	44058266	41b49531
+;
++	1
+T	str=442faccd
+o	44061758	41ba2ecb
+;
++	1
+T	str=442fa666
+o	4406b0c6	41bfc865
+;
++	1
+T	str=442fa000
+o	44074eae	41c561ff
+;
++	1
+T	str=442f999a
+o	4407f110	41cafb99
+;
++	1
+T	str=442f9333
+o	440897ee	41d09533
+;
++	1
+T	str=442f8ccd
+x	4	8	41ce0587
+o	44094347	41d62ecd
+;
++	1
+T	str=442f8666
+o	4409f31a	41dbc867
+;
++	1
+T	str=442f8000
+x	2	5	41cfd752
+x	7	8	41cfc012
+o	440aa769	41e16201
+;
++	1
+T	str=442f799a
+o	440b6032	41e6fb9b
+;
++	1
+T	str=442f7333
+F
+o	440c1d76	41ec9535
+;
++	1
+T	str=442f6ccd
+o	440cdf35	41f22ecf
+;
++	1
+T	str=442f6666
+o	440da56f	41f7c869
+;
++	1
+T	str=442f6000
+o	440e7024	41fd6203
+;
++	1
+T	str=442f599a
+o	440f3f54	42017dce
+;
++	1
+T	str=442f5333
+o	441012fe	42044a9b
+;
++	1
+T	str=442f4ccd
+o	4410eb24	42071768
+;
++	1
+T	str=442f4666
+o	4411c7c4	4209e435
+;
++	1
+T	str=442f4000
+o	4412a8df	420cb102
+;
++	1
+T	str=442f399a
+o	44138e75	420f7dcf
+;
++	1
+T	str=442f3333
+F
+o	44147886	42124a9c
+;
++	1
+T	str=442f2ccd
+o	44156712	42151769
+;
++	1
+T	str=442f2666
+x	0	6	41dae746
+x	4	9	41da748f
+o	44165a19	4217e436
+;
++	1
+T	str=442f2000
+o	4417519a	421ab103
+;
++	1
+T	str=442f199a
+x	5	6	41dcc0bc
+x	7	9	41dc2de9
+o	44184d97	421d7dd0
+;
++	1
+T	str=442f1333
+o	44194e0e	42204a9d
+;
++	1
+T	str=442f0ccd
+o	441a5301	4223176a
+;
++	1
+T	str=442f0666
+o	441b5c6e	4225e437
+;
++	1
+T	str=442f0000
+x	1	6	41df831b
+o	441c6a56	4228b104
+;
++	1
+T	str=442ef99a
+o	441d7cb9	422b7dd1
+;
++	1
+T	str=442ef333
+F
+o	441e9396	422e4a9e
+;
++	1
+T	str=442eeccd
+x	3	6	41e1a9a6
+o	441faeef	4231176b
+;
++	1
+T	str=442ee666
+o	4420cec3	4233e438
+;
++	1
+T	str=442ee000
+x	6	6	41e3de05
+o	4421f311	4236b105
+;
++	1
+T	str=442ed99a
+o	44231bda	42397dd2
+;
++	1
+T	str=442ed333
+o	4424491f	423c4a9f
+;
++	1
+T	str=442ecccd
+o	44257ade	423f176c
+;
++	1
+T	str=442ec666
+o	4426b118	4241e439
+;
++	1
+T	str=442ec000
+x	2	6	41e78f67
+o	4427ebcd	4244b106
+;
++	1
+T	str=442eb99a
+x	4	10	41e8c1c9
+o	44292afc	42477dd3
+;
++	1
+T	str=442eb333
+F
+E	battle	Bas Hendriks	Niels Kuipers	4		3eb097c0	4427143e	0	-	0
+F
+o	442a6ea7	424a4aa0
+;
++	1
+T	str=442eaccd
+o	442bb6cc	424d176d
+;
++	1
+T	str=442ea666
+x	7	10	41ea7a6d
+o	442d036d	424fe43a
+;
++	1
+T	str=442ea000
+o	442e5488	4252b107
+;
++	1
+T	str=442e999a
+x	0	7	41ec66ce
+o	442faa1e	42557dd4
+;
++	1
+T	str=442e9333
+o	4431042f	42584aa1
+;
++	1
+T	str=442e8ccd
+o	443262bb	425b176e
+;
++	1
+T	str=442e8666
+x	5	7	41eea205
+o	4433c5c2	425de43b
+;
++	1
+T	str=442e8000
+o	44352d43	4260b108
+;
++	1
+T	str=442e799a
+o	44369940	42637dd5
+;
++	1
+T	str=442e7333
+F
+x	1	7	41f0d45a
+o	443809b7	42664aa2
+;
++	1
+T	str=442e6ccd
+o	44397eaa	4269176f
+;
++	1
+T	str=442e6666
+x	3	7	41f267e8
+o	443af817	426be43c
+;
++	1
+T	str=442e6000
+o	443c75ff	426eb109
+;
++	1
+T	str=442e599a
+x	4	11	41f4a9f0
+x	6	7	41f446c1
+o	443df862	42717dd6
+;
++	1
+T	str=442e5333
+o	443f7f40	42744aa3
+;
++	1
+T	str=442e4ccd
+x	7	11	41f662bc
+o	44410a98	42771770
+;
++	1
+T	str=442e4666
+o	44429a6c	4279e43d
+;
++	1
+T	str=442e4000
+x	2	7	41f7419c
+o	44442eba	427cb10a
+;
++	1
+T	str=442e399a
+o	4445c784	427f7dd7
+;
++	1
+T	str=442e3333
+F
+E	battle	André de Jong	Bas Hendriks	3		3e8ecdc0	444764c8	0	-	1
+F
+o	444764c8	42812552
+;
++	1
+T	str=442e2ccd
+x	0	8	41f9e5b2
+o	44490687	42828bb8
+;
++	1
+T	str=442e2666
+o	444aacc1	4283f21e
+;
++	1
+T	str=442e2000
+o	444c5776	42855884
+;
++	1
+T	str=442e199a
+x	5	8	41fc4ce5
+o	444e06a6	4286beea
+;
++	1
+T	str=442e1333
+o	444fba50	42882550
+;
++	1
+T	str=442e0ccd
+x	1	8	41fe3df7
+o	445165b7	4285903f
+;
++	1
+T	str=442e0666
+x	4	12	41ff285d
+o	44530829	4282c372
+;
++	1
+T	str=442e0000
+x	3	8	41ff8cde
+o	4454a1a4	427fed4a
+;
++	1
+T	str=442df99a
+o	4456322a	427a53b0
+;
++	1
+T	str=442df333
+F
+x	6	8	4200a63f
+x	7	12	42007062
+o	4457b9ba	4274ba16
+;
++	1
+T	str=442deccd
+o	44593855	426f207c
+;
++	1
+T	str=442de666
+o	445aadf9	426986e2
+;
++	1
+T	str=442de000
+o	445c1aa8	4263ed48
+;
++	1
+T	str=442dd99a
+x	2	8	42020425
+o	445d7e61	425e53ae
+;
++	1
+T	str=442dd333
+o	445ed925	4258ba14
+;
++	1
+T	str=442dcccd
+o	44602af2	4253207a
+;
++	1
+T	str=442dc666
+x	0	9	4203758b
+o	446173ca	424d86e0
+;
++	1
+T	str=442dc000
+o	4462b403	424823be
+;
++	1
+T	str=442db99a
+o	4463f5bf	42491552
+;
++	1
+T	str=442db333
+F
+x	4	13	4204b74b
+o	44653ab7	424b1b1e
+;
++	1
+T	str=442daccd
+x	5	9	4204f3f1
+o	4466842a	424de7eb
+;
++	1
+T	str=442da666
+x	7	13	42059311
+o	4467d218	4250b4b8
+;
++	1
+T	str=442da000
+o	44692481	42538185
+;
++	1
+T	str=442d999a
+x	1	9	420617d7
+o	446a7b65	42564e52
+;
++	1
+T	str=442d9333
+o	446bd6c3	42591b1f
+;
++	1
+T	str=442d8ccd
+x	3	9	4206f5be
+o	446d369d	425be7ec
+;
++	1
+T	str=442d8666
+o	446e9af1	425eb4b9
+;
++	1
+T	str=442d8000
+o	447003c0	42618186
+;
++	1
+T	str=442d799a
+x	6	9	42081be4
+o	4471710a	42644e53
+;
++	1
+T	str=442d7333
+F
+o	4472e2cf	42671b20
+;
++	1
+T	str=442d6ccd
+o	4474590f	4269e7ed
+;
++	1
+T	str=442d6666
+o	4475d3ca	426cb4ba
+;
++	1
+T	str=442d6000
+x	2	9	4209a5f5
+x	4	14	4209db80
+o	44775300	426f8187
+;
++	1
+T	str=442d599a
+o	4478d6b0	42724e54
+;
++	1
+T	str=442d5333
+x	0	10	420ab408
+x	7	14	420ab6d3
+o	447a5edc	42751b21
+;
++	1
+T	str=442d4ccd
+o	447beb82	4277e7ee
+;
++	1
+T	str=442d4666
+o	447d7ca3	427ab4bb
+;
++	1
+T	str=442d4000
+o	447f123f	427d8188
+;
++	1
+T	str=442d399a
+x	5	10	420c314a
+o	4480562b	4280272a
+;
++	1
+T	str=442d3333
+F
+o	44812574	42818d90
+;
++	1
+T	str=442d2ccd
+o	4481f6fa	4282f3f6
+;
++	1
+T	str=442d2666
+x	1	10	420d55fd
+o	4482cabe	42845a5c
+;
++	1
+T	str=442d2000
+o	4483a0bf	4285c0c2
+;
++	1
+T	str=442d199a
+x	3	10	420e426e
+o	448478fe	42872728
+;
++	1
+T	str=442d1333
+o	4485537a	42888d8e
+;
++	1
+T	str=442d0ccd
+o	44863034	4289f3f4
+;
++	1
+T	str=442d0666
+x	6	10	420f695d
+o	44870f2b	428b5a5a
+;
++	1
+T	str=442d0000
+x	4	15	420faf91
+o	4487f05f	428cc0c0
+;
++	1
+T	str=442cf99a
+o	4488d3d1	428e2726
+;
++	1
+T	str=442cf333
+F
+x	0	11	4210b32a
+x	7	15	42108a56
+o	4489b980	428f8d8c
+;
++	1
+T	str=442ceccd
+x	2	10	4210fd81
+o	448aa16d	4290f3f2
+;
++	1
+T	str=442ce666
+o	448b8b97	42925a58
+;
++	1
+T	str=442ce000
+o	448c77fe	4293c0be
+;
++	1
+T	str=442cd99a
+x	5	11	42122f4c
+o	448d66a4	42952724
+;
++	1
+T	str=442cd333
+o	448e5786	42968d8a
+;
++	1
+T	str=442ccccd
+o	448f4aa6	4297f3f0
+;
++	1
+T	str=442cc666
+x	1	11	4213546c
+o	44904003	42995a56
+;
++	1
+T	str=442cc000
+o	44913640	4299e5eb
+;
++	1
+T	str=442cb99a
+x	3	11	42144916
+o	44922c7d	4299e5ef
+;
++	1
+T	str=442cb333
+F
+o	449322b9	4299e5f0
+;
++	1
+T	str=442caccd
+o	449418f6	4299e5f0
+;
++	1
+T	str=442ca666
+x	6	11	42157076
+o	44950f33	4299e5f1
+;
++	1
+T	str=442ca000
+x	0	12	4215fdbe
+o	4496056f	4299e5f1
+;
++	1
+T	str=442c999a
+o	4496fbac	4299e5f1
+;
++	1
+T	str=442c9333
+o	4497f1e9	4299e5f1
+;
++	1
+T	str=442c8ccd
+x	2	11	42170a3a
+x	4	16	421715d5
+o	4498e826	4299e5f1
+;
++	1
+T	str=442c8666
+x	5	12	42177890
+o	4499de62	4299e5f1
+;
++	1
+T	str=442c8000
+x	7	16	4217e959
+o	449ad49f	4299e5f1
+;
++	1
+T	str=442c799a
+o	449bcadc	4299e5f1
+;
++	1
+T	str=442c7333
+F
+w	0	
+w	1	
+x	1	12	42189e1d
+w	5	
+o	449cc118	4299e5f1
+;
++	1
+T	str=442c6ccd
+o	449db755	4299e5f1
+;
++	1
+T	str=442c6666
+o	449ead92	4299e5f1
+;
++	1
+T	str=442c6000
+x	3	12	42199bc1
+o	449fa3ce	4299e5f1
+;
++	1
+T	str=442c599a
+o	44a09a0b	4299e5f1
+;
++	1
+T	str=442c5333
+x	6	12	421ac3af
+o	44a19048	4299e5f1
+;
++	1
+T	str=442c4ccd
+x	0	13	421b307d
+o	44a28685	4299e5f1
+;
++	1
+T	str=442c4666
+o	44a37cc1	4299e5f0
+;
++	1
+T	str=442c4000
+o	44a472fe	4299e5f0
+;
++	1
+T	str=442c399a
+x	2	12	421c63df
+o	44a5693b	4299e5eb
+;
++	1
+T	str=442c3333
+F
+x	5	13	421ca971
+o	44a65f77	4299e5dd
+;
++	1
+T	str=442c2ccd
+o	44a755b4	4299e5b4
+;
++	1
+T	str=442c2666
+x	4	17	421d5b4d
+o	44a84bef	4299e54b
+;
++	1
+T	str=442c2000
+x	1	13	421dcfbb
+o	44a94229	4299e439
+;
++	1
+T	str=442c199a
+x	7	17	421e2893
+o	44aa385f	4299e19e
+;
++	1
+T	str=442c1333
+o	44ab2e8b	4299db91
+;
++	1
+T	str=442c0ccd
+x	3	13	421ed98a
+o	44ac24a2	4299ce36
+;
++	1
+T	str=442c0666
+o	44ad1a8c	4299b233
+;
++	1
+T	str=442c0000
+o	44ae101c	42997a65
+;
++	1
+T	str=442bf99a
+x	0	14	4220644d
+x	6	13	42200223
+o	44af0504	429910ea
+;
++	1
+T	str=442bf333
+F
+w	3	
+w	6	
+o	44aff8be	42985410
+;
++	1
+T	str=442beccd
+o	44b0ea78	42971474
+;
++	1
+T	str=442be666
+o	44b1d903	429516a1
+;
++	1
+T	str=442be000
+x	2	13	4221aae1
+x	5	14	4221db6f
+o	44b2c313	429249d4
+;
++	1
+T	str=442bd99a
+o	44b3a8a7	428f7d07
+;
++	1
+T	str=442bd333
+x	4	18	4222c3df
+o	44b489c1	428cb03a
+;
++	1
+T	str=442bcccd
+x	1	14	4223033e
+o	44b56660	4289e36d
+;
++	1
+T	str=442bc666
+x	7	18	42238d77
+o	44b63e85	428716a0
+;
++	1
+T	str=442bc000
+o	44b7122e	428449d3
+;
++	1
+T	str=442bb99a
+x	3	14	42241872
+o	44b7e15c	42817d06
+;
++	1
+T	str=442bb333
+F
+w	2	
+o	44b8ac10	427d6072
+;
++	1
+T	str=442baccd
+o	44b97249	4277c6d8
+;
++	1
+T	str=442ba666
+x	6	14	422541b2
+o	44ba3406	42722d3e
+;
++	1
+T	str=442ba000
+o	44baf149	426c93a4
+;
++	1
+T	str=442b999a
+x	0	15	42264f16
+o	44bbaa11	4266fa0a
+;
++	1
+T	str=442b9333
+o	44bc5e5f	42616070
+;
++	1
+T	str=442b8ccd
+x	2	14	4226f306
+o	44bd0e31	425bc6d6
+;
++	1
+T	str=442b8666
+o	44bdb988	42562d3c
+;
++	1
+T	str=442b8000
+x	4	19	4227e6fb
+x	5	15	4227c2f9
+o	44be6065	425093a2
+;
++	1
+T	str=442b799a
+o	44bf02c6	424afa08
+;
++	1
+T	str=442b7333
+F
+x	7	19	4228b024
+o	44bfa0ad	4245606e
+;
++	1
+T	str=442b6ccd
+x	1	15	422930b7
+o	44c03f5b	4246595b
+;
++	1
+T	str=442b6666
+o	44c0e046	42492628
+;
++	1
+T	str=442b6000
+o	44c1836f	424bf2f5
+;
++	1
+T	str=442b599a
+x	3	15	422a12e6
+o	44c228d5	424ebfc2
+;
++	1
+T	str=442b5333
+o	44c2d079	42518c8f
+;
++	1
+T	str=442b4ccd
+o	44c37a5a	4254595c
+;
++	1
+T	str=442b4666
+x	6	15	422b3d76
+o	44c42679	42572629
+;
++	1
+T	str=442b4000
+o	44c4d4d4	4259f2f6
+;
++	1
+T	str=442b399a
+o	44c5856e	425cbfc3
+;
++	1
+T	str=442b3333
+F
+o	44c63845	425f8c90
+;
++	1
+T	str=442b2ccd
+x	2	15	422cfa36
+x	4	20	422d0a18
+o	44c6ed59	4262595d
+;
++	1
+T	str=442b2666
+o	44c7a4ab	4265262a
+;
++	1
+T	str=442b2000
+x	0	16	422dcc01
+x	7	20	422dd2d3
+o	44c85e3a	4267f2f7
+;
++	1
+T	str=442b199a
+o	44c91a07	426abfc4
+;
++	1
+T	str=442b1333
+o	44c9d811	426d8c91
+;
++	1
+T	str=442b0ccd
+o	44ca9858	4270595e
+;
++	1
+T	str=442b0666
+x	5	16	422f4190
+o	44cb5add	4273262b
+;
++	1
+T	str=442b0000
+o	44cc1f9f	4275f2f8
+;
++	1
+T	str=442af99a
+o	44cce69f	4278bfc5
+;
++	1
+T	str=442af333
+F
+o	44cdafdc	427b8c92
+;
++	1
+T	str=442aeccd
+x	1	16	42310edf
+o	44ce7b57	427e595f
+;
++	1
+T	str=442ae666
+o	44cf490f	42809316
+;
++	1
+T	str=442ae000
+x	3	16	4231bce9
+o	44d01905	4281f97c
+;
++	1
+T	str=442ad99a
+x	4	21	42322d90
+o	44d0eb38	42835fe2
+;
++	1
+T	str=442ad333
+o	44d1bfa8	4284c648
+;
++	1
+T	str=442acccd
+x	6	16	4232eb8c
+x	7	21	4232f5dd
+o	44d29656	42862cae
+;
++	1
+T	str=442ac666
+o	44d36f42	42879314
+;
++	1
+T	str=442ac000
+o	44d44a6a	4288f97a
+;
++	1
+T	str=442ab99a
+x	0	17	423418c9
+o	44d527d1	428a5fe0
+;
++	1
+T	str=442ab333
+F
+x	2	16	4234ad0d
+o	44d60774	428bc646
+;
++	1
+T	str=442aaccd
+o	44d6e955	428d2cac
+;
++	1
+T	str=442aa666
+x	5	17	4235916a
+o	44d7cd74	428e9312
+;
++	1
+T	str=442aa000
+o	44d8b3d0	428ff978
+;
++	1
+T	str=442a999a
+o	44d99c69	42915fde
+;
++	1
+T	str=442a9333
+o	44da8740	4292c644
+;
++	1
+T	str=442a8ccd
+o	44db7454	42942caa
+;
++	1
+T	str=442a8666
+x	1	17	423788af
+x	4	22	42376c76
+o	44dc63a6	42959310
+;
++	1
+T	str=442a8000
+o	44dd5535	4296f976
+;
++	1
+T	str=442a799a
+x	3	17	423827bf
+x	7	22	42383bfd
+o	44de4902	42985fdc
+;
++	1
+T	str=442a7333
+F
+o	44df3f0c	4299c642
+;
++	1
+T	str=442a6ccd
+o	44e03548	4299e5f1
+;
++	1
+T	str=442a6666
+x	0	18	42398781
+x	6	17	4239591a
+o	44e12b85	4299e5f1
+;
++	1
+T	str=442a6000
+o	44e221c2	4299e5f1
+;
++	1
+T	str=442a599a
+o	44e317fe	4299e5f1
+;
++	1
+T	str=442a5333
+o	44e40e3b	4299e5f1
+;
++	1
+T	str=442a4ccd
+x	2	17	423b1872
+x	5	18	423b0177
+o	44e50478	4299e5f1
+;
++	1
+T	str=442a4666
+o	44e5fab5	4299e5f1
+;
++	1
+T	str=442a4000
+o	44e6f0f1	4299e5f1
+;
++	1
+T	str=442a399a
+o	44e7e72e	4299e5f1
+;
++	1
+T	str=442a3333
+F
+o	44e8dd6b	4299e5f1
+;
++	1
+T	str=442a2ccd
+x	1	18	423d1161
+o	44e9d3a7	4299e5f1
+;
++	1
+T	str=442a2666
+o	44eac9e4	4299e5f1
+;
++	1
+T	str=442a2000
+x	3	18	423da8bc
+x	4	23	423da55d
+o	44ebc021	4299e5f1
+;
++	1
+T	str=442a199a
+o	44ecb65d	4299e5f1
+;
++	1
+T	str=442a1333
+x	0	19	423eba41
+x	7	23	423ea3cc
+o	44edac9a	4299e5f1
+;
++	1
+T	str=442a0ccd
+x	6	18	423edbaa
+o	44eea2d7	4299e5f1
+;
++	1
+T	str=442a0666
+o	44ef9914	4299e5f1
+;
++	1
+T	str=442a0000
+o	44f08f50	4299e5f1
+;
++	1
+T	str=4429f99a
+x	5	19	42403258
+o	44f1858d	4299e5f1
+;
++	1
+T	str=4429f333
+F
+x	2	18	42409b48
+o	44f27bca	4299e5f1
+;
++	1
+T	str=4429eccd
+o	44f37206	4299e5f1
+;
++	1
+T	str=4429e666
+o	44f46843	4299e5f0
+;
++	1
+T	str=4429e000
+o	44f55e80	4299e5f0
+;
++	1
+T	str=4429d99a
+x	1	19	424242ff
+o	44f654bd	4299e5f0
+;
++	1
+T	str=4429d333
+o	44f74af9	4299e5ee
+;
++	1
+T	str=4429cccd
+x	3	19	4242e685
+o	44f84136	4299e5eb
+;
++	1
+T	str=4429c666
+o	44f93773	4299e5e5
+;
++	1
+T	str=4429c000
+x	0	20	4243ed01
+o	44fa2daf	4299e5da
+;
++	1
+T	str=4429b99a
+x	4	24	4244104f
+x	6	19	42441a1f
+o	44fb23ec	4299e5c7
+;
++	1
+T	str=4429b333
+F
+o	44fc1a28	4299e5a8
+;
++	1
+T	str=4429accd
+x	7	24	42450e4f
+o	44fd1064	4299e573
+;
++	1
+T	str=4429a666
+x	5	20	4245633a
+o	44fe069f	4299e51a
+;
++	1
+T	str=4429a000
+x	2	19	4245e249
+o	44fefcd9	4299e489
+;
++	1
+T	str=4429999a
+o	44fff312	4299e39f
+;
++	1
+T	str=44299333
+o	450074a5	4299e22a
+;
++	1
+T	str=44298ccd
+o	4500efbe	4299dfe2
+;
++	1
+T	str=44298666
+x	1	20	4247749e
+o	45016ad5	4299dc5d
+;
++	1
+T	str=44298000
+o	4501e5e7	4299d706
+;
++	1
+T	str=4429799a
+x	3	20	4248244f
+o	450260f3	4299cf0d
+;
++	1
+T	str=44297333
+F
+o	4502dbf6	4299c353
+;
++	1
+T	str=44296ccd
+x	0	21	4249201d
+o	450356eb	4299b25b
+;
++	1
+T	str=44296666
+x	4	25	42499360
+x	6	20	42495893
+o	4503d1cd	42999a32
+;
++	1
+T	str=44296000
+o	45044c93	4299785e
+;
++	1
+T	str=4429599a
+o	4504c735	429949c2
+;
++	1
+T	str=44295333
+x	5	21	424a9478
+x	7	25	424a9125
+o	450541a4	42990a9f
+;
++	1
+T	str=44294ccd
+x	2	20	424b294a
+o	4505bbcf	4298b690
+;
++	1
+T	str=44294666
+o	450635a3	42984895
+;
++	1
+T	str=44294000
+o	4506af06	4297bb39
+;
++	1
+T	str=4429399a
+o	450727d9	429708d3
+;
++	1
+T	str=44293333
+F
+x	1	21	424ca698
+o	45079ffd	42962bdd
+;
++	1
+T	str=44292ccd
+o	45081749	42951f59
+;
++	1
+T	str=44292666
+x	3	21	424d6277
+o	45088d95	4293df62
+;
++	1
+T	str=44292000
+o	450902b6	4292699e
+;
++	1
+T	str=4429199a
+o	45097681	4290bdc4
+;
++	1
+T	str=44291333
+x	0	22	424e6ee8
+x	4	26	424eb712
+x	6	21	424e9766
+o	4509e8cd	428eddf2
+;
++	1
+T	str=44290ccd
+o	450a5972	428ccedc
+;
++	1
+T	str=44290666
+o	450ac852	428a97d2
+;
++	1
+T	str=44290000
+x	5	22	424fe16f
+x	7	26	424fb493
+o	450b3554	4288425c
+;
++	1
+T	str=4428f99a
+o	450ba069	4285d9e3
+;
++	1
+T	str=4428f333
+F
+x	2	21	425070a9
+o	450c098b	42836b00
+;
++	1
+T	str=4428eccd
+o	450c70c0	428102e1
+;
++	1
+T	str=4428e666
+o	450cd619	427d5d16
+;
++	1
+T	str=4428e000
+x	1	22	4251f43d
+o	450d39ae	4278f4af
+;
++	1
+T	str=4428d99a
+o	450d9ba2	4274e320
+;
++	1
+T	str=4428d333
+x	3	22	4252c34a
+o	450dfc21	42713c1f
+;
++	1
+T	str=4428cccd
+o	450e5b5b	426e103b
+;
++	1
+T	str=4428c666
+o	450eb986	426b6cf2
+;
++	1
+T	str=4428c000
+x	4	27	4253da2e
+x	6	22	4253f231
+o	450f16de	42695ca6
+;
++	1
+T	str=4428b99a
+o	450f73a1	4267e6cd
+;
++	1
+T	str=4428b333
+F
+x	0	23	4254bb03
+o	450fd00e	4267103f
+;
++	1
+T	str=4428accd
+x	7	27	4254d741
+o	45102c66	4266db5d
+;
++	1
+T	str=4428a666
+o	451088e9	42674839
+;
++	1
+T	str=4428a000
+x	2	22	4255d44d
+o	4510e5d8	426854ab
+;
++	1
+T	str=4428999a
+x	5	23	42563495
+o	45114370	4269fc55
+;
++	1
+T	str=44289333
+o	4511a1ed	426c3888
+;
++	1
+T	str=44288ccd
+o	45120187	426f0036
+;
++	1
+T	str=44288666
+o	4512623f	4271cd03
+;
++	1
+T	str=44288000
+o	4512c416	427499d0
+;
++	1
+T	str=4428799a
+x	1	23	42583ef3
+o	4513270c	4277669d
+;
++	1
+T	str=44287333
+F
+o	45138b20	427a336a
+;
++	1
+T	str=44286ccd
+x	4	28	4258fdab
+o	4513f054	427d0037
+;
++	1
+T	str=44286666
+x	3	23	42593e31
+o	451456a6	427fcd04
+;
++	1
+T	str=44286000
+x	7	28	4259fa49
+o	4514be17	42814ce8
+;
++	1
+T	str=4428599a
+x	6	23	425a5445
+o	451526a6	4282b34e
+;
++	1
+T	str=44285333
+o	45159054	428419b4
+;
++	1
+T	str=44284ccd
+o	4515fb21	4285801a
+;
++	1
+T	str=44284666
+x	0	24	425b37d2
+o	4516670d	4286e680
+;
++	1
+T	str=44284000
+o	4516d417	42884ce6
+;
++	1
+T	str=4428399a
+x	2	23	425c3903
+o	45174240	4289b34c
+;
++	1
+T	str=44283333
+F
+x	5	24	425caf5b
+o	4517b188	428b19b2
+;
++	1
+T	str=44282ccd
+o	451821ee	428c8018
+;
++	1
+T	str=44282666
+o	45189373	428de67e
+;
++	1
+T	str=44282000
+o	45190617	428f4ce4
+;
++	1
+T	str=4428199a
+o	451979da	4290b34a
+;
++	1
+T	str=44281333
+x	1	24	425eba89
+x	4	29	425eb685
+o	4519eebb	429219b0
+;
++	1
+T	str=44280ccd
+o	451a64bb	42938016
+;
++	1
+T	str=44280666
+o	451adbda	4294e67c
+;
++	1
+T	str=44280000
+x	3	24	425fc7c7
+x	7	29	425fb246
+o	451b5418	42964ce2
+;
++	1
+T	str=4427f99a
+o	451bcd74	4297b348
+;
++	1
+T	str=4427f333
+F
+x	0	25	4260c62b
+o	451c47ef	429919ae
+;
++	1
+T	str=4427eccd
+x	6	24	4260de8c
+o	451cc2d6	4299a110
+;
++	1
+T	str=4427e666
+o	451d3dcf	4299b732
+;
++	1
+T	str=4427e000
+o	451db8d4	4299c6ae
+;
++	1
+T	str=4427d99a
+x	5	25	42623c87
+o	451e33e2	4299d158
+;
++	1
+T	str=4427d333
+o	451eaef6	4299d890
+;
++	1
+T	str=4427cccd
+x	2	24	4262cd03
+o	451f2a0d	4299dd62
+;
++	1
+T	str=4427c666
+o	451fa527	4299e08c
+;
++	1
+T	str=4427c000
+o	45202043	4299e297
+;
++	1
+T	str=4427b99a
+x	1	25	4264482a
+o	45209b60	4299e3e4
+;
++	1
+T	str=4427b333
+F
+o	4521167d	4299e4b4
+;
++	1
+T	str=4427accd
+o	4521919b	4299e535
+;
++	1
+T	str=4427a666
+x	3	25	42655e95
+o	45220cb9	4299e583
+;
++	1
+T	str=4427a000
+x	0	26	4265f97b
+x	4	30	4265f316
+o	452287d7	4299e5b1
+;
++	1
+T	str=4427999a
+o	452302f5	4299e5cd
+;
++	1
+T	str=44279333
+x	6	25	426675a1
+o	45237e14	4299e5dd
+;
++	1
+T	str=44278ccd
+x	7	30	4266e430
+o	4523f932	4299e5e6
+;
++	1
+T	str=44278666
+x	5	26	42676dfa
+o	45247450	4299e5ec
+;
++	1
+T	str=44278000
+o	4524ef6f	4299e5ef
+;
++	1
+T	str=4427799a
+o	45256a8d	4299e5f0
+;
++	1
+T	str=44277333
+F
+x	2	25	42686a4a
+o	4525e5ab	4299e5f0
+;
++	1
+T	str=44276ccd
+o	452660ca	4299e5f0
+;
++	1
+T	str=44276666
+x	1	26	42697a5f
+o	4526dbe8	4299e5f1
+;
++	1
+T	str=44276000
+o	45275706	4299e5f1
+;
++	1
+T	str=4427599a
+o	4527d225	4299e5f1
+;
++	1
+T	str=44275333
+x	3	26	426a9cec
+o	45284d43	4299e5f1
+;
++	1
+T	str=44274ccd
+x	0	27	426b2c3b
+o	4528c861	4299e5f1
+;
++	1
+T	str=44274666
+o	45294380	4299e5f1
+;
++	1
+T	str=44274000
+x	6	26	426bb4a2
+o	4529be9e	4299e5f1
+;
++	1
+T	str=4427399a
+x	4	31	426c2481
+o	452a39bd	4299e5f0
+;
++	1
+T	str=44273333
+F
+x	5	27	426c9edc
+o	452ab4db	4299e5f0
+;
++	1
+T	str=44272ccd
+x	7	31	426d0bba
+o	452b2ff9	4299e5ed
+;
++	1
+T	str=44272666
+o	452bab17	4299e5e0
+;
++	1
+T	str=44272000
+x	2	26	426db1d8
+o	452c2636	4299e5b8
+;
++	1
+T	str=4427199a
+o	452ca153	4299e540
+;
++	1
+T	str=44271333
+x	1	27	426eabfc
+o	452d1c70	4299e3e9
+;
++	1
+T	str=44270ccd
+o	452d978a	4299e04f
+;
++	1
+T	str=44270666
+o	452e129d	4299d738
+;
++	1
+T	str=44270000
+x	3	27	426fdab6
+o	452e8d9e	4299c1ab
+;
++	1
+T	str=4426f99a
+x	0	28	42705f56
+o	452f0879	429991b0
+;
++	1
+T	str=4426f333
+F
+o	452f8304	42992d80
+;
++	1
+T	str=4426eccd
+x	6	27	4270f317
+o	452ffcf2	429869b6
+;
++	1
+T	str=4426e666
+x	4	32	427181aa
+o	453075c2	4297048b
+;
++	1
+T	str=4426e000
+x	5	28	4271d01f
+o	4530ecae	4294a6b6
+;
++	1
+T	str=4426d99a
+x	7	32	42726375
+o	4531615c	4291d9e9
+;
++	1
+T	str=4426d333
+o	4531d3cd	428f0d1c
+;
++	1
+T	str=4426cccd
+x	2	27	4272f8d9
+o	45324401	428c404f
+;
++	1
+T	str=4426c666
+o	4532b1f7	42897382
+;
++	1
+T	str=4426c000
+x	1	28	4273ddfb
+o	45331daf	4286a6b5
+;
++	1
+T	str=4426b99a
+o	4533872a	4283d9e8
+;
++	1
+T	str=4426b333
+F
+o	4533ee68	42810d1b
+;
++	1
+T	str=4426accd
+x	3	28	427518e1
+o	45345368	427c809c
+;
++	1
+T	str=4426a666
+o	4534b62b	4276e702
+;
++	1
+T	str=4426a000
+o	453516b1	42714d68
+;
++	1
+T	str=4426999a
+x	0	29	42762cde
+x	6	28	427631ee
+o	453574f8	426bb3ce
+;
++	1
+T	str=44269333
+x	4	33	4276a4c7
+o	4535d103	42661a34
+;
++	1
+T	str=44268ccd
+o	45362ad0	4260809a
+;
++	1
+T	str=44268666
+x	7	33	42778623
+o	45368260	425ae700
+;
++	1
+T	str=44268000
+x	5	29	42779bf0
+o	4536d7b2	42554d66
+;
++	1
+T	str=4426799a
+x	2	28	4278403e
+o	45372ac6	424fb3cc
+;
++	1
+T	str=44267333
+F
+o	45377b9e	424a1a32
+;
++	1
+T	str=44266ccd
+o	4537cd94	424ce6ff
+;
++	1
+T	str=44266666
+o	453820a8	424fb3cc
+;
++	1
+T	str=44266000
+x	1	29	4279aac8
+o	453874dc	42528099
+;
++	1
+T	str=4426599a
+o	4538ca2e	42554d66
+;
++	1
+T	str=44265333
+o	4539209f	42581a33
+;
++	1
+T	str=44264ccd
+x	3	29	427af5ad
+o	4539782f	425ae700
+;
++	1
+T	str=44264666
+o	4539d0dd	425db3cd
+;
++	1
+T	str=44264000
+x	4	34	427bc7e7
+o	453a2aaa	4260809a
+;
++	1
+T	str=4426399a
+x	6	29	427c1072
+o	453a8596	42634d67
+;
++	1
+T	str=44263333
+F
+x	7	34	427ca8d4
+o	453ae1a0	42661a34
+;
++	1
+T	str=44262ccd
+o	453b3ec9	4268e701
+;
++	1
+T	str=44262666
+x	0	30	427d7a08
+o	453b9d11	426bb3ce
+;
++	1
+T	str=44262000
+o	453bfc78	426e809b
+;
++	1
+T	str=4426199a
+x	2	29	427e29d5
+o	453c5cfd	42714d68
+;
++	1
+T	str=44261333
+o	453cbea1	42741a35
+;
++	1
+T	str=44260ccd
+x	5	30	427ef9af
+o	453d2164	4276e702
+;
++	1
+T	str=44260666
+o	453d8546	4279b3cf
+;
++	1
+T	str=44260000
+o	453dea46	427c809c
+;
++	1
+T	str=4425f99a
+o	453e5065	427f4d69
+;
++	1
+T	str=4425f333
+F
+o	453eb7a3	42810d1b
+;
++	1
+T	str=4425eccd
+x	1	30	428081b0
+x	4	35	42807b93
+o	453f1fff	42827381
+;
++	1
+T	str=4425e666
+o	453f897a	4283d9e7
+;
++	1
+T	str=4425e000
+x	7	35	4280ebd1
+o	453ff414	4285404d
+;
++	1
+T	str=4425d99a
+x	3	30	42812f3c
+o	45405fcc	4286a6b3
+;
++	1
+T	str=4425d333
+o	4540cca4	42880d19
+;
++	1
+T	str=4425cccd
+o	45413a9a	4289737f
+;
++	1
+T	str=4425c666
+x	6	30	4281c3e4
+o	4541a9ae	428ad9e5
+;
++	1
+T	str=4425c000
+x	0	31	4281d6fc
+o	454219e2	428c404b
+;
++	1
+T	str=4425b99a
+o	45428b34	428da6b1
+;
++	1
+T	str=4425b333
+F
+o	4542fda5	428f0d17
+;
++	1
+T	str=4425accd
+o	45437135	4290737d
+;
++	1
+T	str=4425a666
+x	5	31	42829ecf
+o	4543e5e3	4291d9e3
+;
++	1
+T	str=4425a000
+x	2	30	4282d3f3
+o	45445bb0	42934049
+;
++	1
+T	str=4425999a
+o	4544d29c	4294a6af
+;
++	1
+T	str=44259333
+o	45454aa6	42960d15
+;
++	1
+T	str=44258ccd
+o	4545c3cf	4297737b
+;
++	1
+T	str=44258666
+x	1	31	4283a10b
+x	4	36	4283a12c
+o	45463e17	4298d9e1
+;
++	1
+T	str=44258000
+o	4546b936	4299e5f1
+;
++	1
+T	str=4425799a
+x	7	36	42841139
+o	45473454	4299e5f1
+;
++	1
+T	str=44257333
+F
+x	3	31	42845123
+o	4547af72	4299e5f1
+;
++	1
+T	str=44256ccd
+x	0	32	428487e6
+o	45482a91	4299e5f1
+;
++	1
+T	str=44256666
+o	4548a5af	4299e5f1
+;
++	1
+T	str=44256000
+x	6	31	4284ebbe
+o	454920cd	4299e5f1
+;
++	1
+T	str=4425599a
+o	45499bec	4299e5f1
+;
++	1
+T	str=44255333
+x	5	32	4285539d
+o	454a170a	4299e5f1
+;
++	1
+T	str=44254ccd
+o	454a9228	4299e5f1
+;
++	1
+T	str=44254666
+o	454b0d47	4299e5f1
+;
++	1
+T	str=44254000
+x	2	31	4285fbb1
+o	454b8865	4299e5f1
+;
++	1
+T	str=4425399a
+o	454c0383	4299e5f1
+;
++	1
+T	str=44253333
+F
+x	1	32	4286548d
+o	454c7ea2	4299e5f1
+;
++	1
+T	str=44252ccd
+o	454cf9c0	4299e5f1
+;
++	1
+T	str=44252666
+o	454d74de	4299e5f1
+;
++	1
+T	str=44252000
+o	454deffd	4299e5f1
+;
++	1
+T	str=4425199a
+x	0	33	42872146
+x	3	32	42870776
+o	454e6b1b	4299e5f1
+;
++	1
+T	str=44251333
+o	454ee63a	4299e5f1
+;
++	1
+T	str=44250ccd
+x	4	37	42876975
+o	454f6158	4299e5f1
+;
++	1
+T	str=44250666
+x	6	32	4287a522
+o	454fdc76	4299e5f0
+;
++	1
+T	str=44250000
+x	5	33	4287ec0e
+x	7	37	4287d674
+o	45505795	4299e5f0
+;
++	1
+T	str=4424f99a
+o	4550d2b3	4299e5f0
+;
++	1
+T	str=4424f333
+F
+o	45514dd1	4299e5ed
+;
++	1
+T	str=4424eccd
+o	4551c8f0	4299e5e8
+;
++	1
+T	str=4424e666
+x	2	32	4288b615
+o	4552440e	4299e5db
+;
++	1
+T	str=4424e000
+x	1	33	4288ed5c
+o	4552bf2c	4299e5c1
+;
++	1
+T	str=4424d99a
+o	45533a4a	4299e58e
+;
++	1
+T	str=4424d333
+o	4553b568	4299e529
+;
++	1
+T	str=4424cccd
+o	45543085	4299e466
+;
++	1
+T	str=4424c666
+x	0	34	4289baa8
+x	3	33	4289a65b
+o	4554aba1	4299e2f7
+;
++	1
+T	str=4424c000
+o	455526bb	4299e058
+;
++	1
+T	str=4424b99a
+o	4555a1d1	4299dba9
+;
++	1
+T	str=4424b333
+F
+x	6	33	428a445b
+o	45561ce1	4299d385
+;
++	1
+T	str=4424accd
+x	4	38	428a8520
+x	5	34	428a8480
+o	455697e5	4299c5b9
+;
++	1
+T	str=4424a666
+o	455712d7	4299aef5
+;
++	1
+T	str=4424a000
+x	7	38	428af026
+o	45578dad	42998a5b
+;
++	1
+T	str=4424999a
+o	45580854	42995118
+;
++	1
+T	str=44249333
+x	2	33	428b5994
+o	455882b5	4298f9ef
+;
++	1
+T	str=44248ccd
+x	1	34	428b862d
+o	4558fcb0	429878f5
+;
++	1
+T	str=44248666
+o	45597616	4297bf87
+;
++	1
+T	str=44248000
+o	4559eead	4296bccd
+;
++	1
+T	str=4424799a
+o	455a662c	42955ecb
+;
++	1
+T	str=44247333
+F
+x	0	35	428c5a27
+x	3	34	428c4540
+o	455adc3c	42939437
+;
++	1
+T	str=44246ccd
+o	455b507b	42914ef5
+;
++	1
+T	str=44246666
+o	455bc281	428e86d2
+;
++	1
+T	str=44246000
+x	6	34	428ce398
+o	455c3249	428bba05
+;
++	1
+T	str=4424599a
+x	5	35	428d2311
+o	455c9fd3	4288ed38
+;
++	1
+T	str=44245333
+x	4	39	428d3566
+o	455d0b20	4286206b
+;
++	1
+T	str=44244ccd
+o	455d7430	4283539e
+;
++	1
+T	str=44244666
+x	7	39	428d9f45
+o	455ddb02	428086d1
+;
++	1
+T	str=44244000
+x	2	34	428dfd17
+o	455e3f97	427b7408
+;
++	1
+T	str=4424399a
+x	1	35	428e251c
+o	455ea1ef	4275da6e
+;
++	1
+T	str=44243333
+F
+o	455f0208	427040d4
+;
++	1
+T	str=44242ccd
+o	455f5fe5	426aa73a
+;
++	1
+T	str=44242666
+o	455fbb84	42650da0
+;
++	1
+T	str=44242000
+x	3	35	428eea5b
+o	456014e6	425f7406
+;
++	1
+T	str=4424199a
+o	45606c0a	4259da6c
+;
++	1
+T	str=44241333
+o	4560c0f0	425440d2
+;
++	1
+T	str=44240ccd
+x	0	36	428f8d76
+x	6	35	428f8906
+o	4561139a	424ea738
+;
++	1
+T	str=44240666
+x	4	40	428fc700
+o	45616406	42490d9e
+;
++	1
+T	str=44240000
+o	4561b234	42437404
+;
++	1
+T	str=4423f99a
+x	7	40	429030a6
+o	4561fe25	423dda6a
+;
++	1
+T	str=4423f333
+F
+x	5	36	429054c2
+o	45624a7d	423edb5a
+;
++	1
+T	str=4423eccd
+o	456297f3	4241a827
+;
++	1
+T	str=4423e666
+x	2	35	4290a6d7
+o	4562e688	424474f4
+;
++	1
+T	str=4423e000
+o	4563363c	424741c1
+;
++	1
+T	str=4423d99a
+o	4563870f	424a0e8e
+;
++	1
+T	str=4423d333
+x	1	36	42915780
+o	4563d900	424cdb5b
+;
++	1
+T	str=4423cccd
+o	45642c10	424fa828
+;
++	1
+T	str=4423c666
+o	4564803f	425274f5
+;
++	1
+T	str=4423c000
+o	4564d58d	425541c2
+;
++	1
+T	str=4423b99a
+x	3	36	42922708
+o	45652bf9	42580e8f
+;
++	1
+T	str=4423b333
+F
+x	4	41	4292621b
+o	45658384	425adb5c
+;
++	1
+T	str=4423accd
+o	4565dc2d	425da829
+;
++	1
+T	str=4423a666
+x	6	36	4292c63b
+x	7	41	4292cb85
+o	456635f6	426074f6
+;
++	1
+T	str=4423a000
+o	456690dd	426341c3
+;
++	1
+T	str=4423999a
+o	4566ece3	42660e90
+;
++	1
+T	str=44239333
+x	0	37	429360e3
+o	45674a07	4268db5d
+;
++	1
+T	str=44238ccd
+o	4567a84b	426ba82a
+;
++	1
+T	str=44238666
+o	456807ad	426e74f7
+;
++	1
+T	str=44238000
+x	2	36	4293eb35
+o	4568682d	427141c4
+;
++	1
+T	str=4423799a
+x	5	37	42942669
+o	4568c9cd	42740e91
+;
++	1
+T	str=44237333
+F
+o	45692c8b	4276db5e
+;
++	1
+T	str=44236ccd
+o	45699068	4279a82b
+;
++	1
+T	str=44236666
+o	4569f563	427c74f8
+;
++	1
+T	str=44236000
+o	456a5b7e	427f41c5
+;
++	1
+T	str=4423599a
+x	1	37	429529e8
+o	456ac2b7	42810749
+;
++	1
+T	str=44235333
+o	456b2b0e	42826daf
+;
++	1
+T	str=44234ccd
+x	4	42	42958e94
+o	456b9485	4283d415
+;
++	1
+T	str=44234666
+o	456bff1a	42853a7b
+;
++	1
+T	str=44234000
+x	7	42	4295ffb3
+o	456c6ace	4286a0e1
+;
++	1
+T	str=4423399a
+x	3	37	42960310
+o	456cd7a1	42880747
+;
++	1
+T	str=44233333
+F
+o	456d4592	42896dad
+;
++	1
+T	str=44232ccd
+x	0	38	42968156
+o	456db4a2	428ad413
+;
++	1
+T	str=44232666
+x	6	37	4296a2ed
+o	456e24d1	428c3a79
+;
++	1
+T	str=44232000
+o	456e961e	428da0df
+;
++	1
+T	str=4423199a
+o	456f088a	428f0745
+;
++	1
+T	str=44231333
+x	5	38	42974608
+o	456f7c15	42906dab
+;
++	1
+T	str=44230ccd
+o	456ff0bf	4291d411
+;
++	1
+T	str=44230666
+o	45706687	42933a77
+;
++	1
+T	str=44230000
+x	2	37	4297ce67
+o	4570dd6e	4294a0dd
+;
++	1
+T	str=4422f99a
+o	45715574	42960743
+;
++	1
+T	str=4422f333
+x	1	38	429849e1
+o	4571ce99	42976da9
+;
++	1
+T	str=4422eccd
+F
+o	457248dc	4298d40f
+;
++	1
+T	str=4422e666
+o	4572c3fa	4299e5f0
+;
++	1
+T	str=4422e000
+x	4	43	4298f1a1
+o	45733f19	4299e5f0
+;
++	1
+T	str=4422d99a
+x	3	38	42992749
+o	4573ba37	4299e5f0
+;
++	1
+T	str=4422d333
+x	0	39	4299359b
+x	7	43	42996272
+o	45743555	4299e5f0
+;
++	1
+T	str=4422cccd
+o	4574b074	4299e5ed
+;
++	1
+T	str=4422c666
+x	6	38	4299c795
+o	45752b92	4299e5e8
+;
++	1
+T	str=4422c000
+x	5	39	4299f9a9
+o	4575a6b0	4299e5df
+;
++	1
+T	str=4422b99a
+o	457621cf	4299e5ce
+;
++	1
+T	str=4422b333
+o	45769ced	4299e5ae
+;
++	1
+T	str=4422accd
+F
+o	4577180b	4299e574
+;
++	1
+T	str=4422a666
+o	45779328	4299e50e
+;
++	1
+T	str=4422a000
+x	1	39	429afdc6
+x	2	38	429af60f
+o	45780e45	4299e459
+;
++	1
+T	str=4422999a
+o	45788962	4299e323
+;
++	1
+T	str=44229333
+o	4579047c	4299e118
+;
++	1
+T	str=44228ccd
+o	45797f94	4299ddb9
+;
++	1
+T	str=44228666
+o	4579faa7	4299d843
+;
++	1
+T	str=44228000
+x	0	40	429bcf07
+x	3	39	429bdec5
+x	4	44	429bce73
+o	457a75b4	4299cf9a
+;
++	1
+T	str=4422799a
+o	457af0b5	4299c21d
+;
++	1
+T	str=44227333
+x	7	44	429c3ef9
+o	457b6ba7	4299ad8c
+;
++	1
+T	str=44226ccd
+F
+x	5	40	429c9225
+x	6	39	429c7f51
+o	457be67f	42998ed2
+;
++	1
+T	str=44226666
+o	457c6134	429961dd
+;
++	1
+T	str=44226000
+o	457cdbb5	42992170
+;
++	1
+T	str=4422599a
+o	457d55ee	4298c718
+;
++	1
+T	str=44225333
+o	457dcfc4	42984b26
+;
++	1
+T	str=44224ccd
+x	1	40	429d96a1
+o	457e4914	4297a4e1
+;
++	1
+T	str=44224666
+x	2	39	429db06f
+o	457ec1b7	4296caf0
+;
++	1
+T	str=44224000
+o	457f397a	4295b3f1
+;
++	1
+T	str=4422399a
+o	457fb026	4294576b
+;
++	1
+T	str=44223333
+x	4	45	429e642e
+o	458012bf	4292aec8
+;
++	1
+T	str=44222ccd
+F
+x	0	41	429e721f
+x	3	40	429e7db5
+o	45804ca2	4290b67b
+;
++	1
+T	str=44222666
+o	4580859b	428e6ee5
+;
++	1
+T	str=44222000
+x	7	45	429ed480
+o	4580bd8d	428bdd24
+;
++	1
+T	str=4422199a
+x	6	40	429f1e96
+o	4580f461	42891057
+;
++	1
+T	str=44221333
+x	5	41	429f343b
+o	45812a15	4286438a
+;
++	1
+T	str=44220ccd
+o	45815eab	428376bd
+;
++	1
+T	str=44220666
+o	45819222	4280a9f0
+;
++	1
+T	str=44220000
+o	4581c47b	427bba46
+;
++	1
+T	str=4421f99a
+o	4581f5b4	427620ac
+;
++	1
+T	str=4421f333
+x	1	41	42a0391f
+x	2	40	42a053fb
+o	458225cf	42708712
+;
++	1
+T	str=4421eccd
+F
+o	458254cc	426aed78
+;
++	1
+T	str=4421e666
+o	458282a9	426553de
+;
++	1
+T	str=4421e000
+p	3	l=1
+x	4	0	42a0f5bd
+o	4582af68	425fba44
+;
++	1
+T	str=4421d99a
+x	3	41	42a1266b
+o	4582db6b	425c0d72
+;
++	1
+T	str=4421d333
+p	6	l=1
+x	7	0	42a165d7
+o	458306f6	4259b5d3
+;
++	1
+T	str=4421cccd
+o	45833232	42583024
+;
++	1
+T	str=4421c666
+x	0	42	42a1aa00
+x	6	41	42a1c79a
+o	45835d4c	4257801d
+;
++	1
+T	str=4421c000
+o	4583886d	4257a699
+;
++	1
+T	str=4421b99a
+o	4583b3c1	4258a1eb
+;
++	1
+T	str=4421b333
+o	4583df71	425a6de4
+;
++	1
+T	str=4421accd
+F
+d	4	ll=1
+x	5	42	42a26bc8
+E	lap	1
+F
+d	4	la=1	bl=428e6666
+d	7	la=1	bl=428d3333
+o	45840ba5	425d03a5
+;
++	1
+T	str=4421a666
+o	45843868	425fd072
+;
++	1
+T	str=4421a000
+o	458465ba	42629d3f
+;
++	1
+T	str=4421999a
+x	2	41	42a30152
+o	4584939c	42656a0c
+;
++	1
+T	str=44219333
+o	4584c20e	426836d9
+;
++	1
+T	str=44218ccd
+x	1	42	42a3702a
+x	4	1	42a38905
+o	4584f10f	426b03a6
+;
++	1
+T	str=44218666
+o	4585209f	426dd073
+;
++	1
+T	str=44218000
+x	7	1	42a3f5a3
+o	458550be	42709d40
+;
++	1
+T	str=4421799a
+o	4585816d	42736a0d
+;
++	1
+T	str=44217333
+x	3	42	42a46615
+o	4585b2ab	427636da
+;
++	1
+T	str=44216ccd
+F
+o	4585e479	427903a7
+;
++	1
+T	str=44216666
+o	458616d6	427bd074
+;
++	1
+T	str=44216000
+o	458649c2	427e9d41
+;
++	1
+T	str=4421599a
+x	0	43	42a5161f
+x	6	42	42a507cf
+o	45867d3d	4280b507
+;
++	1
+T	str=44215333
+o	4586b148	42821b6d
+;
++	1
+T	str=44214ccd
+o	4586e5e3	428381d3
+;
++	1
+T	str=44214666
+o	45871b0c	4284e839
+;
++	1
+T	str=44214000
+x	5	43	42a5d6b2
+o	458750c5	42864e9f
+;
++	1
+T	str=4421399a
+x	4	2	42a61c63
+o	4587870e	4287b505
+;
++	1
+T	str=44213333
+x	2	42	42a64798
+o	4587bde6	42891b6b
+;
++	1
+T	str=44212ccd
+F
+x	7	2	42a6857f
+o	4587f54d	428a81d1
+;
++	1
+T	str=44212666
+o	45882d43	428be837
+;
++	1
+T	str=44212000
+x	1	43	42a6db90
+o	458865c9	428d4e9d
+;
++	1
+T	str=4421199a
+o	45889ede	428eb503
+;
++	1
+T	str=44211333
+o	4588d883	42901b69
+;
++	1
+T	str=44210ccd
+o	458912b7	429181cf
+;
++	1
+T	str=44210666
+o	45894d7a	4292e835
+;
++	1
+T	str=44210000
+x	0	44	42a7f868
+x	3	43	42a7d882
+o	458988cd	42944e9b
+;
++	1
+T	str=4420f99a
+o	4589c4af	4295b501
+;
++	1
+T	str=4420f333
+o	458a0120	42971b67
+;
++	1
+T	str=4420eccd
+F
+x	6	43	42a87ab9
+o	458a3e21	429881cd
+;
++	1
+T	str=4420e666
+x	5	44	42a8b826
+o	458a7bae	4299e137
+;
++	1
+T	str=4420e000
+x	4	3	42a8d4ed
+o	458ab93c	4299e335
+;
++	1
+T	str=4420d99a
+o	458af6cb	4299e464
+;
++	1
+T	str=4420d333
+x	7	3	42a93a0c
+o	458b345a	4299e514
+;
++	1
+T	str=4420cccd
+o	458b71e8	4299e578
+;
++	1
+T	str=4420c666
+x	1	44	42a9bd5b
+x	2	43	42a9bf93
+o	458baf78	4299e5b0
+;
++	1
+T	str=4420c000
+o	458bed07	4299e5cf
+;
++	1
+T	str=4420b99a
+o	458c2a96	4299e5e0
+;
++	1
+T	str=4420b333
+o	458c6825	4299e5e9
+;
++	1
+T	str=4420accd
+F
+x	0	45	42aa94dc
+o	458ca5b4	4299e5ed
+;
++	1
+T	str=4420a666
+x	3	44	42aabe7a
+o	458ce343	4299e5f0
+;
++	1
+T	str=4420a000
+o	458d20d3	4299e5f0
+;
++	1
+T	str=4420999a
+o	458d5e62	4299e5f0
+;
++	1
+T	str=44209333
+x	5	45	42ab53d1
+x	6	44	42ab6110
+o	458d9bf1	4299e5f1
+;
++	1
+T	str=44208ccd
+o	458dd980	4299e5f1
+;
++	1
+T	str=44208666
+o	458e170f	4299e5f1
+;
++	1
+T	str=44208000
+o	458e549e	4299e5f1
+;
++	1
+T	str=4420799a
+o	458e922e	4299e5f1
+;
++	1
+T	str=44207333
+x	1	45	42ac5957
+o	458ecfbd	4299e5f1
+;
++	1
+T	str=44206ccd
+F
+o	458f0d4c	4299e5f1
+;
++	1
+T	str=44206666
+x	2	44	42aca8e5
+x	4	4	42ac9f29
+o	458f4adb	4299e5f1
+;
++	1
+T	str=44206000
+x	7	4	42acf9ac
+o	458f886a	4299e5f1
+;
++	1
+T	cl=2	lc=1	str=4420599a
+p	7	l=1
+PL	4296999a	1
+x	0	0	42ad2e3b
+o	3f3f2ef4	4299e5f1
+;
++	1
+T	str=44205333
+x	3	45	42ad5fd5
+o	4106d406	4299995c
+;
++	1
+T	str=44204ccd
+o	4180da8e	4299995c
+;
++	1
+T	str=44204666
+o	41be4b19	4299995c
+;
++	1
+T	str=44204000
+p	4	l=1
+x	5	0	42adec42
+o	41fbbba4	4299995c
+;
++	1
+T	str=4420399a
+x	6	45	42ae02b6
+o	421c9618	4299995c
+;
++	1
+T	str=44203333
+o	423b4e5d	4299995c
+;
++	1
+T	str=44202ccd
+F
+d	0	la=1	bl=4296999a
+d	5	la=1	bl=42986666
+o	425a06a3	4299995c
+;
++	1
+T	str=44202666
+o	4278bee9	4299995c
+;
++	1
+T	str=44202000
+p	0	l=1
+x	1	0	42aef226
+o	428bbb97	4299995c
+;
++	1
+T	str=4420199a
+o	429b17ba	4299995c
+;
++	1
+T	str=44201333
+x	2	45	42af4e66
+o	42aa73dd	4299995c
+;
++	1
+T	str=44200ccd
+o	42b9d000	4299995c
+;
++	1
+T	str=44200666
+x	0	1	42afc8e5
+o	42c92c22	4299995c
+;
++	1
+T	str=44200000
+p	2	l=1
+x	3	0	42affeba
+o	42d88845	4299995c
+;
++	1
+T	str=441ff99a
+o	42e7e468	4299995b
+;
++	1
+T	str=441ff333
+o	42f7408b	4299995b
+;
++	1
+T	str=441feccd
+F
+d	1	la=1	bl=42976666
+d	3	la=1	bl=42976666
+x	4	5	42b06ccb
+x	5	1	42b08345
+o	43034e57	42999959
+;
++	1
+T	str=441fe666
+p	5	l=1
+x	6	0	42b0a1f0
+x	7	5	42b0bce3
+o	430afc67	42999952
+;
++	1
+T	str=441fe000
+o	4312aa78	42999942
+;
++	1
+T	str=441fd99a
+o	431a5886	4299991c
+;
++	1
+T	str=441fd333
+o	43220690	429998c6
+;
++	1
+T	str=441fcccd
+x	1	1	42b18cc4
+o	4329b490	42999807
+;
++	1
+T	str=441fc666
+o	4331627c	42999671
+;
++	1
+T	str=441fc000
+p	1	l=1
+x	2	0	42b1f1e7
+o	4339103e	42999329
+;
++	1
+T	str=441fb99a
+o	4340bdac	42998c9e
+;
++	1
+T	str=441fb333
+x	0	2	42b263a0
+o	43486a7a	42998007
+;
++	1
+T	str=441faccd
+F
+d	2	la=1	bl=4297cccd
+d	6	la=1	bl=4297999a
+o	4350161b	429968a3
+;
++	1
+T	str=441fa666
+x	3	1	42b29f72
+o	4357bfa4	42993eb1
+;
++	1
+T	str=441fa000
+o	435f658d	4298f629
+;
++	1
+T	str=441f999a
+x	5	2	42b31a4e
+o	4367056a	42987d4f
+;
++	1
+T	str=441f9333
+x	6	1	42b341a8
+o	436e9b97	4297bb85
+;
++	1
+T	str=441f8ccd
+x	4	6	42b384a8
+o	437622d6	429690e3
+;
++	1
+T	str=441f8666
+o	437d9402	4294d771
+;
++	1
+T	str=441f8000
+x	7	6	42b3cf40
+o	438272f9	429266c0
+;
++	1
+T	str=441f799a
+x	1	2	42b4277c
+o	43860a05	428f99f3
+;
++	1
+T	str=441f7333
+o	43898f26	428ccd26
+;
++	1
+T	str=441f6ccd
+F
+x	2	1	42b4943c
+o	438d025c	428a0059
+;
++	1
+T	str=441f6666
+o	439063a6	4287338c
+;
++	1
+T	str=441f6000
+o	4393b304	428466bf
+;
++	1
+T	str=441f599a
+x	0	3	42b5245b
+o	4396f077	428199f2
+;
++	1
+T	str=441f5333
+x	3	2	42b5403b
+o	439a1bfe	427d9a4a
+;
++	1
+T	str=441f4ccd
+o	439d359a	427800b0
+;
++	1
+T	str=441f4666
+o	43a03d4a	42726716
+;
++	1
+T	str=441f4000
+x	5	3	42b5d705
+x	6	2	42b5e17a
+o	43a3330f	426ccd7c
+;
++	1
+T	str=441f399a
+x	4	7	42b6331a
+o	43a616e8	426733e2
+;
++	1
+T	str=441f3333
+o	43a8e8d6	42619a48
+;
++	1
+T	str=441f2ccd
+F
+x	7	7	42b67ac2
+o	43aba8d8	425c00ae
+;
++	1
+T	str=441f2666
+o	43ae56ef	42566714
+;
++	1
+T	str=441f2000
+x	1	3	42b6e847
+o	43b0f31a	4250cd7a
+;
++	1
+T	str=441f199a
+o	43b37d59	424b33e0
+;
++	1
+T	str=441f1333
+x	2	2	42b7369a
+o	43b5f5ae	42459a46
+;
++	1
+T	str=441f0ccd
+o	43b85c16	424000ac
+;
++	1
+T	str=441f0666
+o	43bab093	423a6712
+;
++	1
+T	str=441f0000
+o	43bcf325	4234cd78
+;
++	1
+T	str=441ef99a
+x	3	3	42b807e4
+o	43bf23cb	422f33de
+;
++	1
+T	str=441ef333
+o	43c14285	42299a44
+;
++	1
+T	str=441eeccd
+F
+o	43c36a35	422c6711
+;
++	1
+T	str=441ee666
+x	4	8	42b8cba5
+x	6	3	42b8a835
+o	43c59adb	422f33de
+;
++	1
+T	str=441ee000
+o	43c7d477	423200ab
+;
++	1
+T	str=441ed99a
+x	0	4	42b903da
+x	7	8	42b91716
+o	43ca1708	4234cd78
+;
++	1
+T	str=441ed333
+o	43cc6290	42379a45
+;
++	1
+T	str=441ecccd
+o	43ceb70d	423a6712
+;
++	1
+T	str=441ec666
+x	5	4	42b9aca4
+o	43d11480	423d33df
+;
++	1
+T	str=441ec000
+x	2	3	42b9ffe3
+o	43d37ae8	424000ac
+;
++	1
+T	str=441eb99a
+o	43d5ea46	4242cd79
+;
++	1
+T	str=441eb333
+o	43d8629a	42459a46
+;
++	1
+T	str=441eaccd
+F
+o	43dae3e4	42486713
+;
++	1
+T	str=441ea666
+x	1	4	42bac974
+o	43dd6e24	424b33e0
+;
++	1
+T	str=441ea000
+o	43e00159	424e00ad
+;
++	1
+T	str=441e999a
+o	43e29d84	4250cd7a
+;
++	1
+T	str=441e9333
+o	43e542a5	42539a47
+;
++	1
+T	str=441e8ccd
+o	43e7f0bc	42566714
+;
++	1
+T	str=441e8666
+o	43eaa7c8	425933e1
+;
++	1
+T	str=441e8000
+x	3	4	42bbfb12
+x	4	9	42bbea8f
+o	43ed67cb	425c00ae
+;
++	1
+T	str=441e799a
+o	43f030c2	425ecd7b
+;
++	1
+T	str=441e7333
+x	7	9	42bc55ee
+o	43f302b0	42619a48
+;
++	1
+T	str=441e6ccd
+F
+o	43f5dd94	42646715
+;
++	1
+T	str=441e6666
+x	6	4	42bc9a39
+o	43f8c16d	426733e2
+;
++	1
+T	str=441e6000
+x	0	5	42bce295
+o	43fbae3c	426a00af
+;
++	1
+T	str=441e599a
+o	43fea401	426ccd7c
+;
++	1
+T	str=441e5333
+o	4400d15e	426f9a49
+;
++	1
+T	str=441e4ccd
+x	5	5	42bd8583
+o	44025536	42726716
+;
++	1
+T	str=441e4666
+o	4403dd89	427533e3
+;
++	1
+T	str=441e4000
+x	2	4	42bdf631
+o	44056a57	427800b0
+;
++	1
+T	str=441e399a
+o	4406fb9f	427acd7d
+;
++	1
+T	str=441e3333
+o	44089163	427d9a4a
+;
++	1
+T	str=441e2ccd
+F
+o	440a2ba2	4280338b
+;
++	1
+T	str=441e2666
+x	1	5	42beae30
+o	440bca5b	428199f1
+;
++	1
+T	str=441e2000
+o	440d6d8f	42830057
+;
++	1
+T	str=441e199a
+o	440f153e	428466bd
+;
++	1
+T	str=441e1333
+o	4410c168	4285cd23
+;
++	1
+T	str=441e0ccd
+x	4	10	42bf8084
+o	4412720d	42873389
+;
++	1
+T	str=441e0666
+o	4414272d	428899ef
+;
++	1
+T	str=441e0000
+x	3	5	42bfeb73
+x	7	10	42bfea44
+o	4415e0c8	428a0055
+;
++	1
+T	str=441df99a
+x	0	6	42c00395
+o	44179edd	428b66bb
+;
++	1
+T	str=441df333
+o	4419616e	428ccd21
+;
++	1
+T	str=441deccd
+F
+x	6	5	42c08cab
+o	441b2879	428e3387
+;
++	1
+T	str=441de666
+x	5	6	42c0a360
+o	441cf3ff	428f99ed
+;
++	1
+T	str=441de000
+o	441ec400	42910053
+;
++	1
+T	str=441dd99a
+o	4420987c	429266b9
+;
++	1
+T	str=441dd333
+o	44227173	4293cd1f
+;
++	1
+T	str=441dcccd
+o	44244ee5	42953385
+;
++	1
+T	str=441dc666
+o	442630d1	429699eb
+;
++	1
+T	str=441dc000
+x	1	6	42c1d24f
+x	2	5	42c1e560
+o	44281739	42980051
+;
++	1
+T	str=441db99a
+o	442a021b	429966b7
+;
++	1
+T	str=441db333
+o	442bed9d	429998a7
+;
++	1
+T	str=441daccd
+F
+x	4	11	42c27c0c
+o	442dd91d	429997f7
+;
++	1
+T	str=441da666
+x	0	7	42c2b852
+o	442fc499	429996ae
+;
++	1
+T	str=441da000
+x	7	11	42c2e360
+o	4431b00d	42999454
+;
++	1
+T	str=441d999a
+x	3	6	42c31589
+o	44339b74	42999026
+;
++	1
+T	str=441d9333
+x	5	7	42c355be
+o	443586c3	429988e4
+;
++	1
+T	str=441d8ccd
+o	443771ec	42997c9e
+;
++	1
+T	str=441d8666
+x	6	6	42c3b7cf
+o	44395cd3	42996865
+;
++	1
+T	str=441d8000
+o	443b4753	429947f3
+;
++	1
+T	str=441d799a
+o	443d3131	42991545
+;
++	1
+T	str=441d7333
+o	443f1a18	4298c83d
+;
++	1
+T	str=441d6ccd
+F
+x	1	7	42c488b6
+o	44410193	42985660
+;
++	1
+T	str=441d6666
+o	4442e702	4297b2d3
+;
++	1
+T	str=441d6000
+o	4444c998	4296ceba
+;
++	1
+T	str=441d599a
+x	2	6	42c50eda
+x	4	12	42c51d0b
+o	4446a852	42959a29
+;
++	1
+T	str=441d5333
+x	0	8	42c55859
+o	444881fe	429405ab
+;
++	1
+T	str=441d4ccd
+x	7	12	42c581df
+o	444a553f	42920464
+;
++	1
+T	str=441d4666
+o	444c20a0	428f8e78
+;
++	1
+T	str=441d4000
+x	3	7	42c5d069
+x	5	8	42c5f257
+o	444de30c	428cc1ab
+;
++	1
+T	str=441d399a
+o	444f9c82	4289f4de
+;
++	1
+T	str=441d3333
+o	44514d02	42872811
+;
++	1
+T	str=441d2ccd
+F
+x	6	7	42c672f7
+o	4452f48d	42845b44
+;
++	1
+T	str=441d2666
+o	44549322	42818e77
+;
++	1
+T	str=441d2000
+o	445628c0	427d8354
+;
++	1
+T	str=441d199a
+x	1	8	42c728b6
+o	4457b56a	4277e9ba
+;
++	1
+T	str=441d1333
+o	4459391d	42725020
+;
++	1
+T	str=441d0ccd
+o	445ab3db	426cb686
+;
++	1
+T	str=441d0666
+x	2	7	42c7c9be
+x	4	13	42c7b05a
+o	445c25a3	42671cec
+;
++	1
+T	str=441d0000
+o	445d8e75	42618352
+;
++	1
+T	str=441cf99a
+x	7	13	42c811ab
+o	445eee51	425be9b8
+;
++	1
+T	str=441cf333
+o	44604538	4256501e
+;
++	1
+T	str=441ceccd
+F
+x	0	9	42c8830a
+x	3	8	42c8768e
+o	44619328	4250b684
+;
++	1
+T	str=441ce666
+o	4462d823	424b1cea
+;
++	1
+T	str=441ce000
+o	44641986	4248ddca
+;
++	1
+T	str=441cd99a
+x	5	9	42c928b8
+x	6	8	42c91825
+o	44655e53	424affea
+;
++	1
+T	str=441cd333
+o	4466a79b	424dccb7
+;
++	1
+T	str=441ccccd
+o	4467f55d	42509984
+;
++	1
+T	str=441cc666
+o	4469479a	42536651
+;
++	1
+T	str=441cc000
+o	446a9e52	4256331e
+;
++	1
+T	str=441cb99a
+o	446bf986	4258ffeb
+;
++	1
+T	str=441cb333
+x	1	9	42ca536f
+x	4	14	42ca4436
+o	446d5933	425bccb8
+;
++	1
+T	str=441caccd
+F
+x	2	8	42ca7179
+o	446ebd5c	425e9985
+;
++	1
+T	str=441ca666
+x	7	14	42caa39b
+o	44702600	42616652
+;
++	1
+T	str=441ca000
+o	4471931f	4264331f
+;
++	1
+T	str=441c999a
+o	447304b8	4266ffec
+;
++	1
+T	str=441c9333
+o	44747acc	4269ccb9
+;
++	1
+T	str=441c8ccd
+o	4475f55c	426c9986
+;
++	1
+T	str=441c8666
+x	3	9	42cbab03
+o	44777466	426f6653
+;
++	1
+T	str=441c8000
+o	4478f7eb	42723320
+;
++	1
+T	str=441c799a
+x	0	10	42cc227e
+o	447a7feb	4274ffed
+;
++	1
+T	str=441c7333
+x	6	9	42cc4b08
+o	447c0c65	4277ccba
+;
++	1
+T	str=441c6ccd
+F
+o	447d9d5b	427a9987
+;
++	1
+T	str=441c6666
+x	5	10	42ccc53b
+o	447f32cc	427d6654
+;
++	1
+T	str=441c6000
+o	4480665c	42801990
+;
++	1
+T	str=441c599a
+x	4	15	42cd3106
+o	4481358f	42817ff6
+;
++	1
+T	str=441c5333
+o	448206ff	4282e65c
+;
++	1
+T	str=441c4ccd
+o	4482daad	42844cc2
+;
++	1
+T	str=441c4666
+x	2	9	42cda88a
+x	7	15	42cdb28b
+o	4483b099	4285b328
+;
++	1
+T	str=441c4000
+x	1	10	42cdf2de
+o	448488c2	4287198e
+;
++	1
+T	str=441c399a
+o	44856328	42887ff4
+;
++	1
+T	str=441c3333
+o	44863fcc	4289e65a
+;
++	1
+T	str=441c2ccd
+F
+o	44871ead	428b4cc0
+;
++	1
+T	str=441c2666
+o	4487ffcc	428cb326
+;
++	1
+T	str=441c2000
+o	4488e328	428e198c
+;
++	1
+T	str=441c199a
+x	0	11	42cf22fa
+o	4489c8c1	428f7ff2
+;
++	1
+T	str=441c1333
+x	3	10	42cf5271
+o	448ab098	4290e658
+;
++	1
+T	str=441c0ccd
+o	448b9aac	42924cbe
+;
++	1
+T	str=441c0666
+x	5	11	42cfc315
+o	448c86fe	4293b324
+;
++	1
+T	str=441c0000
+x	6	10	42cff119
+o	448d758e	4295198a
+;
++	1
+T	str=441bf99a
+o	448e665a	42967ff0
+;
++	1
+T	str=441bf333
+o	448f5964	4297e656
+;
++	1
+T	str=441beccd
+F
+o	44904eac	42994cbc
+;
++	1
+T	str=441be666
+o	4491446e	42999956
+;
++	1
+T	str=441be000
+x	1	11	42d0f34f
+x	4	16	42d0e76d
+o	44923a30	4299995a
+;
++	1
+T	str=441bd99a
+o	44932ff2	4299995b
+;
++	1
+T	str=441bd333
+x	2	10	42d151f6
+o	449425b5	4299995b
+;
++	1
+T	str=441bcccd
+o	44951b77	4299995c
+;
++	1
+T	str=441bc666
+x	0	12	42d1c936
+x	7	16	42d19b2c
+o	44961139	4299995c
+;
++	1
+T	str=441bc000
+o	449706fb	4299995c
+;
++	1
+T	str=441bb99a
+o	4497fcbd	4299995c
+;
++	1
+T	str=441bb333
+x	3	11	42d256fe
+o	4498f27f	4299995c
+;
++	1
+T	str=441baccd
+F
+x	5	12	42d26697
+o	4499e842	4299995c
+;
++	1
+T	str=441ba666
+o	449ade04	4299995c
+;
++	1
+T	str=441ba000
+x	6	11	42d2f4fe
+o	449bd3c6	4299995c
+;
++	1
+T	str=441b999a
+o	449cc988	4299995c
+;
++	1
+T	str=441b9333
+o	449dbf4a	4299995c
+;
++	1
+T	str=441b8ccd
+x	1	12	42d39987
+o	449eb50c	4299995c
+;
++	1
+T	str=441b8666
+o	449faacf	4299995c
+;
++	1
+T	str=441b8000
+o	44a0a091	4299995c
+;
++	1
+T	str=441b799a
+x	4	17	42d40b87
+o	44a19653	4299995c
+;
++	1
+T	str=441b7333
+x	0	13	42d463e2
+x	2	11	42d45790
+o	44a28c15	4299995c
+;
++	1
+T	str=441b6ccd
+F
+o	44a381d7	4299995b
+;
++	1
+T	str=441b6666
+o	44a4779a	4299995b
+;
++	1
+T	str=441b6000
+x	5	13	42d4fd8f
+x	7	17	42d4d6e7
+o	44a56d5c	42999956
+;
++	1
+T	str=441b599a
+x	3	12	42d501b7
+o	44a6631e	42999948
+;
++	1
+T	str=441b5333
+o	44a758e0	4299991f
+;
++	1
+T	str=441b4ccd
+o	44a84ea1	429998b3
+;
++	1
+T	str=441b4666
+x	6	12	42d59ef5
+o	44a94460	429997a0
+;
++	1
+T	str=441b4000
+o	44aa3a1b	42999502
+;
++	1
+T	str=441b399a
+o	44ab2fcd	42998ef1
+;
++	1
+T	str=441b3333
+x	1	13	42d6342e
+o	44ac2569	42998195
+;
++	1
+T	str=441b2ccd
+F
+o	44ad1ad8	42996599
+;
++	1
+T	str=441b2666
+x	4	18	42d6c0c2
+o	44ae0fef	42992ded
+;
++	1
+T	str=441b2000
+x	0	14	42d6ff16
+o	44af045d	4298c4d9
+;
++	1
+T	str=441b199a
+x	2	12	42d7037c
+o	44aff79e	429808e9
+;
++	1
+T	str=441b1333
+o	44b0e8e3	4296cb23
+;
++	1
+T	str=441b0ccd
+x	5	14	42d79511
+o	44b1d6fe	4294d08d
+;
++	1
+T	str=441b0666
+x	3	13	42d7a270
+x	7	18	42d79a9e
+o	44b2c09d	429203c0
+;
++	1
+T	str=441b0000
+o	44b3a5c2	428f36f3
+;
++	1
+T	str=441af99a
+o	44b4866c	428c6a26
+;
++	1
+T	str=441af333
+x	6	13	42d83eb5
+o	44b5629b	42899d59
+;
++	1
+T	str=441aeccd
+F
+o	44b63a4f	4286d08c
+;
++	1
+T	str=441ae666
+o	44b70d88	428403bf
+;
++	1
+T	str=441ae000
+x	1	14	42d8cf60
+o	44b7dc46	428136f2
+;
++	1
+T	str=441ad99a
+o	44b8a68a	427cd44a
+;
++	1
+T	str=441ad333
+x	4	19	42d95410
+o	44b96c52	42773ab0
+;
++	1
+T	str=441acccd
+o	44ba2da0	4271a116
+;
++	1
+T	str=441ac666
+x	2	13	42d9a5ca
+o	44baea73	426c077c
+;
++	1
+T	str=441ac000
+x	0	15	42d9f656
+o	44bba2cb	42666de2
+;
++	1
+T	str=441ab99a
+x	7	19	42da2ac3
+o	44bc56a8	4260d448
+;
++	1
+T	str=441ab333
+x	3	14	42da43b9
+o	44bd060a	425b3aae
+;
++	1
+T	str=441aaccd
+F
+x	5	15	42da9446
+o	44bdb0f1	4255a114
+;
++	1
+T	str=441aa666
+o	44be575d	4250077a
+;
++	1
+T	str=441aa000
+x	6	14	42dadf07
+o	44bef94f	424a6de0
+;
++	1
+T	str=441a999a
+o	44bf96c6	4244d446
+;
++	1
+T	str=441a9333
+o	44c0346e	42451232
+;
++	1
+T	str=441a8ccd
+o	44c0d453	4247deff
+;
++	1
+T	str=441a8666
+x	1	15	42dbc6b7
+o	44c17676	424aabcc
+;
++	1
+T	str=441a8000
+x	4	20	42dbe75f
+o	44c21ad7	424d7899
+;
++	1
+T	str=441a799a
+o	44c2c175	42504566
+;
++	1
+T	str=441a7333
+x	2	14	42dc48a9
+o	44c36a50	42531233
+;
++	1
+T	str=441a6ccd
+F
+o	44c41569	4255df00
+;
++	1
+T	str=441a6666
+x	7	20	42dcba8f
+o	44c4c2bf	4258abcd
+;
++	1
+T	str=441a6000
+o	44c57253	425b789a
+;
++	1
+T	str=441a599a
+o	44c62424	425e4567
+;
++	1
+T	str=441a5333
+x	3	15	42dd436a
+o	44c6d833	42611234
+;
++	1
+T	str=441a4ccd
+o	44c78e7f	4263df01
+;
++	1
+T	str=441a4666
+x	0	16	42ddb918
+o	44c84708	4266abce
+;
++	1
+T	str=441a4000
+x	6	15	42dddd4f
+o	44c901cf	4269789b
+;
++	1
+T	str=441a399a
+o	44c9bed3	426c4568
+;
++	1
+T	str=441a3333
+x	5	16	42de6049
+o	44ca7e15	426f1235
+;
++	1
+T	str=441a2ccd
+F
+x	4	21	42de7adb
+o	44cb3f94	4271df02
+;
++	1
+T	str=441a2666
+o	44cc0351	4274abcf
+;
++	1
+T	str=441a2000
+o	44ccc94b	4277789c
+;
++	1
+T	str=441a199a
+o	44cd9182	427a4569
+;
++	1
+T	str=441a1333
+x	2	15	42df4a83
+x	7	21	42df4a88
+o	44ce5bf7	427d1236
+;
++	1
+T	str=441a0ccd
+x	1	16	42df8bde
+o	44cf28aa	427fdf03
+;
++	1
+T	str=441a0666
+o	44cff79a	428155e8
+;
++	1
+T	str=441a0000
+o	44d0c8c7	4282bc4e
+;
++	1
+T	str=4419f99a
+o	44d19c32	428422b4
+;
++	1
+T	str=4419f333
+o	44d271da	4285891a
+;
++	1
+T	str=4419eccd
+F
+o	44d349bf	4286ef80
+;
++	1
+T	str=4419e666
+o	44d423e2	428855e6
+;
++	1
+T	str=4419e000
+x	0	17	42e0e234
+o	44d50043	4289bc4c
+;
++	1
+T	str=4419d99a
+x	3	16	42e1194f
+x	4	22	42e11c19
+o	44d5dee1	428b22b2
+;
++	1
+T	str=4419d333
+o	44d6bfbc	428c8918
+;
++	1
+T	str=4419cccd
+x	5	17	42e18c43
+o	44d7a2d5	428def7e
+;
++	1
+T	str=4419c666
+x	6	16	42e1b09e
+o	44d8882b	428f55e4
+;
++	1
+T	str=4419c000
+x	7	22	42e1e82e
+o	44d96fbf	4290bc4a
+;
++	1
+T	str=4419b99a
+o	44da5990	429222b0
+;
++	1
+T	str=4419b333
+o	44db459f	42938916
+;
++	1
+T	str=4419accd
+F
+o	44dc33eb	4294ef7c
+;
++	1
+T	str=4419a666
+x	1	17	42e2b6f9
+o	44dd2474	429655e2
+;
++	1
+T	str=4419a000
+o	44de173b	4297bc48
+;
++	1
+T	str=4419999a
+x	2	16	42e320a1
+o	44df0c3f	429922ae
+;
++	1
+T	str=44199333
+o	44e00201	4299995c
+;
++	1
+T	str=44198ccd
+o	44e0f7c3	4299995c
+;
++	1
+T	str=44198666
+x	0	18	42e39b51
+o	44e1ed86	4299995c
+;
++	1
+T	str=44198000
+o	44e2e348	4299995c
+;
++	1
+T	str=4419799a
+o	44e3d90a	4299995c
+;
++	1
+T	str=44197333
+x	3	17	42e44e25
+x	4	23	42e43aaf
+x	5	18	42e4467d
+o	44e4cecc	4299995c
+;
++	1
+T	str=44196ccd
+F
+o	44e5c48e	4299995c
+;
++	1
+T	str=44196666
+o	44e6ba50	4299995c
+;
++	1
+T	str=44196000
+x	6	17	42e4e407
+o	44e7b013	4299995c
+;
++	1
+T	str=4419599a
+x	7	23	42e5027b
+o	44e8a5d5	4299995c
+;
++	1
+T	str=44195333
+o	44e99b97	4299995c
+;
++	1
+T	str=44194ccd
+x	1	18	42e5712f
+o	44ea9159	4299995c
+;
++	1
+T	str=44194666
+o	44eb871b	4299995c
+;
++	1
+T	str=44194000
+o	44ec7cde	4299995c
+;
++	1
+T	str=4419399a
+o	44ed72a0	4299995c
+;
++	1
+T	str=44193333
+x	0	19	42e635fc
+x	2	17	42e6547a
+o	44ee6862	4299995c
+;
++	1
+T	str=44192ccd
+F
+o	44ef5e24	4299995c
+;
++	1
+T	str=44192666
+o	44f053e6	4299995c
+;
++	1
+T	str=44192000
+x	5	19	42e6dd75
+o	44f149a8	4299995c
+;
++	1
+T	str=4419199a
+x	3	18	42e70e9f
+o	44f23f6b	4299995c
+;
++	1
+T	str=44191333
+o	44f3352d	4299995c
+;
++	1
+T	str=44190ccd
+x	4	24	42e7722e
+o	44f42aef	4299995b
+;
++	1
+T	str=44190666
+x	6	18	42e7a394
+o	44f520b1	4299995b
+;
++	1
+T	str=44190000
+o	44f61673	4299995b
+;
++	1
+T	str=4418f99a
+x	1	19	42e80bd7
+o	44f70c35	4299995a
+;
++	1
+T	str=4418f333
+x	7	24	42e835e8
+o	44f801f8	42999957
+;
++	1
+T	str=4418eccd
+F
+o	44f8f7ba	42999951
+;
++	1
+T	str=4418e666
+o	44f9ed7c	42999948
+;
++	1
+T	str=4418e000
+x	0	20	42e8d0a8
+o	44fae33e	42999938
+;
++	1
+T	str=4418d99a
+x	2	18	42e914b4
+o	44fbd8ff	4299991d
+;
++	1
+T	str=4418d333
+o	44fccec1	429998ef
+;
++	1
+T	str=4418cccd
+x	5	20	42e9746d
+o	44fdc482	429998a1
+;
++	1
+T	str=4418c666
+x	3	19	42e9af58
+o	44feba42	42999822
+;
++	1
+T	str=4418c000
+o	44ffb001	42999756
+;
++	1
+T	str=4418b99a
+o	450052df	4299960d
+;
++	1
+T	str=4418b333
+x	4	25	42ea350a
+x	6	19	42ea4355
+o	4500cdbc	42999409
+;
++	1
+T	str=4418accd
+F
+o	45014896	429990ec
+;
++	1
+T	str=4418a666
+x	1	20	42eaa67f
+o	4501c36d	42998c2d
+;
++	1
+T	str=4418a000
+x	7	25	42eaf60e
+o	45023e3e	42998511
+;
++	1
+T	str=4418999a
+o	4502b906	42997a90
+;
++	1
+T	str=44189333
+o	450333c2	42996b52
+;
++	1
+T	str=44188ccd
+x	0	21	42eb6b82
+o	4503ae6d	42995586
+;
++	1
+T	str=44188666
+x	2	19	42ebb702
+o	450428ff	429936e0
+;
++	1
+T	str=44188000
+o	4504a370	42990c7b
+;
++	1
+T	str=4418799a
+x	5	21	42ec0b93
+o	45051db2	4298d2cf
+;
++	1
+T	str=44187333
+x	3	20	42ec5010
+o	450597b7	429885ab
+;
++	1
+T	str=44186ccd
+F
+o	4506116a	42982045
+;
++	1
+T	str=44186666
+x	4	26	42ecc89e
+o	45068ab5	42979d52
+;
++	1
+T	str=44186000
+x	6	20	42ece316
+o	4507037a	4296f73a
+;
++	1
+T	str=4418599a
+o	45077b9b	4296286d
+;
++	1
+T	str=44185333
+x	1	21	42ed4155
+o	4507f2f1	42952bc1
+;
++	1
+T	str=44184ccd
+x	7	26	42ed8632
+o	45086955	4293fcf9
+;
++	1
+T	str=44184666
+o	4508de9c	42929937
+;
++	1
+T	str=44184000
+o	4509529c	4290ff8a
+;
++	1
+T	str=4418399a
+x	0	22	42ee1449
+o	4509c52a	428f3144
+;
++	1
+T	str=44183333
+x	2	20	42ee594f
+o	450a361f	428d3248
+;
++	1
+T	str=44182ccd
+F
+o	450aa559	428b0908
+;
++	1
+T	str=44182666
+x	5	22	42eeb15a
+o	450b12be	4288be55
+;
++	1
+T	str=44182000
+x	3	21	42eef0f8
+o	450b7e3c	42865cfa
+;
++	1
+T	str=4418199a
+o	450be7ca	4283f125
+;
++	1
+T	str=44181333
+x	4	27	42ef5bec
+o	450c4f69	428187cf
+;
++	1
+T	str=44180ccd
+x	6	21	42ef8306
+o	450cb528	427e5c0d
+;
++	1
+T	str=44180666
+o	450d191b	4279e092
+;
++	1
+T	str=44180000
+x	1	22	42efea18
+o	450d7b63	4275b46c
+;
++	1
+T	str=4417f99a
+x	7	27	42f015fd
+o	450ddc28	4271ec0c
+;
++	1
+T	str=4417f333
+o	450e3b99	426e98fb
+;
++	1
+T	str=4417eccd
+F
+o	450e99e9	426bc995
+;
++	1
+T	str=4417e666
+o	450ef753	42698937
+;
++	1
+T	str=4417e000
+x	2	21	42f0fbcc
+o	450f5413	4267e02f
+;
++	1
+T	str=4417d99a
+o	450fb068	4266d42a
+;
++	1
+T	str=4417d333
+x	0	23	42f13bdd
+o	45100c92	42666859
+;
++	1
+T	str=4417cccd
+o	451068d1	42669d8d
+;
++	1
+T	str=4417c666
+x	3	22	42f19fe6
+o	4510c565	42677267
+;
++	1
+T	str=4417c000
+x	4	28	42f1ef6b
+x	5	23	42f1ec78
+o	4511228d	4268e352
+;
++	1
+T	str=4417b99a
+x	6	22	42f230ef
+o	45118084	426aea82
+;
++	1
+T	str=4417b333
+o	4511df84	426d7fca
+;
++	1
+T	str=4417accd
+F
+o	45123fa3	42704c97
+;
++	1
+T	str=4417a666
+x	7	28	42f2a5f8
+o	4512a0e0	42731964
+;
++	1
+T	str=4417a000
+o	4513033c	4275e631
+;
++	1
+T	str=4417999a
+x	1	23	42f311a7
+o	451366b7	4278b2fe
+;
++	1
+T	str=44179333
+o	4513cb51	427b7fcb
+;
++	1
+T	str=44178ccd
+o	45143109	427e4c98
+;
++	1
+T	str=44178666
+x	2	22	42f3ac63
+o	451497e0	42808cb2
+;
++	1
+T	str=44178000
+o	4514ffd5	4281f318
+;
++	1
+T	str=4417799a
+o	451568ea	4283597e
+;
++	1
+T	str=44177333
+o	4515d31d	4284bfe4
+;
++	1
+T	str=44176ccd
+F
+x	0	24	42f47bd0
+o	45163e6f	4286264a
+;
++	1
+T	str=44176666	hf=6
+o	4516aadf	42878cb0
+;
++	1
+T	str=44176000
+x	3	23	42f4cee5
+x	4	29	42f4ce7c
+o	4517186f	4288f316
+;
++	1
+T	str=4417599a
+x	5	24	42f52830
+o	4517871d	428a597c
+;
++	1
+T	str=44175333
+x	6	23	42f56054
+o	4517f6e9	428bbfe2
+;
++	1
+T	str=44174ccd
+o	451867d5	428d2648
+;
++	1
+T	str=44174666
+o	4518d9df	428e8cae
+;
++	1
+T	str=44174000
+o	45194d08	428ff314
+;
++	1
+T	str=4417399a
+o	4519c14f	4291597a
+;
++	1
+T	str=44173333
+x	1	24	42f65196
+o	451a36b6	4292bfe0
+;
++	1
+T	str=44172ccd
+F
+w	7	incident
+o	451aad3b	42942646
+;
++	1
+T	str=44172666
+o	451b24de	42958cac
+;
++	1
+T	str=44172000
+x	2	23	42f6dd48
+o	451b9da1	4296f312
+;
++	1
+T	str=4417199a
+o	451c1782	42985978
+;
++	1
+T	str=44171333
+x	0	25	42f7441b
+o	451c9223	42994998
+;
++	1
+T	str=44170ccd
+o	451d0cd9	429962dc
+;
++	1
+T	str=44170666
+o	451d879d	429974ac
+;
++	1
+T	str=44170000
+x	5	25	42f7edae
+o	451e026a	42998106
+;
++	1
+T	str=4416f99a
+x	3	24	42f815c7
+o	451e7d3f	42998974
+;
++	1
+T	str=4416f333
+o	451ef817	42998f1c
+;
++	1
+T	str=4416eccd
+F
+x	4	30	42f8717f
+o	451f72f3	429992da
+;
++	1
+T	str=4416e666
+x	6	24	42f8a616
+o	451fedd1	4299954b
+;
++	1
+T	str=4416e000
+o	452068b0	429996d9
+;
++	1
+T	str=4416d99a
+x	1	25	42f919d9
+o	4520e390	429997d6
+;
++	1
+T	str=4416d333
+o	45215e70	42999872
+;
++	1
+T	str=4416cccd
+o	4521d951	429998d2
+;
++	1
+T	str=4416c666
+o	45225432	4299990c
+;
++	1
+T	str=4416c000
+x	0	26	42f9df0d
+o	4522cf13	4299992e
+;
++	1
+T	str=4416b99a
+x	2	24	42fa25f5
+o	452349f4	42999943
+;
++	1
+T	str=4416b333
+o	4523c4d5	4299994e
+;
++	1
+T	str=4416accd
+F
+x	5	26	42fa84f4
+E	incident	Niek Lindeman	2	spin	0			0	1	4533c0ec
+o	45243fb6	42999955
+;
++	1
+T	str=4416a666
+o	4524ba97	42999959
+;
++	1
+T	str=4416a000
+x	3	25	42fae286
+o	45253578	4299995b
+;
++	1
+T	str=4416999a
+o	4525b059	4299995b
+;
++	1
+T	str=44169333
+o	45262b3a	4299995b
+;
++	1
+T	str=44168ccd
+x	4	31	42fb8caa
+x	6	25	42fb720d
+o	4526a61b	4299995b
+;
++	1
+T	str=44168666
+x	1	26	42fbb4c8
+o	452720fc	4299995c
+;
++	1
+T	str=44168000
+o	45279bde	4299995c
+;
++	1
+T	str=4416799a
+o	452816bf	4299995c
+;
++	1
+T	str=44167333
+o	452891a0	4299995c
+;
++	1
+T	str=44166ccd
+F
+x	0	27	42fc79b9
+o	45290c81	4299995c
+;
++	1
+T	str=44166666
+o	45298762	4299995c
+;
++	1
+T	str=44166000
+x	2	25	42fcf3da
+o	452a0243	4299995c
+;
++	1
+T	str=4416599a
+x	5	27	42fd1bec
+o	452a7d24	4299995b
+;
++	1
+T	str=44165333
+o	452af805	4299995a
+;
++	1
+T	str=44164ccd
+x	3	26	42fd8386
+o	452b72e6	42999953
+;
++	1
+T	str=44164666
+o	452bedc7	4299993b
+;
++	1
+T	str=44164000
+o	452c68a8	429998f2
+;
++	1
+T	str=4416399a
+x	6	26	42fe1215
+o	452ce388	4299981d
+;
++	1
+T	str=44163333
+x	1	27	42fe4f6f
+x	4	32	42fe3ce8
+o	452d5e66	429995d3
+;
++	1
+T	str=44162ccd
+F
+o	452dd940	42998fe3
+;
++	1
+T	str=44162666
+o	452e540e	42998168
+;
++	1
+T	str=44162000
+o	452ecec1	42996043
+;
++	1
+T	str=4416199a
+x	0	28	42ff1496
+o	452f493c	4299190a
+;
++	1
+T	str=44161333
+o	452fc343	42988998
+;
++	1
+T	str=44160ccd
+x	2	26	42ff966f
+o	45303c73	42977b84
+;
++	1
+T	str=44160666
+x	5	28	42ffb315
+o	4530b427	4295a18f
+;
++	1
+T	str=44160000
+o	4531299e	4292d4c2
+;
++	1
+T	str=4415f99a
+x	3	27	4300121f
+o	45319cd8	429007f5
+;
++	1
+T	str=4415f333
+o	45320dd4	428d3b28
+;
++	1
+T	str=4415eccd
+F
+o	45327c93	428a6e5b
+;
++	1
+T	str=4415e666
+x	6	27	430058eb
+o	4532e914	4287a18e
+;
++	1
+T	str=4415e000
+x	1	28	43007524
+x	4	33	4300681b
+o	45335358	4284d4c1
+;
++	1
+T	str=4415d99a
+o	4533bb5e	428207f4
+;
++	1
+T	pos=2	str=4415d333
+p	6	r=3
+p	7	r=2
+o	45342127	427e764e
+;
++	1
+T	str=4415cccd
+o	453484b3	4278dcb4
+;
++	1
+T	str=4415c666
+o	4534e601	4273431a
+;
++	1
+T	str=4415c000
+x	0	29	4300fea3
+o	45354511	426da980
+;
++	1
+T	str=4415b99a
+p	4	r=3
+p	6	r=4
+o	4535a1e4	42680fe6
+;
++	1
+T	str=4415b333
+x	2	27	43011c5f
+o	4535fc7a	4262764c
+;
++	1
+T	str=4415accd
+F
+d	0	po=2	rk=2
+d	5	po=3	rk=3
+x	5	29	43014b72
+d	7	po=4	rk=4
+o	453654d2	425cdcb2
+;
++	1
+T	str=4415a666
+x	3	28	43016293
+o	4536aaed	42574318
+;
++	1
+T	str=4415a000
+o	4536fecb	4251a97e
+;
++	1
+T	str=4415999a
+o	4537506b	424c0fe4
+;
++	1
+T	str=44159333
+x	4	34	4301b1c3
+x	6	28	4301a8e4
+o	45379fcd	4246764a
+;
++	1
+T	str=44158ccd
+p	0	r=4
+p	6	r=5
+o	4537f04e	42494317
+;
++	1
+T	str=44158666
+o	453841ee	424c0fe4
+;
++	1
+T	str=44158000
+x	1	29	4301e9af
+o	453894ad	424edcb1
+;
++	1
+T	str=4415799a
+o	4538e88a	4251a97e
+;
++	1
+T	str=44157333
+o	45393d86	4254764b
+;
++	1
+T	str=44156ccd
+F
+d	1	po=4	rk=4
+d	7	po=5	rk=5
+o	453993a1	42574318
+;
++	1
+T	str=44156666
+o	4539eadb	425a0fe5
+;
++	1
+T	str=44156000
+x	2	28	43026d9e
+x	7	29	43027f90
+o	453a4333	425cdcb2
+;
++	1
+T	str=4415599a
+o	453a9caa	425fa97f
+;
++	1
+T	str=44155333
+o	453af740	4262764c
+;
++	1
+T	str=44154ccd
+o	453b52f4	42654319
+;
++	1
+T	str=44154666
+x	0	30	4302d939
+x	3	29	4302daef
+o	453bafc7	42680fe6
+;
++	1
+T	str=44154000
+x	4	35	4302fe6d
+o	453c0db9	426adcb3
+;
++	1
+T	str=4415399a
+p	2	r=5
+p	6	r=6
+o	453c6cca	426da980
+;
++	1
+T	str=44153333
+x	5	30	430321e0
+x	6	29	430320cf
+o	453cccf9	4270764d
+;
++	1
+T	str=44152ccd
+F
+d	3	po=5	rk=5
+d	7	po=6	rk=6
+o	453d2e47	4273431a
+;
++	1
+T	str=44152666
+o	453d90b4	42760fe7
+;
++	1
+T	str=44152000
+p	5	r=6
+p	6	r=7
+o	453df43f	4278dcb4
+;
++	1
+T	str=4415199a
+o	453e58ea	427ba981
+;
++	1
+T	str=44151333
+o	453ebeb3	427e764e
+;
++	1
+T	str=44150ccd
+x	1	30	4303c2a0
+o	453f259a	4280a18d
+;
++	1
+T	str=44150666
+o	453f8da1	428207f3
+;
++	1
+T	str=44150000
+x	2	29	4303e719
+o	453ff6c6	42836e59
+;
++	1
+T	str=4414f99a
+o	45406109	4284d4bf
+;
++	1
+T	str=4414f333
+o	4540cc6c	42863b25
+;
++	1
+T	str=4414eccd
+F
+d	6	po=6	rk=6
+d	7	po=7	rk=7
+E	overtake		Niels Kuipers	Niek Lindeman	4	45369b3a	-
+o	454138ed	4287a18b
+;
++	1
+T	str=4414e666
+o	4541a68d	428907f1
+;
++	1
+T	str=4414e000
+x	0	31	43046c48
+o	4542154c	428a6e57
+;
++	1
+T	str=4414d99a
+x	4	36	430492e8
+o	45428529	428bd4bd
+;
++	1
+T	str=4414d333
+x	5	31	4304b2a0
+o	4542f625	428d3b23
+;
++	1
+T	str=4414cccd
+x	3	30	4304b7c0
+o	45436840	428ea189
+;
++	1
+T	str=4414c666
+o	4543db7a	429007ef
+;
++	1
+T	str=4414c000
+x	6	30	4304fdaa
+o	45444fd2	42916e55
+;
++	1
+T	str=4414b99a
+o	4544c549	4292d4bb
+;
++	1
+T	str=4414b333
+o	45453bdf	42943b21
+;
++	1
+T	str=4414accd
+F
+E	overtake		Rens Mulder	Niek Lindeman	5	4536c6ae	-
+o	4545b393	4295a187
+;
++	1
+T	str=4414a666
+x	1	31	43055401
+o	45462c66	429707ed
+;
++	1
+T	str=4414a000
+o	4546a658	42986e53
+;
++	1
+T	str=4414999a
+o	45472139	4299995c
+;
++	1
+T	str=44149333
+o	45479c1a	4299995c
+;
++	1
+T	str=44148ccd
+x	0	32	4305c803
+o	454816fb	4299995c
+;
++	1
+T	str=44148666
+o	454891dc	4299995c
+;
++	1
+T	str=44148000
+x	7	30	4305facb
+o	45490cbe	4299995c
+;
++	1
+T	str=4414799a
+x	5	32	43060d1d
+o	4549879f	4299995c
+;
++	1
+T	str=44147333
+x	2	30	43063017
+o	454a0280	4299995c
+;
++	1
+T	str=44146ccd
+F
+x	3	31	43064a84
+E	overtake		Thijs Visser	Niek Lindeman	6	45391938	-
+w	2	slow
+o	454a7d61	4299995c
+;
++	1
+T	str=44146666
+o	454af842	4299995c
+;
++	1
+T	str=44146000
+x	4	37	430677ca
+o	454b7323	4299995c
+;
++	1
+T	str=4414599a
+x	6	31	4306908e
+o	454bee04	4299995c
+;
++	1
+T	str=44145333
+x	1	32	4306aedd
+o	454c68e5	4299995c
+;
++	1
+T	str=44144ccd
+o	454ce3c6	4299995c
+;
++	1
+T	str=44144666
+o	454d5ea7	4299995c
+;
++	1
+T	str=44144000
+o	454dd988	4299995c
+;
++	1
+T	str=4414399a
+x	0	33	43071559
+o	454e546a	4299995c
+;
++	1
+T	str=44143333
+o	454ecf4b	4299995c
+;
++	1
+T	str=44142ccd
+F
+w	2	
+o	454f4a2c	4299995c
+;
++	1
+T	str=44142666
+x	5	33	43075a73
+o	454fc50d	4299995b
+;
++	1
+T	str=44142000
+o	45503fee	4299995b
+;
++	1
+T	str=4414199a
+o	4550bacf	4299995b
+;
++	1
+T	str=44141333
+x	3	32	4307a6cb
+o	455135b0	42999959
+;
++	1
+T	str=44140ccd
+o	4551b091	42999954
+;
++	1
+T	str=44140666
+o	45522b72	42999949
+;
++	1
+T	str=44140000
+x	1	33	4307fc31
+x	6	32	4307eccc
+o	4552a653	42999933
+;
++	1
+T	str=4413f99a
+x	4	38	430805e8
+x	7	31	43080e33
+o	45532134	42999907
+;
++	1
+T	str=4413f333
+o	45539c14	429998af
+;
++	1
+T	str=4413eccd
+F
+o	455416f4	42999804
+;
++	1
+T	str=4413e666
+x	0	34	430862af
+x	2	31	430851ec
+o	455491d3	429996c3
+;
++	1
+T	str=4413e000	hf=1
+o	45550cb1	42999474
+;
++	1
+T	str=4413d99a
+o	4555878a	42999051
+;
++	1
+T	str=4413d333
+x	5	34	4308a7cb
+o	4556025f	42998917
+;
++	1
+T	str=4413cccd
+o	45567d29	42997ccb
+;
++	1
+T	str=4413c666
+o	4556f7e3	42996866
+;
++	1
+T	str=4413c000
+x	3	33	4308f727
+o	45577282	42994774
+;
++	1
+T	str=4413b99a
+o	4557ecf8	429913a6
+;
++	1
+T	str=4413b333
+o	4558672f	4298c462
+;
++	1
+T	str=4413accd
+F
+x	1	34	43094986
+x	6	33	43093cac
+o	4558e107	42984e6b
+;
++	1
+T	str=4413a666
+x	4	39	43095e49
+o	45595a57	4297a3d5
+;
++	1
+T	str=4413a000
+o	4559d2e8	4296b454
+;
++	1
+T	str=4413999a
+o	455a4a73	42956e2f
+;
++	1
+T	str=44139333
+x	0	35	4309b30f
+x	7	32	4309b0c9
+o	455ac0a6	4293bfe6
+;
++	1
+T	str=44138ccd
+o	455b3522	42919a7c
+;
++	1
+T	str=44138666
+o	455ba77f	428ef431
+;
++	1
+T	str=44138000
+x	2	32	4309fb70
+x	5	35	4309faec
+o	455c179e	428c2764
+;
++	1
+T	str=4413799a
+o	455c8580	42895a97
+;
++	1
+T	str=44137333
+o	455cf125	42868dca
+;
++	1
+T	str=44136ccd
+F
+x	3	34	430a4784
+o	455d5a8c	4283c0fd
+;
++	1
+T	str=44136666
+o	455dc1b6	4280f430
+;
++	1
+T	str=44136000
+o	455e26a2	427c4ec6
+;
++	1
+T	str=4413599a
+x	6	34	430a8c8e
+o	455e8951	4276b52c
+;
++	1
+T	str=44135333
+x	1	35	430a99e4
+x	4	40	430aa7f7
+o	455ee9c2	42711b92
+;
++	1
+T	str=44134ccd
+o	455f47f6	426b81f8
+;
++	1
+T	str=44134666
+o	455fa3ed	4265e85e
+;
++	1
+T	str=44134000
+o	455ffda6	42604ec4
+;
++	1
+T	str=4413399a
+x	7	33	430b1585
+o	45605522	425ab52a
+;
++	1
+T	str=44133333
+o	4560aa60	42551b90
+;
++	1
+T	str=44132ccd
+F
+o	4560fd61	424f81f6
+;
++	1
+T	str=44132666
+x	0	36	430b4da2
+x	2	33	430b6470
+o	45614e24	4249e85c
+;
++	1
+T	str=44132000
+o	45619caa	42444ec2
+;
++	1
+T	str=4413199a
+o	4561e8f2	423eb528
+;
++	1
+T	str=44131333
+x	3	35	430b9af5
+x	5	36	430bab1a
+o	456234c1	423d8568
+;
++	1
+T	str=44130ccd
+o	456281af	42405235
+;
++	1
+T	str=44130666
+x	6	35	430bdf88
+o	4562cfbb	42431f02
+;
++	1
+T	str=44130000
+x	4	41	430bf66f
+o	45631ee7	4245ebcf
+;
++	1
+T	str=4412f99a
+o	45636f30	4248b89c
+;
++	1
+T	str=4412f333
+o	4563c099	424b8569
+;
++	1
+T	str=4412eccd
+F
+x	1	36	430c3472
+w	7	
+E	battle	Rens Mulder	Thijs Visser	5		3e892600	455db4bf	0	-	0
+F
+o	45641320	424e5236
+;
++	1
+T	str=4412e666
+x	7	34	430c5dea
+o	456466c6	42511f03
+;
++	1
+T	str=4412e000
+o	4564bb8b	4253ebd0
+;
++	1
+T	str=4412d99a
+o	4565116e	4256b89d
+;
++	1
+T	str=4412d333
+o	45656871	4259856a
+;
++	1
+T	str=4412cccd
+x	2	34	430cb59a
+o	4565c091	425c5237
+;
++	1
+T	str=4412c666
+o	456619d1	425f1f04
+;
++	1
+T	str=4412c000
+o	4566742f	4261ebd1
+;
++	1
+T	str=4412b99a
+o	4566cfac	4264b89e
+;
++	1
+T	str=4412b333
+o	45672c48	4267856b
+;
++	1
+T	str=4412accd
+F
+x	0	37	430d3896
+x	3	36	430d3ab8
+o	45678a03	426a5238
+;
++	1
+T	str=4412a666
+o	4567e8dc	426d1f05
+;
++	1
+T	str=4412a000
+x	6	36	430d7e85
+o	456848d4	426febd2
+;
++	1
+T	str=4412999a
+x	4	42	430d8e01
+x	5	37	430d9827
+o	4568a9ea	4272b89f
+;
++	1
+T	str=44129333
+x	7	35	430da8d6
+o	45690c20	4275856c
+;
++	1
+T	str=44128ccd
+o	45696f74	42785239
+;
++	1
+T	str=44128666
+o	4569d3e7	427b1f06
+;
++	1
+T	str=44128000
+o	456a3978	427debd3
+;
++	1
+T	str=4412799a
+x	2	35	430e09e1
+o	456aa028	42805c50
+;
++	1
+T	str=44127333
+x	1	37	430e1f65
+o	456b07f7	4281c2b6
+;
++	1
+T	str=44126ccd
+F
+E	battle	Niek Lindeman	Luuk Zonneveld	7		3ec21600	455d904e	0	-	0
+F
+o	456b70e5	4283291c
+;
++	1
+T	str=44126666
+o	456bdaf2	42848f82
+;
++	1
+T	str=44126000
+o	456c461d	4285f5e8
+;
++	1
+T	str=4412599a
+o	456cb267	42875c4e
+;
++	1
+T	str=44125333
+o	456d1fcf	4288c2b4
+;
++	1
+T	str=44124ccd
+x	0	38	430ec97b
+o	456d8e56	428a291a
+;
++	1
+T	str=44124666
+o	456dfdfc	428b8f80
+;
++	1
+T	str=44124000
+o	456e6ec1	428cf5e6
+;
++	1
+T	str=4412399a
+o	456ee0a5	428e5c4c
+;
++	1
+T	str=44123333
+x	3	37	430f2a43
+x	5	38	430f27e1
+o	456f53a7	428fc2b2
+;
++	1
+T	str=44122ccd
+F
+x	4	43	430f408b
+x	7	36	430f3a37
+o	456fc7c8	42912918
+;
++	1
+T	str=44122666
+o	45703d07	42928f7e
+;
++	1
+T	str=44122000
+x	6	37	430f6d4e
+o	4570b365	4293f5e4
+;
++	1
+T	str=4412199a
+o	45712ae2	42955c4a
+;
++	1
+T	str=44121333
+x	1	38	430fb04b
+x	2	36	430fab11
+o	4571a37e	4296c2b0
+;
++	1
+T	str=44120ccd
+o	45721d39	42982916
+;
++	1
+T	str=44120666
+o	45729812	42998f7c
+;
++	1
+T	str=44120000
+o	457312f3	4299995b
+;
++	1
+T	str=4411f99a
+o	45738dd4	4299995b
+;
++	1
+T	str=4411f333
+x	0	39	4310240e
+o	457408b5	4299995b
+;
++	1
+T	str=4411eccd
+F
+o	45748396	42999959
+;
++	1
+T	str=4411e666
+o	4574fe77	42999956
+;
++	1
+T	str=4411e000
+o	45757958	4299994e
+;
++	1
+T	str=4411d99a
+x	5	39	43108180
+o	4575f439	42999941
+;
++	1
+T	str=4411d333
+x	4	44	4310af93
+o	45766f1a	42999927
+;
++	1
+T	str=4411cccd
+x	3	38	4310bd3d
+o	4576e9fb	429998f9
+;
++	1
+T	str=4411c666
+o	457764dc	429998a6
+;
++	1
+T	str=4411c000
+x	6	38	4310ffdf
+o	4577dfbc	42999814
+;
++	1
+T	str=4411b99a
+x	1	39	43110ade
+o	45785a9b	42999717
+;
++	1
+T	str=4411b333
+x	7	37	43111b85
+o	4578d579	4299956c
+;
++	1
+T	str=4411accd
+F
+o	45795055	429992a4
+;
++	1
+T	str=4411a666
+o	4579cb2d	42998e1b
+;
++	1
+T	str=4411a000
+x	0	40	43117169
+o	457a45ff	429986dd
+;
++	1
+T	str=4411999a
+o	457ac0c8	42997b85
+;
++	1
+T	str=44119333
+x	2	37	43119bd0
+o	457b3b83	42996a16
+;
++	1
+T	str=44118ccd
+o	457bb62a	42994fdd
+;
++	1
+T	str=44118666
+x	5	40	4311cd01
+o	457c30b1	42992933
+;
++	1
+T	str=44118000
+x	4	45	4311fb35
+o	457cab0c	4298f161
+;
++	1
+T	str=4411799a
+o	457d2527	4298a278
+;
++	1
+T	str=44117333
+x	3	39	4312199e
+o	457d9eec	42983556
+;
++	1
+T	str=44116ccd
+F
+o	457e183a	4297a1af
+;
++	1
+T	str=44116666
+x	1	40	43125837
+x	6	39	43125be6
+o	457e90ec	4296de6f
+;
++	1
+T	str=44116000
+o	457f08d4	4295e233
+;
++	1
+T	str=4411599a
+o	457f7fbe	4294a419
+;
++	1
+T	str=44115333
+x	7	38	4312a7b6
+o	457ff56e	42931cad
+;
++	1
+T	str=44114ccd
+x	0	41	4312c3a0
+o	458034d3	42914714
+;
++	1
+T	str=44114666
+o	45806e14	428f21fe
+;
++	1
+T	str=44114000
+o	4580a65b	428cb078
+;
++	1
+T	str=4411399a
+o	4580dd8c	4289fa56
+;
++	1
+T	str=44113333
+x	2	38	43132f3e
+x	5	41	43131d52
+o	4581139e	42872d89
+;
++	1
+T	str=44112ccd
+p	3	l=2
+F
+d	4	ll=2
+x	4	0	431344dc
+E	lap	2
+F
+d	4	la=2	bl=4285999a
+o	45814891	428460bc
+;
++	1
+T	str=44112666
+o	45817c66	428193ef
+;
++	1
+T	str=44112000
+x	3	40	43136a00
+o	4581af1c	427d8e44
+;
++	1
+T	str=4411199a
+o	4581e0b4	4277f4aa
+;
++	1
+T	str=44111333
+x	1	41	4313aa6c
+x	6	40	4313abcd
+o	4582112c	42725b10
+;
++	1
+T	str=44110ccd
+o	45824086	426cc176
+;
++	1
+T	str=44110666
+o	45826ec1	426727dc
+;
++	1
+T	str=44110000
+x	7	39	4313fecd
+o	45829bde	42618e42
+;
++	1
+T	str=4410f99a
+o	4582c80c	425ce7b1
+;
++	1
+T	str=4410f333
+o	4582f3b1	425a384e
+;
++	1
+T	str=4410eccd
+F
+o	45831ef6	425856f0
+;
++	1
+T	str=4410e666
+x	0	42	43146072
+o	45834a04	425748b1
+;
++	1
+T	str=4410e000
+o	45837507	42570faf
+;
++	1
+T	str=4410d99a
+x	2	39	43148c12
+x	4	1	43148cd4
+o	4583a02a	4257ab51
+;
++	1
+T	str=4410d333
+o	4583cb95	42591897
+;
++	1
+T	str=4410cccd
+x	3	41	4314bf4b
+x	5	42	4314b838
+o	4583f772	425b51da
+;
++	1
+T	str=4410c666
+o	458423df	425e1ea7
+;
++	1
+T	str=4410c000
+o	458450da	4260eb74
+;
++	1
+T	str=4410b99a
+x	6	41	43150090
+o	45847e66	4263b841
+;
++	1
+T	str=4410b333
+o	4584ac80	4266850e
+;
++	1
+T	str=4410accd
+F
+x	1	42	4315473b
+x	7	40	431546b8
+E	battle	Bas Hendriks	Niels Kuipers	3		3f0f0300	45843ef4	1	-	0
+F
+o	4584db2a	426951db
+;
++	1
+T	str=4410a666
+o	45850a64	426c1ea8
+;
++	1
+T	str=4410a000
+o	45853a2c	426eeb75
+;
++	1
+T	str=4410999a
+o	45856a84	4271b842
+;
++	1
+T	str=44109333
+o	45859b6c	4274850f
+;
++	1
+T	str=44108ccd
+o	4585cce3	427751dc
+;
++	1
+T	str=44108666
+x	2	40	4315dd3f
+x	4	2	4315d4c8
+o	4585fee9	427a1ea9
+;
++	1
+T	str=44108000
+o	4586317e	427ceb76
+;
++	1
+T	str=4410799a
+x	0	43	43161748
+o	458664a3	427fb843
+;
++	1
+T	str=44107333
+o	45869857	42814288
+;
++	1
+T	str=44106ccd
+F
+o	4586cc9b	4282a8ee
+;
++	1
+T	str=44106666
+x	3	42	4316606f
+o	4587016e	42840f54
+;
++	1
+T	str=44106000
+x	5	43	43166cd7
+o	458736d0	428575ba
+;
++	1
+T	str=4410599a
+x	7	41	43169366
+o	45876cc2	4286dc20
+;
++	1
+T	str=44105333
+x	6	42	4316a1e9
+o	4587a343	42884286
+;
++	1
+T	str=44104ccd
+o	4587da53	4289a8ec
+;
++	1
+T	str=44104666
+o	458811f3	428b0f52
+;
++	1
+T	str=44104000	pm=1
+l	0	-1
+x	1	43	4316fe0e
+o	45884874	42884285
+;
++	1
+T	str=4410399a
+o	45887dd6	428575b8
+;
++	1
+T	str=44103333
+x	4	3	43172f05
+o	4588b21a	4282a8eb
+;
++	1
+T	str=44102ccd
+F
+d	0	ip=1
+w	0	pit
+x	2	41	4317334d
+o	4588e53e	427fb83c
+;
++	1
+T	str=44102666
+o	45891745	427a1ea2
+;
++	1
+T	str=44102000
+o	4589482c	42748508
+;
++	1
+T	str=4410199a
+o	458977f5	426eeb6e
+;
++	1
+T	str=44101333
+o	4589a69f	426951d4
+;
++	1
+T	str=44100ccd
+o	4589d42a	4263b83a
+;
++	1
+T	str=44100666
+x	5	44	4317dd14
+o	458a0096	425e1ea0
+;
++	1
+T	str=44100000
+o	458a2be4	42588506
+;
++	1
+T	str=440ff99a
+o	458a5613	4252eb6c
+;
++	1
+T	str=440ff333
+x	3	43	43181ac5
+x	7	42	4318285e
+o	458a7f24	424d51d2
+;
++	1
+T	str=440feccd
+F
+o	458aa715	4247b838
+;
++	1
+T	str=440fe666
+x	6	43	43185bb5
+o	458acde8	42421e9e
+;
++	1
+T	pos=3	str=440fe000
+p	4	r=2
+p	7	r=3
+x	1	44	43186f99
+o	458af39c	423c8504
+;
++	1
+T	str=440fd99a
+o	458b1832	4236eb6a
+;
++	1
+T	str=440fd333
+o	458b3ba9	423151d0
+;
++	1
+T	str=440fcccd
+o	458b5e01	422bb836
+;
++	1
+T	str=440fc666
+x	2	42	4318d59d
+o	458b7f3a	42261e9c
+;
++	1
+T	str=440fc000
+o	458b9f55	42208502
+;
++	1
+T	str=440fb99a
+x	4	4	43190f67
+o	458bbe51	421aeb68
+;
++	1
+T	str=440fb333
+x	5	45	43192a44
+o	458bdc2e	421551ce
+;
++	1
+T	str=440faccd
+F
+d	0	po=3	rk=3
+d	5	po=2	rk=2
+o	458bf8ec	420fb834
+;
++	1
+T	str=440fa666
+o	458c148c	420a1e9a
+;
++	1
+T	str=440fa000
+o	458c2f0d	42048500
+;
++	1
+T	str=440f999a
+x	3	44	43198e65
+o	458c486f	41fdd6cd
+;
++	1
+T	pos=4	str=440f9333
+p	0	r=3
+p	7	r=4
+o	458c60b3	41f2a39a
+;
++	1
+T	str=440f8ccd
+x	1	45	4319be6c
+o	458c77d8	41e77067
+;
++	1
+T	str=440f8666
+x	6	44	4319cf17
+x	7	43	4319d8db
+o	458c8dde	41dc3d34
+;
++	1
+T	str=440f8000
+o	458ca2c5	41d10a01
+;
++	1
+T	str=440f799a
+o	458cb68e	41c5d6ce
+;
++	1
+T	str=440f7333
+o	458cc938	41baa39b
+;
++	1
+T	str=440f6ccd
+F
+d	0	po=4	rk=4
+d	1	po=3	rk=3
+o	458cdad1	41b00000
+;
++	1
+T	str=440f6666
+o	458cec6b	41b00000
+;
++	1
+T	str=440f6000
+p	4	l=2
+x	5	0	431a75c0
+o	458cfe04	41b00000
+;
++	1
+T	str=440f599a
+x	2	43	431a90e7
+o	458d0f9e	41b00000
+;
++	1
+T	str=440f5333
+o	458d2138	41b00000
+;
++	1
+T	str=440f4ccd
+o	458d32d1	41b00000
+;
++	1
+T	str=440f4666
+x	3	45	431adfe2
+o	458d446b	41b00000
+;
++	1
+T	str=440f4000
+x	4	5	431af48b
+o	458d5604	41b00000
+;
++	1
+T	str=440f399a
+p	0	l=2
+x	1	0	431b0bc0
+o	458d679e	41b00000
+;
++	1
+T	str=440f3333
+x	6	45	431b2025
+o	458d7938	41b00000
+;
++	1
+T	pos=5	str=440f2ccd
+p	2	r=4
+p	7	r=5
+F
+d	0	po=5	rk=5
+d	1	la=2	bl=42873333
+d	3	po=4	rk=4
+d	5	la=2	bl=42870000
+x	7	44	431b46a2
+o	458d8ad1	41b00000
+;
++	1
+T	str=440f2666
+o	458d9c6b	41b00000
+;
++	1
+T	str=440f2000
+o	458dae04	41b00000
+;
++	1
+T	pos=6	str=440f199a
+p	5	r=5
+p	7	r=6
+o	458dbf9e	41b00000
+;
++	1
+T	str=440f1333
+o	458dd138	41b00000
+;
++	1
+T	str=440f0ccd
+x	5	1	431bc206
+o	458de2d1	41b00000
+;
++	1
+T	str=440f0666
+o	458df46b	41b00000
+;
++	1
+T	str=440f0000
+o	458e0604	41b00000
+;
++	1
+T	str=440ef99a
+x	2	44	431c0529
+o	458e179e	41b00000
+;
++	1
+T	str=440ef333
+p	2	l=2
+x	3	0	431c303e
+o	458e2938	41b00000
+;
++	1
+T	str=440eeccd
+F
+d	0	po=6	rk=6
+d	3	la=2	bl=42886666
+d	6	po=5	rk=5
+o	458e3ad1	41b00000
+;
++	1
+T	str=440ee666
+x	1	1	431c577d
+o	458e4c6b	41b00000
+;
++	1
+T	str=440ee000
+p	5	l=2
+x	4	6	431c7f9f
+x	6	0	431c7005
+o	458e5e04	41b00000
+;
++	1
+T	str=440ed99a
+x	7	45	431c90c7
+o	458e6f9e	41b00000
+;
++	1
+T	str=440ed333
+o	458e8138	41b00000
+;
++	1
+T	str=440ecccd
+o	458e92d1	41b00000
+;
++	1
+T	str=440ec666
+o	458ea46b	41b00000
+;
++	1
+T	str=440ec000
+o	458eb604	41b00000
+;
++	1
+T	str=440eb99a
+x	5	2	431d0e5c
+o	458ec79e	41b00000
+;
++	1
+T	str=440eb333
+o	458ed938	41b00000
+;
++	1
+T	str=440eaccd
+F
+d	6	la=2	bl=42883333
+o	458eead1	41b00000
+;
++	1
+T	str=440ea666
+x	2	45	431d575e
+o	458efc6b	41b00000
+;
++	1
+T	str=440ea000
+x	3	1	431d7ecd
+o	458f0e04	41b00000
+;
++	1
+T	pos=7	str=440e999a
+p	6	r=6
+p	7	r=7
+o	458f1f9e	41b00000
+;
++	1
+T	str=440e9333
+x	1	2	431da332
+o	458f3138	41b00000
+;
++	1
+T	str=440e8ccd
+x	6	1	431dc04f
+o	458f42d1	41b00000
+;
++	1
+T	str=440e8666
+p	6	l=2
+x	4	7	431dd607
+x	7	0	431dd8ac
+o	458f546b	41b00000
+;
++	1
+T	str=440e8000
+o	458f6604	41b00000
+;
++	1
+T	str=440e799a
+o	458f779e	41b00000
+;
++	1
+T	str=440e7333
+o	458f8938	41b00000
+;
++	1
+T	str=440e6ccd
+F
+d	0	po=7	rk=7
+d	7	po=6	la=2	rk=6
+o	458f9ad1	41b00000
+;
++	1
+T	str=440e6666
+o	458fac6b	41b00000
+;
++	1
+T	str=440e6000
+x	5	3	431e6dad
+o	458fbe04	41b00000
+;
++	1
+T	cl=3	lc=2	str=440e599a
+p	7	l=2
+PL	42900000	1
+o	3ff9e17a	41b00000
+;
++	1
+T	str=440e5333
+p	1	l=2
+x	2	0	431ea885
+o	4084dec5	41b00000
+;
++	1
+T	pos=8	str=440e4ccd
+p	1	r=7
+p	7	r=8
+o	40cb452b	41b00000
+;
++	1
+T	str=440e4666
+x	3	2	431ecd5f
+o	4108d5c9	41b00000
+;
++	1
+T	str=440e4000
+o	412c08fc	41b00000
+;
++	1
+T	str=440e399a
+x	1	3	431f01ae
+x	6	2	431f10a6
+o	414f3c2f	41b00000
+;
++	1
+T	str=440e3333
+x	4	8	431f2095
+x	7	1	431f2152
+o	41726f62	41b00000
+;
++	1
+T	str=440e2ccd
+F
+d	0	po=8	la=2	bl=42900000	rk=8
+d	2	po=7	la=2	bl=428b6666	rk=7
+o	418ad14b	41b00000
+;
++	1
+T	str=440e2666
+o	419c6ae4	41b00000
+;
++	1
+T	str=440e2000
+o	41ae047e	41b00000
+;
++	1
+T	str=440e199a
+o	41bf9e18	41b00000
+;
++	1
+T	str=440e1333
+o	41d137b1	41b00000
+;
++	1
+T	str=440e0ccd
+o	41e2d14b	41b00000
+;
++	1
+T	str=440e0666
+o	41f46ae4	41b00000
+;
++	1
+T	str=440e0000
+x	2	1	431ffa7d
+o	4203023f	41b00000
+;
++	1
+T	str=440df99a
+o	420bcf0c	41b00000
+;
++	1
+T	str=440df333
+x	3	3	43202f13
+o	42149bd9	41b00000
+;
++	1
+T	str=440deccd
+F
+o	421d68a5	41b00000
+;
++	1
+T	str=440de666
+x	5	4	43205b79
+o	42263572	41b00000
+;
++	1
+T	str=440de000
+x	6	3	43207469
+x	7	2	43206a07
+o	422f023f	41b00000
+;
++	1
+T	str=440dd99a
+o	4237cf0c	41b00000
+;
++	1
+T	str=440dd333
+x	4	9	4320ad44
+o	42409bd9	41b00000
+;
++	1
+T	str=440dcccd
+o	424968a5	41b00000
+;
++	1
+T	str=440dc666
+o	42523572	41b00000
+;
++	1
+T	str=440dc000
+x	1	4	4320ec57
+o	425b023f	41b00000
+;
++	1
+T	str=440db99a
+o	4263cf0c	41b00000
+;
++	1
+T	str=440db333
+o	426c9bd9	41b00000
+;
++	1
+T	str=440daccd
+F
+x	2	2	43214c84
+o	427568a5	41b00000
+;
++	1
+T	str=440da666
+o	427e3572	41b00000
+;
++	1
+T	str=440da000
+o	42838120	41b00000
+;
++	1
+T	str=440d999a
+o	4287e786	41b00000
+;
++	1
+T	str=440d9333
+o	428c4dec	41b00000
+;
++	1
+T	str=440d8ccd
+x	7	3	4321c524
+o	4290b453	41b00000
+;
++	1
+T	str=440d8666
+o	42951ab9	41b00000
+;
++	1
+T	str=440d8000
+o	42998120	41b00000
+;
++	1
+T	str=440d799a
+o	429de786	41b00000
+;
++	1
+T	str=440d7333
+x	3	4	43222198
+o	42a24dec	41b00000
+;
++	1
+T	str=440d6ccd
+F
+x	5	5	43224b96
+o	42a6b453	41b00000
+;
++	1
+T	str=440d6666
+o	42ab1ab9	41b00000
+;
++	1
+T	str=440d6000
+x	4	10	432275f4
+x	6	4	43226d57
+o	42af8120	41b00000
+;
++	1
+T	str=440d599a
+o	42b3e786	41b00000
+;
++	1
+T	str=440d5333
+x	2	3	4322b21d
+o	42b84dec	41b00000
+;
++	1
+T	str=440d4ccd
+o	42bcb453	41b00000
+;
++	1
+T	str=440d4666
+x	1	5	4322d6da
+o	42c11ab9	41b00000
+;
++	1
+T	str=440d4000
+o	42c58120	41b00000
+;
++	1
+T	str=440d399a
+o	42c9e786	41b00000
+;
++	1
+T	str=440d3333
+o	42ce4dec	41b00000
+;
++	1
+T	str=440d2ccd
+F
+o	42d2b453	41b00000
+;
++	1
+T	str=440d2666
+o	42d71ab9	41b00000
+;
++	1
+T	str=440d2000
+o	42db8120	41b00000
+;
++	1
+T	str=440d199a
+o	42dfe786	41b00000
+;
++	1
+T	str=440d1333
+x	7	4	4323a809
+o	42e44dec	41b00000
+;
++	1
+T	str=440d0ccd
+o	42e8b453	41b00000
+;
++	1
+T	str=440d0666
+x	5	6	4323dc64
+o	42ed1ab9	41b00000
+;
++	1
+T	str=440d0000
+x	4	11	4323f284
+o	42f18120	41b00000
+;
++	1
+T	str=440cf99a
+x	3	5	4324109c
+o	42f5e786	41b00000
+;
++	1
+T	str=440cf333
+o	42fa4dec	41b00000
+;
++	1
+T	str=440ceccd
+F
+o	42feb453	41b00000
+;
++	1
+T	str=440ce666
+x	1	6	432464ca
+x	6	5	43246404
+o	43018d5d	41b00000
+;
++	1
+T	str=440ce000
+o	4303c090	41b00000
+;
++	1
+T	str=440cd99a
+o	4305f3c3	41b00000
+;
++	1
+T	str=440cd333
+x	2	4	4324afb2
+o	430826f6	41b00000
+;
++	1
+T	str=440ccccd
+o	430a5a29	41b00000
+;
++	1
+T	str=440cc666
+o	430c8d5d	41b00000
+;
++	1
+T	str=440cc000
+o	430ec090	41b00000
+;
++	1
+T	str=440cb99a
+o	4310f3c3	41b00000
+;
++	1
+T	str=440cb333
+o	431326f6	41b00000
+;
++	1
+T	str=440caccd
+F
+x	4	12	432541c8
+x	5	7	432536bf
+o	43155a29	41b00000
+;
++	1
+T	str=440ca666
+o	43178d5d	41b00000
+;
++	1
+T	str=440ca000	pm=2
+o	43199cb9	41a4cccd
+;
++	1
+T	str=440c999a
+x	7	5	43259093
+o	431b883e	4199999a
+;
++	1
+T	str=440c9333
+x	3	6	4325a0e3
+o	431d4fec	418e6667
+;
++	1
+T	str=440c8ccd
+x	1	7	4325bd72
+o	431ef3c3	41833334
+;
++	1
+T	str=440c8666
+o	432073c3	41700002
+;
++	1
+T	str=440c8000
+x	6	6	4325f83e
+o	4321cfec	4159999c
+;
++	1
+T	str=440c799a
+o	4323083e	41433336
+;
++	1
+T	str=440c7333
+o	43241cb9	412cccd0
+;
++	1
+T	str=440c6ccd
+F
+o	43250d5d	4116666a
+;
++	1
+T	str=440c6666
+o	4325da29	41000004
+;
++	1
+T	str=440c6000
+o	4326831f	40d3333b
+;
++	1
+T	str=440c599a
+x	4	13	432689b4
+x	5	8	432685b7
+o	4327083e	40a6666e
+;
++	1
+T	str=440c5333
+x	2	5	4326a8c2
+o	43276986	40733342
+;
++	1
+T	str=440c4ccd
+o	4327a6f6	401999a8
+;
++	1
+T	str=440c4666
+o	4327c090	3f80001d
+;
++	1
+T	str=440c4000
+x	3	7	4326fb76
+o	4327c090	00000000
+;
++	1
+T	str=440c399a
+x	1	8	43270bcb
+o
+;
++	1
+T	str=440c3333
+x	7	6	43271d71
+o
+;
++	1
+T	str=440c2ccd
+F
+o
+;
++	1
+T	str=440c2666
+x	6	7	43275542
+o
+;
++	1
+T	str=440c2000
+o
+;
++	1
+T	str=440c199a
+o
+;
++	1
+T	str=440c1333
+o
+;
++	1
+T	str=440c0ccd
+o
+;
++	1
+T	str=440c0666
+x	4	14	4327d1e6
+o
+;
++	1
+T	str=440c0000
+o
+;
++	1
+T	str=440bf99a
+x	5	9	43281956
+o
+;
++	1
+T	str=440bf333
+o
+;
++	1
+T	str=440beccd
+F
+x	2	6	43283e3e
+x	3	8	43284ca9
+o
+;
++	1
+T	str=440be666
+o
+;
++	1
+T	str=440be000
+x	7	7	432874f7
+o
+;
++	1
+T	str=440bd99a
+o
+;
++	1
+T	str=440bd333
+x	1	9	43289e5c
+x	6	8	4328a848
+o
+;
++	1
+T	str=440bcccd
+o
+;
++	1
+T	str=440bc666
+o
+;
++	1
+T	str=440bc000
+o
+;
++	1
+T	str=440bb99a
+o
+;
++	1
+T	str=440bb333
+o
+;
++	1
+T	str=440baccd
+F
+x	4	15	432945fe
+o
+;
++	1
+T	str=440ba666
+o
+;
++	1
+T	str=440ba000
+o
+;
++	1
+T	str=440b999a
+o
+;
++	1
+T	str=440b9333
+x	2	7	43299c4a
+o
+;
++	1
+T	str=440b8ccd
+x	7	8	4329c04a
+o
+;
++	1
+T	str=440b8666
+x	3	9	4329e40d
+o
+;
++	1
+T	str=440b8000
+x	5	10	4329e7c2
+o
+;
++	1
+T	str=440b799a
+o
+;
++	1
+T	str=440b7333
+o
+;
++	1
+T	str=440b6ccd
+F
+x	6	9	432a4274
+o
+;
++	1
+T	str=440b6666
+o
+;
++	1
+T	str=440b6000
+x	1	10	432a6beb
+o
+;
++	1
+T	str=440b599a
+o
+;
++	1
+T	str=440b5333
+o
+;
++	1
+T	str=440b4ccd
+o
+;
++	1
+T	str=440b4666
+o
+;
++	1
+T	str=440b4000
+x	2	8	432af103
+o
+;
++	1
+T	str=440b399a
+o
+;
++	1
+T	str=440b3333
+x	4	16	432b19b6
+o
+;
++	1
+T	str=440b2ccd
+F
+o
+;
++	1
+T	str=440b2666
+x	7	9	432b4e02
+o
+;
++	1
+T	str=440b2000
+x	5	11	432b6732
+o
+;
++	1
+T	str=440b199a
+o
+;
++	1
+T	str=440b1333
+o
+;
++	1
+T	str=440b0ccd
+x	3	10	432bb548
+o
+;
++	1
+T	str=440b0666
+o
+;
++	1
+T	str=440b0000
+x	1	11	432beb01
+o
+;
++	1
+T	str=440af99a
+x	6	10	432c15ff
+o
+;
++	1
+T	str=440af333
+o
+;
++	1
+T	str=440aeccd
+F
+o
+;
++	1
+T	str=440ae666
+o
+;
++	1
+T	str=440ae000
+o
+;
++	1
+T	str=440ad99a
+x	2	9	432c8df0
+o
+;
++	1
+T	str=440ad333
+x	4	17	432ca646
+o
+;
++	1
+T	str=440acccd
+x	5	12	432cb981
+o
+;
++	1
+T	str=440ac666
+o
+;
++	1
+T	str=440ac000
+o
+;
++	1
+T	str=440ab99a
+x	7	10	432d1787
+o
+;
++	1
+T	str=440ab333
+o
+;
++	1
+T	str=440aaccd
+F
+x	1	12	432d3ce1
+x	3	11	432d3635
+o
+;
++	1
+T	str=440aa666
+o
+;
++	1
+T	str=440aa000
+o
+;
++	1
+T	str=440a999a
+x	6	11	432d9834
+o
+;
++	1
+T	str=440a9333
+o
+;
++	1
+T	str=440a8ccd
+o
+;
++	1
+T	str=440a8666
+o
+;
++	1
+T	str=440a8000
+x	4	18	432dfd94
+o
+;
++	1
+T	str=440a799a
+x	5	13	432e05ce
+o
+;
++	1
+T	str=440a7333
+o
+;
++	1
+T	str=440a6ccd
+F
+o
+;
++	1
+T	str=440a6666
+x	2	10	432e63ab
+o
+;
++	1
+T	str=440a6000
+o
+;
++	1
+T	str=440a599a
+x	1	13	432e888d
+x	3	12	432e8a29
+x	7	11	432e9479
+o
+;
++	1
+T	str=440a5333
+o
+;
++	1
+T	str=440a4ccd
+o
+;
++	1
+T	str=440a4666
+o
+;
++	1
+T	str=440a4000
+x	6	12	432eed79
+o
+;
++	1
+T	str=440a399a
+o
+;
++	1
+T	str=440a3333
+o
+;
++	1
+T	str=440a2ccd
+F
+x	4	19	432f4580
+o
+;
++	1
+T	str=440a2666
+x	5	14	432f5261
+o
+;
++	1
+T	str=440a2000
+o
+;
++	1
+T	str=440a199a
+o
+;
++	1
+T	str=440a1333
+o
+;
++	1
+T	str=440a0ccd
+o
+;
++	1
+T	str=440a0666
+x	1	14	432fd480
+x	3	13	432fd8b3
+x	7	12	432fe433
+o
+;
++	1
+T	str=440a0000
+x	2	11	432fe6fe
+o
+;
++	1
+T	str=4409f99a
+o
+;
++	1
+T	str=4409f333
+o
+;
++	1
+T	str=4409eccd
+F
+x	6	13	43303dc8
+o
+;
++	1
+T	str=4409e666
+o
+;
++	1
+T	str=4409e000
+o
+;
++	1
+T	str=4409d99a
+x	4	20	43308d6d
+o
+;
++	1
+T	str=4409d333
+o
+;
++	1
+T	str=4409cccd
+x	5	15	4330cc95
+o
+;
++	1
+T	str=4409c666
+o
+;
++	1
+T	str=4409c000
+o
+;
++	1
+T	str=4409b99a
+o
+;
++	1
+T	str=4409b333
+x	3	14	43312785
+x	7	13	43312ce1
+o
+;
++	1
+T	str=4409accd
+F
+x	2	12	43313d8e
+o
+;
++	1
+T	str=4409a666
+x	1	15	43314dbd
+o
+;
++	1
+T	str=4409a000
+o
+;
++	1
+T	str=4409999a
+x	6	14	43318e5f
+o
+;
++	1
+T	str=44099333
+o
+;
++	1
+T	str=44098ccd
+o
+;
++	1
+T	str=44098666
+x	4	21	4331d570
+o
+;
++	1
+T	str=44098000
+o
+;
++	1
+T	str=4409799a
+o
+;
++	1
+T	str=44097333
+o
+;
++	1
+T	str=44096ccd
+F
+o
+;
++	1
+T	str=44096666
+o
+;
++	1
+T	str=44096000
+x	7	14	433275d5
+o
+;
++	1
+T	str=4409599a
+x	2	13	43328f8d
+o
+;
++	1
+T	str=44095333
+x	3	15	4332a4b4
+x	5	16	4332ae9e
+o
+;
++	1
+T	str=44094ccd
+o
+;
++	1
+T	str=44094666
+o
+;
++	1
+T	str=44094000
+o
+;
++	1
+T	str=4409399a
+x	6	15	43330e12
+o
+;
++	1
+T	str=44093333
+x	1	16	43332ef0
+x	4	22	4333244a
+o
+;
++	1
+T	str=44092ccd
+F
+o
+;
++	1
+T	str=44092666
+o
+;
++	1
+T	str=44092000
+o
+;
++	1
+T	str=4409199a
+o
+;
++	1
+T	str=44091333
+o
+;
++	1
+T	str=44090ccd
+o
+;
++	1
+T	str=44090666
+x	2	14	4333e1d3
+o
+;
++	1
+T	str=44090000
+x	7	15	4333eab7
+o
+;
++	1
+T	str=4408f99a
+o
+;
++	1
+T	str=4408f333
+o
+;
++	1
+T	str=4408eccd
+F
+x	5	17	43344478
+o
+;
++	1
+T	str=4408e666
+o
+;
++	1
+T	str=4408e000
+o
+;
++	1
+T	str=4408d99a
+x	3	16	4334899b
+o
+;
++	1
+T	str=4408d333
+x	4	23	4334b179
+o
+;
++	1
+T	str=4408cccd
+x	1	17	4334c49c
+o
+;
++	1
+T	str=4408c666
+o
+;
++	1
+T	str=4408c000
+x	6	16	4334f5da
+o
+;
++	1
+T	str=4408b99a
+o
+;
++	1
+T	str=4408b333
+o
+;
++	1
+T	str=4408accd
+F
+o
+;
++	1
+T	str=4408a666
+x	2	15	43356404
+o
+;
++	1
+T	str=4408a000
+o
+;
++	1
+T	str=4408999a
+o
+;
++	1
+T	str=44089333
+x	5	18	4335a197
+o
+;
++	1
+T	str=44088ccd
+x	7	16	4335c498
+o
+;
++	1
+T	str=44088666
+o
+;
++	1
+T	str=44088000
+o
+;
++	1
+T	str=4408799a
+o
+;
++	1
+T	str=44087333
+x	1	18	43362191
+x	3	17	43362052
+o
+;
++	1
+T	str=44086ccd
+F
+x	4	24	43364b3a
+o
+;
++	1
+T	str=44086666
+o
+;
++	1
+T	str=44086000
+o
+;
++	1
+T	str=4408599a
+x	6	17	43368da7
+o
+;
++	1
+T	str=44085333
+o
+;
++	1
+T	str=44084ccd
+o
+;
++	1
+T	str=44084666
+o
+;
++	1
+T	str=44084000
+x	5	19	4336ede3
+o
+;
++	1
+T	str=4408399a
+o
+;
++	1
+T	str=44083333
+o
+;
++	1
+T	str=44082ccd
+F
+o
+;
++	1
+T	str=44082666
+x	2	16	433751cf
+x	7	17	43375652
+o
+;
++	1
+T	str=44082000
+x	1	19	43376d3c
+x	3	18	43377e3c
+o
+;
++	1
+T	str=4408199a
+o
+;
++	1
+T	str=44081333
+x	4	25	4337ab52
+o
+;
++	1
+T	str=44080ccd
+o
+;
++	1
+T	str=44080666
+o
+;
++	1
+T	str=44080000
+x	6	18	4337ec79
+o
+;
++	1
+T	str=4407f99a
+o
+;
++	1
+T	str=4407f333
+o
+;
++	1
+T	str=4407eccd
+F
+x	5	20	43383a31
+o
+;
++	1
+T	str=4407e666
+o
+;
++	1
+T	str=4407e000
+o
+;
++	1
+T	str=4407d99a
+o
+;
++	1
+T	str=4407d333
+x	7	18	4338b0ab
+o
+;
++	1
+T	str=4407cccd
+x	1	20	4338b8e8
+x	3	19	4338ccc6
+o
+;
++	1
+T	str=4407c666
+o
+;
++	1
+T	str=4407c000
+x	2	17	4338ed61
+x	4	26	4338f36e
+o
+;
++	1
+T	str=4407b99a
+o
+;
++	1
+T	str=4407b333
+o
+;
++	1
+T	str=4407accd
+F
+x	6	19	43393cc8
+o
+;
++	1
+T	str=4407a666	pm=3
+o
+;
++	1
+T	str=4407a000
+o	4327d27c	3f333333
+;
++	1
+T	str=4407999a
+x	5	21	43398695
+o	4327f653	3fb33333
+;
++	1
+T	str=44079333
+o	43282c15	40066666
+;
++	1
+T	str=44078ccd
+o	432873c3	40333333
+;
++	1
+T	str=44078666
+o	4328cd5d	40600000
+;
++	1
+T	str=44078000
+x	7	19	4339f959
+o	432938e2	40866666
+;
++	1
+T	str=4407799a
+x	1	21	433a04ab
+o	4329b653	409ccccc
+;
++	1
+T	str=44077333
+x	3	20	433a1b51
+o	432a45af	40b33332
+;
++	1
+T	str=44076ccd
+F
+x	4	27	433a3b5b
+o	432ae6f6	40c99998
+;
++	1
+T	str=44076666
+x	2	18	433a4e80
+o	432b9a2a	40dffffe
+;
++	1
+T	str=44076000
+o	432c5f48	40f66664
+;
++	1
+T	str=4407599a
+x	6	20	433a8d17
+o	432d3653	41066665
+;
++	1
+T	str=44075333
+o	432e1f48	41119998
+;
++	1
+T	str=44074ccd
+o	432f1a2a	411ccccb
+;
++	1
+T	str=44074666
+x	5	22	433ad9e9
+o	433026f6	4127fffe
+;
++	1
+T	str=44074000
+o	433145af	41333331
+;
++	1
+T	str=4407399a
+o	43327652	413e6664
+;
++	1
+T	str=44073333
+o	4333b8e2	41499997
+;
++	1
+T	str=44072ccd
+F
+x	7	20	433b4207
+o	43350d5d	4154ccca
+;
++	1
+T	str=44072666
+x	1	22	433b575a
+o	433673c3	415ffffd
+;
++	1
+T	str=44072000
+x	3	21	433b69f2
+o	4337ec15	416b3330
+;
++	1
+T	str=4407199a
+x	4	28	433b835e
+o	43397652	41766663
+;
++	1
+T	str=44071333
+x	2	19	433ba07f
+o	433b127b	4180cccb
+;
++	1
+T	str=44070ccd
+o	433cc090	41866665
+;
++	1
+T	str=44070666
+x	6	21	433bdd7d
+o	433e8090	418bffff
+;
++	1
+T	str=44070000
+o	4340527b	41919999
+;
++	1
+T	str=4406f99a
+o	43423652	41973333
+;
++	1
+T	str=4406f333
+o	43442c15	419ccccd
+;
++	1
+T	str=4406eccd
+F
+o	434633c3	41a26667
+;
++	1
+T	str=4406e666
+o	43484d5d	41a80001
+;
++	1
+T	str=4406e000
+x	5	23	433c6c6f
+o	434a78e2	41ad999b
+;
++	1
+T	str=4406d99a
+x	7	21	433c8acc
+o	434cac15	41b00000
+;
++	1
+T	str=4406d333
+o	434edf48	41b00000
+;
++	1
+T	str=4406cccd
+x	3	22	433cbf92
+o	4351127b	41b00000
+;
++	1
+T	str=4406c666
+o	435345af	41b00000
+;
++	1
+T	str=4406c000
+x	1	23	433ce91c
+x	2	20	433cf27e
+x	4	29	433cf04f
+o	435578e2	41b00000
+;
++	1
+T	str=4406b99a
+o	4357ac15	41b00000
+;
++	1
+T	str=4406b333
+o	4359df48	41b00000
+;
++	1
+T	str=4406accd
+F
+x	6	22	433d34e4
+o	435c127b	41b00000
+;
++	1
+T	str=4406a666
+o	435e45af	41b00000
+;
++	1
+T	str=4406a000
+o	436078e2	41b00000
+;
++	1
+T	str=4406999a
+o	4362ac15	41b00000
+;
++	1
+T	str=44069333
+o	4364df48	41b00000
+;
++	1
+T	str=44068ccd
+o	4367127b	41b00000
+;
++	1
+T	str=44068666
+x	7	22	433dda6b
+o	436945af	41b00000
+;
++	1
+T	str=44068000
+o	436b78e2	41b00000
+;
++	1
+T	str=4406799a
+x	5	24	433e0b3a
+o	436dac15	41b00000
+;
++	1
+T	str=44067333
+o	436fdf48	41b00000
+;
++	1
+T	str=44066ccd
+F
+x	2	21	433e4495
+o	4372127b	41b00000
+;
++	1
+T	str=44066666
+x	3	23	433e54d3
+o	437445af	41b00000
+;
++	1
+T	str=44066000
+o	437678e2	41b00000
+;
++	1
+T	str=4406599a
+x	1	24	433e872d
+o	4378ac15	41b00000
+;
++	1
+T	str=44065333
+o	437adf48	41b00000
+;
++	1
+T	str=44064ccd
+x	4	30	433eb96e
+x	6	23	433ecc55
+o	437d127b	41b00000
+;
++	1
+T	str=44064666
+o	437f45af	41b00000
+;
++	1
+T	str=44064000
+o	4380bc71	41b00000
+;
++	1
+T	str=4406399a
+o	4381d60a	41b00000
+;
++	1
+T	str=44063333
+o	4382efa4	41b00000
+;
++	1
+T	str=44062ccd
+F
+o	4384093e	41b00000
+;
++	1
+T	str=44062666
+o	438522d7	41b00000
+;
++	1
+T	str=44062000
+x	5	25	433f6e9c
+x	7	23	433f6886
+o	43863c71	41b00000
+;
++	1
+T	str=4406199a
+o	4387560a	41b00000
+;
++	1
+T	str=44061333
+x	2	22	433f9db9
+o	43886fa4	41b00000
+;
++	1
+T	str=44060ccd
+o	4389893e	41b00000
+;
++	1
+T	str=44060666
+o	438aa2d7	41b00000
+;
++	1
+T	str=44060000
+x	1	25	433fea16
+x	3	24	433ff62e
+o	438bbc71	41b00000
+;
++	1
+T	str=4405f99a
+o	438cd60a	41b00000
+;
++	1
+T	str=4405f333
+o	438defa4	41b00000
+;
++	1
+T	str=4405eccd
+F
+x	4	31	434040d0
+E	battle	Thijs Visser	Niek Lindeman	5		3f1c3100	45156fb0	0	-	0
+F
+o	438f093e	41b00000
+;
++	1
+T	str=4405e666
+o	439022d7	41b00000
+;
++	1
+T	str=4405e000
+x	6	24	43406fb6
+o	43913c71	41b00000
+;
++	1
+T	str=4405d99a
+o	4392560a	41b00000
+;
++	1
+T	str=4405d333
+o	43936fa4	41b00000
+;
++	1
+T	str=4405cccd
+x	5	26	4340bb0d
+o	4394893e	41b00000
+;
++	1
+T	str=4405c666
+o	4395a2d7	41b00000
+;
++	1
+T	str=4405c000
+o	4396bc71	41b00000
+;
++	1
+T	str=4405b99a
+x	7	24	43410325
+o	4397d60a	41b00000
+;
++	1
+T	str=4405b333
+o	4398efa4	41b00000
+;
++	1
+T	str=4405accd
+F
+x	1	26	434135e5
+x	2	23	43413736
+o	439a093e	41b00000
+;
++	1
+T	str=4405a666
+x	3	25	43415b35
+o	439b22d7	41b00000
+;
++	1
+T	str=4405a000
+o	439c3c71	41b00000
+;
++	1
+T	str=4405999a
+x	4	32	43419546
+o	439d560a	41b00000
+;
++	1
+T	str=44059333
+o	439e6fa4	41b00000
+;
++	1
+T	str=44058ccd
+o	439f893e	41b00000
+;
++	1
+T	str=44058666
+x	6	25	4341d60a
+o	43a0a2d7	41b00000
+;
++	1
+T	str=44058000
+o	43a1bc71	41b00000
+;
++	1
+T	str=4405799a
+x	5	27	4342075a
+o	43a2d60a	41b00000
+;
++	1
+T	str=44057333
+o	43a3efa4	41b00000
+;
++	1
+T	str=44056ccd
+F
+o	43a5093e	41b00000
+;
++	1
+T	str=44056666
+x	7	25	434263d2
+o	43a622d7	41b00000
+;
++	1
+T	str=44056000
+o	43a73c71	41b00000
+;
++	1
+T	str=4405599a
+x	1	27	43428191
+o	43a8560a	41b00000
+;
++	1
+T	str=44055333
+x	3	26	4342a9e3
+o	43a96fa4	41b00000
+;
++	1
+T	str=44054ccd
+o	43aa893e	41b00000
+;
++	1
+T	str=44054666
+x	2	24	4342dc86
+x	4	33	4342dd32
+o	43aba2d7	41b00000
+;
++	1
+T	str=44054000
+o	43acbc71	41b00000
+;
++	1
+T	str=4405399a
+o	43add60a	41b00000
+;
++	1
+T	str=44053333
+x	6	26	4343267c
+o	43aeefa4	41b00000
+;
++	1
+T	str=44052ccd
+F
+o	43b0093e	41b00000
+;
++	1
+T	str=44052666
+x	5	28	434353bf
+o	43b122d7	41b00000
+;
++	1
+T	str=44052000
+o	43b23c71	41b00000
+;
++	1
+T	str=4405199a
+o	43b3560a	41b00000
+;
++	1
+T	str=44051333
+x	7	26	4343aca8
+o	43b46fa4	41b00000
+;
++	1
+T	str=44050ccd
+o	43b5893e	41b00000
+;
++	1
+T	str=44050666
+x	1	28	4343cd53
+o	43b6a2d7	41b00000
+;
++	1
+T	str=44050000
+x	3	27	4343f86d
+o	43b7bc71	41b00000
+;
++	1
+T	str=4404f99a
+o	43b8d60a	41b00000
+;
++	1
+T	str=4404f333
+x	4	34	43442520
+o	43b9efa4	41b00000
+;
++	1
+T	str=4404eccd
+F
+x	2	25	4344441c
+o	43bb093e	41b00000
+;
++	1
+T	str=4404e666
+o	43bc22d7	41b00000
+;
++	1
+T	str=4404e000
+x	6	27	434476cb
+o	43bd3c71	41b00000
+;
++	1
+T	str=4404d99a
+o	43be560a	41b00000
+;
++	1
+T	str=4404d333
+o	43bf6fa4	41b00000
+;
++	1
+T	str=4404cccd
+x	5	29	4344c69b
+o	43c0893e	41b00000
+;
++	1
+T	str=4404c666
+o	43c1a2d7	41b00000
+;
++	1
+T	str=4404c000
+x	7	27	4344f556
+o	43c2bc71	41b00000
+;
++	1
+T	str=4404b99a
+o	43c3d60a	41b00000
+;
++	1
+T	str=4404b333
+o	43c4efa4	41b00000
+;
++	1
+T	str=4404accd
+F
+x	1	29	43453f50
+x	3	28	4345470f
+o	43c6093e	41b00000
+;
++	1
+T	str=4404a666
+o	43c722d7	41b00000
+;
++	1
+T	str=4404a000
+x	4	35	43457012
+o	43c83c71	41b00000
+;
++	1
+T	str=4404999a
+x	2	26	4345963f
+o	43c9560a	41b00000
+;
++	1
+T	str=44049333
+o	43ca6fa4	41b00000
+;
++	1
+T	str=44048ccd
+x	6	28	4345c732
+o	43cb893e	41b00000
+;
++	1
+T	str=44048666
+o	43cca2d7	41b00000
+;
++	1
+T	str=44048000
+o	43cdbc71	41b00000
+;
++	1
+T	str=4404799a
+o	43ced60a	41b00000
+;
++	1
+T	str=44047333
+o	43cfefa4	41b00000
+;
++	1
+T	str=44046ccd
+F
+x	7	28	43463e1c
+o	43d1093e	41b00000
+;
++	1
+T	str=44046666
+o	43d222d7	41b00000
+;
++	1
+T	str=44046000
+o	43d33c71	41b00000
+;
++	1
+T	str=4404599a
+o	43d4560a	41b00000
+;
++	1
+T	str=44045333
+x	5	30	43469dac
+o	43d56fa4	41b00000
+;
++	1
+T	str=44044ccd
+x	3	29	4346bd04
+o	43d6893e	41b00000
+;
++	1
+T	str=44044666
+o	43d7a2d7	41b00000
+;
++	1
+T	str=44044000
+x	2	27	4346e83e
+o	43d8bc71	41b00000
+;
++	1
+T	str=4404399a
+x	1	30	43470fe2
+x	4	36	43470169
+o	43d9d60a	41b00000
+;
++	1
+T	str=44043333
+o	43daefa4	41b00000
+;
++	1
+T	str=44042ccd
+F
+x	6	29	43473f86
+o	43dc093e	41b00000
+;
++	1
+T	str=44042666
+o	43dd22d7	41b00000
+;
++	1
+T	str=44042000
+o	43de3c71	41b00000
+;
++	1
+T	str=4404199a
+o	43df560a	41b00000
+;
++	1
+T	str=44041333
+x	7	29	4347ac26
+o	43e06fa4	41b00000
+;
++	1
+T	str=44040ccd
+o	43e1893e	41b00000
+;
++	1
+T	str=44040666	pm=0
+l	0	4
+o	43e2abcd	41b5999a
+;
++	1
+T	str=44040000
+o	43e3d752	41bb3334
+;
++	1
+T	str=4403f99a
+o	43e50bcd	41c0ccce
+;
++	1
+T	str=4403f333
+x	5	31	43482e8a
+o	43e6493e	41c66668
+;
++	1
+T	str=4403eccd
+F
+d	0	ip=0
+x	2	28	43483a56
+o	43e78fa4	41cc0002
+;
++	1
+T	str=4403e666
+o	43e8df00	41d1999c
+;
++	1
+T	str=4403e000
+o	43ea3752	41d73336
+;
++	1
+T	str=4403d99a
+x	3	30	4348954a
+o	43eb989a	41dcccd0
+;
++	1
+T	str=4403d333
+x	1	31	43489b36
+o	43ed02d7	41e2666a
+;
++	1
+T	str=4403cccd
+o	43ee760b	41e80004
+;
++	1
+T	str=4403c666
+x	4	37	4348e421
+o	43eff234	41ed999e
+;
++	1
+T	str=4403c000
+o	43f17752	41f33338
+;
++	1
+T	str=4403b99a
+o	43f30567	41f8ccd2
+;
++	1
+T	str=4403b333
+x	6	30	43491aec
+o	43f49c71	41fe666c
+;
++	1
+T	str=4403accd
+F
+o	43f63c71	42020003
+;
++	1
+T	str=4403a666
+o	43f7e567	4204ccd0
+;
++	1
+T	str=4403a000
+x	7	30	434979c5
+o	43f99753	4207999d
+;
++	1
+T	str=4403999a
+x	0	5	4349860d
+x	5	32	434988eb
+o	43fb5234	420a666a
+;
++	1
+T	str=44039333
+o	43fd160b	420d3337
+;
++	1
+T	str=44038ccd
+x	2	29	4349b4fe
+o	43fee2d8	42100004
+;
++	1
+T	str=44038666
+o	44005c4d	4212ccd1
+;
++	1
+T	str=44038000
+x	1	32	4349f28f
+o	44014ba9	4215999e
+;
++	1
+T	str=4403799a
+o	44023f80	4218666b
+;
++	1
+T	str=44037333
+x	3	31	434a2540
+o	440337d2	421b3338
+;
++	1
+T	str=44036ccd
+F
+o	4404349f	421e0005
+;
++	1
+T	str=44036666
+o	440535e7	4220ccd2
+;
++	1
+T	str=44036000
+x	4	38	434a7150
+o	44063baa	4223999f
+;
++	1
+T	str=4403599a
+o	440745e7	4226666c
+;
++	1
+T	str=44035333
+x	6	31	434aac4f
+o	4408549f	42293339
+;
++	1
+T	str=44034ccd
+o	440967d3	422c0006
+;
++	1
+T	str=44034666
+x	5	33	434ad538
+o	440a7f81	422eccd3
+;
++	1
+T	str=44034000
+o	440b9baa	423199a0
+;
++	1
+T	str=4403399a
+x	7	31	434b04d9
+o	440cbc4e	4234666d
+;
++	1
+T	str=44033333
+o	440de16c	4237333a
+;
++	1
+T	str=44032ccd
+F
+x	1	33	434b3e3b
+o	440f0b06	423a0007
+;
++	1
+T	str=44032666
+o	4410391b	423cccd4
+;
++	1
+T	str=44032000
+x	3	32	434b7fac
+o	44116baa	423f99a1
+;
++	1
+T	str=4403199a
+x	2	30	434b9914
+o	4412a2b4	4242666e
+;
++	1
+T	str=44031333
+o	4413de39	4245333b
+;
++	1
+T	str=44030ccd
+x	4	39	434bc8f6
+o	44151e39	42480008
+;
++	1
+T	str=44030666
+x	0	6	434bde9d
+o	441662b4	424accd5
+;
++	1
+T	str=44030000
+o	4417abaa	424d99a2
+;
++	1
+T	str=4402f99a
+x	6	32	434c07ea
+o	4418f91b	4250666f
+;
++	1
+T	str=4402f333
+x	5	34	434c2186
+o	441a4b06	4253333c
+;
++	1
+T	str=4402eccd
+F
+o	441ba16d	42560009
+;
++	1
+T	str=4402e666
+x	7	32	434c5b6b
+o	441cfc4e	4258ccd6
+;
++	1
+T	str=4402e000
+o	441e5baa	425b99a3
+;
++	1
+T	str=4402d99a
+x	1	34	434c89e8
+o	441fbf82	425e6670
+;
++	1
+T	str=4402d333
+o	442127d4	4261333d
+;
++	1
+T	str=4402cccd
+o	442294a0	4264000a
+;
++	1
+T	str=4402c666
+x	3	33	434cce36
+o	442405e8	4266ccd7
+;
++	1
+T	str=4402c000
+o	44257bab	426999a4
+;
++	1
+T	str=4402b99a
+x	4	40	434d10e8
+o	4426f5e8	426c6671
+;
++	1
+T	str=4402b333
+x	2	31	434d30c4
+o	442874a1	426f333e
+;
++	1
+T	str=4402accd
+F
+o	4429f7d4	4272000b
+;
++	1
+T	str=4402a666
+x	6	33	434d5838
+o	442b7f82	4274ccd8
+;
++	1
+T	str=4402a000
+x	5	35	434d70e5
+o	442d0bab	427799a5
+;
++	1
+T	str=4402999a
+o	442e9c4f	427a6672
+;
++	1
+T	str=44029333
+x	0	7	434d9fe7
+x	7	33	434da419
+o	4430316e	427d333f
+;
++	1
+T	str=44028ccd
+o	4431cb08	42800006
+;
++	1
+T	str=44028666
+x	1	35	434dd8a5
+o	4433691c	4281666c
+;
++	1
+T	str=44028000
+o	44350bab	4282ccd2
+;
++	1
+T	str=4402799a
+o	4436b2b6	42843338
+;
++	1
+T	str=44027333
+x	3	34	434e1cc1
+o	44385e3b	4285999e
+;
++	1
+T	str=44026ccd
+F
+o	443a0e3b	42870004
+;
++	1
+T	str=44026666
+x	4	41	434e5d9e
+o	443bc2b6	4288666a
+;
++	1
+T	str=44026000
+o	443d7bac	4289ccd0
+;
++	1
+T	str=4402599a
+x	2	32	434e8fe2
+o	443f391c	428b3336
+;
++	1
+T	str=44025333
+x	6	34	434ea888
+o	4440fb08	428c999c
+;
++	1
+T	str=44024ccd
+o	4442c16e	428e0002
+;
++	1
+T	str=44024666
+o	44448c50	428f6668
+;
++	1
+T	str=44024000
+x	7	34	434eecc7
+o	44465bac	4290ccce
+;
++	1
+T	str=4402399a
+x	0	8	434f1700
+x	5	36	434f09b7
+o	44482f83	42923334
+;
++	1
+T	str=44023333
+o	444a0550	4292cffe
+;
++	1
+T	str=44022ccd
+F
+o	444bd373	42906b24
+;
++	1
+T	str=44022666
+o	444d98a1	428d9e57
+;
++	1
+T	str=44022000
+x	1	36	434f7067
+x	3	35	434f6e62
+o	444f54d9	428ad18a
+;
++	1
+T	str=4402199a
+o	4451081c	428804bd
+;
++	1
+T	str=44021333
+o	4452b268	428537f0
+;
++	1
+T	str=44020ccd
+o	445453bf	42826b23
+;
++	1
+T	str=44020666
+x	2	33	434fe1e0
+o	4455ec20	427f3cac
+;
++	1
+T	str=44020000
+x	4	42	434ff2a4
+x	6	35	434ffbee
+o	44577b8c	4279a312
+;
++	1
+T	str=4401f99a
+o	44590201	42740978
+;
++	1
+T	str=4401f333
+o	445a7f81	426e6fde
+;
++	1
+T	str=4401eccd
+F
+x	7	35	4350387a
+o	445bf40b	4268d644
+;
++	1
+T	str=4401e666
+o	445d5f9f	42633caa
+;
++	1
+T	str=4401e000
+o	445ec23e	425da310
+;
++	1
+T	str=4401d99a
+o	44601be6	42580976
+;
++	1
+T	str=4401d333
+x	0	9	4350aaf1
+o	44616c99	42526fdc
+;
++	1
+T	str=4401cccd
+o	4462b457	424cd642
+;
++	1
+T	str=4401c666
+o	4463f65a	42494240
+;
++	1
+T	str=4401c000
+x	5	37	4350f350
+o	44653b9c	424b4958
+;
++	1
+T	str=4401b99a
+x	3	36	43510b07
+o	44668559	424e1625
+;
++	1
+T	str=4401b333
+o	4467d391	4250e2f2
+;
++	1
+T	str=4401accd
+F
+x	2	34	435133e0
+o	44692644	4253afbf
+;
++	1
+T	str=4401a666
+x	1	37	43515916
+o	446a7d72	42567c8c
+;
++	1
+T	str=4401a000
+o	446bd91a	42594959
+;
++	1
+T	str=4401999a
+o	446d393e	425c1626
+;
++	1
+T	str=44019333
+x	4	43	4351a325
+x	6	36	43519b9b
+o	446e9ddc	425ee2f3
+;
++	1
+T	str=44018ccd
+x	7	36	4351cb20
+o	447006f5	4261afc0
+;
++	1
+T	str=44018666
+o	44717489	42647c8d
+;
++	1
+T	str=44018000
+o	4472e698	4267495a
+;
++	1
+T	str=4401799a
+o	44745d22	426a1627
+;
++	1
+T	str=44017333
+o	4475d827	426ce2f4
+;
++	1
+T	str=44016ccd
+F
+o	447757a6	426fafc1
+;
++	1
+T	str=44016666
+o	4478dba1	42727c8e
+;
++	1
+T	str=44016000
+x	0	10	43527979
+o	447a6416	4275495b
+;
++	1
+T	str=4401599a
+x	2	35	43528901
+x	5	38	435283a9
+o	447bf107	42781628
+;
++	1
+T	str=44015333
+o	447d8272	427ae2f5
+;
++	1
+T	str=44014ccd
+o	447f1858	427dafc2
+;
++	1
+T	str=44014666
+o	4480595c	42803e47
+;
++	1
+T	str=44014000
+x	1	38	4352e906
+x	3	37	4352f7ef
+o	448128ca	4281a4ad
+;
++	1
+T	str=4401399a
+x	4	44	435310ec
+o	4481fa76	42830b13
+;
++	1
+T	str=44013333
+o	4482ce5e	42847179
+;
++	1
+T	str=44012ccd
+F
+o	4483a484	4285d7df
+;
++	1
+T	str=44012666
+o	44847ce8	42873e45
+;
++	1
+T	str=44012000
+o	44855789	4288a4ab
+;
++	1
+T	str=4401199a
+x	6	37	43538b10
+o	44863468	428a0b11
+;
++	1
+T	str=44011333
+x	7	37	4353aecf
+o	44871384	428b7177
+;
++	1
+T	str=44010ccd
+o	4487f4dd	428cd7dd
+;
++	1
+T	str=44010666
+x	5	39	4353ddc0
+o	4488d874	428e3e43
+;
++	1
+T	str=44010000
+x	0	11	4353f910
+o	4489be48	428fa4a9
+;
++	1
+T	str=4400f99a
+o	448aa65a	42910b0f
+;
++	1
+T	str=4400f333
+x	2	36	43542ba5
+o	448b90a9	42927175
+;
++	1
+T	str=4400eccd
+F
+x	1	39	435442c4
+o	448c7d35	4293d7db
+;
++	1
+T	str=4400e666
+x	4	45	43545b17
+o	448d6bff	42953e41
+;
++	1
+T	str=4400e000
+o	448e5d07	4296a4a7
+;
++	1
+T	str=4400d99a
+x	3	38	435489be
+o	448f504c	42980b0d
+;
++	1
+T	str=4400d333
+o	449045ce	42997173
+;
++	1
+T	str=4400cccd
+o	44913c41	429a0803
+;
++	1
+T	str=4400c666
+o	449232b5	429a0807
+;
++	1
+T	str=4400c000
+o	44932928	429a0808
+;
++	1
+T	str=4400b99a
+o	44941f9b	429a0808
+;
++	1
+T	str=4400b333
+x	5	40	43552a13
+x	6	38	43551df8
+o	4495160e	429a0809
+;
++	1
+T	str=4400accd
+F
+x	0	12	43554b80
+x	7	38	43553c6c
+o	44960c82	429a0809
+;
++	1
+T	str=4400a666
+o	449702f5	429a0809
+;
++	1
+T	str=4400a000
+o	4497f968	429a0809
+;
++	1
+T	str=4400999a
+x	1	40	43558e75
+o	4498efdb	429a0809
+;
++	1
+T	str=44009333
+p	3	l=3
+x	4	0	4355a304
+o	4499e64f	429a0809
+;
++	1
+T	str=44008ccd
+o	449adcc2	429a0809
+;
++	1
+T	str=44008666
+x	3	39	4355e519
+o	449bd335	429a0809
+;
++	1
+T	str=44008000
+o	449cc9a8	429a0809
+;
++	1
+T	str=4400799a
+o	449dc01c	429a0809
+;
++	1
+T	str=44007333
+x	2	37	43561d92
+o	449eb68f	429a0809
+;
++	1
+T	str=44006ccd
+F
+d	4	pa=42853334	ll=3
+E	lap	3
+F
+d	4	la=3	bl=4284cccd
+E	fastest	Floris van Dieren	4284cccd	4285999a	Floris van Dieren	0	
+F
+o	449fad02	429a0809
+;
++	1
+T	str=44006666
+o	44a0a375	429a0809
+;
++	1
+T	str=44006000
+x	5	41	43567b39
+x	6	39	43567a4b
+o	44a199e9	429a0809
+;
++	1
+T	str=4400599a
+x	0	13	435697e7
+x	7	39	43569649
+o	44a2905c	429a0809
+;
++	1
+T	str=44005333
+o	44a386cf	429a0808
+;
++	1
+T	str=44004ccd
+o	44a47d42	429a0808
+;
++	1
+T	str=44004666
+x	1	41	4356defa
+o	44a573b6	429a0803
+;
++	1
+T	str=44004000
+x	4	1	4356eb5e
+o	44a66a29	429a07f4
+;
++	1
+T	str=4400399a
+o	44a7609c	429a07ca
+;
++	1
+T	str=44003333
+o	44a8570e	429a075b
+;
++	1
+T	str=44002ccd
+F
+x	3	40	435733a9
+o	44a94d7e	429a063d
+;
++	1
+T	str=44002666
+o	44aa43ea	429a0385
+;
++	1
+T	str=44002000
+o	44ab3a4c	4299fd39
+;
++	1
+T	str=4400199a
+o	44ac3098	4299ef5c
+;
++	1
+T	str=44001333
+x	2	38	4357b18a
+o	44ad26b5	4299d251
+;
++	1
+T	str=44000ccd
+x	6	40	4357caa0
+o	44ae1c76	42999891
+;
++	1
+T	str=44000666
+x	0	14	4357e491
+o	44af1189	42992ba4
+;
++	1
+T	str=44000000
+x	7	40	4357e6a1
+o	44b00564	42986910
+;
++	1
+T	str=43fff333
+x	5	42	43581695
+o	44b0f732	42972099
+;
++	1
+T	str=43ffe666
+o	44b1e5bc	42951617
+;
++	1
+T	str=43ffd99a
+F
+x	4	2	435833c6
+o	44b2cfca	4292494a
+;
++	1
+T	str=43ffcccd
+o	44b3b55e	428f7c7d
+;
++	1
+T	str=43ffc000
+x	1	42	435879fc
+o	44b49678	428cafb0
+;
++	1
+T	str=43ffb333
+x	3	41	43588719
+o	44b57316	4289e2e3
+;
++	1
+T	str=43ffa666
+o	44b64b39	42871616
+;
++	1
+T	str=43ff999a
+o	44b71ee2	42844949
+;
++	1
+T	li=1	str=43ff8ccd
+o	44b7ee0f	42817c7c
+;
++	1
+T	str=43ff8000
+o	44b8b8c2	427d5f5e
+;
++	1
+T	str=43ff7333
+x	2	39	43590ed9
+o	44b97efa	4277c5c4
+;
++	1
+T	str=43ff6666
+x	6	41	43591fdb
+o	44ba40b7	42722c2a
+;
++	1
+T	str=43ff599a
+F
+x	7	41	43593dc8
+o	44bafdf9	426c9290
+;
++	1
+T	str=43ff4ccd
+x	0	15	43595ed0
+o	44bbb6c0	4266f8f6
+;
++	1
+T	str=43ff4000
+o	44bc6b0c	42615f5c
+;
++	1
+T	str=43ff3333
+x	4	3	43598e92
+o	44bd1add	425bc5c2
+;
++	1
+T	str=43ff2666
+o	44bdc634	42562c28
+;
++	1
+T	str=43ff199a
+x	5	43	4359cc32
+o	44be6d10	4250928e
+;
++	1
+T	str=43ff0ccd
+o	44bf0f70	424af8f4
+;
++	1
+T	str=43ff0000
+o	44bfad56	42455f5a
+;
++	1
+T	str=43fef333
+o	44c04d12	4247aa96
+;
++	1
+T	str=43fee666
+x	1	43	435a2ee2
+x	3	42	435a25b2
+o	44c0ef0b	424a7763
+;
++	1
+T	str=43fed99a
+F
+o	44c19342	424d4430
+;
++	1
+T	str=43fecccd
+x	2	40	435a60de
+o	44c239b6	425010fd
+;
++	1
+T	str=43fec000
+o	44c2e267	4252ddca
+;
++	1
+T	str=43feb333
+o	44c38d56	4255aa97
+;
++	1
+T	str=43fea666
+l	5	-1
+o	44c43a82	42587764
+;
++	1
+T	str=43fe999a
+x	6	42	435ac0f0
+o	44c4e9ec	425b4431
+;
++	1
+T	str=43fe8ccd
+o	44c59b93	425e10fe
+;
++	1
+T	str=43fe8000
+x	7	42	435ae8e5
+o	44c64f78	4260ddcb
+;
++	1
+T	str=43fe7333
+o	44c7059a	4263aa98
+;
++	1
+T	str=43fe6666
+o	44c7bdf9	42667765
+;
++	1
+T	str=43fe599a
+F
+x	0	16	435b3c42
+d	5	ip=1	st=1
+w	5	pit
+E	pit	Bas Hendriks	2	0	
+F
+o	44c87896	42694432
+;
++	1
+T	str=43fe4ccd
+o	44c93571	426c10ff
+;
++	1
+T	str=43fe4000
+x	4	4	435b712b
+o	44c9f489	426eddcc
+;
++	1
+T	str=43fe3333
+o	44cab5de	4271aa99
+;
++	1
+T	str=43fe2666
+x	1	44	435b9f4c
+o	44cb7971	42747766
+;
++	1
+T	str=43fe199a
+x	2	41	435bb7ce
+o	44cc3f41	42774433
+;
++	1
+T	str=43fe0ccd
+x	3	43	435bddf2
+o	44cd074e	427a1100
+;
++	1
+T	str=43fe0000
+o	44cdd199	427cddcd
+;
++	1
+T	str=43fdf333
+o	44ce9e22	427faa9a
+;
++	1
+T	str=43fde666
+o	44cf6ce8	42813bb3
+;
++	1
+T	str=43fdd99a
+p	0	r=2
+p	4	r=3
+F
+w	0	
+d	1	po=2	rk=2
+d	5	po=3	rk=3
+o	44d03deb	4282a219
+;
++	1
+T	str=43fdcccd
+o	44d1112c	4284087f
+;
++	1
+T	str=43fdc000
+x	6	43	435c7b3e
+o	44d1e6aa	42856ee5
+;
++	1
+T	str=43fdb333
+o	44d2be66	4286d54b
+;
++	1
+T	str=43fda666
+x	7	43	435c9c6a
+o	44d3985f	42883bb1
+;
++	1
+T	str=43fd999a
+o	44d47495	4289a217
+;
++	1
+T	str=43fd8ccd
+x	0	17	435cce1d
+o	44d55309	428b087d
+;
++	1
+T	str=43fd8000
+x	1	45	435cecac
+o	44d633bb	428c6ee3
+;
++	1
+T	str=43fd7333
+o	44d716aa	428dd549
+;
++	1
+T	str=43fd6666
+o	44d7fbd6	428f3baf
+;
++	1
+T	str=43fd599a
+F
+o	44d8e340	4290a215
+;
++	1
+T	str=43fd4ccd
+x	2	42	435d5b3f
+x	3	44	435d5065
+x	4	5	435d5b7a
+l	6	-1
+o	44d9cce7	4292087b
+;
++	1
+T	str=43fd4000
+o	44dab8cc	42936ee1
+;
++	1
+T	str=43fd3333
+o	44dba6ee	4294d547
+;
++	1
+T	str=43fd2666
+o	44dc974d	42963bad
+;
++	1
+T	str=43fd199a
+o	44dd89ea	4297a213
+;
++	1
+T	str=43fd0ccd
+o	44de7ec4	42990879
+;
++	1
+T	str=43fd0000
+o	44df7538	429a0809
+;
++	1
+T	str=43fcf333
+x	7	44	435e0b8d
+o	44e06bab	429a0809
+;
++	1
+T	str=43fce666
+p	5	r=6
+p	6	r=5
+x	0	18	435e2902
+o	44e1621e	429a0809
+;
++	1
+T	str=43fcd99a
+p	0	l=3
+F
+d	1	la=3	bl=42866666	pa=4286cccc
+x	1	0	435e3858
+d	6	po=6	ip=1	st=1	rk=6
+w	6	pit
+d	7	po=5	rk=5
+E	pit	Thijs Visser	5	0	
+F
+o	44e25891	429a0809
+;
++	1
+T	str=43fccccd
+o	44e34f05	429a0809
+;
++	1
+T	str=43fcc000
+o	44e44578	429a0809
+;
++	1
+T	str=43fcb333
+o	44e53beb	429a0809
+;
++	1
+T	str=43fca666
+x	3	45	435ea040
+o	44e6325e	429a0809
+;
++	1
+T	str=43fc999a
+o	44e728d2	429a0809
+;
++	1
+T	str=43fc8ccd
+o	44e81f45	429a0809
+;
++	1
+T	str=43fc8000
+x	4	6	435ee94b
+o	44e915b8	429a0809
+;
++	1
+T	str=43fc7333
+p	2	r=3
+p	4	r=4
+x	2	43	435f1784
+o	44ea0c2b	429a0809
+;
++	1
+T	str=43fc6666
+o	44eb029f	429a0809
+;
++	1
+T	str=43fc599a
+F
+d	3	po=3	rk=3
+d	5	po=4	rk=4
+o	44ebf912	429a0809
+;
++	1
+T	str=43fc4ccd
+x	7	45	435f5694
+o	44ecef85	429a0809
+;
++	1
+T	str=43fc4000
+x	0	19	435f7568
+o	44ede5f8	429a0809
+;
++	1
+T	str=43fc3333
+x	1	1	435f84f3
+o	44eedc6c	429a0809
+;
++	1
+T	str=43fc2666
+o	44efd2df	429a0809
+;
++	1
+T	str=43fc199a
+o	44f0c952	429a0809
+;
++	1
+T	str=43fc0ccd
+o	44f1bfc5	429a0809
+;
++	1
+T	str=43fc0000
+p	2	l=3
+p	4	r=5
+p	6	r=4
+x	3	0	435feeca
+o	44f2b639	429a0809
+;
++	1
+T	str=43fbf333
+o	44f3acac	429a0808
+;
++	1
+T	str=43fbe666
+o	44f4a31f	429a0808
+;
++	1
+T	str=43fbd99a
+F
+d	3	la=3	bl=4287999a	pa=42880000
+x	4	7	43604152
+d	5	po=5	rk=5
+d	7	po=4	rk=4
+o	44f59992	429a0808
+;
++	1
+T	str=43fbcccd
+o	44f69006	429a0808
+;
++	1
+T	str=43fbc000
+o	44f78679	429a0806
+;
++	1
+T	str=43fbb333
+x	2	44	43608c4f
+o	44f87cec	429a0801
+;
++	1
+T	str=43fba666
+p	6	l=3
+x	7	0	43609f42
+o	44f9735f	429a07fb
+;
++	1
+T	str=43fb999a
+x	0	20	4360c1cf
+o	44fa69d2	429a07ef
+;
++	1
+T	str=43fb8ccd
+x	1	2	4360d1a6
+o	44fb6045	429a07d9
+;
++	1
+T	str=43fb8000
+o	44fc56b8	429a07b6
+;
++	1
+T	str=43fb7333
+o	44fd4d2a	429a0779
+;
++	1
+T	str=43fb6666
+o	44fe439c	429a0715
+;
++	1
+T	str=43fb599a
+F
+x	3	1	43613dba
+d	7	la=3	bl=4285999a
+o	44ff3a0d	429a0670
+;
++	1
+T	str=43fb4ccd
+o	4500183e	429a0569
+;
++	1
+T	str=43fb4000
+o	45009374	429a03c6
+;
++	1
+T	str=43fb3333
+x	4	8	43618c57
+o	45010ea8	429a0138
+;
++	1
+T	str=43fb2666
+o	450189d9	4299fd4e
+;
++	1
+T	str=43fb199a
+o	45020506	4299f761
+;
++	1
+T	str=43fb0ccd
+x	2	45	4361df47
+o	4502802b	4299ee8e
+;
++	1
+T	str=43fb0000
+x	7	1	4361e87f
+o	4502fb46	4299e1a4
+;
++	1
+T	str=43faf333
+x	0	21	43620e4d
+o	45037652	4299cf05
+;
++	1
+T	str=43fae666
+x	1	3	4362313a
+o	4503f149	4299b49b
+;
++	1
+T	str=43fad99a
+p	4	l=3
+F
+d	5	la=3
+o	45046c22	42998fc3
+;
++	1
+T	str=43facccd
+o	4504e6d3	42995d35
+;
++	1
+T	str=43fac000
+p	1	r=6
+p	5	r=7
+o	4505614e	42991903
+;
++	1
+T	str=43fab333
+x	3	2	43628cb7
+o	4505db80	4298be98
+;
++	1
+T	str=43faa666
+o	45065553	429848ce
+;
++	1
+T	str=43fa999a
+o	4506ceaf	4297b217
+;
++	1
+T	str=43fa8ccd
+o	45074773	4296f4c5
+;
++	1
+T	str=43fa8000
+o	4507bf7c	42960b64
+;
++	1
+T	str=43fa7333
+x	4	9	43631991
+o	450836a3	4294f131
+;
++	1
+T	str=43fa6666
+p	1	l=3
+x	2	0	43633146
+x	7	2	436331ce
+o	4508acbf	4293a29c
+;
++	1
+T	str=43fa599a
+F
+d	2	po=6	la=3	bl=42890000	pa=428a3333	rk=6
+d	6	po=7	rk=7
+o	450921a3	42921dc9
+;
++	1
+T	str=43fa4ccd
+x	0	22	436361b6
+o	45099526	42906311
+;
++	1
+T	str=43fa4000
+o	450a071d	428e753b
+;
++	1
+T	str=43fa3333
+p	1	r=5
+p	4	r=6
+o	450a7765	428c59bd
+;
++	1
+T	str=43fa2666
+o	450ae5df	428a1882
+;
++	1
+T	str=43fa199a
+o	450b5275	4287bbb5
+;
++	1
+T	str=43fa0ccd
+o	450bbd1b	42854f27
+;
++	1
+T	str=43fa0000
+x	3	3	4363ef04
+o	450c25ce	4282dfb6
+;
++	1
+T	str=43f9f333
+o	450c8c96	42807a9d
+;
++	1
+T	str=43f9e666
+x	1	4	43641e48
+o	450cf187	427c59a9
+;
++	1
+T	str=43f9d99a
+F
+d	2	po=5	rk=5
+d	5	po=6	rk=6
+o	450d54bc	427804f2
+;
++	1
+T	str=43f9cccd
+o	450db65b	42740d02
+;
++	1
+T	str=43f9c000
+o	450e1690	427084c2
+;
++	1
+T	str=43f9b333
+x	2	1	4364824c
+x	7	3	43648da2
+o	450e758e	426d7c06
+;
++	1
+T	str=43f9a666
+o	450ed38e	426aff6b
+;
++	1
+T	str=43f9999a
+o	450f30cb	42691884
+;
++	1
+T	str=43f98ccd
+x	4	10	4364e2bc
+o	450f8d84	4267ce17
+;
++	1
+T	str=43f98000
+p	5	l=3
+x	0	23	4364f461
+o	450fe9f9	42672446
+;
++	1
+T	str=43f97333
+o	4510466b	42671ccc
+;
++	1
+T	str=43f96666
+o	4510a31b	4267b71a
+;
++	1
+T	str=43f9599a
+F
+d	6	la=3
+o	45110048	4268f068
+;
++	1
+T	str=43f94ccd
+o	45115e2f	426ac3aa
+;
++	1
+T	str=43f94000
+o	4511bd0d	426d2982
+;
++	1
+T	str=43f93333
+o	45121d09	426ff64f
+;
++	1
+T	str=43f92666
+o	45127e24	4272c31c
+;
++	1
+T	str=43f9199a
+o	4512e05d	42758fe9
+;
++	1
+T	str=43f90ccd
+x	2	2	4365d359
+x	3	4	4365e53c
+o	451343b6	42785cb6
+;
++	1
+T	str=43f90000
+o	4513a82d	427b2983
+;
++	1
+T	str=43f8f333
+x	1	5	43660921
+o	45140dc2	427df650
+;
++	1
+T	str=43f8e666
+o	45147477	4280618e
+;
++	1
+T	str=43f8d99a
+F
+E	battle	Rens Mulder	Niek Lindeman	3		3f1e9e00	43d12c6f	1	-	0
+F
+o	4514dc4a	4281c7f4
+;
++	1
+T	str=43f8cccd
+x	4	11	43665f81
+o	4515453c	42832e5a
+;
++	1
+T	str=43f8c000
+x	7	4	436672d8
+o	4515af4c	428494c0
+;
++	1
+T	str=43f8b333
+x	0	24	43669347
+o	45161a7c	4285fb26
+;
++	1
+T	str=43f8a666
+o	451686ca	4287618c
+;
++	1
+T	str=43f8999a
+o	4516f437	4288c7f2
+;
++	1
+T	str=43f88ccd
+o	451762c2	428a2e58
+;
++	1
+T	str=43f88000
+o	4517d26c	428b94be
+;
++	1
+T	str=43f87333
+o	45184335	428cfb24
+;
++	1
+T	str=43f86666
+o	4518b51d	428e618a
+;
++	1
+T	str=43f8599a
+F
+x	2	3	436737f1
+o	45192823	428fc7f0
+;
++	1
+T	str=43f84ccd
+o	45199c48	42912e56
+;
++	1
+T	str=43f84000
+o	451a118c	429294bc
+;
++	1
+T	str=43f83333
+x	1	6	4367973e
+o	451a87ee	4293fb22
+;
++	1
+T	str=43f82666
+x	4	12	4367af0b
+o	451aff70	42956188
+;
++	1
+T	str=43f8199a
+o	451b7810	4296c7ee
+;
++	1
+T	str=43f80ccd
+x	3	5	4367dce3
+o	451bf1ce	42982e54
+;
++	1
+T	str=43f80000
+x	0	25	4367f6b1
+o	451c6cac	429994ba
+;
++	1
+T	str=43f7f333
+o	451ce7b4	4299ca8a
+;
++	1
+T	str=43f7e666
+o	451d62cd	4299de81
+;
++	1
+T	str=43f7d99a
+F
+o	451dddf0	4299ec65
+;
++	1
+T	str=43f7cccd
+x	7	5	43685efd
+o	451e591b	4299f5e8
+;
++	1
+T	str=43f7c000
+o	451ed44b	4299fc51
+;
++	1
+T	str=43f7b333
+o	451f4f7f	429a0094
+;
++	1
+T	str=43f7a666
+o	451fcab5	429a035b
+;
++	1
+T	str=43f7999a
+o	452045ec	429a0524
+;
++	1
+T	str=43f78ccd
+o	4520c124	429a0646
+;
++	1
+T	str=43f78000
+x	1	7	4368f03f
+x	4	13	4368f76b
+o	45213c5d	429a06f9
+;
++	1
+T	str=43f77333
+o	4521b796	429a0769
+;
++	1
+T	str=43f76666
+o	452232d0	429a07ad
+;
++	1
+T	str=43f7599a
+F
+x	0	26	4369433c
+x	2	4	436933d1
+o	4522ae09	429a07d4
+;
++	1
+T	str=43f74ccd
+o	45232943	429a07eb
+;
++	1
+T	str=43f74000
+x	3	6	436971a9
+o	4523a47c	429a07f9
+;
++	1
+T	str=43f73333
+o	45241fb6	429a0800
+;
++	1
+T	str=43f72666
+o	45249af0	429a0805
+;
++	1
+T	str=43f7199a
+o	45251629	429a0808
+;
++	1
+T	str=43f70ccd
+o	45259163	429a0808
+;
++	1
+T	str=43f70000
+x	7	6	4369edc1
+o	45260c9c	429a0808
+;
++	1
+T	str=43f6f333
+o	452687d6	429a0808
+;
++	1
+T	str=43f6e666
+o	45270310	429a0809
+;
++	1
+T	str=43f6d99a
+F
+x	1	8	436a3f99
+x	4	14	436a4012
+o	45277e49	429a0809
+;
++	1
+T	str=43f6cccd
+o	4527f983	429a0809
+;
++	1
+T	str=43f6c000
+o	452874bd	429a0809
+;
++	1
+T	str=43f6b333
+x	0	27	436a8fa3
+o	4528eff6	429a0809
+;
++	1
+T	str=43f6a666
+o	45296b30	429a0809
+;
++	1
+T	str=43f6999a
+o	4529e669	429a0809
+;
++	1
+T	str=43f68ccd
+x	3	7	436acea2
+o	452a61a3	429a0808
+;
++	1
+T	str=43f68000
+o	452adcdd	429a0808
+;
++	1
+T	str=43f67333
+o	452b5816	429a0803
+;
++	1
+T	str=43f66666
+x	2	5	436b2e30
+o	452bd350	429a07f0
+;
++	1
+T	str=43f6599a
+F
+x	7	7	436b4679
+o	452c4e89	429a07b7
+;
++	1
+T	str=43f64ccd
+o	452cc9c2	429a070a
+;
++	1
+T	str=43f64000
+o	452d44f9	429a052b
+;
++	1
+T	str=43f63333
+o	452dc02d	429a0040
+;
++	1
+T	str=43f62666
+o	452e3b56	4299f40f
+;
++	1
+T	str=43f6199a
+x	4	15	436bb48e
+o	452eb669	4299d7bc
+;
++	1
+T	str=43f60ccd
+x	0	28	436bdc21
+x	1	9	436bd3ca
+o	452f314b	429999f1
+;
++	1
+T	str=43f60000
+o	452fabc7	42991b9c
+;
++	1
+T	str=43f5f333
+o	45302583	42982a1c
+;
++	1
+T	str=43f5e666
+x	3	8	436c2049
+o	45309de6	42967bad
+;
++	1
+T	str=43f5d99a
+F
+o	4531140f	4293b388
+;
++	1
+T	str=43f5cccd
+o	453187fb	4290e6bb
+;
++	1
+T	str=43f5c000
+o	4531f9a9	428e19ee
+;
++	1
+T	str=43f5b333
+x	7	8	436c9264
+o	4532691a	428b4d21
+;
++	1
+T	str=43f5a666
+o	4532d64d	42888054
+;
++	1
+T	str=43f5999a
+x	2	6	436cc457
+o	45334143	4285b387
+;
++	1
+T	str=43f58ccd
+o	4533a9fc	4282e6ba
+;
++	1
+T	str=43f58000
+o	45341077	428019ed
+;
++	1
+T	str=43f57333
+o	453474b5	427a9a40
+;
++	1
+T	str=43f56666
+o	4534d6b5	427500a6
+;
++	1
+T	str=43f5599a
+F
+o	45353678	426f670c
+;
++	1
+T	str=43f54ccd
+x	0	29	436d4f69
+o	453593fd	4269cd72
+;
++	1
+T	str=43f54000
+o	4535ef45	426433d8
+;
++	1
+T	str=43f53333
+x	4	16	436d8e33
+o	45364850	425e9a3e
+;
++	1
+T	str=43f52666
+x	1	10	436da2aa
+o	45369f1d	425900a4
+;
++	1
+T	str=43f5199a
+x	3	9	436db837
+o	4536f3ac	4253670a
+;
++	1
+T	str=43f50ccd
+o	453745ff	424dcd70
+;
++	1
+T	str=43f50000
+o	45379613	424833d6
+;
++	1
+T	str=43f4f333
+o	4537e747	424b00a3
+;
++	1
+T	str=43f4e666
+x	2	7	436e227c
+x	7	9	436e211e
+o	45383999	424dcd70
+;
++	1
+T	str=43f4d99a
+F
+o	45388d0a	42509a3d
+;
++	1
+T	str=43f4cccd
+o	4538e199	4253670a
+;
++	1
+T	str=43f4c000
+o	45393748	425633d7
+;
++	1
+T	str=43f4b333
+o	45398e15	425900a4
+;
++	1
+T	str=43f4a666
+o	4539e601	425bcd71
+;
++	1
+T	str=43f4999a
+o	453a3f0b	425e9a3e
+;
++	1
+T	str=43f48ccd
+o	453a9934	4261670b
+;
++	1
+T	str=43f48000
+o	453af47c	426433d8
+;
++	1
+T	str=43f47333
+o	453b50e3	426700a5
+;
++	1
+T	str=43f46666
+x	0	30	436f267f
+x	1	11	436f2273
+x	4	17	436f1ff7
+o	453bae68	4269cd72
+;
++	1
+T	str=43f4599a
+F
+o	453c0d0c	426c9a3f
+;
++	1
+T	str=43f44ccd
+o	453c6ccf	426f670c
+;
++	1
+T	str=43f44000
+x	2	8	436f7639
+o	453ccdb1	427233d9
+;
++	1
+T	str=43f43333
+x	3	10	436f8a24
+o	453d2fb1	427500a6
+;
++	1
+T	str=43f42666
+o	453d92d0	4277cd73
+;
++	1
+T	str=43f4199a
+o	453df70e	427a9a40
+;
++	1
+T	str=43f40ccd
+o	453e5c6a	427d670d
+;
++	1
+T	str=43f40000
+x	7	10	436feb82
+o	453ec2e5	428019ed
+;
++	1
+T	str=43f3f333
+o	453f2a7f	42818053
+;
++	1
+T	str=43f3e666
+o	453f9338	4282e6b9
+;
++	1
+T	str=43f3d99a
+F
+o	453ffd0f	42844d1f
+;
++	1
+T	str=43f3cccd
+o	45406805	4285b385
+;
++	1
+T	str=43f3c000
+x	1	12	43707510
+x	4	18	43707a4c
+o	4540d41a	428719eb
+;
++	1
+T	str=43f3b333
+o	4541414d	42888051
+;
++	1
+T	str=43f3a666
+o	4541af9f	4289e6b7
+;
++	1
+T	str=43f3999a
+x	0	31	4370b6f6
+o	45421f10	428b4d1d
+;
++	1
+T	str=43f38ccd
+o	45428fa0	428cb383
+;
++	1
+T	str=43f38000
+o	4543014e	428e19e9
+;
++	1
+T	str=43f37333
+x	2	9	43711195
+x	3	11	43710b76
+o	4543741b	428f804f
+;
++	1
+T	str=43f36666
+o	4543e807	4290e6b5
+;
++	1
+T	str=43f3599a
+F
+o	45445d11	42924d1b
+;
++	1
+T	str=43f34ccd
+o	4544d33b	4293b381
+;
++	1
+T	str=43f34000
+x	7	11	437168fe
+o	45454a83	429519e7
+;
++	1
+T	str=43f33333
+o	4545c2e9	4296804d
+;
++	1
+T	str=43f32666
+o	45463c6f	4297e6b3
+;
++	1
+T	str=43f3199a
+x	1	13	4371c1bb
+x	4	19	4371c2ad
+o	4546b713	42994d19
+;
++	1
+T	str=43f30ccd
+o	4547324c	429a0809
+;
++	1
+T	str=43f30000
+o	4547ad86	429a0809
+;
++	1
+T	str=43f2f333
+x	0	32	43721123
+o	454828c0	429a0809
+;
++	1
+T	str=43f2e666
+o	4548a3f9	429a0809
+;
++	1
+T	str=43f2d99a
+F
+o	45491f33	429a0809
+;
++	1
+T	str=43f2cccd
+x	3	12	43725fc6
+o	45499a6c	429a0809
+;
++	1
+T	str=43f2c000
+o	454a15a6	429a0809
+;
++	1
+T	str=43f2b333
+o	454a90e0	429a0809
+;
++	1
+T	str=43f2a666
+o	454b0c19	429a0809
+;
++	1
+T	str=43f2999a
+x	7	12	4372b931
+o	454b8753	429a0809
+;
++	1
+T	str=43f28ccd
+x	2	10	4372e5fe
+o	454c028d	429a0809
+;
++	1
+T	str=43f28000
+o	454c7dc6	429a0809
+;
++	1
+T	str=43f27333
+x	1	14	43730ead
+x	4	20	43730b0d
+o	454cf900	429a0809
+;
++	1
+T	str=43f26666
+o	454d7439	429a0809
+;
++	1
+T	str=43f2599a
+F
+o	454def73	429a0809
+;
++	1
+T	str=43f24ccd
+x	0	33	43735d89
+o	454e6aad	429a0809
+;
++	1
+T	str=43f24000
+o	454ee5e6	429a0809
+;
++	1
+T	str=43f23333
+o	454f6120	429a0809
+;
++	1
+T	str=43f22666
+x	3	13	4373aebb
+o	454fdc5a	429a0808
+;
++	1
+T	str=43f2199a
+o	45505793	429a0808
+;
++	1
+T	str=43f20ccd
+o	4550d2cd	429a0808
+;
++	1
+T	str=43f20000
+o	45514e06	429a0805
+;
++	1
+T	str=43f1f333
+x	7	13	43740279
+o	4551c940	429a0800
+;
++	1
+T	str=43f1e666
+o	4552447a	429a07f3
+;
++	1
+T	str=43f1d99a
+F
+o	4552bfb3	429a07d9
+;
++	1
+T	str=43f1cccd
+x	4	21	43745384
+o	45533aec	429a07a6
+;
++	1
+T	str=43f1c000
+x	2	11	4374689d
+o	4553b625	429a0740
+;
++	1
+T	str=43f1b333
+x	1	15	43748932
+o	4554315e	429a067b
+;
++	1
+T	str=43f1a666
+x	0	34	4374a9f0
+o	4554ac95	429a050b
+;
++	1
+T	str=43f1999a
+o	455527ca	429a0266
+;
++	1
+T	str=43f18ccd
+o	4555a2fc	4299fdb1
+;
++	1
+T	str=43f18000
+x	3	14	4374fdf5
+o	45561e26	4299f57f
+;
++	1
+T	str=43f17333
+o	45569946	4299e79c
+;
++	1
+T	str=43f16666
+o	45571453	4299d0ad
+;
++	1
+T	str=43f1599a
+F
+x	7	14	43754c03
+o	45578f43	4299abd1
+;
++	1
+T	str=43f14ccd
+o	45580a05	42997224
+;
++	1
+T	str=43f14000
+o	45588480	42991a5b
+;
++	1
+T	str=43f13333
+o	4558fe94	42989874
+;
++	1
+T	str=43f12666
+x	4	22	4375a2d3
+o	45597812	4297ddba
+;
++	1
+T	str=43f1199a
+x	2	12	4375be69
+o	4559f0c0	4296d93d
+;
++	1
+T	str=43f10ccd
+o	455a6854	429578ec
+;
++	1
+T	str=43f10000
+x	0	35	4375f966
+o	455ade77	4293ab7b
+;
++	1
+T	str=43f0f333
+o	455b52c6	429162d2
+;
++	1
+T	str=43f0e666
+o	455bc4d8	428e96dd
+;
++	1
+T	str=43f0d99a
+F
+o	455c34ad	428bca10
+;
++	1
+T	str=43f0cccd
+o	455ca244	4288fd43
+;
++	1
+T	str=43f0c000
+x	1	16	43766a76
+x	3	15	43767bda
+o	455d0d9e	42863076
+;
++	1
+T	str=43f0b333
+o	455d76bb	428363a9
+;
++	1
+T	str=43f0a666
+o	455ddd9a	428096dc
+;
++	1
+T	str=43f0999a
+x	7	15	4376c1d7
+o	455e423b	427b941e
+;
++	1
+T	str=43f08ccd
+o	455ea4a0	4275fa84
+;
++	1
+T	str=43f08000
+o	455f04c6	427060ea
+;
++	1
+T	str=43f07333
+x	2	13	43770f6e
+o	455f62b0	426ac750
+;
++	1
+T	str=43f06666
+x	4	23	43773090
+o	455fbe5c	42652db6
+;
++	1
+T	str=43f0599a
+F
+o	456017ca	425f941c
+;
++	1
+T	str=43f04ccd
+o	45606efb	4259fa82
+;
++	1
+T	str=43f04000
+o	4560c3ef	425460e8
+;
++	1
+T	str=43f03333
+x	0	36	43779298
+o	456116a5	424ec74e
+;
++	1
+T	str=43f02666
+o	4561671d	42492db4
+;
++	1
+T	str=43f0199a
+o	4561b559	4243941a
+;
++	1
+T	str=43f00ccd
+o	45620157	423dfa80
+;
++	1
+T	str=43f00000
+x	1	17	4377ff80
+o	45624dcf	423f2ca3
+;
++	1
+T	str=43eff333
+o	45629b66	4241f970
+;
++	1
+T	str=43efe666
+o	4562ea1b	4244c63d
+;
++	1
+T	str=43efd99a
+F
+o	456339f0	4247930a
+;
++	1
+T	str=43efcccd
+x	2	14	437860b9
+x	3	16	4378616f
+o	45638ae3	424a5fd7
+;
++	1
+T	str=43efc000
+o	4563dcf5	424d2ca4
+;
++	1
+T	str=43efb333
+x	7	16	437898b8
+o	45643025	424ff971
+;
++	1
+T	str=43efa666
+o	45648475	4252c63e
+;
++	1
+T	str=43ef999a
+x	4	24	4378cad5
+o	4564d9e3	4255930b
+;
++	1
+T	str=43ef8ccd
+o	4565306f	42585fd8
+;
++	1
+T	str=43ef8000
+o	4565881b	425b2ca5
+;
++	1
+T	str=43ef7333
+o	4565e0e5	425df972
+;
++	1
+T	str=43ef6666
+o	45663ace	4260c63f
+;
++	1
+T	str=43ef599a
+F
+o	456695d6	4263930c
+;
++	1
+T	str=43ef4ccd
+x	1	18	43795c2c
+o	4566f1fc	42665fd9
+;
++	1
+T	str=43ef4000
+x	0	37	43797bd0
+o	45674f41	42692ca6
+;
++	1
+T	str=43ef3333
+o	4567ada5	426bf973
+;
++	1
+T	str=43ef2666
+o	45680d27	426ec640
+;
++	1
+T	str=43ef199a
+o	45686dc9	4271930d
+;
++	1
+T	str=43ef0ccd
+x	2	15	4379e17d
+o	4568cf88	42745fda
+;
++	1
+T	str=43ef0000
+x	3	17	4379f85c
+o	45693267	42772ca7
+;
++	1
+T	str=43eef333
+o	45699665	4279f974
+;
++	1
+T	str=43eee666
+x	4	25	437a2b44
+x	7	17	437a2721
+o	4569fb81	427cc641
+;
++	1
+T	str=43eed99a
+F
+o	456a61bb	427f930e
+;
++	1
+T	str=43eecccd
+o	456ac915	42812fed
+;
++	1
+T	str=43eec000
+o	456b318d	42829653
+;
++	1
+T	str=43eeb333
+o	456b9b24	4283fcb9
+;
++	1
+T	str=43eea666
+x	1	19	437aa8d7
+o	456c05da	4285631f
+;
++	1
+T	str=43ee999a
+o	456c71ae	4286c985
+;
++	1
+T	str=43ee8ccd
+o	456cdea1	42882feb
+;
++	1
+T	str=43ee8000
+o	456d4cb3	42899651
+;
++	1
+T	str=43ee7333
+x	0	38	437b0bd0
+o	456dbbe4	428afcb7
+;
++	1
+T	str=43ee6666
+o	456e2c33	428c631d
+;
++	1
+T	str=43ee599a
+F
+o	456e9da1	428dc983
+;
++	1
+T	str=43ee4ccd
+x	3	18	437b567a
+o	456f102e	428f2fe9
+;
++	1
+T	str=43ee4000
+x	4	26	437b73d2
+o	456f83d9	4290964f
+;
++	1
+T	str=43ee3333
+x	7	18	437b80f4
+o	456ff8a4	4291fcb5
+;
++	1
+T	str=43ee2666
+o	45706e8c	4293631b
+;
++	1
+T	str=43ee199a
+x	2	16	437bcb5e
+o	4570e594	4294c981
+;
++	1
+T	str=43ee0ccd
+o	45715dba	42962fe7
+;
++	1
+T	str=43ee0000
+x	1	20	437bf581
+o	4571d6ff	4297964d
+;
++	1
+T	str=43edf333
+o	45725163	4298fcb3
+;
++	1
+T	str=43ede666
+o	4572cc9d	429a0808
+;
++	1
+T	str=43edd99a
+F
+o	457347d6	429a0808
+;
++	1
+T	str=43edcccd
+x	0	39	437c65c3
+o	4573c310	429a0808
+;
++	1
+T	str=43edc000
+o	45743e4a	429a0808
+;
++	1
+T	str=43edb333
+o	4574b983	429a0805
+;
++	1
+T	str=43eda666
+x	3	19	437ca56f
+o	457534bd	429a0800
+;
++	1
+T	str=43ed999a
+x	4	27	437cbc33
+o	4575aff6	429a07f6
+;
++	1
+T	str=43ed8ccd
+x	7	19	437ccfe9
+o	45762b30	429a07e4
+;
++	1
+T	str=43ed8000
+o	4576a669	429a07c3
+;
++	1
+T	str=43ed7333
+o	457721a3	429a0786
+;
++	1
+T	str=43ed6666
+o	45779cdb	429a071b
+;
++	1
+T	str=43ed599a
+F
+x	1	21	437d4244
+o	45781814	429a065d
+;
++	1
+T	str=43ed4ccd
+x	2	17	437d6463
+o	4578934b	429a051a
+;
++	1
+T	str=43ed4000
+o	45790e81	429a02f9
+;
++	1
+T	str=43ed3333
+o	457989b3	4299ff74
+;
++	1
+T	str=43ed2666
+x	0	40	437db22f
+o	457a04e2	4299f9c6
+;
++	1
+T	str=43ed199a
+o	457a8009	4299f0c3
+;
++	1
+T	str=43ed0ccd
+o	457afb24	4299e2c1
+;
++	1
+T	str=43ed0000
+x	3	20	437df464
+o	457b762f	4299cd6e
+;
++	1
+T	str=43ecf333
+x	4	28	437e04aa
+o	457bf120	4299ad9b
+;
++	1
+T	str=43ece666
+x	7	20	437e1ede
+o	457c6bed	42997f1d
+;
++	1
+T	str=43ecd99a
+F
+o	457ce683	42993c98
+;
++	1
+T	str=43eccccd
+o	457d60d0	4298df76
+;
++	1
+T	str=43ecc000
+o	457ddab6	42985fe6
+;
++	1
+T	str=43ecb333
+x	1	22	437e95f3
+o	457e5414	4297b518
+;
++	1
+T	str=43eca666
+o	457eccbf	4296d59d
+;
++	1
+T	str=43ec999a
+x	2	18	437ec3fd
+o	457f4485	4295b81b
+;
++	1
+T	str=43ec8ccd
+o	457fbb2f	42945431
+;
++	1
+T	str=43ec8000
+o	4580183f	4292a37a
+;
++	1
+T	str=43ec7333
+x	0	41	437f036e
+o	4580521a	4290a2bf
+;
++	1
+T	str=43ec6666
+o	45808b08	428e52cf
+;
++	1
+T	str=43ec599a
+F
+x	3	21	437f4370
+o	4580c2ec	428bb93b
+;
++	1
+T	str=43ec4ccd
+o	4580f9b1	4288ec6e
+;
++	1
+T	str=43ec4000
+x	4	29	437f7235
+x	7	21	437f6e00
+o	45812f57	42861fa1
+;
++	1
+T	str=43ec3333
+o	458163de	428352d4
+;
++	1
+T	str=43ec2666
+o	45819747	42808607
+;
++	1
+T	str=43ec199a
+o	4581c991	427b7274
+;
++	1
+T	str=43ec0ccd
+o	4581fabd	4275d8da
+;
++	1
+T	str=43ec0000
+o	45822ac9	42703f40
+;
++	1
+T	str=43ebf333
+x	2	19	43800a81
+o	458259b7	426aa5a6
+;
++	1
+T	str=43ebe666
+x	1	23	43801479
+o	45828786	42650c0c
+;
++	1
+T	str=43ebd99a
+F
+o	4582b437	425f7272
+;
++	1
+T	str=43ebcccd
+o	4582e034	425bf302
+;
++	1
+T	str=43ebc000
+o	45830bbe	4259b109
+;
++	1
+T	str=43ebb333
+x	3	22	43804cb9
+o	458336fe	42584210
+;
++	1
+T	str=43eba666
+x	0	42	43804f79
+o	45836220	4257a989
+;
++	1
+T	str=43eb999a
+x	7	22	438063c6
+o	45838d4f	4257e805
+;
++	1
+T	str=43eb8ccd
+o	4583b8b4	4258fb90
+;
++	1
+T	str=43eb8000
+o	4583e47b	425adf9b
+;
++	1
+T	str=43eb7333
+o	458410ca	425d8d09
+;
++	1
+T	str=43eb6666
+o	45843da9	426059d6
+;
++	1
+T	str=43eb599a
+F
+x	4	30	43809dc5
+o	45846b17	426326a3
+;
++	1
+T	str=43eb4ccd
+x	2	20	4380b303
+o	45849914	4265f370
+;
++	1
+T	str=43eb4000
+o	4584c7a1	4268c03d
+;
++	1
+T	str=43eb3333
+o	4584f6bd	426b8d0a
+;
++	1
+T	str=43eb2666
+o	45852669	426e59d7
+;
++	1
+T	str=43eb199a
+x	1	24	4380e412
+o	458556a4	427126a4
+;
++	1
+T	str=43eb0ccd
+o	4585876e	4273f371
+;
++	1
+T	str=43eb0000
+o	4585b8c8	4276c03e
+;
++	1
+T	str=43eaf333
+o	4585eab1	42798d0b
+;
++	1
+T	str=43eae666
+x	3	23	438117a0
+o	45861d29	427c59d8
+;
++	1
+T	str=43ead99a
+F
+o	45865031	427f26a5
+;
++	1
+T	str=43eacccd
+x	0	43	43812a52
+o	458683c8	4280f9b9
+;
++	1
+T	str=43eac000
+x	7	23	438133e9
+o	4586b7ef	4282601f
+;
++	1
+T	str=43eab333
+o	4586eca4	4283c685
+;
++	1
+T	str=43eaa666
+o	458721ea	42852ceb
+;
++	1
+T	str=43ea999a
+x	2	21	43815b91
+x	4	31	43816161
+o	458757be	42869351
+;
++	1
+T	str=43ea8ccd
+o	45878e22	4287f9b7
+;
++	1
+T	str=43ea8000
+o	4587c515	4289601d
+;
++	1
+T	str=43ea7333
+o	4587fc98	428ac683
+;
++	1
+T	str=43ea6666
+x	1	25	438195df
+o	458834aa	428c2ce9
+;
++	1
+T	str=43ea599a
+F
+o	45886d4b	428d934f
+;
++	1
+T	str=43ea4ccd
+o	4588a67c	428ef9b5
+;
++	1
+T	str=43ea4000
+o	4588e03c	4290601b
+;
++	1
+T	str=43ea3333
+o	45891a8b	4291c681
+;
++	1
+T	str=43ea2666
+o	4589556a	42932ce7
+;
++	1
+T	str=43ea199a
+x	0	44	4381e2c6
+o	458990d8	4294934d
+;
++	1
+T	str=43ea0ccd
+x	3	24	4381e888
+o	4589ccd6	4295f9b3
+;
++	1
+T	str=43ea0000
+o	458a0962	42976019
+;
++	1
+T	str=43e9f333
+x	2	22	438207a5
+x	4	32	43820b9e
+x	7	24	438201c3
+o	458a467f	4298c67f
+;
++	1
+T	str=43e9e666
+o	458a841a	429a03a3
+;
++	1
+T	str=43e9d99a
+F
+o	458ac1b5	429a057f
+;
++	1
+T	str=43e9cccd
+o	458aff52	429a0699
+;
++	1
+T	str=43e9c000
+x	1	26	43823c47
+o	458b3cee	429a073d
+;
++	1
+T	str=43e9b333
+o	458b7a8b	429a079a
+;
++	1
+T	str=43e9a666
+o	458bb828	429a07ce
+;
++	1
+T	str=43e9999a
+o	458bf5c4	429a07ea
+;
++	1
+T	str=43e98ccd
+o	458c3361	429a07fa
+;
++	1
+T	str=43e98000
+o	458c70fe	429a0801
+;
++	1
+T	str=43e97333
+x	0	45	438289c4
+o	458cae9b	429a0806
+;
++	1
+T	str=43e96666
+o	458cec38	429a0808
+;
++	1
+T	str=43e9599a
+F
+x	3	25	43829b2e
+o	458d29d4	429a0808
+;
++	1
+T	str=43e94ccd
+x	4	33	4382afce
+x	7	25	4382b270
+o	458d6771	429a0808
+;
++	1
+T	str=43e94000
+o	458da50e	429a0809
+;
++	1
+T	str=43e93333
+o	458de2ab	429a0809
+;
++	1
+T	str=43e92666
+x	2	23	4382d3ca
+o	458e2048	429a0809
+;
++	1
+T	str=43e9199a
+x	1	27	4382e29c
+o	458e5de4	429a0809
+;
++	1
+T	str=43e90ccd
+o	458e9b81	429a0809
+;
++	1
+T	str=43e90000
+o	458ed91e	429a0809
+;
++	1
+T	str=43e8f333
+o	458f16bb	429a0809
+;
++	1
+T	str=43e8e666
+o	458f5458	429a0809
+;
++	1
+T	str=43e8d99a
+F
+o	458f91f4	429a0809
+;
++	1
+T	cl=4	lc=3	li=0	str=43e8cccd
+p	7	l=3
+PL	42cf999a	0
+x	0	0	43832ff7
+o	3ff91495	429a0809
+;
++	1
+T	str=43e8c000
+o	411a50ca	4299f9c5
+;
++	1
+T	str=43e8b333
+x	3	26	438342b9
+o	418abf80	4299f9c5
+;
++	1
+T	str=43e8a666
+x	4	34	438353ff
+o	41c8569c	4299f9c5
+;
++	1
+T	str=43e8999a
+x	7	26	438359f4
+o	4202f6dc	4299f9c5
+;
++	1
+T	str=43e88ccd
+o	4221c26a	4299f9c5
+;
++	1
+T	str=43e88000
+o	42408df7	4299f9c5
+;
++	1
+T	str=43e87333
+x	1	28	438388fd
+o	425f5985	4299f9c5
+;
++	1
+T	str=43e86666
+o	427e2513	4299f9c5
+;
++	1
+T	str=43e8599a
+F
+d	0	la=3
+x	2	24	4383a5de
+o	428e7850	4299f9c5
+;
++	1
+T	str=43e84ccd
+o	429dde17	4299f9c5
+;
++	1
+T	str=43e84000
+o	42ad43de	4299f9c5
+;
++	1
+T	str=43e83333
+o	42bca9a5	4299f9c5
+;
++	1
+T	str=43e82666
+x	0	1	4383d63a
+o	42cc0f6c	4299f9c5
+;
++	1
+T	str=43e8199a
+o	42db7533	4299f9c5
+;
++	1
+T	str=43e80ccd
+x	3	27	4383ea33
+o	42eadafa	4299f9c4
+;
++	1
+T	str=43e80000
+x	4	35	4383f9b2
+x	7	27	4383ff1e
+o	42fa40c1	4299f9c4
+;
++	1
+T	str=43e7f333
+o	4304d344	4299f9c1
+;
++	1
+T	str=43e7e666
+o	430c8626	4299f9b9
+;
++	1
+T	str=43e7d99a
+F
+o	43143908	4299f9a6
+;
++	1
+T	str=43e7cccd
+o	431bebe8	4299f97a
+;
++	1
+T	str=43e7c000
+o	43239ec3	4299f913
+;
++	1
+T	str=43e7b333
+x	1	29	438442bf
+o	432b5192	4299f832
+;
++	1
+T	str=43e7a666
+x	2	25	43845943
+o	43330449	4299f656
+;
++	1
+T	str=43e7999a
+o	433ab6d0	4299f282
+;
++	1
+T	str=43e78ccd
+o	434268f5	4299eaec
+;
++	1
+T	str=43e78000
+x	0	2	43847c80
+o	434a1a61	4299dc6a
+;
++	1
+T	str=43e77333
+o	4351ca76	4299c1a1
+;
++	1
+T	str=43e76666
+x	3	28	438491ba
+o	43597828	429991e5
+;
++	1
+T	str=43e7599a
+F
+x	7	28	4384a3cd
+o	436121c0	42993fec
+;
++	1
+T	str=43e74ccd
+o	4368c491	4298b856
+;
++	1
+T	str=43e74000
+o	43705c99	4297e098
+;
++	1
+T	str=43e73333
+x	4	36	4384c2c5
+o	4377e424	429696e7
+;
++	1
+T	str=43e72666
+o	437f538a	4294b3e6
+;
++	1
+T	str=43e7199a
+o	4383508b	42920f07
+;
++	1
+T	str=43e70ccd
+o	4386e566	428f423a
+;
++	1
+T	str=43e70000
+o	438a6856	428c756d
+;
++	1
+T	str=43e6f333
+x	2	26	438501d7
+o	438dd95a	4289a8a0
+;
++	1
+T	str=43e6e666
+o	43913872	4286dbd3
+;
++	1
+T	str=43e6d99a
+F
+o	4394859f	42840f06
+;
++	1
+T	str=43e6cccd
+x	0	3	43852c41
+x	1	30	43852dce
+o	4397c0e1	42814239
+;
++	1
+T	str=43e6c000
+o	439aea37	427cead8
+;
++	1
+T	str=43e6b333
+o	439e01a1	4277513e
+;
++	1
+T	str=43e6a666
+x	3	29	43854d00
+o	43a10720	4271b7a4
+;
++	1
+T	str=43e6999a
+x	7	29	43855b42
+o	43a3fab3	426c1e0a
+;
++	1
+T	str=43e68ccd
+o	43a6dc5b	42668470
+;
++	1
+T	str=43e68000
+o	43a9ac17	4260ead6
+;
++	1
+T	str=43e67333
+o	43ac69e8	425b513c
+;
++	1
+T	str=43e66666
+o	43af15cd	4255b7a2
+;
++	1
+T	str=43e6599a
+F
+o	43b1afc7	42501e08
+;
++	1
+T	str=43e64ccd
+x	2	27	4385aa59
+o	43b437d5	424a846e
+;
++	1
+T	str=43e64000
+x	4	37	4385b46c
+o	43b6adf8	4244ead4
+;
++	1
+T	str=43e63333
+l	5	4
+o	43b9122f	423f513a
+;
++	1
+T	str=43e62666
+o	43bb647b	4239b7a0
+;
++	1
+T	str=43e6199a
+o	43bda4db	42341e06
+;
++	1
+T	str=43e60ccd
+o	43bfd34f	422e846c
+;
++	1
+T	str=43e60000
+x	1	31	4385f58a
+o	43c1efd8	4228ead2
+;
++	1
+T	str=43e5f333
+o	43c41557	422bb79f
+;
++	1
+T	str=43e5e666
+o	43c643cc	422e846c
+;
++	1
+T	str=43e5d99a
+F
+x	0	4	4386239f
+d	5	ip=0
+E	out	Bas Hendriks	6	0	
+F
+o	43c87b36	42315139
+;
++	1
+T	str=43e5cccd
+o	43cabb96	42341e06
+;
++	1
+T	str=43e5c000
+x	3	30	43863bd3
+o	43cd04ec	4236ead3
+;
++	1
+T	str=43e5b333
+x	7	30	43864c0a
+o	43cf5737	4239b7a0
+;
++	1
+T	pos=7	str=43e5a666
+p	5	r=8
+p	7	r=7
+x	2	28	438652e8
+o	43d1b279	423c846d
+;
++	1
+T	str=43e5999a
+o	43d416b0	423f513a
+;
++	1
+T	str=43e58ccd
+o	43d683dd	42421e07
+;
++	1
+T	str=43e58000
+x	4	38	43867b1e
+o	43d8f9ff	4244ead4
+;
++	1
+T	str=43e57333
+o	43db7918	4247b7a1
+;
++	1
+T	str=43e56666
+o	43de0126	424a846e
+;
++	1
+T	str=43e5599a
+F
+d	0	po=7	rk=7
+x	1	32	4386a265
+x	5	5	43869ca3
+d	6	po=8	rk=8
+o	43e0922a	424d513b
+;
++	1
+T	str=43e54ccd
+o	43e32c24	42501e08
+;
++	1
+T	str=43e54000
+o	43e5cf13	4252ead5
+;
++	1
+T	str=43e53333
+o	43e87af8	4255b7a2
+;
++	1
+T	str=43e52666
+o	43eb2fd3	4258846f
+;
++	1
+T	str=43e5199a
+o	43ededa4	425b513c
+;
++	1
+T	str=43e50ccd
+o	43f0b46b	425e1e09
+;
++	1
+T	str=43e50000
+o	43f38427	4260ead6
+;
++	1
+T	str=43e4f333
+x	3	31	43870609
+o	43f65cd9	4263b7a3
+;
++	1
+T	str=43e4e666
+x	2	29	43870fb3
+o	43f93e81	42668470
+;
++	1
+T	str=43e4d99a
+F
+x	0	5	43871ceb
+d	6	ip=0
+l	6	4
+x	7	31	43871b69
+E	out	Thijs Visser	8	0	
+F
+o	43fc291e	4269513d
+;
++	1
+T	str=43e4cccd
+x	4	39	43872707
+o	43ff1cb2	426c1e0a
+;
++	1
+T	str=43e4c000
+o	44010c9d	426eead7
+;
++	1
+T	str=43e4b333
+x	1	33	438748bb
+o	44028f5d	4271b7a4
+;
++	1
+T	str=43e4a666
+o	44041697	42748471
+;
++	1
+T	str=43e4999a
+o	4405a24c	4277513e
+;
++	1
+T	str=43e48ccd
+o	4407327c	427a1e0b
+;
++	1
+T	str=43e48000
+o	4408c727	427cead8
+;
++	1
+T	str=43e47333
+o	440a604d	427fb7a5
+;
++	1
+T	str=43e46666
+o	440bfdee	42814239
+;
++	1
+T	str=43e4599a
+F
+o	440da009	4282a89f
+;
++	1
+T	str=43e44ccd
+o	440f46a0	42840f05
+;
++	1
+T	str=43e44000
+x	3	32	4387b46e
+o	4410f1b1	4285756b
+;
++	1
+T	str=43e43333
+x	4	40	4387cb3b
+x	5	6	4387c8ea
+x	7	32	4387cc9a
+o	441293cd	4282a89e
+;
++	1
+T	str=43e42666
+o	44142cf3	427fb7a2
+;
++	1
+T	str=43e4199a
+o	4415bd23	427a1e08
+;
++	1
+T	str=43e40ccd
+x	0	6	4387e896
+x	1	34	4387ef10
+o	4417445d	4274846e
+;
++	1
+T	str=43e40000
+x	2	30	4387ffe8
+x	6	5	4387f953
+o	4418c2a1	426eead4
+;
++	1
+T	str=43e3f333
+o	441a37f0	4269513a
+;
++	1
+T	str=43e3e666
+o	441ba449	4263b7a0
+;
++	1
+T	str=43e3d99a
+F
+o	441d0820	425e6670
+;
++	1
+T	str=43e3cccd
+o	441e7072	4261333d
+;
++	1
+T	str=43e3c000
+o	441fdd3f	4264000a
+;
++	1
+T	str=43e3b333
+o	44214e87	4266ccd7
+;
++	1
+T	str=43e3a666
+o	4422c44a	426999a4
+;
++	1
+T	str=43e3999a
+x	3	33	43885be9
+o	44243e87	426c6671
+;
++	1
+T	str=43e38ccd
+x	4	41	438871cd
+o	4425bd3f	426f333e
+;
++	1
+T	str=43e38000
+x	7	33	438873e8
+o	44274073	4272000b
+;
++	1
+T	str=43e37333
+o	4428c821	4274ccd8
+;
++	1
+T	str=43e36666
+x	1	35	438896ee
+o	442a544a	427799a5
+;
++	1
+T	str=43e3599a
+F
+o	442be4ee	427a6672
+;
++	1
+T	str=43e34ccd
+x	5	7	4388a98e
+o	442d7a0d	427d333f
+;
++	1
+T	str=43e34000
+x	0	7	4388bf63
+o	442f13a6	42800006
+;
++	1
+T	str=43e33333
+x	2	31	4388ca70
+o	4430b1bb	4281666c
+;
++	1
+T	str=43e32666
+o	4432544a	4282ccd2
+;
++	1
+T	str=43e3199a
+o	4433fb55	42843338
+;
++	1
+T	str=43e30ccd
+o	4435a6da	4285999e
+;
++	1
+T	str=43e30000
+o	443756da	42870004
+;
++	1
+T	str=43e2f333
+x	3	34	43890363
+o	44390b55	4288666a
+;
++	1
+T	str=43e2e666
+o	443ac44a	4289ccd0
+;
++	1
+T	str=43e2d99a
+F
+x	6	6	4389249f
+x	7	34	43891b65
+o	443c81bb	428b3336
+;
++	1
+T	str=43e2cccd
+o	443e43a7	428c999c
+;
++	1
+T	str=43e2c000
+x	4	42	43893ca1
+o	44400a0d	428e0002
+;
++	1
+T	str=43e2b333
+o	4441d4ee	428f6668
+;
++	1
+T	str=43e2a666
+o	4443a44b	4290ccce
+;
++	1
+T	str=43e2999a
+x	1	36	438963b9
+x	5	8	4389651a
+o	44457822	42923334
+;
++	1
+T	str=43e28ccd
+o	44474ea1	429307b4
+;
++	1
+T	str=43e28000
+x	0	8	4389781b
+x	2	32	4389793c
+o	44491d71	4290a0fd
+;
++	1
+T	str=43e27333
+o	444ae34b	428dd430
+;
++	1
+T	str=43e26666
+o	444ca02f	428b0763
+;
++	1
+T	str=43e2599a
+F
+o	444e541e	42883a96
+;
++	1
+T	str=43e24ccd
+x	3	35	4389ac6a
+o	444fff17	42856dc9
+;
++	1
+T	str=43e24000
+o	4451a11a	4282a0fc
+;
++	1
+T	str=43e23333
+x	7	35	4389c5f8
+o	44533a27	427fa85e
+;
++	1
+T	str=43e22666
+o	4454ca3f	427a0ec4
+;
++	1
+T	str=43e2199a
+o	44565161	4274752a
+;
++	1
+T	str=43e20ccd
+o	4457cf8d	426edb90
+;
++	1
+T	str=43e20000
+o	445944c3	426941f6
+;
++	1
+T	str=43e1f333
+x	6	7	438a04d8
+o	445ab104	4263a85c
+;
++	1
+T	str=43e1e666
+x	4	43	438a1528
+o	445c144f	425e0ec2
+;
++	1
+T	str=43e1d99a
+F
+x	2	33	438a21be
+o	445d6ea4	42587528
+;
++	1
+T	str=43e1cccd
+x	5	9	438a2ead
+o	445ec003	4252db8e
+;
++	1
+T	str=43e1c000
+o	4460086d	424d41f4
+;
++	1
+T	str=43e1b333
+x	0	9	438a49e1
+o	44614938	42487f3e
+;
++	1
+T	str=43e1a666
+x	1	37	438a5894
+o	44628989	4248327a
+;
++	1
+T	str=43e1999a
+o	4463cb21	4248ff32
+;
++	1
+T	str=43e18ccd
+o	44650fbd	424ae14d
+;
++	1
+T	str=43e18000
+x	3	36	438a7b20
+o	446658d3	424dae1a
+;
++	1
+T	str=43e17333
+o	4467a665	42507ae7
+;
++	1
+T	str=43e16666
+o	4468f871	425347b4
+;
++	1
+T	str=43e1599a
+F
+x	7	36	438aa0e3
+o	446a4ef8	42561481
+;
++	1
+T	str=43e14ccd
+o	446ba9fb	4258e14e
+;
++	1
+T	str=43e14000
+o	446d0978	425bae1b
+;
++	1
+T	str=43e13333
+x	2	34	438aca41
+x	4	44	438acc39
+x	6	8	438ac02b
+o	446e6d6f	425e7ae8
+;
++	1
+T	str=43e12666
+o	446fd5e2	426147b5
+;
++	1
+T	str=43e1199a
+o	447142d0	42641482
+;
++	1
+T	str=43e10ccd
+o	4472b438	4266e14f
+;
++	1
+T	str=43e10000
+o	44742a1c	4269ae1c
+;
++	1
+T	str=43e0f333
+o	4475a47a	426c7ae9
+;
++	1
+T	str=43e0e666
+x	5	10	438b15a0
+o	44772353	426f47b6
+;
++	1
+T	str=43e0d99a
+F
+x	1	38	438b20b1
+o	4478a6a7	42721483
+;
++	1
+T	str=43e0cccd
+x	0	10	438b31ae
+o	447a2e76	4274e150
+;
++	1
+T	str=43e0c000
+o	447bbac0	4277ae1d
+;
++	1
+T	str=43e0b333
+o	447d4b84	427a7aea
+;
++	1
+T	str=43e0a666
+o	447ee0c4	427d47b7
+;
++	1
+T	str=43e0999a
+o	44803d3f	42800a42
+;
++	1
+T	str=43e08ccd
+x	3	37	438b71ef
+x	4	45	438b717c
+o	44810c5a	428170a8
+;
++	1
+T	str=43e08000
+x	2	35	438b744f
+o	4481ddb2	4282d70e
+;
++	1
+T	str=43e07333
+x	6	9	438b8c72
+o	4482b147	42843d74
+;
++	1
+T	str=43e06666
+x	7	37	438b962e
+o	4483871a	4285a3da
+;
++	1
+T	str=43e0599a
+F
+o	44845f2b	42870a40
+;
++	1
+T	str=43e04ccd
+o	44853979	428870a6
+;
++	1
+T	str=43e04000
+o	44861604	4289d70c
+;
++	1
+T	str=43e03333
+o	4486f4cd	428b3d72
+;
++	1
+T	str=43e02666
+x	1	39	438bcdc3
+x	5	11	438bd543
+o	4487d5d3	428ca3d8
+;
++	1
+T	str=43e0199a
+o	4488b916	428e0a3e
+;
++	1
+T	str=43e00ccd
+x	0	11	438bf17e
+o	44899e97	428f70a4
+;
++	1
+T	str=43e00000
+o	448a8656	4290d70a
+;
++	1
+T	str=43dff333
+o	448b7052	42923d70
+;
++	1
+T	str=43dfe666
+p	3	l=4
+x	4	0	438c15ad
+o	448c5c8b	4293a3d6
+;
++	1
+T	str=43dfd99a
+F
+d	4	pa=4284e666	ll=4
+E	lap	4
+F
+d	4	la=4
+E	battle	Bas Hendriks	André de Jong	6		3e61d800	448f61ef	0	-	1
+F
+o	448d4b02	42950a3c
+;
++	1
+T	str=43dfcccd
+o	448e3bb6	429670a2
+;
++	1
+T	str=43dfc000
+x	3	38	438c3af3
+o	448f2ea8	4297d708
+;
++	1
+T	str=43dfb333
+x	2	36	438c44c2
+o	449023d7	42993d6e
+;
++	1
+T	str=43dfa666
+o	44911a33	4299f9bf
+;
++	1
+T	str=43df999a
+x	7	38	438c5d59
+o	44921090	4299f9c3
+;
++	1
+T	str=43df8ccd
+o	449306ec	4299f9c4
+;
++	1
+T	str=43df8000
+x	1	40	438c741b
+x	5	12	438c7e4f
+x	6	10	438c7592
+o	4493fd48	4299f9c4
+;
++	1
+T	str=43df7333
+o	4494f3a5	4299f9c5
+;
++	1
+T	str=43df6666
+o	4495ea01	4299f9c5
+;
++	1
+T	str=43df599a
+F
+x	0	12	438c9abe
+o	4496e05e	4299f9c5
+;
++	1
+T	str=43df4ccd
+o	4497d6ba	4299f9c5
+;
++	1
+T	str=43df4000
+x	4	1	438cb9b7
+o	4498cd17	4299f9c5
+;
++	1
+T	str=43df3333
+o	4499c373	4299f9c5
+;
++	1
+T	str=43df2666
+o	449ab9cf	4299f9c5
+;
++	1
+T	str=43df199a
+o	449bb02c	4299f9c5
+;
++	1
+T	str=43df0ccd
+x	3	39	438ce8bf
+o	449ca688	4299f9c5
+;
++	1
+T	str=43df0000
+o	449d9ce5	4299f9c5
+;
++	1
+T	str=43def333
+x	7	39	438d0996
+o	449e9341	4299f9c5
+;
++	1
+T	str=43dee666
+o	449f899e	4299f9c5
+;
++	1
+T	str=43ded99a
+F
+x	1	41	438d1cdf
+x	5	13	438d2443
+o	44a07ffa	4299f9c5
+;
++	1
+T	str=43decccd
+o	44a17656	4299f9c5
+;
++	1
+T	str=43dec000
+x	2	37	438d3d04
+x	6	11	438d364e
+o	44a26cb3	4299f9c5
+;
++	1
+T	str=43deb333
+x	0	13	438d4101
+o	44a3630f	4299f9c4
+;
++	1
+T	str=43dea666
+o	44a4596c	4299f9c4
+;
++	1
+T	str=43de999a
+x	4	2	438d5dc5
+o	44a54fc8	4299f9c0
+;
++	1
+T	str=43de8ccd
+o	44a64624	4299f9b3
+;
++	1
+T	str=43de8000
+o	44a73c81	4299f98f
+;
++	1
+T	str=43de7333
+o	44a832dc	4299f92f
+;
++	1
+T	str=43de6666
+x	3	40	438d903d
+o	44a92936	4299f835
+;
++	1
+T	str=43de599a
+F
+o	44aa1f8c	4299f5d2
+;
++	1
+T	str=43de4ccd
+x	7	40	438dae3c
+o	44ab15d9	4299f03f
+;
++	1
+T	str=43de4000
+o	44ac0c13	4299e3df
+;
++	1
+T	str=43de3333
+x	5	14	438dca5a
+o	44ad0222	4299c9c7
+;
++	1
+T	str=43de2666
+o	44adf7de	4299957f
+;
++	1
+T	str=43de199a
+x	6	12	438de092
+o	44aeecfb	42993220
+;
++	1
+T	str=43de0ccd
+x	0	14	438de765
+x	1	42	438dead3
+o	44afe0fa	42987f2f
+;
++	1
+T	str=43de0000
+o	44b0d311	42974e8f
+;
++	1
+T	str=43ddf333
+x	2	38	438e06b8
+x	4	3	438e0af9
+o	44b1c21a	429565a1
+;
++	1
+T	str=43dde666
+o	44b2aca8	429298d4
+;
++	1
+T	str=43ddd99a
+F
+o	44b392bc	428fcc07
+;
++	1
+T	str=43ddcccd
+o	44b47454	428cff3a
+;
++	1
+T	str=43ddc000
+x	3	41	438e3a2b
+o	44b55172	428a326d
+;
++	1
+T	str=43ddb333
+o	44b62a14	428765a0
+;
++	1
+T	str=43dda666
+x	7	41	438e5548
+o	44b6fe3c	428498d3
+;
++	1
+T	str=43dd999a
+o	44b7cde9	4281cc06
+;
++	1
+T	str=43dd8ccd
+o	44b8991b	427dfe72
+;
++	1
+T	str=43dd8000
+o	44b95fd2	427864d8
+;
++	1
+T	str=43dd7333
+x	5	15	438e8718
+x	6	13	438e8837
+o	44ba220e	4272cb3e
+;
++	1
+T	str=43dd6666
+o	44badfcf	426d31a4
+;
++	1
+T	str=43dd599a
+F
+x	0	15	438ea4aa
+o	44bb9916	4267980a
+;
++	1
+T	str=43dd4ccd
+o	44bc4de1	4261fe70
+;
++	1
+T	str=43dd4000
+x	2	39	438eb51a
+o	44bcfe32	425c64d6
+;
++	1
+T	str=43dd3333
+x	1	43	438ec5d8
+o	44bdaa08	4256cb3c
+;
++	1
+T	str=43dd2666
+o	44be5163	425131a2
+;
++	1
+T	str=43dd199a
+o	44bef443	424b9808
+;
++	1
+T	str=43dd0ccd
+o	44bf92a8	4245fe6e
+;
++	1
+T	str=43dd0000
+x	4	4	438efb57
+o	44c03067	42452ec5
+;
++	1
+T	str=43dcf333
+x	3	42	438f09bc
+o	44c0d063	4247fb92
+;
++	1
+T	str=43dce666
+o	44c1729d	424ac85f
+;
++	1
+T	str=43dcd99a
+F
+x	7	42	438f22da
+o	44c21714	424d952c
+;
++	1
+T	str=43dccccd
+x	6	14	438f2fff
+o	44c2bdc9	425061f9
+;
++	1
+T	str=43dcc000
+o	44c366bb	42532ec6
+;
++	1
+T	str=43dcb333
+o	44c411eb	4255fb93
+;
++	1
+T	str=43dca666
+o	44c4bf58	4258c860
+;
++	1
+T	str=43dc999a
+x	2	40	438f5d9f
+o	44c56f03	425b952d
+;
++	1
+T	str=43dc8ccd
+o	44c620eb	425e61fa
+;
++	1
+T	str=43dc8000
+x	1	44	438f7e6a
+x	5	16	438f75b1
+o	44c6d510	42612ec7
+;
++	1
+T	str=43dc7333
+o	44c78b73	4263fb94
+;
++	1
+T	str=43dc6666
+x	0	16	438f94e2
+o	44c84413	4266c861
+;
++	1
+T	str=43dc599a
+F
+o	44c8fef1	4269952e
+;
++	1
+T	str=43dc4ccd
+o	44c9bc0c	426c61fb
+;
++	1
+T	str=43dc4000
+o	44ca7b65	426f2ec8
+;
++	1
+T	str=43dc3333
+o	44cb3cfb	4271fb95
+;
++	1
+T	str=43dc2666
+o	44cc00ce	4274c862
+;
++	1
+T	str=43dc199a
+x	3	43	438fe618
+o	44ccc6df	4277952f
+;
++	1
+T	str=43dc0ccd
+x	4	5	438feddc
+x	6	15	438fef22
+o	44cd8f2e	427a61fc
+;
++	1
+T	str=43dc0000
+x	7	43	438ffc11
+o	44ce59ba	427d2ec9
+;
++	1
+T	str=43dbf333
+x	2	41	4390089a
+o	44cf2683	427ffb96
+;
++	1
+T	str=43dbe666
+o	44cff58a	42816431
+;
++	1
+T	str=43dbd99a
+F
+x	1	45	43902584
+w	5	battle
+o	44d0c6ce	4282ca97
+;
++	1
+T	str=43dbcccd
+o	44d19a4f	428430fd
+;
++	1
+T	str=43dbc000
+x	5	17	43903eb5
+o	44d2700e	42859763
+;
++	1
+T	str=43dbb333
+o	44d3480b	4286fdc9
+;
++	1
+T	str=43dba666
+o	44d42245	4288642f
+;
++	1
+T	str=43db999a
+x	0	17	43905f0b
+o	44d4febc	4289ca95
+;
++	1
+T	str=43db8ccd
+l	7	-1
+o	44d5dd71	428b30fb
+;
++	1
+T	str=43db8000
+o	44d6be63	428c9761
+;
++	1
+T	str=43db7333
+o	44d7a193	428dfdc7
+;
++	1
+T	str=43db6666
+o	44d88700	428f642d
+;
++	1
+T	str=43db599a
+F
+x	3	44	43909f6d
+d	7	ip=1	st=1
+w	7	pit
+E	pit	Niek Lindeman	4	0	
+F
+o	44d96eaa	4290ca93
+;
++	1
+T	str=43db4ccd
+o	44da5892	429230f9
+;
++	1
+T	str=43db4000
+x	4	6	4390b35f
+o	44db44b8	4293975f
+;
++	1
+T	str=43db3333
+p	0	l=4
+x	1	0	4390cbda
+o	44dc331a	4294fdc5
+;
++	1
+T	str=43db2666
+o	44dd23bb	4296642b
+;
++	1
+T	str=43db199a
+x	2	42	4390d9a2
+x	6	16	4390e108
+o	44de1698	4297ca91
+;
++	1
+T	str=43db0ccd
+x	5	18	4390ec2a
+o	44df0bb4	429930f7
+;
++	1
+T	str=43db0000
+o	44e00210	4299f9c5
+;
++	1
+T	str=43daf333
+o	44e0f86c	4299f9c5
+;
++	1
+T	str=43dae666
+x	0	18	43910d32
+o	44e1eec9	4299f9c5
+;
++	1
+T	str=43dad99a
+F
+d	1	la=4	pa=42868000
+w	6	
+o	44e2e525	4299f9c5
+;
++	1
+T	str=43dacccd
+o	44e3db82	4299f9c5
+;
++	1
+T	str=43dac000
+o	44e4d1de	4299f9c5
+;
++	1
+T	str=43dab333
+x	3	45	4391478d
+o	44e5c83b	4299f9c5
+;
++	1
+T	str=43daa666
+o	44e6be97	4299f9c5
+;
++	1
+T	str=43da999a
+x	4	7	43915e93
+o	44e7b4f3	4299f9c5
+;
++	1
+T	str=43da8ccd
+x	1	1	4391724d
+o	44e8ab50	4299f9c5
+;
++	1
+T	str=43da8000
+o	44e9a1ac	4299f9c5
+;
++	1
+T	str=43da7333
+o	44ea9809	4299f9c5
+;
++	1
+T	str=43da6666
+x	5	19	4391921f
+o	44eb8e65	4299f9c5
+;
++	1
+T	str=43da599a
+F
+o	44ec84c2	4299f9c5
+;
++	1
+T	str=43da4ccd
+x	6	17	4391ab9a
+o	44ed7b1e	4299f9c5
+;
++	1
+T	str=43da4000
+x	0	19	4391b374
+x	2	43	4391b72a
+o	44ee717a	4299f9c5
+;
++	1
+T	str=43da3333
+o	44ef67d7	4299f9c5
+;
++	1
+T	str=43da2666
+o	44f05e33	4299f9c5
+;
++	1
+T	str=43da199a
+o	44f15490	4299f9c5
+;
++	1
+T	str=43da0ccd
+p	2	l=4
+x	3	0	4391ef07
+o	44f24aec	4299f9c5
+;
++	1
+T	str=43da0000
+o	44f34149	4299f9c5
+;
++	1
+T	str=43d9f333
+x	4	8	439203ee
+o	44f437a5	4299f9c4
+;
++	1
+T	str=43d9e666
+x	1	2	439218c7
+o	44f52e01	4299f9c4
+;
++	1
+T	str=43d9d99a
+F
+d	2	ip=1	st=1
+w	2	pit
+l	2	-1
+d	3	la=4	pa=4287b334
+E	pit	Luuk Zonneveld	5	0	
+F
+o	44f6245e	4299f9c4
+;
++	1
+T	str=43d9cccd
+o	44f71aba	4299f9c2
+;
++	1
+T	str=43d9c000
+x	5	20	43923813
+o	44f81117	4299f9bf
+;
++	1
+T	str=43d9b333
+o	44f90773	4299f9ba
+;
++	1
+T	str=43d9a666
+o	44f9fdcf	4299f9b1
+;
++	1
+T	str=43d9999a
+x	0	20	439259b7
+x	6	18	43925a38
+o	44faf42c	4299f9a0
+;
++	1
+T	str=43d98ccd
+o	44fbea88	4299f983
+;
++	1
+T	str=43d98000
+o	44fce0e3	4299f953
+;
++	1
+T	str=43d97333
+o	44fdd73e	4299f903
+;
++	1
+T	str=43d96666
+x	3	1	43929667
+o	44fecd99	4299f87f
+;
++	1
+T	str=43d9599a
+F
+o	44ffc3f2	4299f7a9
+;
++	1
+T	str=43d94ccd
+o	45005d24	4299f653
+;
++	1
+T	str=43d94000
+o	4500d84e	4299f43a
+;
++	1
+T	str=43d93333
+x	1	3	4392c8b8
+x	4	9	4392ca60
+o	45015375	4299f0f9
+;
++	1
+T	str=43d92666
+o	4501ce99	4299ec08
+;
++	1
+T	str=43d9199a
+x	5	21	4392de13
+o	450249b6	4299e4a1
+;
++	1
+T	str=43d90ccd
+o	4502c4ca	4299d9b3
+;
++	1
+T	str=43d90000
+o	45033fd2	4299c9d7
+;
++	1
+T	str=43d8f333
+x	0	21	43930005
+x	6	19	439301dc
+o	4503bac8	4299b32f
+;
++	1
+T	str=43d8e666
+o	450435a4	4299935a
+;
++	1
+T	str=43d8d99a
+F
+o	4504b05d	4299675a
+;
++	1
+T	str=43d8cccd
+o	45052ae7	42992b90
+;
++	1
+T	str=43d8c000
+x	3	2	43933dc9
+o	4505a530	4298dbad
+;
++	1
+T	str=43d8b333
+o	45061f25	429872ce
+;
++	1
+T	str=43d8a666
+o	450698af	4297eb89
+;
++	1
+T	str=43d8999a
+o	450711af	4297403a
+;
++	1
+T	str=43d88ccd
+o	45078a05	42966b49
+;
++	1
+T	str=43d88000
+o	4508018b	42956794
+;
++	1
+T	str=43d87333
+x	5	22	4393878a
+o	45087818	429430f2
+;
++	1
+T	str=43d86666
+o	4508ed83	4292c4ba
+;
++	1
+T	str=43d8599a
+F
+o	4509619e	42912233
+;
++	1
+T	str=43d84ccd
+x	0	22	4393a9cb
+x	4	10	4393aecf
+x	6	20	4393a981
+o	4509d440	428f4b12
+;
++	1
+T	str=43d84000
+o	450a4543	428d4392
+;
++	1
+T	str=43d83333
+x	1	4	4393c013
+o	450ab485	428b1287
+;
++	1
+T	str=43d82666
+o	450b21ed	4288c126
+;
++	1
+T	str=43d8199a
+o	450b8d68	42865a8e
+;
++	1
+T	str=43d80ccd
+x	3	3	4393eec5
+o	450bf6f1	4283eb40
+;
++	1
+T	str=43d80000
+o	450c5e8b	42818052
+;
++	1
+T	str=43d7f333
+o	450cc444	427e4dd2
+;
++	1
+T	str=43d7e666
+o	450d2833	4279d725
+;
++	1
+T	str=43d7d99a
+p	6	l=4
+F
+d	7	la=4
+o	450d8a7b	4275b3a8
+;
++	1
+T	str=43d7cccd
+o	450deb45	4271f790
+;
++	1
+T	str=43d7c000
+o	450e49d1	426c5df6
+;
++	1
+T	str=43d7b333
+o	450ea696	4267ec12
+;
++	1
+T	str=43d7a666
+x	5	23	43945091
+x	6	21	43945132
+o	450f0327	42676a82
+;
++	1
+T	str=43d7999a
+o	450f5fc5	42678c14
+;
++	1
+T	str=43d78ccd
+x	4	11	43946d23
+o	450fbc4b	42674e7a
+;
++	1
+T	str=43d78000
+x	0	23	439473b6
+o	451018ad	4266f6ca
+;
++	1
+T	str=43d77333
+o	4510752e	42674142
+;
++	1
+T	str=43d76666
+o	4510d20c	42682c34
+;
++	1
+T	str=43d7599a
+F
+o	45112f88	4269b3b4
+;
++	1
+T	str=43d74ccd
+o	45118ddb	426bd19e
+;
++	1
+T	str=43d74000
+x	1	5	4394b7ae
+o	4511ed41	426e7d4f
+;
++	1
+T	str=43d73333
+o	45124dc5	42714a1c
+;
++	1
+T	str=43d72666
+o	4512af68	427416e9
+;
++	1
+T	str=43d7199a
+o	45131229	4276e3b6
+;
++	1
+T	str=43d70ccd
+x	3	4	4394e8bb
+o	45137609	4279b083
+;
++	1
+T	str=43d70000
+x	6	22	4394fc62
+o	4513db08	427c7d50
+;
++	1
+T	str=43d6f333
+o	45144126	427f4a1d
+;
++	1
+T	str=43d6e666
+x	4	12	439514d2
+o	4514a862	42810b75
+;
++	1
+T	str=43d6d99a
+F
+x	5	24	43951fbc
+o	451510bd	428271db
+;
++	1
+T	str=43d6cccd
+o	45157a37	4283d841
+;
++	1
+T	str=43d6c000
+o	4515e4d0	42853ea7
+;
++	1
+T	str=43d6b333
+x	0	24	4395433b
+o	45165087	4286a50d
+;
++	1
+T	str=43d6a666
+o	4516bd5d	42880b73
+;
++	1
+T	str=43d6999a
+o	45172b51	428971d9
+;
++	1
+T	str=43d68ccd
+o	45179a65	428ad83f
+;
++	1
+T	str=43d68000
+x	1	6	43957fe5
+o	45180a97	428c3ea5
+;
++	1
+T	str=43d67333
+o	45187be8	428da50b
+;
++	1
+T	str=43d66666
+o	4518ee57	428f0b71
+;
++	1
+T	str=43d6599a
+F
+o	451961e6	429071d7
+;
++	1
+T	str=43d64ccd
+o	4519d693	4291d83d
+;
++	1
+T	str=43d64000
+x	4	13	4395b8db
+o	451a4c5e	42933ea3
+;
++	1
+T	str=43d63333
+x	6	23	4395c779
+o	451ac349	4294a509
+;
++	1
+T	str=43d62666
+x	5	25	4395d149
+o	451b3b52	42960b6f
+;
++	1
+T	str=43d6199a
+x	3	5	4395e1f4
+o	451bb47a	429771d5
+;
++	1
+T	str=43d60ccd
+o	451c2ec0	4298d83b
+;
++	1
+T	str=43d60000
+x	0	25	4395f4ff
+o	451ca9b3	4299af4c
+;
++	1
+T	str=43d5f333
+p	1	l=4
+o	451d24b9	4299c715
+;
++	1
+T	str=43d5e666
+o	451d9fcc	4299d7c6
+;
++	1
+T	str=43d5d99a
+F
+d	2	la=4
+o	451e1ae8	4299e34f
+;
++	1
+T	str=43d5cccd
+x	1	7	43962d03
+o	451e960a	4299eb25
+;
++	1
+T	str=43d5c000
+o	451f1131	4299f063
+;
++	1
+T	str=43d5b333
+o	451f8c5b	4299f3d6
+;
++	1
+T	str=43d5a666
+o	45200786	4299f613
+;
++	1
+T	str=43d5999a
+x	4	14	43965d08
+o	452082b2	4299f780
+;
++	1
+T	str=43d58ccd
+o	4520fddf	4299f866
+;
++	1
+T	str=43d58000
+x	5	26	4396774e
+o	4521790d	4299f8f3
+;
++	1
+T	str=43d57333
+o	4521f43b	4299f94a
+;
++	1
+T	str=43d56666
+x	6	24	43969891
+o	45226f69	4299f97d
+;
++	1
+T	str=43d5599a
+F
+x	0	26	43969b53
+o	4522ea97	4299f99d
+;
++	1
+T	str=43d54ccd
+x	3	6	4396aafd
+o	452365c5	4299f9af
+;
++	1
+T	str=43d54000
+o	4523e0f3	4299f9b9
+;
++	1
+T	str=43d53333
+o	45245c21	4299f9bf
+;
++	1
+T	str=43d52666
+x	1	8	4396d4cf
+o	4524d750	4299f9c2
+;
++	1
+T	str=43d5199a
+o	4525527e	4299f9c4
+;
++	1
+T	str=43d50ccd
+o	4525cdac	4299f9c4
+;
++	1
+T	str=43d50000
+o	452648da	4299f9c4
+;
++	1
+T	str=43d4f333
+o	4526c408	4299f9c5
+;
++	1
+T	str=43d4e666
+x	4	15	43971735
+o	45273f37	4299f9c5
+;
++	1
+T	str=43d4d99a
+F
+x	5	27	43971d43
+o	4527ba65	4299f9c5
+;
++	1
+T	str=43d4cccd
+o	45283593	4299f9c5
+;
++	1
+T	str=43d4c000
+o	4528b0c1	4299f9c5
+;
++	1
+T	str=43d4b333
+x	0	27	43974196
+x	6	25	43974b51
+o	45292bef	4299f9c5
+;
++	1
+T	str=43d4a666
+x	3	7	439758c3
+o	4529a71e	4299f9c5
+;
++	1
+T	str=43d4999a
+o	452a224c	4299f9c5
+;
++	1
+T	str=43d48ccd
+o	452a9d7a	4299f9c4
+;
++	1
+T	str=43d48000
+o	452b18a8	4299f9c2
+;
++	1
+T	str=43d47333
+o	452b93d7	4299f9b8
+;
++	1
+T	str=43d46666
+o	452c0f05	4299f998
+;
++	1
+T	str=43d4599a
+F
+x	1	9	43979f1e
+o	452c8a32	4299f935
+;
++	1
+T	str=43d44ccd
+o	452d055f	4299f81a
+;
++	1
+T	str=43d44000
+o	452d808a	4299f518
+;
++	1
+T	str=43d43333
+x	5	28	4397c343
+o	452dfbae	4299ed69
+;
++	1
+T	str=43d42666
+o	452e76c4	4299daf4
+;
++	1
+T	str=43d4199a
+o	452ef1b8	4299b15f
+;
++	1
+T	str=43d40ccd
+x	0	28	4397e7e3
+x	6	26	4397f307
+o	452f6c66	42995977
+;
++	1
+T	str=43d40000
+o	452fe689	4298ab72
+;
++	1
+T	str=43d3f333
+x	3	8	43980178
+x	4	16	439801e2
+o	45305faa	429769bf
+;
++	1
+T	str=43d3e666
+o	4530d711	42954061
+;
++	1
+T	str=43d3d99a
+F
+o	45314c3a	42927394
+;
++	1
+T	str=43d3cccd
+o	4531bf26	428fa6c7
+;
++	1
+T	str=43d3c000
+o	45322fd4	428cd9fa
+;
++	1
+T	str=43d3b333
+o	45329e45	428a0d2d
+;
++	1
+T	str=43d3a666
+o	45330a79	42874060
+;
++	1
+T	str=43d3999a
+o	4533746f	42847393
+;
++	1
+T	str=43d38ccd
+o	4533dc27	4281a6c6
+;
++	1
+T	str=43d38000
+x	5	29	43987c6d
+o	453441a2	427db3f2
+;
++	1
+T	str=43d37333
+x	1	10	439886b5
+o	4534a4e0	42781a58
+;
++	1
+T	str=43d36666
+o	453505e1	427280be
+;
++	1
+T	str=43d3599a
+F
+x	0	29	4398a173
+x	6	27	43989aac
+o	453564a3	426ce724
+;
++	1
+T	str=43d34ccd
+o	4535c129	42674d8a
+;
++	1
+T	str=43d34000
+o	45361b71	4261b3f0
+;
++	1
+T	str=43d33333
+x	4	17	4398c8dd
+o	4536737b	425c1a56
+;
++	1
+T	str=43d32666
+x	3	9	4398cd47
+o	4536c948	425680bc
+;
++	1
+T	str=43d3199a
+o	45371cd8	4250e722
+;
++	1
+T	str=43d30ccd
+o	45376e2a	424b4d88
+;
++	1
+T	str=43d30000
+o	4537bf79	424b44f0
+;
++	1
+T	str=43d2f333
+o	453811e7	424e11bd
+;
++	1
+T	str=43d2e666
+o	45386573	4250de8a
+;
++	1
+T	str=43d2d99a
+F
+o	4538ba1e	4253ab57
+;
++	1
+T	str=43d2cccd
+o	45390fe7	42567824
+;
++	1
+T	str=43d2c000
+o	453966d0	425944f1
+;
++	1
+T	str=43d2b333
+x	1	11	439946b1
+x	6	28	4399425d
+o	4539bed7	425c11be
+;
++	1
+T	str=43d2a666
+o	453a17fd	425ede8b
+;
++	1
+T	str=43d2999a
+o	453a7241	4261ab58
+;
++	1
+T	str=43d28ccd
+x	5	30	43996715
+o	453acda4	42647825
+;
++	1
+T	str=43d28000
+x	4	18	439974e6
+o	453b2a26	426744f2
+;
++	1
+T	str=43d27333
+x	0	30	43998bbd
+o	453b87c7	426a11bf
+;
++	1
+T	str=43d26666
+o	453be687	426cde8c
+;
++	1
+T	str=43d2599a
+F
+o	453c4665	426fab59
+;
++	1
+T	str=43d24ccd
+o	453ca762	42727826
+;
++	1
+T	str=43d24000
+x	3	10	4399b613
+o	453d097d	427544f3
+;
++	1
+T	str=43d23333
+o	453d6cb7	427811c0
+;
++	1
+T	str=43d22666
+o	453dd110	427ade8d
+;
++	1
+T	str=43d2199a
+o	453e3688	427dab5a
+;
++	1
+T	str=43d20ccd
+x	1	12	4399f018
+o	453e9d1f	42803c13
+;
++	1
+T	str=43d20000
+x	6	29	4399fdcd
+o	453f04d4	4281a279
+;
++	1
+T	str=43d1f333
+o	453f6da8	428308df
+;
++	1
+T	str=43d1e666
+x	4	19	439a18f0
+o	453fd79a	42846f45
+;
++	1
+T	str=43d1d99a
+F
+o	454042ac	4285d5ab
+;
++	1
+T	str=43d1cccd
+x	5	31	439a2ede
+o	4540aedc	42873c11
+;
++	1
+T	str=43d1c000
+o	45411c2a	4288a277
+;
++	1
+T	str=43d1b333
+o	45418a98	428a08dd
+;
++	1
+T	str=43d1a666
+x	0	31	439a52ee
+o	4541fa24	428b6f43
+;
++	1
+T	str=43d1999a
+o	45426acf	428cd5a9
+;
++	1
+T	str=43d18ccd
+o	4542dc99	428e3c0f
+;
++	1
+T	str=43d18000
+x	3	11	439a76a3
+o	45434f81	428fa275
+;
++	1
+T	str=43d17333
+o	4543c388	429108db
+;
++	1
+T	str=43d16666
+x	1	13	439a968d
+o	454438ae	42926f41
+;
++	1
+T	str=43d1599a
+F
+o	4544aef3	4293d5a7
+;
++	1
+T	str=43d14ccd
+o	45452656	42953c0d
+;
++	1
+T	str=43d14000
+x	4	20	439abcfa
+o	45459ed8	4296a273
+;
++	1
+T	str=43d13333
+o	45461878	429808d9
+;
++	1
+T	str=43d12666
+o	45469338	42996f3f
+;
++	1
+T	str=43d1199a
+x	5	32	439adbac
+o	45470e66	4299f9c5
+;
++	1
+T	str=43d10ccd
+x	6	30	439aedc0
+o	45478994	4299f9c5
+;
++	1
+T	str=43d10000
+x	0	32	439aff81
+o	454804c2	4299f9c5
+;
++	1
+T	str=43d0f333
+o	45487ff1	4299f9c5
+;
++	1
+T	str=43d0e666
+o	4548fb1f	4299f9c5
+;
++	1
+T	str=43d0d99a
+F
+x	3	12	439b20b4
+o	4549764d	4299f9c5
+;
++	1
+T	str=43d0cccd
+o	4549f17b	4299f9c5
+;
++	1
+T	str=43d0c000
+x	1	14	439b3d25
+o	454a6caa	4299f9c5
+;
++	1
+T	str=43d0b333
+o	454ae7d8	4299f9c5
+;
++	1
+T	str=43d0a666
+o	454b6306	4299f9c5
+;
++	1
+T	str=43d0999a
+x	4	21	439b610f
+o	454bde34	4299f9c5
+;
++	1
+T	str=43d08ccd
+o	454c5962	4299f9c5
+;
++	1
+T	str=43d08000
+o	454cd491	4299f9c5
+;
++	1
+T	str=43d07333
+x	5	33	439b81a0
+o	454d4fbf	4299f9c5
+;
++	1
+T	str=43d06666
+o	454dcaed	4299f9c5
+;
++	1
+T	str=43d0599a
+F
+x	0	33	439ba5c4
+o	454e461b	4299f9c5
+;
++	1
+T	str=43d04ccd
+o	454ec149	4299f9c5
+;
++	1
+T	str=43d04000
+x	6	31	439bb8f5
+o	454f3c78	4299f9c5
+;
++	1
+T	str=43d03333
+x	3	13	439bc813
+o	454fb7a6	4299f9c5
+;
++	1
+T	str=43d02666
+o	455032d4	4299f9c4
+;
++	1
+T	str=43d0199a
+o	4550ae02	4299f9c4
+;
++	1
+T	str=43d00ccd
+o	45512931	4299f9c2
+;
++	1
+T	str=43d00000
+x	1	15	439bfa97
+o	4551a45f	4299f9bd
+;
++	1
+T	str=43cff333
+x	4	22	439c088f
+o	45521f8d	4299f9b4
+;
++	1
+T	str=43cfe666
+o	45529abb	4299f99f
+;
++	1
+T	str=43cfd99a
+F
+o	455315e9	4299f976
+;
++	1
+T	str=43cfcccd
+x	5	34	439c2795
+o	45539117	4299f922
+;
++	1
+T	str=43cfc000
+o	45540c44	4299f881
+;
++	1
+T	str=43cfb333
+x	0	34	439c4c07
+o	45548770	4299f74f
+;
++	1
+T	str=43cfa666
+o	4555029b	4299f51c
+;
++	1
+T	str=43cf999a
+o	45557dc2	4299f125
+;
++	1
+T	str=43cf8ccd
+x	3	14	439c6f95
+x	6	32	439c67e6
+o	4555f8e4	4299ea32
+;
++	1
+T	str=43cf8000
+o	455673fc	4299de54
+;
++	1
+T	str=43cf7333
+o	4556ef04	4299ca96
+;
++	1
+T	str=43cf6666
+o	455769f3	4299aa99
+;
++	1
+T	str=43cf599a
+F
+o	4557e4ba	42997824
+;
++	1
+T	str=43cf4ccd
+o	45585f42	42992ab4
+;
++	1
+T	str=43cf4000
+o	4558d96e	4298b722
+;
++	1
+T	str=43cf3333
+o	45595314	42980f8b
+;
++	1
+T	str=43cf2666
+x	4	23	439ccf3f
+x	5	35	439ccf10
+o	4559cbfe	4297239b
+;
++	1
+T	str=43cf199a
+o	455a43e5	4295e177
+;
++	1
+T	str=43cf0ccd
+x	1	16	439cea3d
+o	455aba78	42943765
+;
++	1
+T	str=43cf0000
+x	0	35	439cf3ce
+o	455b2f56	42921605
+;
++	1
+T	str=43cef333
+o	455ba219	428f732e
+;
++	1
+T	str=43cee666
+x	6	33	439d0f8c
+o	455c129e	428ca661
+;
++	1
+T	str=43ced99a
+F
+o	455c80e6	4289d994
+;
++	1
+T	str=43cecccd
+x	3	15	439d2e53
+o	455cecf0	42870cc7
+;
++	1
+T	str=43cec000
+o	455d56bd	42843ffa
+;
++	1
+T	str=43ceb333
+o	455dbe4c	4281732d
+;
++	1
+T	str=43cea666
+o	455e239e	427d4cc0
+;
++	1
+T	str=43ce999a
+o	455e86b2	4277b326
+;
++	1
+T	str=43ce8ccd
+o	455ee78a	4272198c
+;
++	1
+T	str=43ce8000
+o	455f4623	426c7ff2
+;
++	1
+T	str=43ce7333
+o	455fa27f	4266e658
+;
++	1
+T	str=43ce6666
+o	455ffc9e	42614cbe
+;
++	1
+T	str=43ce599a
+F
+x	4	24	439d9c37
+x	5	36	439d9b1e
+o	4560547f	425bb324
+;
++	1
+T	str=43ce4ccd
+o	4560aa23	4256198a
+;
++	1
+T	str=43ce4000
+x	1	17	439db3cc
+x	6	34	439db731
+o	4560fd89	42507ff0
+;
++	1
+T	str=43ce3333
+x	0	36	439dc064
+o	45614eb2	424ae656
+;
++	1
+T	str=43ce2666
+o	45619d9e	42454cbc
+;
++	1
+T	str=43ce199a
+o	4561ea4c	423fb322
+;
++	1
+T	str=43ce0ccd
+o	45623650	423e0b91
+;
++	1
+T	str=43ce0000
+o	45628374	4240d85e
+;
++	1
+T	str=43cdf333
+o	4562d1b6	4243a52b
+;
++	1
+T	str=43cde666
+o	45632117	424671f8
+;
++	1
+T	str=43cdd99a
+F
+x	3	16	439e1fea
+o	45637196	42493ec5
+;
++	1
+T	str=43cdcccd
+o	4563c334	424c0b92
+;
++	1
+T	str=43cdc000
+o	456415f1	424ed85f
+;
++	1
+T	str=43cdb333
+x	4	25	439e4c59
+o	456469cd	4251a52c
+;
++	1
+T	str=43cda666
+o	4564bec7	425471f9
+;
++	1
+T	str=43cd999a
+x	1	18	439e61a1
+x	6	35	439e6063
+o	456514e1	42573ec6
+;
++	1
+T	str=43cd8ccd
+o	45656c18	425a0b93
+;
++	1
+T	str=43cd8000
+o	4565c46f	425cd860
+;
++	1
+T	str=43cd7333
+o	45661de4	425fa52d
+;
++	1
+T	str=43cd6666
+x	5	37	439e8f89
+o	45667878	426271fa
+;
++	1
+T	str=43cd599a
+F
+o	4566d42b	42653ec7
+;
++	1
+T	str=43cd4ccd
+o	456730fc	42680b94
+;
++	1
+T	str=43cd4000
+x	0	37	439eb53f
+o	45678eec	426ad861
+;
++	1
+T	str=43cd3333
+o	4567edfb	426da52e
+;
++	1
+T	str=43cd2666
+o	45684e29	427071fb
+;
++	1
+T	str=43cd199a
+o	4568af75	42733ec8
+;
++	1
+T	str=43cd0ccd
+x	3	17	439eea70
+x	4	26	439ef076
+o	456911e0	42760b95
+;
++	1
+T	str=43cd0000
+o	4569756a	4278d862
+;
++	1
+T	str=43ccf333
+x	1	19	439f0816
+o	4569da13	427ba52f
+;
++	1
+T	str=43cce666
+o	456a3fda	427e71fc
+;
++	1
+T	str=43ccd99a
+F
+o	456aa6c0	42809f64
+;
++	1
+T	str=43cccccd
+x	6	36	439f2f66
+o	456b0ec4	428205ca
+;
++	1
+T	str=43ccc000
+o	456b77e8	42836c30
+;
++	1
+T	str=43ccb333
+o	456be22a	4284d296
+;
++	1
+T	str=43cca666
+x	5	38	439f5786
+o	456c4d8a	428638fc
+;
++	1
+T	str=43cc999a
+o	456cba0a	42879f62
+;
++	1
+T	str=43cc8ccd
+o	456d27a8	428905c8
+;
++	1
+T	str=43cc8000
+x	0	38	439f7d69
+o	456d9665	428a6c2e
+;
++	1
+T	str=43cc7333
+o	456e0641	428bd294
+;
++	1
+T	str=43cc6666
+x	3	18	439f98f9
+x	4	27	439f9480
+o	456e773b	428d38fa
+;
++	1
+T	str=43cc599a
+F
+o	456ee954	428e9f60
+;
++	1
+T	str=43cc4ccd
+x	1	20	439fae8a
+o	456f5c8c	429005c6
+;
++	1
+T	str=43cc4000
+o	456fd0e3	42916c2c
+;
++	1
+T	str=43cc3333
+o	45704658	4292d292
+;
++	1
+T	str=43cc2666
+o	4570bcec	429438f8
+;
++	1
+T	str=43cc199a
+o	4571349f	42959f5e
+;
++	1
+T	str=43cc0ccd
+o	4571ad70	429705c4
+;
++	1
+T	str=43cc0000
+o	45722760	42986c2a
+;
++	1
+T	str=43cbf333
+x	5	39	43a0046e
+o	4572a26f	4299d290
+;
++	1
+T	str=43cbe666
+o	45731d9d	4299f9c4
+;
++	1
+T	str=43cbd99a
+F
+o	457398cb	4299f9c4
+;
++	1
+T	str=43cbcccd
+x	0	39	43a02a79
+x	6	37	43a0266d
+o	457413fa	4299f9c4
+;
++	1
+T	str=43cbc000
+x	4	28	43a03895
+o	45748f28	4299f9c2
+;
++	1
+T	str=43cbb333
+x	3	19	43a04057
+o	45750a56	4299f9be
+;
++	1
+T	str=43cba666
+x	1	21	43a0550b
+o	45758584	4299f9b7
+;
++	1
+T	str=43cb999a
+o	457600b2	4299f9a8
+;
++	1
+T	str=43cb8ccd
+o	45767be0	4299f98d
+;
++	1
+T	str=43cb8000
+o	4576f70e	4299f95c
+;
++	1
+T	str=43cb7333
+o	4577723c	4299f903
+;
++	1
+T	str=43cb6666
+o	4577ed69	4299f867
+;
++	1
+T	str=43cb599a
+F
+o	45786895	4299f75a
+;
++	1
+T	str=43cb4ccd
+x	5	40	43a0aa65
+o	4578e3c0	4299f592
+;
++	1
+T	str=43cb4000
+o	45795ee9	4299f29d
+;
++	1
+T	str=43cb3333
+o	4579da0d	4299edcc
+;
++	1
+T	str=43cb2666
+x	0	40	43a0d0bf
+o	457a552c	4299e61c
+;
++	1
+T	str=43cb199a
+o	457ad041	4299da12
+;
++	1
+T	str=43cb0ccd
+x	3	20	43a0e7b6
+x	4	29	43a0ef32
+x	6	38	43a0ef84
+o	457b4b47	4299c7a0
+;
++	1
+T	str=43cb0000
+x	1	22	43a0ff01
+o	457bc637	4299abe7
+;
++	1
+T	str=43caf333
+o	457c4106	4299831a
+;
++	1
+T	str=43cae666
+o	457cbba6	4299484e
+;
++	1
+T	str=43cad99a
+F
+o	457d3604	4298f55f
+;
++	1
+T	str=43cacccd
+o	457db006	429882e7
+;
++	1
+T	str=43cac000
+o	457e298d	4297e86b
+;
++	1
+T	str=43cab333
+o	457ea271	42971ca6
+;
++	1
+T	str=43caa666
+x	5	41	43a152c8
+o	457f1a82	42961624
+;
++	1
+T	str=43ca999a
+o	457f918c	4294cc12
+;
++	1
+T	str=43ca8ccd
+o	458003a9	42933738
+;
++	1
+T	str=43ca8000
+x	0	41	43a17971
+o	45803dca	42915327
+;
++	1
+T	str=43ca7333
+o	4580770a	428f1f30
+;
++	1
+T	str=43ca6666
+x	3	21	43a18f21
+o	4580af4a	428c9f20
+;
++	1
+T	str=43ca599a
+F
+x	6	39	43a19d63
+o	4580e66e	4289dba4
+;
++	1
+T	str=43ca4ccd
+o	45811c74	42870ed7
+;
++	1
+T	str=43ca4000
+o	4581515b	4284420a
+;
++	1
+T	str=43ca3333
+x	1	23	43a1c8a7
+o	45818524	4281753d
+;
++	1
+T	str=43ca2666
+x	4	30	43a1d4e2
+o	4581b7ce	427d50e0
+;
++	1
+T	str=43ca199a
+o	4581e959	4277b746
+;
++	1
+T	str=43ca0ccd
+o	458219c5	42721dac
+;
++	1
+T	str=43ca0000
+o	45824913	426c8412
+;
++	1
+T	str=43c9f333
+o	45827742	4266ea78
+;
++	1
+T	str=43c9e666
+o	4582a452	426150de
+;
++	1
+T	str=43c9d99a
+F
+x	5	42	43a2202f
+o	4582d07e	425cdfb3
+;
++	1
+T	str=43c9cccd
+o	4582fbb5	42580fe5
+;
++	1
+T	str=43c9c000
+x	3	22	43a23a0a
+o	45832707	42589ca7
+;
++	1
+T	str=43c9b333
+x	0	42	43a24769
+x	6	40	43a2450b
+o	4583522c	4257b4dc
+;
++	1
+T	str=43c9a666
+o	45837d4c	4257a3f0
+;
++	1
+T	str=43c9999a
+o	4583a894	425868d8
+;
++	1
+T	str=43c98ccd
+o	4583d42e	425a0004
+;
++	1
+T	str=43c98000
+o	45840042	425c6354
+;
++	1
+T	str=43c97333
+o	45842ce5	425f3021
+;
++	1
+T	str=43c96666
+x	1	24	43a29863
+o	45845a18	4261fcee
+;
++	1
+T	str=43c9599a
+F
+x	4	31	43a299a2
+o	458487da	4264c9bb
+;
++	1
+T	str=43c94ccd
+o	4584b62b	42679688
+;
++	1
+T	str=43c94000
+o	4584e50c	426a6355
+;
++	1
+T	str=43c93333
+o	4585147c	426d3022
+;
++	1
+T	str=43c92666
+o	4585447b	426ffcef
+;
++	1
+T	str=43c9199a
+o	4585750a	4272c9bc
+;
++	1
+T	str=43c90ccd
+x	6	41	43a2ef23
+o	4585a628	42759689
+;
++	1
+T	str=43c90000
+x	5	43	43a2fac6
+o	4585d7d5	42786356
+;
++	1
+T	str=43c8f333
+x	3	23	43a304cb
+o	45860a12	427b3023
+;
++	1
+T	str=43c8e666
+o	45863cde	427dfcf0
+;
++	1
+T	str=43c8d99a
+F
+x	0	43	43a3225b
+o	4586703a	428064de
+;
++	1
+T	str=43c8cccd
+o	4586a425	4281cb44
+;
++	1
+T	str=43c8c000
+o	4586d89f	428331aa
+;
++	1
+T	str=43c8b333
+x	1	25	43a34a44
+x	4	32	43a3446a
+o	45870da9	42849810
+;
++	1
+T	str=43c8a666
+o	45874342	4285fe76
+;
++	1
+T	str=43c8999a
+o	4587796a	428764dc
+;
++	1
+T	str=43c88ccd
+o	4587b022	4288cb42
+;
++	1
+T	str=43c88000
+o	4587e769	428a31a8
+;
++	1
+T	str=43c87333
+o	45881f3f	428b980e
+;
++	1
+T	str=43c86666
+o	458857a5	428cfe74
+;
++	1
+T	str=43c8599a
+F
+o	4588909a	428e64da
+;
++	1
+T	str=43c84ccd
+x	5	44	43a3b316
+o	4588ca1f	428fcb40
+;
++	1
+T	str=43c84000
+x	6	42	43a3bef0
+o	45890433	429131a6
+;
++	1
+T	str=43c83333
+o	45893ed6	4292980c
+;
++	1
+T	str=43c82666
+x	3	24	43a3d595
+o	45897a08	4293fe72
+;
++	1
+T	str=43c8199a
+x	0	44	43a3dae1
+o	4589b5ca	429564d8
+;
++	1
+T	str=43c80ccd
+x	1	26	43a3f0cb
+x	4	33	43a3e873
+o	4589f21c	4296cb3e
+;
++	1
+T	str=43c80000
+o	458a2efc	429831a4
+;
++	1
+T	str=43c7f333
+o	458a6c6c	4299980a
+;
++	1
+T	str=43c7e666
+o	458aaa02	4299f6a1
+;
++	1
+T	str=43c7d99a
+F
+o	458ae799	4299f7fc
+;
++	1
+T	str=43c7cccd
+o	458b252f	4299f8c5
+;
++	1
+T	str=43c7c000
+o	458b62c6	4299f938
+;
++	1
+T	str=43c7b333
+o	458ba05d	4299f97a
+;
++	1
+T	str=43c7a666
+o	458bddf4	4299f99d
+;
++	1
+T	str=43c7999a
+x	5	45	43a459de
+o	458c1b8b	4299f9b1
+;
++	1
+T	str=43c78ccd
+o	458c5922	4299f9bb
+;
++	1
+T	str=43c78000
+o	458c96b9	4299f9c1
+;
++	1
+T	str=43c77333
+x	0	45	43a481ee
+x	3	25	43a4882a
+x	4	34	43a48c7e
+o	458cd451	4299f9c4
+;
++	1
+T	str=43c76666
+x	1	27	43a49740
+o	458d11e8	4299f9c4
+;
++	1
+T	str=43c7599a
+F
+x	6	43	43a49b74
+o	458d4f7f	4299f9c4
+;
++	1
+T	str=43c74ccd
+o	458d8d16	4299f9c5
+;
++	1
+T	str=43c74000
+o	458dcaad	4299f9c5
+;
++	1
+T	str=43c73333
+o	458e0844	4299f9c5
+;
++	1
+T	str=43c72666
+o	458e45db	4299f9c5
+;
++	1
+T	str=43c7199a
+o	458e8372	4299f9c5
+;
++	1
+T	str=43c70ccd
+o	458ec109	4299f9c5
+;
++	1
+T	str=43c70000
+p	4	l=4
+x	5	0	43a4ffd2
+o	458efea0	4299f9c5
+;
++	1
+T	str=43c6f333
+o	458f3c38	4299f9c5
+;
++	1
+T	str=43c6e666
+o	458f79cf	4299f9c5
+;
++	1
+T	str=43c6d99a
+F
+d	5	la=4
+o	458fb766	4299f9c5
+;
++	1
+T	cl=5	lc=4	str=43c6cccd
+p	7	l=4
+PL	42880000	1
+x	0	0	43a52830
+x	3	26	43a52f9a
+x	4	35	43a53206
+o	40d3f3a2	4299f9c5
+;
++	1
+T	str=43c6c000
+x	1	28	43a53dc0
+o	41654b70	429a2607
+;
++	1
+T	str=43c6b333
+o	41b04e88	429a2607
+;
++	1
+T	str=43c6a666
+x	6	44	43a554e2
+o	41edf757	429a2607
+;
++	1
+T	str=43c6999a
+o	4215d013	429a2607
+;
++	1
+T	str=43c68ccd
+o	4234a47b	429a2607
+;
++	1
+T	str=43c68000
+o	425378e3	429a2607
+;
++	1
+T	str=43c67333
+o	42724d4b	429a2607
+;
++	1
+T	str=43c66666
+o	428890d9	429a2607
+;
++	1
+T	str=43c6599a
+F
+d	0	la=4	bl=42880000
+x	5	1	43a5a5e1
+o	4297fb0d	429a2607
+;
++	1
+T	str=43c64ccd
+o	42a76541	429a2607
+;
++	1
+T	str=43c64000
+o	42b6cf75	429a2607
+;
++	1
+T	str=43c63333
+o	42c639a9	429a2607
+;
++	1
+T	str=43c62666
+x	0	1	43a5ce46
+x	3	27	43a5d6f9
+o	42d5a3dd	429a2607
+;
++	1
+T	str=43c6199a
+o	42e50e11	429a2606
+;
++	1
+T	str=43c60ccd
+o	42f47844	429a2606
+;
++	1
+T	str=43c60000
+x	1	29	43a5f79e
+x	4	36	43a5fafa
+x	6	45	43a5fd27
+o	4301f13c	429a2604
+;
++	1
+T	str=43c5f333
+o	4309a656	429a25ff
+;
++	1
+T	str=43c5e666
+o	43115b6e	429a25f1
+;
++	1
+T	str=43c5d99a
+F
+o	43191086	429a25d0
+;
++	1
+T	str=43c5cccd
+o	4320c599	429a2584
+;
++	1
+T	str=43c5c000
+o	43287aa4	429a24dc
+;
++	1
+T	str=43c5b333
+x	5	2	43a64bf5
+o	43302f9d	429a2370
+;
++	1
+T	str=43c5a666
+o	4337e470	429a207b
+;
++	1
+T	str=43c5999a
+o	433f98f7	429a1a8d
+;
++	1
+T	str=43c58ccd
+o	43474cea	429a0f09
+;
++	1
+T	str=43c58000
+x	0	2	43a6745d
+x	3	28	43a67e63
+o	434effca	4299f97a
+;
++	1
+T	str=43c57333
+o	4356b0b7	4299d28a
+;
++	1
+T	str=43c56666
+o	435e5e41	42998eba
+;
++	1
+T	str=43c5599a
+p	5	l=4
+F
+d	6	la=4
+x	6	0	43a6a4cb
+o	4366061a	42991cef
+;
++	1
+T	str=43c54ccd
+o	436da4c2	42986532
+;
++	1
+T	str=43c54000
+o	4375352a	4297481c
+;
++	1
+T	str=43c53333
+o	437cb05b	42959fc8
+;
++	1
+T	str=43c52666
+o	438206a8	4293433d
+;
++	1
+T	str=43c5199a
+p	1	r=6
+p	4	r=5
+x	1	30	43a6e219
+o	4385a338	42907670
+;
++	1
+T	str=43c50ccd
+x	4	37	43a6ec11
+o	43892ddc	428da9a3
+;
++	1
+T	str=43c50000
+x	5	3	43a6fb75
+o	438ca695	428adcd6
+;
++	1
+T	str=43c4f333
+o	43900d62	42881009
+;
++	1
+T	pos=6	str=43c4e666
+p	1	r=7
+p	7	r=6
+o	43936243	4285433c
+;
++	1
+T	str=43c4d99a
+F
+d	0	po=6	rk=6
+x	0	3	43a723de
+d	2	po=7	rk=7
+d	5	po=5	rk=5
+o	4396a539	4282766f
+;
++	1
+T	str=43c4cccd
+o	4399d644	427f5344
+;
++	1
+T	str=43c4c000
+x	3	29	43a73979
+o	439cf563	4279b9aa
+;
++	1
+T	str=43c4b333
+o	43a00296	42742010
+;
++	1
+T	str=43c4a666
+x	6	1	43a74cf4
+o	43a2fdde	426e8676
+;
++	1
+T	str=43c4999a
+o	43a5e73a	4268ecdc
+;
++	1
+T	str=43c48ccd
+o	43a8beab	42635342
+;
++	1
+T	str=43c48000
+o	43ab8430	425db9a8
+;
++	1
+T	str=43c47333
+o	43ae37ca	4258200e
+;
++	1
+T	str=43c46666
+o	43b0d978	42528674
+;
++	1
+T	str=43c4599a
+F
+o	43b3693b	424cecda
+;
++	1
+T	str=43c44ccd
+x	1	31	43a7a93e
+x	4	38	43a7b27e
+o	43b5e712	42475340
+;
++	1
+T	str=43c44000
+o	43b852fe	4241b9a6
+;
++	1
+T	str=43c43333
+o	43baacfe	423c200c
+;
++	1
+T	str=43c42666
+o	43bcf513	42368672
+;
++	1
+T	str=43c4199a
+o	43bf2b3c	4230ecd8
+;
++	1
+T	str=43c40ccd
+x	5	4	43a7f1c9
+o	43c14f79	422b533e
+;
++	1
+T	str=43c40000
+x	6	2	43a7f522
+o	43c37cad	422e200b
+;
++	1
+T	str=43c3f333
+o	43c5b2d6	4230ecd8
+;
++	1
+T	str=43c3e666
+o	43c7f1f5	4233b9a5
+;
++	1
+T	str=43c3d99a
+F
+x	0	4	43a819e9
+x	3	30	43a8254d
+o	43ca3a09	42368672
+;
++	1
+T	str=43c3cccd
+o	43cc8b14	4239533f
+;
++	1
+T	str=43c3c000
+o	43cee514	423c200c
+;
++	1
+T	str=43c3b333
+p	4	r=4
+p	6	r=5
+o	43d1480a	423eecd9
+;
++	1
+T	str=43c3a666
+x	1	32	43a855d2
+o	43d3b3f5	4241b9a6
+;
++	1
+T	str=43c3999a
+x	4	39	43a85e33
+o	43d628d7	42448673
+;
++	1
+T	str=43c38ccd
+o	43d8a6ae	42475340
+;
++	1
+T	str=43c38000
+o	43db2d7b	424a200d
+;
++	1
+T	pos=5	str=43c37333
+p	6	r=6
+p	7	r=5
+o	43ddbd3e	424cecda
+;
++	1
+T	str=43c36666
+o	43e055f6	424fb9a7
+;
++	1
+T	str=43c3599a
+F
+d	0	po=5	rk=5
+d	5	po=4	rk=4
+d	7	po=6	rk=6
+o	43e2f7a4	42528674
+;
++	1
+T	str=43c34ccd
+x	6	3	43a8a6ff
+o	43e5a248	42555341
+;
++	1
+T	str=43c34000
+o	43e855e2	4258200e
+;
++	1
+T	str=43c33333
+l	7	4
+o	43eb1272	425aecdb
+;
++	1
+T	str=43c32666
+o	43edd7f7	425db9a8
+;
++	1
+T	str=43c3199a
+o	43f0a672	42608675
+;
++	1
+T	str=43c30ccd
+x	3	31	43a8ecf2
+x	5	5	43a8e91f
+o	43f37de3	42635342
+;
++	1
+T	str=43c30000
+x	1	33	43a8fc46
+o	43f65e4a	4266200f
+;
++	1
+T	str=43c2f333
+x	4	40	43a9023f
+o	43f947a6	4268ecdc
+;
++	1
+T	str=43c2e666
+x	0	5	43a90fee
+o	43fc39f8	426bb9a9
+;
++	1
+T	str=43c2d99a
+F
+d	7	ip=0
+E	out	Niek Lindeman	6	0	
+F
+o	43ff3540	426e8676
+;
++	1
+T	str=43c2cccd
+o	44011cbf	42715343
+;
++	1
+T	str=43c2c000
+o	4402a358	42742010
+;
++	1
+T	str=43c2b333
+o	44042e6d	4276ecdd
+;
++	1
+T	str=43c2a666
+o	4405bdfd	4279b9aa
+;
++	1
+T	str=43c2999a
+o	44075207	427c8677
+;
++	1
+T	str=43c28ccd
+o	4408ea8c	427f5344
+;
++	1
+T	str=43c28000
+o	440a878c	42811008
+;
++	1
+T	str=43c27333
+o	440c2907	4282766e
+;
++	1
+T	str=43c26666
+o	440dcefd	4283dcd4
+;
++	1
+T	str=43c2599a
+F
+x	1	34	43a9a2bb
+x	3	32	43a99a08
+x	6	4	43a9a368
+x	7	5	43a99c79
+o	440f796e	4285433a
+;
++	1
+T	str=43c24ccd
+x	4	41	43a9a8ac
+x	5	6	43a9b12d
+o	44112859	4286a9a0
+;
++	1
+T	str=43c24000
+o	4412dbc0	42881006
+;
++	1
+T	str=43c23333
+p	1	r=8
+p	5	r=7
+o	441493a1	4289766c
+;
++	1
+T	str=43c22666
+x	0	6	43a9d74c
+o	44164ffd	428adcd2
+;
++	1
+T	str=43c2199a
+o	441810d4	428c4338
+;
++	1
+T	str=43c20ccd
+o	4419d626	428da99e
+;
++	1
+T	str=43c20000
+o	441b9ff3	428f1004
+;
++	1
+T	str=43c1f333
+o	441d6e3b	4290766a
+;
++	1
+T	str=43c1e666
+o	441f40fe	4291dcd0
+;
++	1
+T	str=43c1d99a
+F
+d	2	po=8	rk=8
+d	6	po=7	rk=7
+o	4421183b	42934336
+;
++	1
+T	str=43c1cccd
+o	4422f3f3	4294a99c
+;
++	1
+T	str=43c1c000
+o	4424d427	42961002
+;
++	1
+T	str=43c1b333
+x	1	35	43aa4ab7
+x	3	33	43aa4166
+o	4426b8d5	42977668
+;
++	1
+T	str=43c1a666
+o	4428a1fe	4298dcce
+;
++	1
+T	str=43c1999a
+x	5	7	43aa5e24
+o	442a8f43	429a2599
+;
++	1
+T	str=43c18ccd
+o	442c7c87	429a252a
+;
++	1
+T	str=43c18000
+x	4	42	43aa7343
+o	442e69c8	429a2455
+;
++	1
+T	str=43c17333
+x	0	7	43aa83e6
+o	44305704	429a22c8
+;
++	1
+T	str=43c16666
+o	44324437	429a1ff8
+;
++	1
+T	str=43c1599a
+F
+x	6	5	43aa9e90
+o	4434315a	429a1afc
+;
++	1
+T	str=43c14ccd
+o	44361e62	429a1264
+;
++	1
+T	str=43c14000
+l	2	4
+o	44380b3b	429a03f0
+;
++	1
+T	str=43c13333
+x	7	6	43aac8ce
+o	4439f7c9	4299ec49
+;
++	1
+T	str=43c12666
+o	443be3de	4299c695
+;
++	1
+T	str=43c1199a
+o	443dcf38	42998c1a
+;
++	1
+T	str=43c10ccd
+x	3	34	43aae8c5
+o	443fb977	429933de
+;
++	1
+T	str=43c10000
+o	4441a219	4298b275
+;
++	1
+T	str=43c0f333
+x	5	8	43ab058a
+o	4443886c	4297fa1e
+;
++	1
+T	str=43c0e666
+x	1	36	43ab17b1
+o	44456b90	4296fb44
+;
++	1
+T	str=43c0d99a
+F
+d	2	ip=0
+E	out	Luuk Zonneveld	8	0	
+F
+o	44474a70	4295a5b8
+;
++	1
+T	str=43c0cccd
+x	0	8	43ab2b4f
+o	444923c4	4293ea67
+;
++	1
+T	str=43c0c000
+o	444af623	4291bdbc
+;
++	1
+T	str=43c0b333
+x	4	43	43ab4b9b
+o	444cc010	428f1a08
+;
++	1
+T	str=43c0a666
+o	444e8107	428c4d3b
+;
++	1
+T	str=43c0999a
+o	44503909	4289806e
+;
++	1
+T	str=43c08ccd
+x	6	6	43ab689a
+o	4451e814	4286b3a1
+;
++	1
+T	str=43c08000
+o	44538e2a	4283e6d4
+;
++	1
+T	str=43c07333
+x	2	5	43ab8cc5
+o	44552b4a	42811a07
+;
++	1
+T	str=43c06666
+x	3	35	43ab91b1
+o	4456bf74	427c9a74
+;
++	1
+T	str=43c0599a
+F
+o	44584aa9	427700da
+;
++	1
+T	str=43c04ccd
+x	7	7	43aba977
+o	4459cce8	42716740
+;
++	1
+T	str=43c04000
+o	445b4631	426bcda6
+;
++	1
+T	str=43c03333
+o	445cb684	4266340c
+;
++	1
+T	str=43c02666
+x	5	9	43abcf30
+o	445e1de2	42609a72
+;
++	1
+T	str=43c0199a
+o	445f7c49	425b00d8
+;
++	1
+T	str=43c00ccd
+o	4460d1bb	4255673e
+;
++	1
+T	str=43c00000
+x	0	9	43abf4fb
+o	44621e38	424fcda4
+;
++	1
+T	str=43bff333
+x	1	37	43ac0cc5
+x	4	44	43ac0287
+o	446361be	424a340a
+;
++	1
+T	str=43bfe666
+x	6	7	43ac170d
+o	4464a58a	424a5fa0
+;
++	1
+T	str=43bfd99a
+F
+o	4465ed81	424cfa6e
+;
++	1
+T	str=43bfcccd
+o	446739f3	424fc73b
+;
++	1
+T	str=43bfc000
+o	44688ae0	42529408
+;
++	1
+T	str=43bfb333
+o	4469e048	425560d5
+;
++	1
+T	str=43bfa666
+o	446b3a2b	42582da2
+;
++	1
+T	str=43bf999a
+x	3	36	43ac6031
+x	7	8	43ac6507
+o	446c9888	425afa6f
+;
++	1
+T	str=43bf8ccd
+o	446dfb60	425dc73c
+;
++	1
+T	str=43bf8000
+o	446f62b4	42609409
+;
++	1
+T	str=43bf7333
+o	4470ce82	426360d6
+;
++	1
+T	str=43bf6666
+o	44723ecb	42662da3
+;
++	1
+T	str=43bf599a
+F
+o	4473b38f	4268fa70
+;
++	1
+T	str=43bf4ccd
+x	4	45	43aca7a9
+o	44752ccd	426bc73d
+;
++	1
+T	str=43bf4000
+x	2	6	43acba05
+x	5	10	43acb644
+o	4476aa87	426e940a
+;
++	1
+T	str=43bf3333
+x	6	8	43acc08e
+o	44782cbc	427160d7
+;
++	1
+T	str=43bf2666
+x	1	38	43acd4fe
+o	4479b36b	42742da4
+;
++	1
+T	str=43bf199a
+x	0	10	43acdc15
+o	447b3e95	4276fa71
+;
++	1
+T	str=43bf0ccd
+o	447cce3b	4279c73e
+;
++	1
+T	str=43bf0000
+o	447e625b	427c940b
+;
++	1
+T	str=43bef333
+o	447ffaf6	427f60d8
+;
++	1
+T	str=43bee666
+o	4480cc06	428116d2
+;
++	1
+T	str=43bed99a
+F
+o	44819cce	42827d38
+;
++	1
+T	str=43becccd
+x	7	9	43ad2cb2
+o	44826fd4	4283e39e
+;
++	1
+T	str=43bec000
+o	44834517	42854a04
+;
++	1
+T	str=43beb333
+p	3	l=5
+x	4	0	43ad4bb3
+o	44841c98	4286b06a
+;
++	1
+T	str=43bea666
+x	3	37	43ad56d1
+o	4484f656	428816d0
+;
++	1
+T	str=43be999a
+o	4485d251	42897d36
+;
++	1
+T	str=43be8ccd
+o	4486b08a	428ae39c
+;
++	1
+T	str=43be8000
+x	5	11	43ad75f7
+o	44879101	428c4a02
+;
++	1
+T	str=43be7333
+x	1	39	43ad8223
+o	448873b5	428db068
+;
++	1
+T	str=43be6666
+x	6	9	43ad8daa
+o	448958a6	428f16ce
+;
++	1
+T	str=43be599a
+F
+x	0	11	43ad9bc8
+x	2	7	43ad9b15
+d	4	ll=5
+E	lap	5
+F
+d	4	la=5
+o	448a3fd5	42907d34
+;
++	1
+T	str=43be4ccd
+o	448b2941	4291e39a
+;
++	1
+T	str=43be4000
+o	448c14ea	42934a00
+;
++	1
+T	str=43be3333
+o	448d02d1	4294b066
+;
++	1
+T	str=43be2666
+o	448df2f6	429616cc
+;
++	1
+T	str=43be199a
+o	448ee558	42977d32
+;
++	1
+T	str=43be0ccd
+x	4	1	43adf085
+o	448fd9f7	4298e398
+;
++	1
+T	str=43be0000
+o	4490d09a	429a25fe
+;
++	1
+T	str=43bdf333
+o	4491c73e	429a2604
+;
++	1
+T	str=43bde666
+x	7	10	43ae1215
+o	4492bde1	429a2606
+;
++	1
+T	str=43bdd99a
+F
+x	3	38	43ae1fc7
+x	5	12	43ae1f11
+o	4493b484	429a2606
+;
++	1
+T	str=43bdcccd
+x	1	40	43ae289a
+o	4494ab27	429a2606
+;
++	1
+T	str=43bdc000
+o	4495a1cb	429a2607
+;
++	1
+T	str=43bdb333
+x	0	12	43ae44e4
+o	4496986e	429a2607
+;
++	1
+T	str=43bda666
+x	2	8	43ae56de
+o	44978f11	429a2607
+;
++	1
+T	str=43bd999a
+o	449885b4	429a2607
+;
++	1
+T	str=43bd8ccd
+o	44997c58	429a2607
+;
++	1
+T	str=43bd8000
+x	6	10	43ae7779
+o	449a72fb	429a2607
+;
++	1
+T	str=43bd7333
+o	449b699e	429a2607
+;
++	1
+T	str=43bd6666
+x	4	2	43ae955e
+o	449c6041	429a2607
+;
++	1
+T	str=43bd599a
+F
+o	449d56e4	429a2607
+;
++	1
+T	str=43bd4ccd
+o	449e4d88	429a2607
+;
++	1
+T	str=43bd4000
+o	449f442b	429a2607
+;
++	1
+T	str=43bd3333
+x	5	13	43aec520
+o	44a03ace	429a2607
+;
++	1
+T	str=43bd2666
+x	1	41	43aed17f
+x	3	39	43aecd84
+x	7	11	43aed0eb
+o	44a13171	429a2607
+;
++	1
+T	str=43bd199a
+o	44a22815	429a2607
+;
++	1
+T	str=43bd0ccd
+x	0	13	43aeeaf6
+o	44a31eb8	429a2606
+;
++	1
+T	str=43bd0000
+o	44a4155b	429a2606
+;
++	1
+T	str=43bcf333
+o	44a50bfe	429a2604
+;
++	1
+T	str=43bce666
+o	44a602a2	429a25fa
+;
++	1
+T	str=43bcd99a
+F
+x	2	9	43af2578
+o	44a6f945	429a25df
+;
++	1
+T	str=43bccccd
+o	44a7efe7	429a2595
+;
++	1
+T	str=43bcc000
+x	6	11	43af3894
+o	44a8e688	429a24d2
+;
++	1
+T	str=43bcb333
+x	4	3	43af4389
+o	44a9dd27	429a22f0
+;
++	1
+T	str=43bca666
+o	44aad3be	429a1e78
+;
++	1
+T	str=43bc999a
+o	44abca45	429a1469
+;
++	1
+T	str=43bc8ccd
+x	5	14	43af6b53
+o	44acc0aa	4299fee3
+;
++	1
+T	str=43bc8000
+x	3	40	43af74e5
+x	7	12	43af791e
+o	44adb6c8	4299d321
+;
++	1
+T	str=43bc7333
+o	44aeac60	42997eb6
+;
++	1
+T	str=43bc6666
+x	0	14	43af912d
+o	44afa100	4298e461
+;
++	1
+T	str=43bc599a
+F
+x	1	42	43af9f9f
+o	44b093f6	4297d97f
+;
++	1
+T	str=43bc4ccd
+o	44b18433	42962616
+;
++	1
+T	str=43bc4000
+o	44b27043	42938a0e
+;
++	1
+T	str=43bc3333
+o	44b357d8	4290bd41
+;
++	1
+T	str=43bc2666
+o	44b43af2	428df074
+;
++	1
+T	str=43bc199a
+x	6	12	43afe33e
+o	44b51992	428b23a7
+;
++	1
+T	str=43bc0ccd
+o	44b5f3b6	428856da
+;
++	1
+T	str=43bc0000
+o	44b6c960	42858a0d
+;
++	1
+T	str=43bbf333
+o	44b79a8f	4282bd40
+;
++	1
+T	str=43bbe666
+x	2	10	43b01060
+o	44b86743	427fe0e6
+;
++	1
+T	str=43bbd99a
+F
+x	3	41	43b01eb8
+x	7	13	43b01de0
+o	44b92f7c	427a474c
+;
++	1
+T	str=43bbcccd
+x	5	15	43b0283b
+o	44b9f33a	4274adb2
+;
++	1
+T	str=43bbc000
+x	4	4	43b03667
+o	44bab27d	426f1418
+;
++	1
+T	str=43bbb333
+o	44bb6d46	42697a7e
+;
++	1
+T	str=43bba666
+x	0	15	43b04e1e
+o	44bc2393	4263e0e4
+;
++	1
+T	str=43bb999a
+o	44bcd566	425e474a
+;
++	1
+T	str=43bb8ccd
+o	44bd82be	4258adb0
+;
++	1
+T	str=43bb8000
+x	1	43	43b07acb
+o	44be2b9a	42531416
+;
++	1
+T	str=43bb7333
+x	6	13	43b08b68
+o	44becffc	424d7a7c
+;
++	1
+T	str=43bb6666
+o	44bf6fe4	4247e0e2
+;
++	1
+T	str=43bb599a
+F
+o	44c00b50	42424748
+;
++	1
+T	str=43bb4ccd
+o	44c0a8f9	42451415
+;
++	1
+T	str=43bb4000
+o	44c148e1	4247e0e2
+;
++	1
+T	str=43bb3333
+x	7	14	43b0c2c5
+o	44c1eb05	424aadaf
+;
++	1
+T	str=43bb2666
+x	2	11	43b0d20b
+o	44c28f67	424d7a7c
+;
++	1
+T	str=43bb199a
+o	44c33607	42504749
+;
++	1
+T	str=43bb0ccd
+x	3	42	43b0ee24
+o	44c3dee3	42531416
+;
++	1
+T	str=43bb0000
+o	44c489fe	4255e0e3
+;
++	1
+T	str=43baf333
+o	44c53755	4258adb0
+;
++	1
+T	str=43bae666
+x	5	16	43b11998
+o	44c5e6eb	425b7a7d
+;
++	1
+T	str=43bad99a
+F
+o	44c698bd	425e474a
+;
++	1
+T	str=43bacccd
+x	4	5	43b12ae4
+o	44c74ccd	42611417
+;
++	1
+T	str=43bac000
+x	0	16	43b13fc8
+x	1	44	43b13375
+x	6	14	43b133b4
+o	44c8031b	4263e0e4
+;
++	1
+T	str=43bab333
+o	44c8bba6	4266adb1
+;
++	1
+T	str=43baa666
+o	44c9766e	42697a7e
+;
++	1
+T	str=43ba999a
+o	44ca3374	426c474b
+;
++	1
+T	str=43ba8ccd
+o	44caf2b7	426f1418
+;
++	1
+T	str=43ba8000
+x	2	12	43b17d5d
+x	7	15	43b17df6
+o	44cbb438	4271e0e5
+;
++	1
+T	str=43ba7333
+o	44cc77f6	4274adb2
+;
++	1
+T	str=43ba6666
+o	44cd3df2	42777a7f
+;
++	1
+T	str=43ba599a
+F
+o	44ce062b	427a474c
+;
++	1
+T	str=43ba4ccd
+o	44ced0a1	427d1419
+;
++	1
+T	str=43ba4000
+o	44cf9d55	427fe0e6
+;
++	1
+T	str=43ba3333
+x	3	43	43b1ca62
+o	44d06c47	428156d9
+;
++	1
+T	str=43ba2666
+o	44d13d75	4282bd3f
+;
++	1
+T	str=43ba199a
+x	1	45	43b1daab
+x	5	17	43b1e4ea
+o	44d210e2	428423a5
+;
++	1
+T	str=43ba0ccd
+x	4	6	43b1f172
+o	44d2e68b	42858a0b
+;
++	1
+T	str=43ba0000
+x	6	15	43b1f3b3
+o	44d3be72	4286f071
+;
++	1
+T	str=43b9f333
+x	0	17	43b20b5c
+o	44d49897	428856d7
+;
++	1
+T	str=43b9e666
+o	44d574f9	4289bd3d
+;
++	1
+T	str=43b9d99a
+F
+o	44d65398	428b23a3
+;
++	1
+T	str=43b9cccd
+x	2	13	43b22668
+o	44d73475	428c8a09
+;
++	1
+T	str=43b9c000
+o	44d8178f	428df06f
+;
++	1
+T	str=43b9b333
+o	44d8fce7	428f56d5
+;
++	1
+T	str=43b9a666
+o	44d9e47c	4290bd3b
+;
++	1
+T	str=43b9999a
+o	44dace4f	429223a1
+;
++	1
+T	str=43b98ccd
+x	7	16	43b26a88
+o	44dbba5f	42938a07
+;
++	1
+T	str=43b98000
+o	44dca8ac	4294f06d
+;
++	1
+T	str=43b97333
+p	0	l=5
+x	1	0	43b28120
+x	3	44	43b283aa
+o	44dd9937	429656d3
+;
++	1
+T	str=43b96666
+x	5	18	43b293b1
+o	44de8c00	4297bd39
+;
++	1
+T	str=43b9599a
+F
+d	1	la=5	pa=4286cccd
+x	4	7	43b29d5f
+o	44df8106	4299239f
+;
++	1
+T	str=43b94ccd
+o	44e077a9	429a2607
+;
++	1
+T	str=43b94000
+x	0	18	43b2ba47
+o	44e16e4c	429a2607
+;
++	1
+T	str=43b93333
+o	44e264ef	429a2607
+;
++	1
+T	str=43b92666
+x	2	14	43b2cf99
+o	44e35b93	429a2607
+;
++	1
+T	str=43b9199a
+o	44e45236	429a2607
+;
++	1
+T	str=43b90ccd
+x	6	16	43b2e9d4
+o	44e548d9	429a2607
+;
++	1
+T	str=43b90000
+o	44e63f7c	429a2607
+;
++	1
+T	str=43b8f333
+o	44e73620	429a2607
+;
++	1
+T	str=43b8e666
+o	44e82cc3	429a2607
+;
++	1
+T	str=43b8d99a
+F
+w	7	
+o	44e92366	429a2607
+;
++	1
+T	str=43b8cccd
+x	1	1	43b3273d
+x	3	45	43b32bb0
+x	7	17	43b332a8
+o	44ea1a09	429a2607
+;
++	1
+T	str=43b8c000
+x	5	19	43b339c0
+o	44eb10ac	429a2607
+;
++	1
+T	str=43b8b333
+x	4	8	43b34386
+o	44ec0750	429a2607
+;
++	1
+T	str=43b8a666
+o	44ecfdf3	429a2607
+;
++	1
+T	str=43b8999a
+x	0	19	43b36059
+o	44edf496	429a2607
+;
++	1
+T	str=43b88ccd
+o	44eeeb39	429a2607
+;
++	1
+T	str=43b88000
+o	44efe1dd	429a2607
+;
++	1
+T	str=43b87333
+o	44f0d880	429a2607
+;
++	1
+T	str=43b86666
+x	2	15	43b390c9
+o	44f1cf23	429a2607
+;
++	1
+T	str=43b8599a
+F
+o	44f2c5c6	429a2607
+;
++	1
+T	str=43b84ccd
+o	44f3bc6a	429a2606
+;
++	1
+T	str=43b84000
+x	6	17	43b3b78c
+o	44f4b30d	429a2606
+;
++	1
+T	str=43b83333
+o	44f5a9b0	429a2606
+;
++	1
+T	str=43b82666
+p	2	l=5
+x	1	2	43b3cd5a
+x	3	0	43b3d310
+o	44f6a053	429a2606
+;
++	1
+T	str=43b8199a
+x	5	20	43b3dfcf
+x	7	18	43b3df6e
+o	44f796f7	429a2603
+;
++	1
+T	str=43b80ccd
+o	44f88d9a	429a25ff
+;
++	1
+T	str=43b80000
+o	44f9843d	429a25f8
+;
++	1
+T	str=43b7f333
+x	0	20	43b4066c
+x	4	9	43b40b3a
+o	44fa7ae0	429a25eb
+;
++	1
+T	str=43b7e666
+o	44fb7183	429a25d5
+;
++	1
+T	str=43b7d99a
+F
+d	3	la=5
+o	44fc6826	429a25b1
+;
++	1
+T	str=43b7cccd
+o	44fd5ec8	429a2572
+;
++	1
+T	str=43b7c000
+o	44fe556a	429a2509
+;
++	1
+T	str=43b7b333
+o	44ff4c0a	429a245e
+;
++	1
+T	str=43b7a666
+o	45002155	429a234e
+;
++	1
+T	str=43b7999a
+o	45009ca3	429a219c
+;
++	1
+T	str=43b78ccd
+x	6	18	43b467f0
+o	450117ef	429a1ef8
+;
++	1
+T	str=43b78000
+x	1	3	43b47ce1
+x	3	1	43b47b24
+o	45019337	429a1aec
+;
++	1
+T	str=43b77333
+x	2	16	43b4887f
+x	5	21	43b485ea
+x	7	19	43b48430
+o	45020e7b	429a14ce
+;
++	1
+T	str=43b76666
+o	450289b8	429a0bb4
+;
++	1
+T	str=43b7599a
+F
+o	450304ea	4299fe63
+;
++	1
+T	str=43b74ccd
+x	0	21	43b4ac8a
+o	4503800c	4299eb35
+;
++	1
+T	str=43b74000
+o	4503fb19	4299d00a
+;
++	1
+T	str=43b73333
+o	45047608	4299aa2c
+;
++	1
+T	str=43b72666
+o	4504f0cd	42997648
+;
++	1
+T	str=43b7199a
+o	45056b5a	4299305c
+;
++	1
+T	str=43b70ccd
+x	4	10	43b4f0b2
+o	4505e59d	4298d3c2
+;
++	1
+T	str=43b70000
+o	45065f7f	42985b49
+;
++	1
+T	str=43b6f333
+o	4506d8e7	4297c157
+;
++	1
+T	str=43b6e666
+x	6	19	43b5101a
+o	450751b4	4297003a
+;
++	1
+T	str=43b6d99a
+F
+w	2	
+x	3	2	43b52345
+o	4507c9c3	42961285
+;
++	1
+T	str=43b6cccd
+x	5	22	43b52f7c
+x	7	20	43b528f1
+o	450840ec	4294f384
+;
++	1
+T	str=43b6c000
+o	4508b705	42939fc7
+;
++	1
+T	str=43b6b333
+o	45092be3	429215a0
+;
++	1
+T	str=43b6a666
+x	0	22	43b55620
+x	2	17	43b556e7
+o	45099f5b	42905592
+;
++	1
+T	str=43b6999a
+o	450a1144	428e62ad
+;
++	1
+T	str=43b68ccd
+x	1	4	43b57310
+o	450a8179	428c429a
+;
++	1
+T	str=43b68000
+o	450aefdd	4289fd90
+;
++	1
+T	str=43b67333
+o	450b5c5c	42879de7
+;
++	1
+T	str=43b66666
+o	450bc6e8	42852f94
+;
++	1
+T	str=43b6599a
+F
+o	450c2f81	4282bf98
+;
++	1
+T	str=43b64ccd
+x	4	11	43b5af8b
+o	450c9631	42805b36
+;
++	1
+T	str=43b64000
+x	6	20	43b5b844
+o	450cfb0a	427c1eab
+;
++	1
+T	str=43b63333
+o	450d5e2a	4277d030
+;
++	1
+T	str=43b62666
+x	3	3	43b5d518
+x	7	21	43b5cdbf
+o	450dbfb7	4273e09b
+;
++	1
+T	str=43b6199a
+o	450e1fde	427062a7
+;
++	1
+T	str=43b60ccd
+o	450e7ed4	426d65db
+;
++	1
+T	str=43b60000
+x	5	23	43b5f8a4
+o	450edcd0	426af68e
+;
++	1
+T	str=43b5f333
+x	2	18	43b607cc
+o	450f3a0f	42691e1b
+;
++	1
+T	str=43b5e666
+o	450f96d1	4267e304
+;
++	1
+T	str=43b5d99a
+F
+x	0	23	43b61f4c
+o	450ff354	4267492c
+;
++	1
+T	str=43b5cccd
+o	45104fdb	42675219
+;
++	1
+T	str=43b5c000
+o	4510aca7	4267fcfa
+;
++	1
+T	str=43b5b333
+o	451109f7	426946d0
+;
++	1
+T	str=43b5a666
+x	4	12	43b657c5
+o	45116808	426b2a50
+;
++	1
+T	str=43b5999a
+x	6	21	43b66079
+o	4511c714	426d9fda
+;
++	1
+T	str=43b58ccd
+x	1	5	43b6697f
+o	45122740	42706ca7
+;
++	1
+T	str=43b58000
+x	7	22	43b675fa
+o	4512888a	42733974
+;
++	1
+T	str=43b57333
+o	4512eaf3	42760641
+;
++	1
+T	str=43b56666
+o	45134e7a	4278d30e
+;
++	1
+T	str=43b5599a
+F
+o	4513b321	427b9fdb
+;
++	1
+T	str=43b54ccd
+x	2	19	43b6b0d8
+o	451418e6	427e6ca8
+;
++	1
+T	str=43b54000
+o	45147fca	42809cba
+;
++	1
+T	str=43b53333
+x	5	24	43b6c7ef
+o	4514e7cc	42820320
+;
++	1
+T	str=43b52666
+x	3	4	43b6d128
+o	451550ed	42836986
+;
++	1
+T	str=43b5199a
+o	4515bb2d	4284cfec
+;
++	1
+T	str=43b50ccd
+x	0	24	43b6ee9b
+o	4516268c	42863652
+;
++	1
+T	str=43b50000
+x	4	13	43b6fc98
+o	45169309	42879cb8
+;
++	1
+T	str=43b4f333
+x	6	22	43b70c2f
+o	451700a5	4289031e
+;
++	1
+T	str=43b4e666
+o	45176f60	428a6984
+;
++	1
+T	str=43b4d99a
+F
+o	4517df3a	428bcfea
+;
++	1
+T	str=43b4cccd
+x	1	6	43b73115
+o	45185032	428d3650
+;
++	1
+T	str=43b4c000
+x	7	23	43b73d8c
+o	4518c249	428e9cb6
+;
++	1
+T	str=43b4b333
+o	4519357f	4290031c
+;
++	1
+T	str=43b4a666
+o	4519a9d3	42916982
+;
++	1
+T	str=43b4999a
+x	2	20	43b759e5
+o	451a1f46	4292cfe8
+;
++	1
+T	str=43b48ccd
+o	451a95d8	4294364e
+;
++	1
+T	str=43b48000
+x	5	25	43b7798c
+o	451b0d89	42959cb4
+;
++	1
+T	str=43b47333
+o	451b8658	4297031a
+;
++	1
+T	str=43b46666
+o	451c0046	42986980
+;
++	1
+T	str=43b4599a
+F
+x	0	25	43b7a03b
+x	4	14	43b7a190
+o	451c7b53	4299cfe6
+;
++	1
+T	str=43b44ccd
+o	451cf675	4299eb41
+;
++	1
+T	str=43b44000
+o	451d71a7	4299fe69
+;
++	1
+T	str=43b43333
+x	3	5	43b7cb8c
+o	451dece4	429a0bb7
+;
++	1
+T	str=43b42666
+x	6	23	43b7d7eb
+o	451e6828	429a14d0
+;
++	1
+T	str=43b4199a
+x	1	7	43b7ddcc
+o	451ee370	429a1aec
+;
++	1
+T	str=43b40ccd
+o	451f5ebc	429a1ef9
+;
++	1
+T	str=43b40000
+o	451fda0a	429a219d
+;
++	1
+T	str=43b3f333
+x	2	21	43b802fc
+x	7	24	43b80b56
+o	4520555a	429a234e
+;
++	1
+T	str=43b3e666
+o	4520d0aa	429a245e
+;
++	1
+T	str=43b3d99a
+F
+x	5	26	43b81fad
+o	45214bfb	429a2509
+;
++	1
+T	str=43b3cccd
+o	4521c74c	429a2572
+;
++	1
+T	str=43b3c000
+o	4522429d	429a25b1
+;
++	1
+T	str=43b3b333
+x	0	26	43b8465f
+o	4522bdef	429a25d5
+;
++	1
+T	str=43b3a666
+o	45233940	429a25eb
+;
++	1
+T	str=43b3999a
+x	4	15	43b85cb1
+o	4523b492	429a25f8
+;
++	1
+T	str=43b38ccd
+o	45242fe4	429a25ff
+;
++	1
+T	str=43b38000
+o	4524ab35	429a2603
+;
++	1
+T	str=43b37333
+x	1	8	43b8853a
+o	45252687	429a2606
+;
++	1
+T	str=43b36666
+x	3	6	43b8952c
+o	4525a1d8	429a2606
+;
++	1
+T	str=43b3599a
+F
+o	45261d2a	429a2606
+;
++	1
+T	str=43b34ccd
+x	2	22	43b8af9c
+x	6	24	43b8a99c
+o	4526987c	429a2606
+;
++	1
+T	str=43b34000
+x	7	25	43b8bbfa
+o	452713cd	429a2607
+;
++	1
+T	str=43b33333
+x	5	27	43b8c5bd
+o	45278f1f	429a2607
+;
++	1
+T	str=43b32666
+o	45280a71	429a2607
+;
++	1
+T	str=43b3199a
+o	452885c2	429a2607
+;
++	1
+T	str=43b30ccd
+x	0	27	43b8ec72
+o	45290114	429a2607
+;
++	1
+T	str=43b30000
+o	45297c65	429a2607
+;
++	1
+T	str=43b2f333
+o	4529f7b7	429a2607
+;
++	1
+T	str=43b2e666
+o	452a7309	429a2606
+;
++	1
+T	str=43b2d99a
+F
+o	452aee5a	429a2606
+;
++	1
+T	str=43b2cccd
+o	452b69ac	429a25ff
+;
++	1
+T	str=43b2c000
+o	452be4fd	429a25e9
+;
++	1
+T	str=43b2b333
+x	3	7	43b9436d
+x	4	16	43b94a62
+o	452c604f	429a25a6
+;
++	1
+T	str=43b2a666
+x	1	9	43b94eee
+o	452cdb9f	429a24de
+;
++	1
+T	str=43b2999a
+x	6	25	43b95cc5
+x	7	26	43b960d2
+o	452d56ee	429a22b3
+;
++	1
+T	str=43b28ccd
+x	5	28	43b96bd8
+o	452dd239	429a1d0e
+;
++	1
+T	str=43b28000
+x	2	23	43b97c69
+o	452e4d78	429a0f31
+;
++	1
+T	str=43b27333
+o	452ec89e	4299ef41
+;
++	1
+T	str=43b26666
+x	0	28	43b99291
+o	452f438d	4299aa30
+;
++	1
+T	str=43b2599a
+F
+o	452fbe0b	42991e49
+;
++	1
+T	str=43b24ccd
+o	453037b6	42981570
+;
++	1
+T	str=43b24000
+o	4530afeb	42964247
+;
++	1
+T	str=43b23333
+o	453125e2	4293757a
+;
++	1
+T	str=43b22666
+o	4531999d	4290a8ad
+;
++	1
+T	str=43b2199a
+o	45320b19	428ddbe0
+;
++	1
+T	str=43b20ccd
+x	3	8	43b9ece5
+o	45327a59	428b0f13
+;
++	1
+T	str=43b20000
+o	4532e75a	42884246
+;
++	1
+T	str=43b1f333
+x	6	26	43ba0500
+x	7	27	43ba0594
+o	4533521f	42857579
+;
++	1
+T	str=43b1e666
+x	4	17	43ba1382
+o	4533baa6	4282a8ac
+;
++	1
+T	str=43b1d99a
+F
+x	5	29	43ba2532
+o	453420ef	427fb7be
+;
++	1
+T	str=43b1cccd
+o	453484fb	427a1e24
+;
++	1
+T	str=43b1c000
+x	1	10	43ba360e
+o	4534e6ca	4274848a
+;
++	1
+T	str=43b1b333
+x	0	29	43ba4bf3
+o	4535465b	426eeaf0
+;
++	1
+T	str=43b1a666
+x	2	24	43ba4f1e
+o	4535a3af	42695156
+;
++	1
+T	str=43b1999a
+o	4535fec5	4263b7bc
+;
++	1
+T	str=43b18ccd
+o	4536579e	425e1e22
+;
++	1
+T	str=43b18000
+o	4536ae39	42588488
+;
++	1
+T	str=43b17333
+o	45370297	4252eaee
+;
++	1
+T	str=43b16666
+o	453754b8	424d5154
+;
++	1
+T	str=43b1599a
+F
+o	4537a49b	4247b7ba
+;
++	1
+T	str=43b14ccd
+x	6	27	43baad2a
+x	7	28	43baaa61
+o	4537f59d	424a8487
+;
++	1
+T	str=43b14000
+x	3	9	43bab9e8
+o	453847bd	424d5154
+;
++	1
+T	str=43b13333
+x	4	18	43bac0e2
+o	45389afd	42501e21
+;
++	1
+T	str=43b12666
+o	4538ef5b	4252eaee
+;
++	1
+T	str=43b1199a
+o	453944d7	4255b7bb
+;
++	1
+T	str=43b10ccd
+o	45399b73	42588488
+;
++	1
+T	str=43b10000
+x	1	11	43baf5c5
+o	4539f32d	425b5155
+;
++	1
+T	str=43b0f333
+x	2	25	43bb02ed
+o	453a4c06	425e1e22
+;
++	1
+T	str=43b0e666
+x	5	30	43bb114d
+o	453aa5fd	4260eaef
+;
++	1
+T	str=43b0d99a
+F
+o	453b0113	4263b7bc
+;
++	1
+T	str=43b0cccd
+o	453b5d48	42668489
+;
++	1
+T	str=43b0c000
+x	0	30	43bb37f6
+o	453bba9c	42695156
+;
++	1
+T	str=43b0b333
+o	453c190f	426c1e23
+;
++	1
+T	str=43b0a666
+x	6	28	43bb5560
+o	453c78a0	426eeaf0
+;
++	1
+T	str=43b0999a
+x	4	19	43bb65b6
+x	7	29	43bb61ef
+o	453cd950	4271b7bd
+;
++	1
+T	str=43b08ccd
+o	453d3b1e	4274848a
+;
++	1
+T	str=43b08000
+o	453d9e0c	42775157
+;
++	1
+T	str=43b07333
+o	453e0218	427a1e24
+;
++	1
+T	str=43b06666
+o	453e6743	427ceaf1
+;
++	1
+T	str=43b0599a
+F
+x	1	12	43bb9ee5
+x	3	10	43bba3a3
+o	453ecd8c	427fb7be
+;
++	1
+T	str=43b04ccd
+x	2	26	43bbac0b
+o	453f34f4	42814245
+;
++	1
+T	str=43b04000
+o	453f9d7b	4282a8ab
+;
++	1
+T	str=43b03333
+o	45400721	42840f11
+;
++	1
+T	str=43b02666
+o	454071e5	42857577
+;
++	1
+T	str=43b0199a
+x	5	31	43bbda44
+o	4540ddc8	4286dbdd
+;
++	1
+T	str=43b00ccd
+o	45414aca	42884243
+;
++	1
+T	str=43b00000
+o	4541b8eb	4289a8a9
+;
++	1
+T	str=43aff333
+x	0	31	43bc00d1
+x	4	20	43bc0a8a
+o	4542282a	428b0f0f
+;
++	1
+T	str=43afe666
+x	6	29	43bc1199
+o	45429888	428c7575
+;
++	1
+T	str=43afd99a
+F
+o	45430a05	428ddbdb
+;
++	1
+T	str=43afcccd
+o	45437ca0	428f4241
+;
++	1
+T	str=43afc000
+o	4543f05a	4290a8a7
+;
++	1
+T	str=43afb333
+x	1	13	43bc44fd
+x	7	30	43bc48f7
+o	45446533	42920f0d
+;
++	1
+T	str=43afa666
+x	2	27	43bc5517
+o	4544db2a	42937573
+;
++	1
+T	str=43af999a
+x	3	11	43bc64b8
+o	45455241	4294dbd9
+;
++	1
+T	str=43af8ccd
+o	4545ca76	4296423f
+;
++	1
+T	str=43af8000
+o	454643c9	4297a8a5
+;
++	1
+T	str=43af7333
+x	5	32	43bc87b4
+o	4546be3c	42990f0b
+;
++	1
+T	str=43af6666
+o	4547398d	429a2607
+;
++	1
+T	str=43af599a
+F
+o	4547b4df	429a2607
+;
++	1
+T	str=43af4ccd
+x	0	32	43bcae32
+x	4	21	43bcaf69
+o	45483031	429a2607
+;
++	1
+T	str=43af4000
+o	4548ab82	429a2607
+;
++	1
+T	str=43af3333
+o	454926d4	429a2607
+;
++	1
+T	str=43af2666
+o	4549a226	429a2607
+;
++	1
+T	str=43af199a
+o	454a1d77	429a2607
+;
++	1
+T	str=43af0ccd
+x	1	14	43bceb38
+o	454a98c9	429a2607
+;
++	1
+T	str=43af0000
+x	2	28	43bcfe2f
+x	6	30	43bcffe7
+o	454b141a	429a2607
+;
++	1
+T	str=43aef333
+o	454b8f6c	429a2607
+;
++	1
+T	str=43aee666
+x	3	12	43bd0f56
+x	7	31	43bd0e62
+o	454c0abe	429a2607
+;
++	1
+T	str=43aed99a
+F
+o	454c860f	429a2607
+;
++	1
+T	str=43aecccd
+x	5	33	43bd2dc2
+o	454d0161	429a2607
+;
++	1
+T	str=43aec000
+o	454d7cb3	429a2607
+;
++	1
+T	str=43aeb333
+o	454df804	429a2607
+;
++	1
+T	str=43aea666
+x	0	33	43bd5446
+x	4	22	43bd57b7
+o	454e7356	429a2607
+;
++	1
+T	str=43ae999a
+o	454eeea7	429a2607
+;
++	1
+T	str=43ae8ccd
+o	454f69f9	429a2607
+;
++	1
+T	str=43ae8000
+o	454fe54b	429a2606
+;
++	1
+T	str=43ae7333
+o	4550609c	429a2606
+;
++	1
+T	str=43ae6666
+o	4550dbee	429a2606
+;
++	1
+T	str=43ae599a
+F
+o	45515740	429a2603
+;
++	1
+T	str=43ae4ccd
+x	1	15	43bda82c
+o	4551d291	429a25fd
+;
++	1
+T	str=43ae4000
+x	2	29	43bdbb88
+x	3	13	43bdb772
+x	7	32	43bdb9ae
+o	45524de3	429a25f0
+;
++	1
+T	str=43ae3333
+x	6	31	43bdc917
+o	4552c934	429a25d5
+;
++	1
+T	str=43ae2666
+x	5	34	43bdd3d3
+o	45534485	429a259e
+;
++	1
+T	str=43ae199a
+o	4553bfd6	429a2532
+;
++	1
+T	str=43ae0ccd
+o	45543b27	429a2463
+;
++	1
+T	str=43ae0000
+x	0	34	43bdfa59
+o	4554b676	429a22df
+;
++	1
+T	str=43adf333
+o	455531c3	429a201a
+;
++	1
+T	str=43ade666
+o	4555ad0c	429a1b2a
+;
++	1
+T	str=43add99a
+F
+x	4	23	43be1f60
+o	4556284e	429a1297
+;
++	1
+T	str=43adcccd
+o	4556a384	429a0415
+;
++	1
+T	str=43adc000
+o	45571ea7	4299ec2b
+;
++	1
+T	str=43adb333
+o	455799ac	4299c5ce
+;
++	1
+T	str=43ada666
+o	45581481	429989e5
+;
++	1
+T	str=43ad999a
+x	3	14	43be5fb3
+x	7	33	43be5e70
+o	45588f0d	42992ee3
+;
++	1
+T	str=43ad8ccd
+o	4559092d	4298a883
+;
++	1
+T	str=43ad8000
+x	5	35	43be7b6a
+x	6	32	43be7724
+o	455982b3	4297e7cd
+;
++	1
+T	str=43ad7333
+o	4559fb63	4296db9b
+;
++	1
+T	str=43ad6666
+o	455a72f1	429571c9
+;
++	1
+T	str=43ad599a
+F
+x	0	35	43bea1f4
+x	1	16	43be99a6
+o	455ae905	4293992d
+;
++	1
+T	str=43ad4ccd
+x	2	30	43bead0c
+o	455b5d3c	4291440b
+;
++	1
+T	str=43ad4000
+o	455bcf35	428e773e
+;
++	1
+T	str=43ad3333
+o	455c3ef0	428baa71
+;
++	1
+T	str=43ad2666
+o	455cac6f	4288dda4
+;
++	1
+T	str=43ad199a
+o	455d17af	428610d7
+;
++	1
+T	str=43ad0ccd
+x	4	24	43beed41
+o	455d80b2	4283440a
+;
++	1
+T	str=43ad0000
+o	455de778	4280773d
+;
++	1
+T	str=43acf333
+x	7	34	43bf0332
+o	455e4c01	427b54e0
+;
++	1
+T	str=43ace666
+o	455eae4c	4275bb46
+;
++	1
+T	str=43acd99a
+F
+x	3	15	43bf1f7f
+x	6	33	43bf1f4e
+o	455f0e59	427021ac
+;
++	1
+T	str=43accccd
+o	455f6c29	426a8812
+;
++	1
+T	str=43acc000
+o	455fc7bc	4264ee78
+;
++	1
+T	str=43acb333
+x	5	36	43bf47bc
+o	45602111	425f54de
+;
++	1
+T	str=43aca666
+o	45607828	4259bb44
+;
++	1
+T	str=43ac999a
+x	1	17	43bf650a
+o	4560cd03	425421aa
+;
++	1
+T	str=43ac8ccd
+x	0	36	43bf6e4d
+o	45611fa0	424e8810
+;
++	1
+T	str=43ac8000
+x	2	31	43bf788c
+o	45616fff	4248ee76
+;
++	1
+T	str=43ac7333
+o	4561be21	424354dc
+;
++	1
+T	str=43ac6666
+o	45620a05	423dbb42
+;
++	1
+T	str=43ac599a
+F
+x	4	25	43bf9dfa
+o	456256b8	423fbe1e
+;
++	1
+T	str=43ac4ccd
+x	7	35	43bfa978
+o	4562a489	42428aeb
+;
++	1
+T	str=43ac4000
+o	4562f379	424557b8
+;
++	1
+T	str=43ac3333
+x	6	34	43bfc778
+o	45634387	42482485
+;
++	1
+T	str=43ac2666
+o	456394b5	424af152
+;
++	1
+T	str=43ac199a
+o	4563e701	424dbe1f
+;
++	1
+T	str=43ac0ccd
+o	45643a6c	42508aec
+;
++	1
+T	str=43ac0000
+o	45648ef5	425357b9
+;
++	1
+T	str=43abf333
+o	4564e49d	42562486
+;
++	1
+T	str=43abe666
+x	1	18	43c013dc
+x	3	16	43c013d8
+o	45653b64	4258f153
+;
++	1
+T	str=43abd99a
+F
+o	4565934a	425bbe20
+;
++	1
+T	str=43abcccd
+x	2	32	43c027f5
+o	4565ec4e	425e8aed
+;
++	1
+T	str=43abc000
+x	5	37	43c03c07
+o	45664671	426157ba
+;
++	1
+T	str=43abb333
+x	4	26	43c042e3
+o	4566a1b3	42642487
+;
++	1
+T	str=43aba666
+o	4566fe14	4266f154
+;
++	1
+T	str=43ab999a
+x	0	37	43c062a0
+o	45675b93	4269be21
+;
++	1
+T	str=43ab8ccd
+x	6	35	43c0712d
+o	4567ba31	426c8aee
+;
++	1
+T	str=43ab8000
+x	7	36	43c0737b
+o	456819ee	426f57bb
+;
++	1
+T	str=43ab7333
+o	45687ac9	42722488
+;
++	1
+T	str=43ab6666
+o	4568dcc3	4274f155
+;
++	1
+T	str=43ab599a
+F
+o	45693fdc	4277be22
+;
++	1
+T	str=43ab4ccd
+o	4569a414	427a8aef
+;
++	1
+T	str=43ab4000
+x	1	19	43c0b9f3
+o	456a096a	427d57bc
+;
++	1
+T	str=43ab3333
+o	456a6fdf	42801244
+;
++	1
+T	str=43ab2666
+x	2	33	43c0d102
+o	456ad773	428178aa
+;
++	1
+T	str=43ab199a
+x	3	17	43c0e02a
+o	456b4025	4282df10
+;
++	1
+T	str=43ab0ccd
+x	4	27	43c0e7b6
+o	456ba9f6	42844576
+;
++	1
+T	str=43ab0000
+o	456c14e6	4285abdc
+;
++	1
+T	str=43aaf333
+x	5	38	43c103df
+o	456c80f5	42871242
+;
++	1
+T	str=43aae666
+o	456cee22	428878a8
+;
++	1
+T	str=43aad99a
+F
+o	456d5c6e	4289df0e
+;
++	1
+T	str=43aacccd
+x	0	38	43c12a7c
+o	456dcbd9	428b4574
+;
++	1
+T	str=43aac000
+o	456e3c62	428cabda
+;
++	1
+T	str=43aab333
+x	6	36	43c14107
+o	456eae0b	428e1240
+;
++	1
+T	str=43aaa666
+o	456f20d1	428f78a6
+;
++	1
+T	str=43aa999a
+x	1	20	43c1600b
+x	7	37	43c1660b
+o	456f94b7	4290df0c
+;
++	1
+T	str=43aa8ccd
+o	457009bb	42924572
+;
++	1
+T	str=43aa8000
+x	2	34	43c17a0e
+o	45707fdf	4293abd8
+;
++	1
+T	str=43aa7333
+x	4	28	43c18c96
+o	4570f720	4295123e
+;
++	1
+T	str=43aa6666
+x	3	18	43c18fcc
+o	45716f81	429678a4
+;
++	1
+T	str=43aa599a
+F
+o	4571e900	4297df0a
+;
++	1
+T	str=43aa4ccd
+x	5	39	43c1b0bc
+o	4572639e	42994570
+;
++	1
+T	str=43aa4000
+o	4572def0	429a2606
+;
++	1
+T	str=43aa3333
+o	45735a41	429a2606
+;
++	1
+T	str=43aa2666
+x	0	39	43c1d75d
+o	4573d593	429a2606
+;
++	1
+T	str=43aa199a
+o	457450e4	429a2606
+;
++	1
+T	str=43aa0ccd
+o	4574cc36	429a2603
+;
++	1
+T	str=43aa0000
+o	45754788	429a25fd
+;
++	1
+T	str=43a9f333
+x	1	21	43c2062f
+o	4575c2d9	429a25f2
+;
++	1
+T	str=43a9e666
+o	45763e2b	429a25df
+;
++	1
+T	str=43a9d99a
+F
+x	2	35	43c224a8
+o	4576b97c	429a25ba
+;
++	1
+T	str=43a9cccd
+x	7	38	43c22d2b
+o	457734cd	429a2577
+;
++	1
+T	str=43a9c000
+x	3	19	43c237e8
+x	6	37	43c238c5
+o	4577b01e	429a2501
+;
++	1
+T	str=43a9b333
+x	4	29	43c2443c
+o	45782b6e	429a2434
+;
++	1
+T	str=43a9a666
+x	5	40	43c256cf
+o	4578a6bd	429a22d2
+;
++	1
+T	str=43a9999a
+o	4579220b	429a2083
+;
++	1
+T	str=43a98ccd
+o	45799d55	429a1cb6
+;
++	1
+T	str=43a98000
+x	0	40	43c27d72
+o	457a189a	429a1692
+;
++	1
+T	str=43a97333
+o	457a93d7	429a0ce1
+;
++	1
+T	str=43a96666
+o	457b0f09	4299fdda
+;
++	1
+T	str=43a9599a
+F
+o	457b8a28	4299e709
+;
++	1
+T	str=43a94ccd
+x	1	22	43c2afc8
+o	457c052c	4299c519
+;
++	1
+T	str=43a94000
+o	457c8009	429993ab
+;
++	1
+T	str=43a93333
+o	457cfaad	42994d2c
+;
++	1
+T	str=43a92666
+x	7	39	43c2d96a
+o	457d7502	4298eacd
+;
++	1
+T	str=43a9199a
+x	3	20	43c2e005
+o	457deeec	42986488
+;
++	1
+T	str=43a90ccd
+o	457e6847	4297b160
+;
++	1
+T	str=43a90000
+x	2	36	43c2f608
+x	5	41	43c2ff48
+o	457ee0e7	4296c7d7
+;
++	1
+T	str=43a8f333
+x	6	38	43c3023b
+o	457f5899	42959ea4
+;
++	1
+T	str=43a8e666
+o	457fcf24	42942d9e
+;
++	1
+T	str=43a8d99a
+F
+x	0	41	43c325ee
+o	45802225	42926ed8
+;
++	1
+T	str=43a8cccd
+x	4	30	43c32b0f
+o	45805be5	42905fac
+;
++	1
+T	str=43a8c000
+o	458094b2	428e01bf
+;
++	1
+T	str=43a8b333
+o	4580cc70	428b5b76
+;
++	1
+T	str=43a8a666
+o	45810310	42888ea9
+;
++	1
+T	str=43a8999a
+o	45813890	4285c1dc
+;
++	1
+T	str=43a88ccd
+o	45816cf3	4282f50f
+;
++	1
+T	str=43a88000
+x	1	23	43c378fb
+x	7	40	43c37e2e
+o	4581a036	42802842
+;
++	1
+T	str=43a87333
+x	3	21	43c3882e
+o	4581d25a	427ab6ea
+;
++	1
+T	str=43a86666
+o	45820360	42751d50
+;
++	1
+T	str=43a8599a
+F
+o	45823347	426f83b6
+;
++	1
+T	str=43a84ccd
+x	6	39	43c3b066
+o	45826210	4269ea1c
+;
++	1
+T	str=43a84000
+o	45828fba	42645082
+;
++	1
+T	str=43a83333
+o	4582bc44	425eb6e8
+;
++	1
+T	str=43a82666
+x	5	42	43c3ccd7
+o	4582e7b1	42591d4e
+;
++	1
+T	str=43a8199a
+o	458312f0	42583e37
+;
++	1
+T	str=43a80ccd
+x	2	37	43c3ef17
+x	4	31	43c3f02b
+o	45833e31	425843ef
+;
++	1
+T	str=43a80000
+x	0	42	43c3f3bc
+o	4583695b	4257cf07
+;
++	1
+T	str=43a7f333
+o	45839498	4258317f
+;
++	1
+T	str=43a7e666
+o	4583c013	425968ea
+;
++	1
+T	str=43a7d99a
+F
+x	7	41	43c42554
+o	4583ebf6	425b704a
+;
++	1
+T	str=43a7cccd
+o	45841869	425e3d17
+;
++	1
+T	str=43a7c000
+x	3	22	43c433d6
+o	4584456b	426109e4
+;
++	1
+T	str=43a7b333
+x	1	24	43c4484f
+o	458472fc	4263d6b1
+;
++	1
+T	str=43a7a666
+x	6	40	43c45893
+o	4584a11d	4266a37e
+;
++	1
+T	str=43a7999a
+o	4584cfcd	4269704b
+;
++	1
+T	str=43a78ccd
+o	4584ff0c	426c3d18
+;
++	1
+T	str=43a78000
+o	45852edb	426f09e5
+;
++	1
+T	str=43a77333
+o	45855f39	4271d6b2
+;
++	1
+T	str=43a76666
+o	45859027	4274a37f
+;
++	1
+T	str=43a7599a
+F
+x	4	32	43c49b54
+o	4585c1a4	4277704c
+;
++	1
+T	str=43a74ccd
+x	5	43	43c4a783
+o	4585f3b0	427a3d19
+;
++	1
+T	str=43a74000
+x	2	38	43c4b922
+o	4586264c	427d09e6
+;
++	1
+T	str=43a73333
+o	45865976	427fd6b3
+;
++	1
+T	str=43a72666
+x	0	43	43c4ce6b
+o	45868d31	428151c0
+;
++	1
+T	str=43a7199a
+o	4586c17a	4282b826
+;
++	1
+T	str=43a70ccd
+x	7	42	43c4f0fc
+o	4586f653	42841e8c
+;
++	1
+T	str=43a70000
+x	1	25	43c4f9f2
+x	3	23	43c4ff82
+o	45872bbc	428584f2
+;
++	1
+T	str=43a6f333
+x	6	41	43c50332
+o	458761b4	4286eb58
+;
++	1
+T	str=43a6e666
+o	4587983b	428851be
+;
++	1
+T	str=43a6d99a
+F
+o	4587cf51	4289b824
+;
++	1
+T	str=43a6cccd
+o	458806f7	428b1e8a
+;
++	1
+T	str=43a6c000
+o	45883f2c	428c84f0
+;
++	1
+T	str=43a6b333
+x	4	33	43c54027
+o	458877f1	428deb56
+;
++	1
+T	str=43a6a666
+o	4588b145	428f51bc
+;
++	1
+T	str=43a6999a
+x	5	44	43c55fd7
+o	4588eb28	4290b822
+;
++	1
+T	str=43a68ccd
+x	2	39	43c567d8
+o	4589259a	42921e88
+;
++	1
+T	str=43a68000
+o	4589609c	429384ee
+;
++	1
+T	str=43a67333
+x	0	44	43c586bf
+o	45899c2e	4294eb54
+;
++	1
+T	str=43a66666
+o	4589d84e	429651ba
+;
++	1
+T	str=43a6599a
+F
+x	1	26	43c5a01c
+o	458a14fe	4297b820
+;
++	1
+T	str=43a64ccd
+o	458a523e	42991e86
+;
++	1
+T	str=43a64000
+o	458a8fe5	429a220e
+;
++	1
+T	str=43a63333
+x	7	43	43c5ca2d
+o	458acd8d	429a23bf
+;
++	1
+T	str=43a62666
+x	3	24	43c5d126
+x	6	42	43c5d3c0
+o	458b0b35	429a24be
+;
++	1
+T	str=43a6199a
+x	4	34	43c5e4fb
+o	458b48de	429a2550
+;
++	1
+T	str=43a60ccd
+o	458b8686	429a25a5
+;
++	1
+T	str=43a60000
+o	458bc42f	429a25d2
+;
++	1
+T	str=43a5f333
+x	5	45	43c606b7
+o	458c01d8	429a25ec
+;
++	1
+T	str=43a5e666
+x	2	40	43c610e8
+o	458c3f81	429a25f9
+;
++	1
+T	str=43a5d99a
+F
+o	458c7d2a	429a2601
+;
++	1
+T	str=43a5cccd
+x	0	45	43c62da2
+o	458cbad2	429a2604
+;
++	1
+T	str=43a5c000
+o	458cf87b	429a2606
+;
++	1
+T	str=43a5b333
+x	1	27	43c64634
+o	458d3624	429a2606
+;
++	1
+T	str=43a5a666
+o	458d73cd	429a2606
+;
++	1
+T	str=43a5999a
+o	458db176	429a2607
+;
++	1
+T	str=43a58ccd
+o	458def1e	429a2607
+;
++	1
+T	str=43a58000
+o	458e2cc7	429a2607
+;
++	1
+T	str=43a57333
+x	3	25	43c68447
+x	4	35	43c68b52
+x	7	44	43c681a1
+o	458e6a70	429a2607
+;
++	1
+T	str=43a56666
+o	458ea819	429a2607
+;
++	1
+T	str=43a5599a
+F
+o	458ee5c2	429a2607
+;
++	1
+T	str=43a54ccd
+p	4	l=5
+x	5	0	43c6acc6
+x	6	43	43c6b0ea
+o	458f236a	429a2607
+;
++	1
+T	str=43a54000
+x	2	41	43c6bc6d
+o	458f6113	429a2607
+;
++	1
+T	str=43a53333
+o	458f9ebc	429a2607
+;
++	1
+T	cl=6	lc=5	str=43a52666
+p	7	l=5
+PL	4286999a	1
+x	0	0	43c6d3b5
+o	40632701	429a2607
+;
++	1
+T	str=43a5199a
+o	4133c757	4299bcfd
+;
++	1
+T	str=43a50ccd
+x	1	28	43c6ec57
+o	41976277	4299bcfd
+;
++	1
+T	str=43a50000
+o	41d4e143	4299bcfd
+;
++	1
+T	str=43a4f333
+o	42093007	4299bcfd
+;
++	1
+T	str=43a4e666
+o	4227ef6d	4299bcfd
+;
++	1
+T	str=43a4d99a
+F
+d	0	la=5	bl=4286999a	pa=42874ccd
+d	5	la=5	bl=4286cccd	pa=4286e666
+o	4246aed3	4299bcfd
+;
++	1
+T	str=43a4cccd
+x	3	26	43c72c75
+x	7	45	43c72761
+o	42656e39	4299bcfd
+;
++	1
+T	str=43a4c000
+o	428216cf	4299bcfd
+;
++	1
+T	str=43a4b333
+o	42917682	4299bcfd
+;
++	1
+T	str=43a4a666
+x	4	36	43c75595
+x	5	1	43c752dd
+o	42a0d635	4299bcfd
+;
++	1
+T	str=43a4999a
+o	42b035e8	4299bcfd
+;
++	1
+T	str=43a48ccd
+x	6	44	43c76abe
+o	42bf959b	4299bcfd
+;
++	1
+T	str=43a48000
+x	0	1	43c77a35
+o	42cef54e	4299bcfd
+;
++	1
+T	str=43a47333
+o	42de5501	4299bcfd
+;
++	1
+T	str=43a46666
+x	2	42	43c78e3b
+o	42edb4b3	4299bcfc
+;
++	1
+T	str=43a4599a
+F
+x	1	29	43c7a5c1
+o	42fd1466	4299bcfc
+;
++	1
+T	str=43a44ccd
+o	43063a0c	4299bcf8
+;
++	1
+T	str=43a44000
+o	430de9e5	4299bcef
+;
++	1
+T	str=43a43333
+p	6	l=5
+x	7	0	43c7cc24
+o	431599bd	4299bcd8
+;
++	1
+T	str=43a42666
+x	3	27	43c7d493
+o	431d4992	4299bca4
+;
++	1
+T	str=43a4199a
+o	4324f961	4299bc2e
+;
++	1
+T	str=43a40ccd
+o	432ca923	4299bb2e
+;
++	1
+T	str=43a40000
+x	5	2	43c7f8f7
+o	433458ca	4299b911
+;
++	1
+T	str=43a3f333
+o	433c083a	4299b4c3
+;
++	1
+T	str=43a3e666
+x	6	45	43c8137a
+o	4343b73e	4299ac4a
+;
++	1
+T	str=43a3d99a
+F
+x	0	2	43c820bd
+d	7	la=5
+E	battle	Bas Hendriks	André de Jong	4		3e9f1800	436345fc	2	be4cce00	1
+F
+o	434b6574	42999c31
+;
++	1
+T	str=43a3cccd
+o	43531230	42997ead
+;
++	1
+T	str=43a3c000
+o	435abc4f	42994a72
+;
++	1
+T	str=43a3b333
+x	4	37	43c847fe
+o	436261fa	4298f162
+;
++	1
+T	str=43a3a666
+o	436a0055	42985f1b
+;
++	1
+T	str=43a3999a
+o	43719322	42977804
+;
++	1
+T	str=43a38ccd
+x	2	43	43c86c67
+x	7	1	43c87036
+o	43791468	42961976
+;
++	1
+T	str=43a38000
+x	3	28	43c87cbb
+o	43803e19	42941bc3
+;
++	1
+T	str=43a37333
+o	4383e046	429156ff
+;
++	1
+T	str=43a36666
+x	1	30	43c891be
+o	43877087	428e8a32
+;
++	1
+T	str=43a3599a
+F
+o	438aeedd	428bbd65
+;
++	1
+T	str=43a34ccd
+x	5	3	43c8a885
+o	438e5b47	4288f098
+;
++	1
+T	str=43a34000
+p	5	l=5
+x	6	0	43c8bba3
+o	4391b5c6	428623cb
+;
++	1
+T	str=43a33333
+o	4394fe59	428356fe
+;
++	1
+T	str=43a32666
+x	0	3	43c8d0cf
+o	43983500	42808a31
+;
++	1
+T	str=43a3199a
+o	439b59bc	427b7ac8
+;
++	1
+T	str=43a30ccd
+o	439e6c8d	4275e12e
+;
++	1
+T	str=43a30000
+o	43a16d72	42704794
+;
++	1
+T	str=43a2f333
+o	43a45c6c	426aadfa
+;
++	1
+T	str=43a2e666
+x	4	38	43c90f06
+x	7	2	43c9144c
+o	43a7397a	42651460
+;
++	1
+T	str=43a2d99a
+F
+d	6	la=5	pa=42884ccc
+o	43aa049c	425f7ac6
+;
++	1
+T	str=43a2cccd
+x	2	44	43c926db
+o	43acbdd3	4259e12c
+;
++	1
+T	str=43a2c000
+x	3	29	43c938da
+o	43af651e	42544792
+;
++	1
+T	str=43a2b333
+o	43b1fa7e	424eadf8
+;
++	1
+T	str=43a2a666
+o	43b47df3	4249145e
+;
++	1
+T	str=43a2999a
+x	1	31	43c95a8c
+x	6	1	43c96304
+o	43b6ef7c	42437ac4
+;
++	1
+T	str=43a28ccd
+o	43b94f19	423de12a
+;
++	1
+T	str=43a28000
+o	43bb9ccb	42384790
+;
++	1
+T	str=43a27333
+o	43bdd891	4232adf6
+;
++	1
+T	str=43a26666
+o	43c0026c	422d145c
+;
++	1
+T	str=43a2599a
+F
+x	5	4	43c99ede
+o	43c22005	42293ffa
+;
++	1
+T	str=43a24ccd
+o	43c44695	422c0cc7
+;
++	1
+T	str=43a24000
+x	4	39	43c9bb33
+o	43c6761a	422ed994
+;
++	1
+T	str=43a23333
+x	0	4	43c9c8df
+x	7	3	43c9c190
+o	43c8ae94	4231a661
+;
++	1
+T	str=43a22666
+x	2	45	43c9d060
+o	43caf005	4234732e
+;
++	1
+T	str=43a2199a
+o	43cd3a6b	42373ffb
+;
++	1
+T	str=43a20ccd
+o	43cf8dc7	423a0cc8
+;
++	1
+T	str=43a20000
+o	43d1ea19	423cd995
+;
++	1
+T	str=43a1f333
+x	1	32	43ca07e8
+x	6	2	43ca0a64
+o	43d44f61	423fa662
+;
++	1
+T	str=43a1e666
+o	43d6bd9e	4242732f
+;
++	1
+T	str=43a1d99a
+F
+o	43d934d1	42453ffc
+;
++	1
+T	str=43a1cccd
+x	3	30	43ca2696
+o	43dbb4fa	42480cc9
+;
++	1
+T	str=43a1c000
+o	43de3e19	424ad996
+;
++	1
+T	str=43a1b333
+o	43e0d02d	424da663
+;
++	1
+T	str=43a1a666
+o	43e36b38	42507330
+;
++	1
+T	str=43a1999a
+x	4	40	43ca600a
+o	43e60f38	42533ffd
+;
++	1
+T	str=43a18ccd
+o	43e8bc2d	42560cca
+;
++	1
+T	str=43a18000
+p	1	l=5
+x	2	0	43ca796b
+o	43eb7219	4258d997
+;
++	1
+T	str=43a17333
+o	43ee30fa	425ba664
+;
++	1
+T	str=43a16666
+x	5	5	43ca95b0
+o	43f0f8d1	425e7331
+;
++	1
+T	str=43a1599a
+F
+d	2	la=5
+o	43f3c99e	42613ffe
+;
++	1
+T	str=43a14ccd
+x	1	33	43caadff
+x	7	4	43cab1ca
+o	43f6a360	42640ccb
+;
++	1
+T	str=43a14000
+x	6	3	43cabb5d
+o	43f98619	4266d998
+;
++	1
+T	str=43a13333
+x	0	5	43cac216
+o	43fc71c7	4269a665
+;
++	1
+T	str=43a12666
+o	43ff666b	426c7332
+;
++	1
+T	str=43a1199a
+o	44013202	426f3fff
+;
++	1
+T	str=43a10ccd
+x	3	31	43caef53
+o	4402b54a	42720ccc
+;
++	1
+T	str=43a10000
+o	44043d0c	4274d999
+;
++	1
+T	str=43a0f333
+x	4	41	43cb0747
+o	4405c94a	4277a666
+;
++	1
+T	str=43a0e666
+o	44075a02	427a7333
+;
++	1
+T	str=43a0d99a
+F
+x	2	1	43cb225b
+o	4408ef35	427d4000
+;
++	1
+T	str=43a0cccd
+o	440a88e3	42800666
+;
++	1
+T	str=43a0c000
+o	440c270c	42816ccc
+;
++	1
+T	str=43a0b333
+o	440dc9b0	4282d332
+;
++	1
+T	str=43a0a666
+x	1	34	43cb5418
+o	440f70cf	42843998
+;
++	1
+T	str=43a0999a
+x	5	6	43cb5d77
+o	44111c68	42859ffe
+;
++	1
+T	str=43a08ccd
+o	4412cc7d	42870664
+;
++	1
+T	str=43a08000
+o	4414810c	42886cca
+;
++	1
+T	str=43a07333
+x	0	6	43cb8b1d
+o	44163a16	4289d330
+;
++	1
+T	str=43a06666
+o	4417f79b	428b3996
+;
++	1
+T	str=43a0599a
+F
+x	3	32	43cb9d23
+x	7	5	43cba2cf
+o	4419b99b	428c9ffc
+;
++	1
+T	str=43a04ccd
+o	441b8016	428e0662
+;
++	1
+T	str=43a04000
+x	6	4	43cbb556
+o	441d4b0c	428f6cc8
+;
++	1
+T	str=43a03333
+x	2	2	43cbcb4d
+o	441f1a7c	4290d32e
+;
++	1
+T	str=43a02666
+x	4	42	43cbd311
+o	4420ee68	42923994
+;
++	1
+T	str=43a0199a
+o	4422c6ce	42939ffa
+;
++	1
+T	str=43a00ccd
+o	4424a3af	42950660
+;
++	1
+T	str=43a00000
+x	1	35	43cbfbb8
+o	4426850c	42966cc6
+;
++	1
+T	str=439ff333
+x	5	7	43cc0a4c
+o	44286ae2	4297d32c
+;
++	1
+T	str=439fe666
+o	442a5534	42993992
+;
++	1
+T	str=439fd99a
+F
+o	442c4128	4299bc31
+;
++	1
+T	str=439fcccd
+o	442e2d19	4299bb6d
+;
++	1
+T	str=439fc000
+x	0	7	43cc38b0
+o	44301906	4299b9fe
+;
++	1
+T	str=439fb333
+x	3	33	43cc4540
+o	443204eb	4299b765
+;
++	1
+T	str=439fa666
+o	4433f0c0	4299b2c6
+;
++	1
+T	str=439f999a
+o	4435dc7d	4299aacd
+;
++	1
+T	str=439f8ccd
+x	7	6	43cc6784
+o	4437c80e	42999d5c
+;
++	1
+T	str=439f8000
+x	2	3	43cc7e08
+o	4439b358	42998750
+;
++	1
+T	str=439f7333
+o	443b9e32	42996417
+;
++	1
+T	str=439f6666
+o	443d885d	42992d4e
+;
++	1
+T	str=439f599a
+F
+o	443f717e	4298da6a
+;
++	1
+T	str=439f4ccd
+x	4	43	43ccac55
+x	5	8	43ccb1b5
+x	6	5	43ccaeae
+o	44415919	42986077
+;
++	1
+T	str=439f4000
+o	44433e86	4297b226
+;
++	1
+T	str=439f3333
+x	1	36	43ccc81a
+o	444520ee	4296c049
+;
++	1
+T	str=439f2666
+o	4446ff44	42957ad6
+;
++	1
+T	str=439f199a
+x	0	8	43cce08c
+o	4448d84c	4293d298
+;
++	1
+T	str=439f0ccd
+x	3	34	43cced5d
+o	444aaaa4	4291bb62
+;
++	1
+T	str=439f0000
+o	444c74d2	428f2e80
+;
++	1
+T	str=439ef333
+o	444e360b	428c61b3
+;
++	1
+T	str=439ee666
+x	7	7	43cd124b
+o	444fee4d	428994e6
+;
++	1
+T	str=439ed99a
+F
+o	44519d9b	4286c819
+;
++	1
+T	str=439ecccd
+o	445343f2	4283fb4c
+;
++	1
+T	str=439ec000
+o	4454e154	42812e7f
+;
++	1
+T	str=439eb333
+o	445675bf	427cc364
+;
++	1
+T	str=439ea666
+o	44580135	427729ca
+;
++	1
+T	str=439e999a
+x	4	44	43cd63d8
+o	445983b6	42719030
+;
++	1
+T	str=439e8ccd
+o	445afd40	426bf696
+;
++	1
+T	str=439e8000
+x	2	4	43cd7c53
+x	5	9	43cd7b77
+x	6	6	43cd77c7
+o	445c6dd5	42665cfc
+;
++	1
+T	str=439e7333
+o	445dd574	4260c362
+;
++	1
+T	str=439e6666
+x	3	35	43cd9707
+o	445f341d	425b29c8
+;
++	1
+T	str=439e599a
+F
+o	446089d1	4255902e
+;
++	1
+T	str=439e4ccd
+x	0	9	43cdaaf2
+o	4461d68f	424ff694
+;
++	1
+T	str=439e4000
+x	1	37	43cdbc78
+x	7	8	43cdb7ad
+o	44631a56	424a5cfa
+;
++	1
+T	str=439e3333
+o	44645c95	42496708
+;
++	1
+T	str=439e2666
+o	4465a298	424bc228
+;
++	1
+T	str=439e199a
+o	4466ed17	424e8ef5
+;
++	1
+T	str=439e0ccd
+o	44683c10	42515bc2
+;
++	1
+T	str=439e0000
+o	44698f84	4254288f
+;
++	1
+T	str=439df333
+x	4	45	43ce09aa
+o	446ae773	4256f55c
+;
++	1
+T	str=439de666
+o	446c43dd	4259c229
+;
++	1
+T	str=439dd99a
+F
+x	6	7	43ce2594
+o	446da4c2	425c8ef6
+;
++	1
+T	str=439dcccd
+o	446f0a21	425f5bc3
+;
++	1
+T	str=439dc000
+o	447073fc	42622890
+;
++	1
+T	str=439db333
+o	4471e251	4264f55d
+;
++	1
+T	str=439da666
+o	44735521	4267c22a
+;
++	1
+T	str=439d999a
+x	5	10	43ce6296
+o	4474cc6c	426a8ef7
+;
++	1
+T	str=439d8ccd
+x	3	36	43ce66ca
+o	44764833	426d5bc4
+;
++	1
+T	str=439d8000
+x	2	5	43ce77c7
+x	7	9	43ce7e27
+o	4477c873	42702891
+;
++	1
+T	str=439d7333
+x	1	38	43ce845a
+o	44794d2f	4272f55e
+;
++	1
+T	str=439d6666
+x	0	10	43ce929f
+o	447ad666	4275c22b
+;
++	1
+T	str=439d599a
+F
+o	447c6417	42788ef8
+;
++	1
+T	str=439d4ccd
+p	3	l=6
+x	4	0	43ceae7e
+o	447df644	427b5bc5
+;
++	1
+T	str=439d4000
+o	447f8ceb	427e2892
+;
++	1
+T	str=439d3333
+o	44809407	42807aaf
+;
++	1
+T	str=439d2666
+x	6	8	43cece48
+o	448163d5	4281e115
+;
++	1
+T	str=439d199a
+o	448235e1	4283477b
+;
++	1
+T	str=439d0ccd
+o	44830a2b	4284ade1
+;
++	1
+T	str=439d0000
+o	4483e0b1	42861447
+;
++	1
+T	str=439cf333
+o	4484b976	42877aad
+;
++	1
+T	str=439ce666
+o	44859477	4288e113
+;
++	1
+T	str=439cd99a
+F
+d	4	pa=42853334	ll=6
+x	5	11	43cf224f
+E	lap	6
+F
+d	4	la=6
+o	448671b7	428a4779
+;
++	1
+T	str=439ccccd
+x	1	39	43cf313e
+o	44875133	428baddf
+;
++	1
+T	str=439cc000
+o	448832ed	428d1445
+;
++	1
+T	str=439cb333
+x	2	6	43cf41f9
+o	448916e5	428e7aab
+;
++	1
+T	str=439ca666
+x	0	11	43cf52a5
+x	4	1	43cf5275
+o	4489fd1a	428fe111
+;
++	1
+T	str=439c999a
+x	3	37	43cf5e76
+x	7	10	43cf629d
+o	448ae58c	42914777
+;
++	1
+T	str=439c8ccd
+o	448bd03c	4292addd
+;
++	1
+T	str=439c8000
+o	448cbd29	42941443
+;
++	1
+T	str=439c7333
+o	448dac54	42957aa9
+;
++	1
+T	str=439c6666
+o	448e9dbc	4296e10f
+;
++	1
+T	str=439c599a
+F
+x	6	9	43cf9a11
+o	448f9161	42984775
+;
++	1
+T	str=439c4ccd
+o	44908744	4299addb
+;
++	1
+T	str=439c4000
+o	44917d3f	4299bcf9
+;
++	1
+T	str=439c3333
+x	5	12	43cfcb73
+o	4492733b	4299bcfc
+;
++	1
+T	str=439c2666
+x	1	40	43cfd759
+o	44936936	4299bcfc
+;
++	1
+T	str=439c199a
+o	44945f31	4299bcfc
+;
++	1
+T	str=439c0ccd
+x	2	7	43cff0b7
+o	4495552c	4299bcfd
+;
++	1
+T	str=439c0000
+x	0	12	43cffc17
+x	4	2	43cff668
+o	44964b27	4299bcfd
+;
++	1
+T	str=439bf333
+o	44974122	4299bcfd
+;
++	1
+T	str=439be666
+o	4498371e	4299bcfd
+;
++	1
+T	str=439bd99a
+F
+x	7	11	43d020f4
+o	44992d19	4299bcfd
+;
++	1
+T	str=439bcccd
+x	3	38	43d027e0
+o	449a2314	4299bcfd
+;
++	1
+T	str=439bc000
+o	449b190f	4299bcfd
+;
++	1
+T	str=439bb333
+o	449c0f0a	4299bcfd
+;
++	1
+T	str=439ba666
+o	449d0505	4299bcfd
+;
++	1
+T	str=439b999a
+o	449dfb01	4299bcfd
+;
++	1
+T	str=439b8ccd
+x	5	13	43d07189
+o	449ef0fc	4299bcfd
+;
++	1
+T	str=439b8000
+x	1	41	43d07fda
+o	449fe6f7	4299bcfd
+;
++	1
+T	str=439b7333
+x	6	10	43d082da
+o	44a0dcf2	4299bcfd
+;
++	1
+T	str=439b6666
+o	44a1d2ed	4299bcfd
+;
++	1
+T	str=439b599a
+F
+x	0	13	43d0a29b
+x	2	8	43d09b00
+x	4	3	43d0a381
+o	44a2c8e9	4299bcfd
+;
++	1
+T	str=439b4ccd
+o	44a3bee4	4299bcfc
+;
++	1
+T	str=439b4000
+o	44a4b4df	4299bcfb
+;
++	1
+T	str=439b3333
+x	7	12	43d0c8a7
+o	44a5aada	4299bcf5
+;
++	1
+T	str=439b2666
+x	3	39	43d0d603
+o	44a6a0d5	4299bce2
+;
++	1
+T	str=439b199a
+o	44a796d0	4299bcaf
+;
++	1
+T	str=439b0ccd
+o	44a88cca	4299bc24
+;
++	1
+T	str=439b0000
+o	44a982c1	4299bac9
+;
++	1
+T	str=439af333
+o	44aa78b4	4299b787
+;
++	1
+T	str=439ae666
+x	5	14	43d117c2
+o	44ab6e9a	4299b010
+;
++	1
+T	str=439ad99a
+F
+o	44ac6467	42999fd1
+;
++	1
+T	str=439acccd
+o	44ad59fd	42997e37
+;
++	1
+T	str=439ac000
+o	44ae4f2b	42993c39
+;
++	1
+T	str=439ab333
+x	0	14	43d14943
+x	6	11	43d14367
+o	44af4393	4298c146
+;
++	1
+T	str=439aa666
+x	1	42	43d14d75
+o	44b036a0	4297e864
+;
++	1
+T	str=439a999a
+o	44b1276c	42967ef5
+;
++	1
+T	str=439a8ccd
+x	2	9	43d1695b
+x	7	13	43d16cb8
+o	44b214ab	42944796
+;
++	1
+T	str=439a8000
+x	3	40	43d17e22
+o	44b2fd6f	42917ac9
+;
++	1
+T	str=439a7333
+o	44b3e1b9	428eadfc
+;
++	1
+T	str=439a6666
+x	4	4	43d193ba
+o	44b4c188	428be12f
+;
++	1
+T	str=439a599a
+F
+o	44b59cdb	42891462
+;
++	1
+T	str=439a4ccd
+o	44b673b4	42864795
+;
++	1
+T	str=439a4000
+o	44b74612	42837ac8
+;
++	1
+T	str=439a3333
+o	44b813f6	4280adfb
+;
++	1
+T	str=439a2666
+x	5	15	43d1d4b3
+o	44b8dd5e	427bc25c
+;
++	1
+T	str=439a199a
+o	44b9a24b	427628c2
+;
++	1
+T	str=439a0ccd
+x	6	12	43d1ed76
+o	44ba62be	42708f28
+;
++	1
+T	str=439a0000
+o	44bb1eb5	426af58e
+;
++	1
+T	str=4399f333
+x	0	15	43d206ca
+o	44bbd632	42655bf4
+;
++	1
+T	str=4399e666
+x	7	14	43d210ed
+o	44bc8934	425fc25a
+;
++	1
+T	str=4399d99a
+F
+o	44bd37bb	425a28c0
+;
++	1
+T	str=4399cccd
+x	1	43	43d22828
+x	3	41	43d228b4
+o	44bde1c7	42548f26
+;
++	1
+T	str=4399c000
+o	44be8758	424ef58c
+;
++	1
+T	str=4399b333
+o	44bf286f	42495bf2
+;
++	1
+T	str=4399a666
+x	2	10	43d25426
+o	44bfc50a	4243c258
+;
++	1
+T	str=4399999a
+o	44c063e3	42468f25
+;
++	1
+T	str=43998ccd
+o	44c104fa	42495bf2
+;
++	1
+T	str=43998000
+o	44c1a84d	424c28bf
+;
++	1
+T	str=43997333
+x	4	5	43d286c6
+o	44c24ddf	424ef58c
+;
++	1
+T	str=43996666
+x	6	13	43d294d2
+o	44c2f5ad	4251c259
+;
++	1
+T	str=4399599a
+F
+o	44c39fb9	42548f26
+;
++	1
+T	str=43994ccd
+o	44c44c03	42575bf3
+;
++	1
+T	str=43994000
+o	44c4fa8a	425a28c0
+;
++	1
+T	str=43993333
+x	5	16	43d2c344
+x	7	15	43d2cb19
+o	44c5ab4e	425cf58d
+;
++	1
+T	str=43992666
+o	44c65e50	425fc25a
+;
++	1
+T	str=4399199a
+x	1	44	43d2e07f
+o	44c71390	42628f27
+;
++	1
+T	str=43990ccd
+o	44c7cb0c	42655bf4
+;
++	1
+T	str=43990000
+x	0	16	43d2f6d9
+x	3	42	43d2f931
+o	44c884c7	426828c1
+;
++	1
+T	str=4398f333
+o	44c940be	426af58e
+;
++	1
+T	str=4398e666
+x	2	11	43d315c8
+o	44c9fef3	426dc25b
+;
++	1
+T	str=4398d99a
+F
+o	44cabf66	42708f28
+;
++	1
+T	str=4398cccd
+o	44cb8216	42735bf5
+;
++	1
+T	str=4398c000
+x	6	14	43d33c51
+o	44cc4703	427628c2
+;
++	1
+T	str=4398b333
+x	4	6	43d34c92
+o	44cd0e2e	4278f58f
+;
++	1
+T	str=4398a666
+o	44cdd796	427bc25c
+;
++	1
+T	str=4398999a
+o	44cea33c	427e8f29
+;
++	1
+T	str=43988ccd
+o	44cf711f	4280adfb
+;
++	1
+T	str=43988000
+o	44d04140	42821461
+;
++	1
+T	str=43987333
+x	1	45	43d38767
+x	5	17	43d38c27
+o	44d1139e	42837ac7
+;
++	1
+T	str=43986666
+o	44d1e839	4284e12d
+;
++	1
+T	str=4398599a
+F
+o	44d2bf12	42864793
+;
++	1
+T	str=43984ccd
+o	44d39829	4287adf9
+;
++	1
+T	str=43984000
+x	7	16	43d3b63a
+o	44d4737c	4289145f
+;
++	1
+T	str=43983333
+x	0	17	43d3c0b9
+x	2	12	43d3c107
+o	44d5510e	428a7ac5
+;
++	1
+T	str=43982666
+x	3	43	43d3d64c
+o	44d630dc	428be12b
+;
++	1
+T	str=4398199a
+o	44d712e8	428d4791
+;
++	1
+T	str=43980ccd
+o	44d7f732	428eadf7
+;
++	1
+T	str=43980000
+x	4	7	43d3f7e8
+x	6	15	43d3fb0b
+o	44d8ddb9	4290145d
+;
++	1
+T	str=4397f333
+o	44d9c67d	42917ac3
+;
++	1
+T	str=4397e666
+o	44dab17f	4292e129
+;
++	1
+T	str=4397d99a
+F
+o	44db9ebf	4294478f
+;
++	1
+T	str=4397cccd
+p	0	l=6
+x	1	0	43d42d7e
+o	44dc8e3b	4295adf5
+;
++	1
+T	str=4397c000
+x	5	18	43d4398e
+o	44dd7ff5	4297145b
+;
++	1
+T	str=4397b333
+o	44de73ed	42987ac1
+;
++	1
+T	str=4397a666
+o	44df69e8	4299bcfd
+;
++	1
+T	str=4397999a
+o	44e05fe3	4299bcfd
+;
++	1
+T	str=43978ccd
+x	0	18	43d46ebb
+x	2	13	43d469f5
+o	44e155df	4299bcfd
+;
++	1
+T	str=43978000
+x	7	17	43d47da3
+o	44e24bda	4299bcfd
+;
++	1
+T	str=43977333
+o	44e341d5	4299bcfd
+;
++	1
+T	str=43976666
+x	3	44	43d4901a
+o	44e437d0	4299bcfd
+;
++	1
+T	str=4397599a
+F
+d	1	la=6
+x	4	8	43d49d29
+o	44e52dcb	4299bcfd
+;
++	1
+T	str=43974ccd
+o	44e623c6	4299bcfd
+;
++	1
+T	str=43974000
+o	44e719c2	4299bcfd
+;
++	1
+T	str=43973333
+o	44e80fbd	4299bcfd
+;
++	1
+T	str=43972666
+x	1	1	43d4d3dd
+o	44e905b8	4299bcfd
+;
++	1
+T	str=4397199a
+x	5	19	43d4dfa4
+o	44e9fbb3	4299bcfd
+;
++	1
+T	str=43970ccd
+x	6	16	43d4eca4
+o	44eaf1ae	4299bcfd
+;
++	1
+T	str=43970000
+o	44ebe7aa	4299bcfd
+;
++	1
+T	str=4396f333
+o	44ecdda5	4299bcfd
+;
++	1
+T	str=4396e666
+x	0	19	43d51540
+x	2	14	43d51308
+o	44edd3a0	4299bcfd
+;
++	1
+T	str=4396d99a
+F
+o	44eec99b	4299bcfd
+;
++	1
+T	str=4396cccd
+x	7	18	43d529ec
+o	44efbf96	4299bcfd
+;
++	1
+T	str=4396c000
+x	3	45	43d538c9
+o	44f0b591	4299bcfd
+;
++	1
+T	str=4396b333
+o	44f1ab8d	4299bcfd
+;
++	1
+T	str=4396a666
+o	44f2a188	4299bcfd
+;
++	1
+T	str=4396999a
+x	4	9	43d56376
+o	44f39783	4299bcfc
+;
++	1
+T	str=43968ccd
+o	44f48d7e	4299bcfc
+;
++	1
+T	str=43968000
+x	1	2	43d57a42
+o	44f58379	4299bcfc
+;
++	1
+T	str=43967333
+x	5	20	43d585bb
+o	44f67975	4299bcfc
+;
++	1
+T	str=43966666
+o	44f76f70	4299bcfa
+;
++	1
+T	str=4396599a
+F
+o	44f8656b	4299bcf6
+;
++	1
+T	str=43964ccd
+o	44f95b66	4299bcef
+;
++	1
+T	str=43964000
+x	0	20	43d5bbc4
+x	6	17	43d5b72f
+o	44fa5161	4299bce4
+;
++	1
+T	str=43963333
+o	44fb475c	4299bcd0
+;
++	1
+T	str=43962666
+x	2	15	43d5d3fe
+x	7	19	43d5cdfe
+o	44fc3d57	4299bcaf
+;
++	1
+T	str=4396199a
+p	2	l=6
+x	3	0	43d5e0e6
+o	44fd3351	4299bc75
+;
++	1
+T	str=43960ccd
+o	44fe294b	4299bc16
+;
++	1
+T	str=43960000
+o	44ff1f43	4299bb7b
+;
++	1
+T	str=4395f333
+o	45000a9d	4299ba80
+;
++	1
+T	str=4395e666
+o	45008598	4299b8f4
+;
++	1
+T	str=4395d99a
+F
+d	3	la=6	pa=4287e666
+o	45010090	4299b688
+;
++	1
+T	str=4395cccd
+x	1	3	43d62a2c
+x	5	21	43d62bdc
+o	45017b86	4299b2d0
+;
++	1
+T	str=4395c000
+o	4501f676	4299ad2e
+;
++	1
+T	str=4395b333
+x	4	10	43d647c5
+o	45027161	4299a4ca
+;
++	1
+T	str=4395a666
+o	4502ec41	4299987a
+;
++	1
+T	str=4395999a
+x	0	21	43d66254
+x	6	18	43d665b9
+o	45036713	429986b7
+;
++	1
+T	str=43958ccd
+x	7	20	43d6720f
+o	4503e1d1	42996d7f
+;
++	1
+T	str=43958000
+o	45045c73	42994a3f
+;
++	1
+T	str=43957333
+x	3	1	43d688a9
+o	4504d6ee	429919d3
+;
++	1
+T	str=43956666
+o	45055135	4298d865
+;
++	1
+T	str=4395599a
+F
+o	4505cb36	4298817e
+;
++	1
+T	str=43954ccd
+o	450644dc	42981013
+;
++	1
+T	str=43954000
+o	4506be0f	42977ead
+;
++	1
+T	str=43953333
+x	2	16	43d6c9b6
+o	450736ae	4296c7a5
+;
++	1
+T	str=43952666
+x	5	22	43d6d575
+o	4507ae99	4295e588
+;
++	1
+T	str=4395199a
+o	450825a9	4294d378
+;
++	1
+T	str=43950ccd
+o	45089bb4	42938db9
+;
++	1
+T	str=43950000
+o	4509108f	42921234
+;
++	1
+T	str=4394f333
+x	0	22	43d70c5a
+x	4	11	43d70609
+o	45098410	429060e2
+;
++	1
+T	str=4394e666
+x	6	19	43d70d15
+x	7	21	43d7162d
+o	4509f60d	428e7c2d
+;
++	1
+T	str=4394d99a
+F
+x	1	4	43d721c9
+o	450a6661	428c6919
+;
++	1
+T	str=4394cccd
+x	3	2	43d7306c
+o	450ad4ed	428a2f2b
+;
++	1
+T	str=4394c000
+o	450b419a	4287d82a
+;
++	1
+T	str=4394b333
+o	450bac5a	42856f98
+;
++	1
+T	str=4394a666
+o	450c1528	4283021c
+;
++	1
+T	str=4394999a
+o	450c7c0c	42809cd8
+;
++	1
+T	str=43948ccd
+o	450ce116	427c996c
+;
++	1
+T	str=43948000
+o	450d4461	42783be2
+;
++	1
+T	str=43947333
+o	450da611	42743731
+;
++	1
+T	str=43946666
+x	2	17	43d7968f
+o	450e0650	42709ea2
+;
++	1
+T	str=4394599a
+F
+x	5	23	43d79ea5
+o	450e6551	426d8272
+;
++	1
+T	str=43944ccd
+x	4	12	43d7ada6
+o	450ec34b	426aefa8
+;
++	1
+T	str=43944000
+x	6	20	43d7b470
+x	7	22	43d7bdb3
+o	450f2078	4268f04b
+;
++	1
+T	str=43943333
+o	450f7d16	42678b88
+;
++	1
+T	str=43942666
+x	0	23	43d7d614
+o	450fd965	4266c5ee
+;
++	1
+T	str=4394199a
+x	3	3	43d7e1d6
+o	451035a6	4266a19a
+;
++	1
+T	str=43940ccd
+o	45109218	42671e67
+;
++	1
+T	str=43940000
+o	4510eefc	426839f1
+;
++	1
+T	str=4393f333
+o	45114c8f	4269efa9
+;
++	1
+T	str=4393e666
+o	4511ab0c	426c38af
+;
++	1
+T	str=4393d99a
+F
+x	1	5	43d81a83
+o	45120aa8	426f057c
+;
++	1
+T	str=4393cccd
+o	45126b63	4271d249
+;
++	1
+T	str=4393c000
+o	4512cd3c	42749f16
+;
++	1
+T	str=4393b333
+x	2	18	43d8469f
+o	45133034	42776be3
+;
++	1
+T	str=4393a666
+x	4	13	43d85197
+o	4513944b	427a38b0
+;
++	1
+T	str=4393999a
+x	6	21	43d85bd8
+o	4513f980	427d057d
+;
++	1
+T	str=43938ccd
+x	5	24	43d86df7
+o	45145fd4	427fd24a
+;
++	1
+T	str=43938000
+o	4514c747	42814f8b
+;
++	1
+T	str=43937333
+x	7	23	43d8846e
+o	45152fd8	4282b5f1
+;
++	1
+T	str=43936666
+o	45159989	42841c57
+;
++	1
+T	str=4393599a
+F
+x	0	24	43d8a5e1
+o	45160458	428582bd
+;
++	1
+T	str=43934ccd
+o	45167045	4286e923
+;
++	1
+T	str=43934000
+o	4516dd52	42884f89
+;
++	1
+T	str=43933333
+o	45174b7d	4289b5ef
+;
++	1
+T	str=43932666
+o	4517bac7	428b1c55
+;
++	1
+T	str=4393199a
+x	1	6	43d8e344
+x	3	4	43d8dce3
+o	45182b2f	428c82bb
+;
++	1
+T	str=43930ccd
+x	2	19	43d8ef8d
+o	45189cb7	428de921
+;
++	1
+T	str=43930000
+x	4	14	43d8f5a9
+o	45190f5d	428f4f87
+;
++	1
+T	str=4392f333
+x	6	22	43d906bf
+o	45198322	4290b5ed
+;
++	1
+T	str=4392e666
+o	4519f805	42921c53
+;
++	1
+T	str=4392d99a
+F
+x	5	25	43d91f9b
+o	451a6e07	429382b9
+;
++	1
+T	str=4392cccd
+o	451ae528	4294e91f
+;
++	1
+T	str=4392c000
+o	451b5d68	42964f85
+;
++	1
+T	str=4392b333
+o	451bd6c6	4297b5eb
+;
++	1
+T	str=4392a666
+x	0	25	43d957cc
+x	7	24	43d95170
+o	451c5143	42991c51
+;
++	1
+T	str=4392999a
+o	451ccc0b	42997a23
+;
++	1
+T	str=43928ccd
+o	451d46e5	42998fa7
+;
++	1
+T	str=43928000
+o	451dc1ca	42999eb1
+;
++	1
+T	str=43927333
+o	451e3cb8	4299a909
+;
++	1
+T	str=43926666
+x	1	7	43d990ae
+x	2	20	43d9987c
+o	451eb7ab	4299b00a
+;
++	1
+T	str=4392599a
+F
+o	451f32a2	4299b4b5
+;
++	1
+T	str=43924ccd
+x	4	15	43d9afab
+o	451fad9b	4299b7c6
+;
++	1
+T	str=43924000
+o	45202896	4299b9c0
+;
++	1
+T	str=43923333
+x	5	26	43d9c5c3
+o	4520a392	4299bb01
+;
++	1
+T	str=43922666
+x	3	5	43d9d6c5
+x	6	23	43d9d17c
+o	45211e8f	4299bbcb
+;
++	1
+T	str=4392199a
+o	4521998c	4299bc47
+;
++	1
+T	str=43920ccd
+o	45221489	4299bc93
+;
++	1
+T	str=43920000
+x	0	26	43d9fe62
+o	45228f86	4299bcbf
+;
++	1
+T	str=4391f333
+x	7	25	43da019a
+o	45230a84	4299bcdb
+;
++	1
+T	str=4391e666
+o	45238581	4299bcea
+;
++	1
+T	str=4391d99a
+F
+o	4524007f	4299bcf3
+;
++	1
+T	str=4391cccd
+o	45247b7d	4299bcf8
+;
++	1
+T	str=4391c000
+x	1	8	43da3866
+o	4524f67a	4299bcfb
+;
++	1
+T	str=4391b333
+x	2	21	43da4175
+o	45257178	4299bcfc
+;
++	1
+T	str=4391a666
+o	4525ec75	4299bcfc
+;
++	1
+T	str=4391999a
+o	45266773	4299bcfc
+;
++	1
+T	str=43918ccd
+x	5	27	43da6bd9
+o	4526e271	4299bcfd
+;
++	1
+T	str=43918000
+o	45275d6e	4299bcfd
+;
++	1
+T	str=43917333
+o	4527d86c	4299bcfd
+;
++	1
+T	str=43916666
+x	4	16	43da9964
+o	45285369	4299bcfd
+;
++	1
+T	str=4391599a
+F
+x	0	27	43daa4e6
+x	3	6	43daa023
+x	6	24	43daa242
+x	7	26	43daa5c1
+o	4528ce67	4299bcfd
+;
++	1
+T	str=43914ccd
+o	45294964	4299bcfd
+;
++	1
+T	str=43914000
+o	4529c462	4299bcfd
+;
++	1
+T	str=43913333
+o	452a3f60	4299bcfc
+;
++	1
+T	str=43912666
+o	452aba5d	4299bcfc
+;
++	1
+T	str=4391199a
+o	452b355b	4299bcf9
+;
++	1
+T	str=43910ccd
+x	2	22	43daedf8
+o	452bb058	4299bcec
+;
++	1
+T	str=43910000
+o	452c2b56	4299bcc1
+;
++	1
+T	str=4390f333
+x	1	9	43db0291
+o	452ca653	4299bc44
+;
++	1
+T	str=4390e666
+x	5	28	43db11fc
+o	452d214f	4299bade
+;
++	1
+T	str=4390d99a
+F
+o	452d9c48	4299b722
+;
++	1
+T	str=4390cccd
+o	452e1739	4299adbf
+;
++	1
+T	str=4390c000
+o	452e9219	4299978e
+;
++	1
+T	str=4390b333
+x	0	28	43db4b77
+x	7	27	43db49d3
+o	452f0cd1	4299664b
+;
++	1
+T	str=4390a666
+x	3	7	43db4e2d
+x	6	25	43db54d6
+o	452f8737	4298ffc5
+;
++	1
+T	str=4390999a
+x	4	17	43db5f91
+o	453000fd	42983804
+;
++	1
+T	str=43908ccd
+o	453079a1	4296ccbc
+;
++	1
+T	str=43908000
+o	4530f05a	42946664
+;
++	1
+T	str=43907333
+o	453164d4	42919997
+;
++	1
+T	str=43906666
+o	4531d712	428eccca
+;
++	1
+T	str=4390599a
+F
+o	45324712	428bfffd
+;
++	1
+T	str=43904ccd
+o	4532b4d4	42893330
+;
++	1
+T	str=43904000
+x	2	23	43dbbaa0
+o	4533205a	42866663
+;
++	1
+T	str=43903333
+x	5	29	43dbcb5d
+o	453389a1	42839996
+;
++	1
+T	str=43902666
+o	4533f0ab	4280ccc9
+;
++	1
+T	str=4390199a
+o	45345578	427bfff8
+;
++	1
+T	str=43900ccd
+x	1	10	43dbea10
+x	7	28	43dbedf0
+o	4534b808	4276665e
+;
++	1
+T	str=43900000
+x	3	8	43dbf746
+x	6	26	43dbfc43
+o	45351859	4270ccc4
+;
++	1
+T	str=438ff333
+x	0	29	43dc0565
+x	4	18	43dc0b28
+o	4535766e	426b332a
+;
++	1
+T	str=438fe666
+o	4535d245	42659990
+;
++	1
+T	str=438fd99a
+F
+o	45362bdf	425ffff6
+;
++	1
+T	str=438fcccd
+o	4536833b	425a665c
+;
++	1
+T	str=438fc000
+o	4536d859	4254ccc2
+;
++	1
+T	str=438fb333
+o	45372b3b	424f3328
+;
++	1
+T	str=438fa666
+o	45377bde	4249998e
+;
++	1
+T	str=438f999a
+o	4537cda1	424c665b
+;
++	1
+T	str=438f8ccd
+o	45382082	424f3328
+;
++	1
+T	str=438f8000
+o	45387482	4251fff5
+;
++	1
+T	str=438f7333
+o	4538c9a1	4254ccc2
+;
++	1
+T	str=438f6666
+x	2	24	43dc8d30
+o	45391fde	4257998f
+;
++	1
+T	str=438f599a
+F
+x	6	27	43dca39e
+x	7	29	43dca4a9
+o	4539773b	425a665c
+;
++	1
+T	str=438f4ccd
+x	1	11	43dca9fb
+x	4	19	43dcaf18
+o	4539cfb5	425d3329
+;
++	1
+T	str=438f4000
+x	5	30	43dcb79b
+o	453a294f	425ffff6
+;
++	1
+T	str=438f3333
+x	3	9	43dcc3ae
+o	453a8407	4262ccc3
+;
++	1
+T	str=438f2666
+o	453adfde	42659990
+;
++	1
+T	str=438f199a
+o	453b3cd4	4268665d
+;
++	1
+T	str=438f0ccd
+x	0	30	43dcef8a
+o	453b9ae9	426b332a
+;
++	1
+T	str=438f0000
+o	453bfa1c	426dfff7
+;
++	1
+T	str=438ef333
+o	453c5a6e	4270ccc4
+;
++	1
+T	str=438ee666
+o	453cbbde	42739991
+;
++	1
+T	str=438ed99a
+F
+o	453d1e6e	4276665e
+;
++	1
+T	str=438ecccd
+o	453d821c	4279332b
+;
++	1
+T	str=438ec000
+o	453de6e8	427bfff8
+;
++	1
+T	str=438eb333
+x	2	25	43dd40e5
+x	6	28	43dd4b07
+o	453e4cd4	427eccc5
+;
++	1
+T	str=438ea666
+x	1	12	43dd5352
+x	4	20	43dd5308
+o	453eb3de	4280ccc9
+;
++	1
+T	str=438e999a
+o	453f1c07	4282332f
+;
++	1
+T	str=438e8ccd
+o	453f854f	42839995
+;
++	1
+T	str=438e8000
+o	453fefb5	4284fffb
+;
++	1
+T	str=438e7333
+x	5	31	43dd80b0
+x	7	30	43dd8c6a
+o	45405b3a	42866661
+;
++	1
+T	str=438e6666
+o	4540c7de	4287ccc7
+;
++	1
+T	str=438e599a
+F
+o	454135a1	4289332d
+;
++	1
+T	str=438e4ccd
+x	3	10	43ddacfb
+o	4541a482	428a9993
+;
++	1
+T	str=438e4000
+x	0	31	43ddb657
+o	45421482	428bfff9
+;
++	1
+T	str=438e3333
+o	454285a1	428d665f
+;
++	1
+T	str=438e2666
+o	4542f7de	428eccc5
+;
++	1
+T	str=438e199a
+o	45436b3a	4290332b
+;
++	1
+T	str=438e0ccd
+x	2	26	43dde9e4
+o	4543dfb5	42919991
+;
++	1
+T	str=438e0000
+x	1	13	43ddf9b3
+x	4	21	43ddf703
+o	4544554f	4292fff7
+;
++	1
+T	str=438df333
+x	6	29	43de0619
+o	4544cc07	4294665d
+;
++	1
+T	str=438de666
+o	454543de	4295ccc3
+;
++	1
+T	str=438dd99a
+F
+o	4545bcd4	42973329
+;
++	1
+T	str=438dcccd
+x	5	32	43de2e31
+o	454636e8	4298998f
+;
++	1
+T	str=438dc000
+o	4546b1e6	4299bcfd
+;
++	1
+T	str=438db333
+o	45472ce3	4299bcfd
+;
++	1
+T	str=438da666
+x	7	31	43de52f5
+o	4547a7e1	4299bcfd
+;
++	1
+T	str=438d999a
+x	0	32	43de62c5
+o	454822de	4299bcfd
+;
++	1
+T	str=438d8ccd
+x	3	11	43de6dd4
+o	45489ddc	4299bcfd
+;
++	1
+T	str=438d8000
+o	454918da	4299bcfd
+;
++	1
+T	str=438d7333
+o	454993d7	4299bcfd
+;
++	1
+T	str=438d6666
+x	2	27	43de92d3
+o	454a0ed5	4299bcfd
+;
++	1
+T	str=438d599a
+F
+x	1	14	43dea037
+x	4	22	43de9e6a
+o	454a89d2	4299bcfd
+;
++	1
+T	str=438d4ccd
+o	454b04d0	4299bcfd
+;
++	1
+T	str=438d4000
+o	454b7fce	4299bcfd
+;
++	1
+T	str=438d3333
+o	454bfacb	4299bcfd
+;
++	1
+T	str=438d2666
+x	5	33	43ded448
+o	454c75c9	4299bcfd
+;
++	1
+T	str=438d199a
+o	454cf0c6	4299bcfd
+;
++	1
+T	str=438d0ccd
+x	6	30	43def1d9
+o	454d6bc4	4299bcfd
+;
++	1
+T	str=438d0000
+x	7	32	43defec6
+o	454de6c1	4299bcfd
+;
++	1
+T	str=438cf333
+x	0	33	43df094a
+o	454e61bf	4299bcfd
+;
++	1
+T	str=438ce666
+x	3	12	43df1831
+o	454edcbd	4299bcfd
+;
++	1
+T	str=438cd99a
+F
+o	454f57ba	4299bcfd
+;
++	1
+T	str=438ccccd
+o	454fd2b8	4299bcfc
+;
++	1
+T	str=438cc000
+x	2	28	43df3bcd
+o	45504db5	4299bcfc
+;
++	1
+T	str=438cb333
+o	4550c8b3	4299bcfc
+;
++	1
+T	str=438ca666
+o	455143b1	4299bcfa
+;
++	1
+T	str=438c999a
+x	1	15	43df5d8c
+x	4	23	43df64fa
+o	4551beae	4299bcf4
+;
++	1
+T	str=438c8ccd
+o	455239ac	4299bce9
+;
++	1
+T	str=438c8000
+x	5	34	43df7a5e
+o	4552b4a9	4299bcd0
+;
++	1
+T	str=438c7333
+o	45532fa6	4299bca1
+;
++	1
+T	str=438c6666
+o	4553aaa3	4299bc41
+;
++	1
+T	str=438c599a
+F
+x	7	33	43dfa2d7
+o	455425a0	4299bb89
+;
++	1
+T	str=438c4ccd
+x	0	34	43dfafce
+o	4554a09b	4299ba2d
+;
++	1
+T	str=438c4000
+x	3	13	43dfbff0
+x	6	31	43dfb96d
+o	45551b95	4299b7b2
+;
++	1
+T	str=438c3333
+o	4555968a	4299b342
+;
++	1
+T	str=438c2666
+o	4556117a	4299ab86
+;
++	1
+T	str=438c199a
+o	45568c5f	42999e66
+;
++	1
+T	str=438c0ccd
+o	45570733	429988b1
+;
++	1
+T	str=438c0000
+x	2	29	43dff90d
+o	455781eb	429965b9
+;
++	1
+T	str=438bf333
+o	4557fc77	42992ee7
+;
++	1
+T	str=438be666
+o	455876c0	4298db44
+;
++	1
+T	str=438bd99a
+F
+x	5	35	43e021fd
+o	4558f0a5	42985f38
+;
++	1
+T	str=438bcccd
+x	4	24	43e031d3
+o	455969fc	4297ac6f
+;
++	1
+T	str=438bc000
+o	4559e28b	4296b253
+;
++	1
+T	str=438bb333
+x	7	34	43e046e9
+o	455a5a0a	42955f01
+;
++	1
+T	str=438ba666
+x	0	35	43e057da
+x	1	16	43e04e9c
+o	455ad024	4293a11a
+;
++	1
+T	str=438b999a
+o	455b4479	42916a1c
+;
++	1
+T	str=438b8ccd
+x	3	14	43e067d2
+x	6	32	43e06678
+o	455bb6a1	428eb123
+;
++	1
+T	str=438b8000
+o	455c268b	428be456
+;
++	1
+T	str=438b7333
+o	455c9437	42891789
+;
++	1
+T	str=438b6666
+o	455cffa6	42864abc
+;
++	1
+T	str=438b599a
+F
+o	455d68d7	42837def
+;
++	1
+T	str=438b4ccd
+o	455dcfcc	4280b122
+;
++	1
+T	str=438b4000
+o	455e3482	427bc8aa
+;
++	1
+T	str=438b3333
+o	455e96fb	42762f10
+;
++	1
+T	str=438b2666
+o	455ef737	42709576
+;
++	1
+T	str=438b199a
+x	4	25	43e0e1dd
+o	455f5536	426afbdc
+;
++	1
+T	str=438b0ccd
+x	2	30	43e0e899
+x	5	36	43e0ee5c
+x	7	35	43e0ec7e
+o	455fb0f6	42656242
+;
++	1
+T	str=438b0000
+o	45600a7a	425fc8a8
+;
++	1
+T	str=438af333
+o	456061c0	425a2f0e
+;
++	1
+T	str=438ae666
+x	1	17	43e11976
+x	6	33	43e10dd5
+o	4560b6c9	42549574
+;
++	1
+T	str=438ad99a
+F
+x	0	36	43e124eb
+o	45610994	424efbda
+;
++	1
+T	str=438acccd
+x	3	15	43e1273a
+o	45615a21	42496240
+;
++	1
+T	str=438ac000
+o	4561a872	4243c8a6
+;
++	1
+T	str=438ab333
+o	4561f484	423e2f0c
+;
++	1
+T	str=438aa666
+o	4562409a	423e35dd
+;
++	1
+T	str=438a999a
+o	45628dce	424102aa
+;
++	1
+T	str=438a8ccd
+o	4562dc21	4243cf77
+;
++	1
+T	str=438a8000
+o	45632b93	42469c44
+;
++	1
+T	str=438a7333
+x	4	26	43e185e6
+o	45637c23	42496911
+;
++	1
+T	str=438a6666
+o	4563cdd3	424c35de
+;
++	1
+T	str=438a599a
+F
+o	456420a0	424f02ab
+;
++	1
+T	str=438a4ccd
+x	2	31	43e1b253
+o	4564748d	4251cf78
+;
++	1
+T	str=438a4000
+x	6	34	43e1b530
+x	7	36	43e1b55b
+o	4564c998	42549c45
+;
++	1
+T	str=438a3333
+x	1	18	43e1c7fd
+o	45651fc2	42576912
+;
++	1
+T	str=438a2666
+o	4565770b	425a35df
+;
++	1
+T	str=438a199a
+x	5	37	43e1e2b5
+o	4565cf73	425d02ac
+;
++	1
+T	str=438a0ccd
+o	456628f9	425fcf79
+;
++	1
+T	str=438a0000
+o	4566839e	42629c46
+;
++	1
+T	str=4389f333
+o	4566df61	42656913
+;
++	1
+T	str=4389e666
+o	45673c44	426835e0
+;
++	1
+T	str=4389d99a
+F
+x	0	37	43e21a1c
+x	3	16	43e21c98
+o	45679a45	426b02ad
+;
++	1
+T	str=4389cccd
+x	4	27	43e229d5
+o	4567f964	426dcf7a
+;
++	1
+T	str=4389c000
+o	456859a3	42709c47
+;
++	1
+T	str=4389b333
+o	4568bb00	42736914
+;
++	1
+T	str=4389a666
+o	45691d7c	427635e1
+;
++	1
+T	str=4389999a
+x	2	32	43e260d5
+x	6	35	43e25e19
+o	45698117	427902ae
+;
++	1
+T	str=43898ccd
+x	1	19	43e26e5e
+o	4569e5d0	427bcf7b
+;
++	1
+T	str=43898000
+o	456a4ba8	427e9c48
+;
++	1
+T	str=43897333
+o	456ab29f	4280b48a
+;
++	1
+T	str=43896666
+o	456b1ab5	42821af0
+;
++	1
+T	str=4389599a
+F
+o	456b83e9	42838156
+;
++	1
+T	str=43894ccd
+x	5	38	43e2aa94
+x	7	37	43e2a6f5
+o	456bee3c	4284e7bc
+;
++	1
+T	str=43894000
+o	456c59ae	42864e22
+;
++	1
+T	str=43893333
+o	456cc63e	4287b488
+;
++	1
+T	str=43892666
+x	4	28	43e2cdd1
+o	456d33ed	42891aee
+;
++	1
+T	str=4389199a
+x	0	38	43e2e263
+o	456da2bb	428a8154
+;
++	1
+T	str=43890ccd
+x	3	17	43e2e9fc
+o	456e12a8	428be7ba
+;
++	1
+T	str=43890000
+o	456e83b3	428d4e20
+;
++	1
+T	str=4388f333
+x	2	33	43e309c4
+o	456ef5dd	428eb486
+;
++	1
+T	str=4388e666
+x	1	20	43e314bf
+o	456f6926	42901aec
+;
++	1
+T	str=4388d99a
+F
+o	456fdd8d	42918152
+;
++	1
+T	str=4388cccd
+x	6	36	43e32c93
+o	45705313	4292e7b8
+;
++	1
+T	str=4388c000
+o	4570c9b8	42944e1e
+;
++	1
+T	str=4388b333
+o	4571417c	4295b484
+;
++	1
+T	str=4388a666
+x	5	39	43e35777
+o	4571ba5e	42971aea
+;
++	1
+T	str=4388999a
+o	4572345f	42988150
+;
++	1
+T	str=43888ccd
+x	7	38	43e36da8
+o	4572af5d	4299bcfc
+;
++	1
+T	str=43888000
+o	45732a5a	4299bcfc
+;
++	1
+T	str=43887333
+x	4	29	43e38442
+o	4573a558	4299bcfc
+;
++	1
+T	str=43886666
+x	0	39	43e38f93
+o	45742056	4299bcfc
+;
++	1
+T	str=4388599a
+F
+x	3	18	43e39a23
+o	45749b53	4299bcfa
+;
++	1
+T	str=43884ccd
+x	2	34	43e3b2b2
+o	45751651	4299bcf5
+;
++	1
+T	str=43884000
+x	1	21	43e3bb2b
+o	4575914e	4299bcee
+;
++	1
+T	str=43883333
+o	45760c4c	4299bcde
+;
++	1
+T	str=43882666
+o	45768749	4299bcc1
+;
++	1
+T	str=4388199a
+o	45770246	4299bc8e
+;
++	1
+T	str=43880ccd
+o	45777d43	4299bc30
+;
++	1
+T	str=43880000
+x	5	40	43e3fd90
+o	4577f840	4299bb8d
+;
++	1
+T	str=4387f333
+o	4578733b	4299ba73
+;
++	1
+T	str=4387e666
+x	7	39	43e41990
+o	4578ee36	4299b898
+;
++	1
+T	str=4387d99a
+F
+x	6	37	43e4232c
+o	4579692d	4299b585
+;
++	1
+T	str=4387cccd
+o	4579e421	4299b085
+;
++	1
+T	str=4387c000
+x	0	40	43e4361a
+o	457a5f0e	4299a88e
+;
++	1
+T	str=4387b333
+x	3	19	43e441e3
+o	457ad9f1	42999c20
+;
++	1
+T	str=4387a666
+o	457b54c5	4299891e
+;
++	1
+T	str=4387999a
+x	1	22	43e4650e
+x	2	35	43e45d30
+o	457bcf83	42996c9d
+;
++	1
+T	str=43878ccd
+x	4	30	43e46910
+o	457c4a1e	429942c2
+;
++	1
+T	str=43878000
+o	457cc48a	42990692
+;
++	1
+T	str=43877333
+o	457d3eb2	4298b1d9
+;
++	1
+T	str=43876666
+o	457db87d	42983d2a
+;
++	1
+T	str=4387599a
+F
+x	5	41	43e4a60f
+o	457e31c9	4297a003
+;
++	1
+T	str=43874ccd
+o	457eaa71	4296d127
+;
++	1
+T	str=43874000
+x	7	40	43e4bda3
+o	457f2243	4295c731
+;
++	1
+T	str=43873333
+o	457f990b	42947972
+;
++	1
+T	str=43872666
+o	45800746	4292e0e1
+;
++	1
+T	str=4387199a
+x	0	41	43e4df0f
+o	45804143	4290f94d
+;
++	1
+T	str=43870ccd
+x	3	20	43e4e9a2
+x	6	38	43e4ec21
+o	45807a5e	428ec24d
+;
++	1
+T	str=43870000
+o	4580b277	428c3fef
+;
++	1
+T	str=4386f333
+o	4580e975	42897b27
+;
++	1
+T	str=4386e666
+o	45811f55	4286ae5a
+;
++	1
+T	str=4386d99a
+F
+o	45815415	4283e18d
+;
++	1
+T	str=4386cccd
+x	1	23	43e52e9c
+x	2	36	43e52e60
+x	4	31	43e52d00
+o	458187b7	428114c0
+;
++	1
+T	str=4386c000
+o	4581ba3a	427c8fe6
+;
++	1
+T	str=4386b333
+o	4581eb9f	4276f64c
+;
++	1
+T	str=4386a666
+o	45821be4	42715cb2
+;
++	1
+T	str=4386999a
+x	7	41	43e56418
+o	45824b0b	426bc318
+;
++	1
+T	str=43868ccd
+o	45827914	4266297e
+;
++	1
+T	str=43868000
+x	5	42	43e573a8
+o	4582a5fd	42608fe4
+;
++	1
+T	str=43867333
+o	4582d213	425c6c6b
+;
++	1
+T	str=43866666
+x	3	21	43e5916e
+o	4582fda8	4259ea41
+;
++	1
+T	str=4386599a
+F
+x	6	39	43e599dd
+o	458328e7	4258382e
+;
++	1
+T	str=43864ccd
+x	0	42	43e5ad43
+o	458353f9	42575a85
+;
++	1
+T	str=43864000
+o	45837f09	425752c5
+;
++	1
+T	str=43863333
+o	4583aa43	42581fc0
+;
++	1
+T	str=43862666
+x	4	32	43e5d75c
+o	4583d5cf	4259bdde
+;
++	1
+T	str=4386199a
+o	458401d7	425c26d6
+;
++	1
+T	str=43860ccd
+o	45842e6e	425ef3a3
+;
++	1
+T	str=43860000
+x	1	24	43e5fe42
+o	45845b95	4261c070
+;
++	1
+T	str=4385f333
+o	4584894b	42648d3d
+;
++	1
+T	str=4385e666
+o	4584b790	42675a0a
+;
++	1
+T	str=4385d99a
+F
+o	4584e664	426a26d7
+;
++	1
+T	str=4385cccd
+x	2	37	43e62740
+x	7	42	43e62ec0
+o	458515c8	426cf3a4
+;
++	1
+T	str=4385c000
+x	3	22	43e63cb9
+o	458545bc	426fc071
+;
++	1
+T	str=4385b333
+x	6	40	43e6413b
+o	4585763e	42728d3e
+;
++	1
+T	str=4385a666
+x	5	43	43e64e5b
+o	4585a750	42755a0b
+;
++	1
+T	str=4385999a
+o	4585d8f2	427826d8
+;
++	1
+T	str=43858ccd
+o	45860b22	427af3a5
+;
++	1
+T	str=43858000
+x	4	33	43e67b4b
+o	45863de2	427dc072
+;
++	1
+T	str=43857333
+x	0	43	43e68883
+o	45867132	4280469f
+;
++	1
+T	str=43856666
+o	4586a511	4281ad05
+;
++	1
+T	str=4385599a
+F
+o	4586d97f	4283136b
+;
++	1
+T	str=43854ccd
+x	1	25	43e6b016
+o	45870e7c	428479d1
+;
++	1
+T	str=43854000
+o	45874409	4285e037
+;
++	1
+T	str=43853333
+o	45877a25	4287469d
+;
++	1
+T	str=43852666
+o	4587b0d1	4288ad03
+;
++	1
+T	str=4385199a
+o	4587e80c	428a1369
+;
++	1
+T	str=43850ccd
+x	2	38	43e6f133
+x	6	41	43e6eb0a
+o	45881fd6	428b79cf
+;
++	1
+T	str=43850000
+o	45885830	428ce035
+;
++	1
+T	str=4384f333
+x	3	23	43e707f1
+x	5	44	43e706b2
+x	7	43	43e70723
+o	45889119	428e469b
+;
++	1
+T	str=4384e666
+o	4588ca91	428fad01
+;
++	1
+T	str=4384d99a
+F
+x	4	34	43e71f3c
+o	45890499	42911367
+;
++	1
+T	str=4384cccd
+o	45893f30	429279cd
+;
++	1
+T	str=4384c000
+o	45897a57	4293e033
+;
++	1
+T	str=4384b333
+x	0	44	43e74137
+o	4589b60d	42954699
+;
++	1
+T	str=4384a666
+x	1	26	43e7568a
+o	4589f252	4296acff
+;
++	1
+T	str=4384999a
+o	458a2f26	42981365
+;
++	1
+T	str=43848ccd
+o	458a6c8a	429979cb
+;
++	1
+T	str=43848000
+o	458aaa08	4299b9db
+;
++	1
+T	str=43847333
+o	458ae786	4299bb34
+;
++	1
+T	str=43846666
+o	458b2504	4299bbfd
+;
++	1
+T	str=4384599a
+F
+x	2	39	43e79fd3
+o	458b6283	4299bc70
+;
++	1
+T	str=43844ccd
+x	5	45	43e7ad97
+o	458ba002	4299bcb2
+;
++	1
+T	str=43844000
+x	6	42	43e7ba74
+x	7	44	43e7be1d
+o	458bdd80	4299bcd5
+;
++	1
+T	str=43843333
+x	4	35	43e7c4af
+o	458c1aff	4299bce9
+;
++	1
+T	str=43842666
+x	3	24	43e7d927
+o	458c587e	4299bcf3
+;
++	1
+T	str=4384199a
+o	458c95fd	4299bcf9
+;
++	1
+T	str=43840ccd
+x	0	45	43e7e87c
+o	458cd37b	4299bcfc
+;
++	1
+T	str=43840000
+x	1	27	43e7fcea
+o	458d10fa	4299bcfc
+;
++	1
+T	str=4383f333
+o	458d4e79	4299bcfc
+;
++	1
+T	str=4383e666
+o	458d8bf8	4299bcfd
+;
++	1
+T	str=4383d99a
+F
+o	458dc977	4299bcfd
+;
++	1
+T	str=4383cccd
+o	458e06f5	4299bcfd
+;
++	1
+T	str=4383c000
+o	458e4474	4299bcfd
+;
++	1
+T	str=4383b333
+x	2	40	43e848c4
+o	458e81f3	4299bcfd
+;
++	1
+T	str=4383a666
+p	4	l=6
+x	5	0	43e853ae
+o	458ebf72	4299bcfd
+;
++	1
+T	str=4383999a
+x	7	45	43e86348
+o	458efcf1	4299bcfd
+;
++	1
+T	str=43838ccd
+o	458f3a6f	4299bcfd
+;
++	1
+T	str=43838000
+o	458f77ee	4299bcfd
+;
++	1
+T	str=43837333
+x	3	25	43e88bf9
+o	458fb56d	4299bcfd
+;
++	1
+T	cl=7	lc=6	str=43836666
+p	7	l=6
+PL	42870000	0
+x	0	0	43e88f00
+x	4	36	43e88d4f
+x	6	43	43e896ae
+o	40cbaf3c	4299bcfd
+;
++	1
+T	str=4383599a
+F
+d	0	la=6	pa=4286cccd
+x	1	28	43e8a357
+d	5	la=6	bl=4286999a	pa=4286b334
+o	41609b2f	42997476
+;
++	1
+T	str=43834ccd
+o	41adaf60	42997476
+;
++	1
+T	str=43834000
+o	41eb1129	42997476
+;
++	1
+T	str=43833333
+o	42143979	42997476
+;
++	1
+T	str=43832666
+o	4232ea5d	42997476
+;
++	1
+T	str=4383199a
+o	42519b42	42997476
+;
++	1
+T	str=43830ccd
+o	42704c26	42997476
+;
++	1
+T	str=43830000
+x	2	41	43e8f428
+x	5	1	43e8f9fc
+o	42877e85	42997476
+;
++	1
+T	str=4382f333
+p	6	l=6
+x	7	0	43e9075a
+o	4296d6f8	42997476
+;
++	1
+T	str=4382e666
+o	42a62f6a	42997476
+;
++	1
+T	str=4382d99a
+F
+d	7	la=6	bl=42850000	pa=42854ccd
+o	42b587dc	42997476
+;
++	1
+T	str=4382cccd
+o	42c4e04e	42997476
+;
++	1
+T	str=4382c000
+x	0	1	43e935ce
+x	3	26	43e933ca
+o	42d438c0	42997476
+;
++	1
+T	str=4382b333
+o	42e39132	42997475
+;
++	1
+T	str=4382a666
+x	6	44	43e94ff6
+o	42f2e9a5	42997475
+;
++	1
+T	str=4382999a
+x	1	29	43e95d21
+o	4301210b	42997474
+;
++	1
+T	str=43828ccd
+o	4308cd44	4299746e
+;
++	1
+T	str=43828000
+x	4	37	43e97e9f
+o	4310797c	42997462
+;
++	1
+T	str=43827333
+o	431825b3	42997444
+;
++	1
+T	str=43826666
+o	431fd1e6	42997400
+;
++	1
+T	str=4382599a
+F
+x	5	2	43e9a051
+o	43277e11	42997367
+;
++	1
+T	str=43824ccd
+x	7	1	43e9abcc
+o	432f2a2d	42997220
+;
++	1
+T	str=43824000
+o	4336d626	42996f75
+;
++	1
+T	str=43823333
+x	2	42	43e9c5cc
+o	433e81da	42996a18
+;
++	1
+T	str=43822666
+o	43462d09	42995fab
+;
++	1
+T	str=4382199a
+x	0	2	43e9dca6
+x	3	27	43e9db8a
+o	434dd73e	42994c1d
+;
++	1
+T	str=43820ccd
+o	43557fad	429928af
+;
++	1
+T	str=43820000
+x	6	45	43e9f7f8
+o	435d2504	4298eacc
+;
++	1
+T	str=4381f333
+o	4364c525	42988298
+;
++	1
+T	str=4381e666
+o	436c5cd4	4297d9a7
+;
++	1
+T	str=4381d99a
+F
+o	4373e758	4296d24b
+;
++	1
+T	str=4381cccd
+o	437b5e27	4295483a
+;
++	1
+T	str=4381c000
+o	43815c5c	4293135b
+;
++	1
+T	str=4381b333
+x	1	30	43ea47e2
+x	4	38	43ea4531
+o	4384f7b9	4290468e
+;
++	1
+T	str=4381a666
+x	5	3	43ea502a
+x	7	2	43ea5046
+o	4388812b	428d79c1
+;
++	1
+T	str=4381999a
+o	438bf8b1	428aacf4
+;
++	1
+T	str=43818ccd
+o	438f5e4c	4287e027
+;
++	1
+T	str=43818000
+o	4392b1fb	4285135a
+;
++	1
+T	str=43817333
+x	3	28	43ea8356
+o	4395f3be	4282468d
+;
++	1
+T	str=43816666
+x	0	3	43ea8cfe
+o	43992396	427ef380
+;
++	1
+T	str=4381599a
+p	5	l=6
+F
+x	2	43	43eaa3da
+d	6	la=6	bl=4287999a	pa=42880000
+x	6	0	43ea9f54
+o	439c4183	427959e6
+;
++	1
+T	str=43814ccd
+o	439f4d84	4273c04c
+;
++	1
+T	str=43814000
+o	43a24799	426e26b2
+;
++	1
+T	str=43813333
+o	43a52fc3	42688d18
+;
++	1
+T	str=43812666
+o	43a80601	4262f37e
+;
++	1
+T	str=4381199a
+o	43aaca54	425d59e4
+;
++	1
+T	str=43810ccd
+x	4	39	43eaf0ff
+o	43ad7cbc	4257c04a
+;
++	1
+T	str=43810000
+x	7	3	43eafdf3
+o	43b01d37	425226b0
+;
++	1
+T	str=4380f333
+o	43b2abc8	424c8d16
+;
++	1
+T	str=4380e666
+x	1	31	43eb0f52
+o	43b5286c	4246f37c
+;
++	1
+T	str=4380d99a
+F
+o	43b79326	424159e2
+;
++	1
+T	str=4380cccd
+o	43b9ebf3	423bc048
+;
++	1
+T	str=4380c000
+x	3	29	43eb3eef
+o	43bc32d6	423626ae
+;
++	1
+T	str=4380b333
+x	5	4	43eb4785
+x	6	1	43eb4738
+o	43be67cc	42308d14
+;
++	1
+T	str=4380a666
+o	43c08ad7	422af37a
+;
++	1
+T	str=4380999a
+x	2	44	43eb5e38
+o	43c2b062	422bbb61
+;
++	1
+T	str=43808ccd
+o	43c4dee3	422e882e
+;
++	1
+T	str=43808000
+o	43c71659	423154fb
+;
++	1
+T	str=43807333
+x	0	4	43eb8530
+o	43c956c5	423421c8
+;
++	1
+T	str=43806666
+x	4	40	43eb94f3
+o	43cba027	4236ee95
+;
++	1
+T	str=4380599a
+F
+o	43cdf27f	4239bb62
+;
++	1
+T	str=43804ccd
+o	43d04dcc	423c882f
+;
++	1
+T	str=43804000
+x	1	32	43ebbc07
+o	43d2b20f	423f54fc
+;
++	1
+T	str=43803333
+o	43d51f48	424221c9
+;
++	1
+T	str=43802666
+o	43d79577	4244ee96
+;
++	1
+T	str=4380199a
+o	43da149b	4247bb63
+;
++	1
+T	str=43800ccd
+x	6	2	43ebef26
+x	7	4	43ebef7c
+o	43dc9cb5	424a8830
+;
++	1
+T	str=43800000
+o	43df2dc5	424d54fd
+;
++	1
+T	str=437fe666
+x	2	45	43ec07a5
+o	43e1c7cb	425021ca
+;
++	1
+T	str=437fcccd
+o	43e46ac7	4252ee97
+;
++	1
+T	str=437fb333
+F
+o	43e716b8	4255bb64
+;
++	1
+T	str=437f999a
+x	3	30	43ec2ed5
+o	43e9cb9f	42588831
+;
++	1
+T	str=437f8000
+x	4	41	43ec3b47
+x	5	5	43ec3fd3
+o	43ec897c	425b54fe
+;
++	1
+T	str=437f6666
+o	43ef504e	425e21cb
+;
++	1
+T	str=437f4ccd
+o	43f22016	4260ee98
+;
++	1
+T	str=437f3333
+x	1	33	43ec6268
+o	43f4f8d4	4263bb65
+;
++	1
+T	str=437f199a
+o	43f7da88	42668832
+;
++	1
+T	str=437f0000
+x	0	5	43ec7c9f
+o	43fac532	426954ff
+;
++	1
+T	str=437ee666
+o	43fdb8d1	426c21cc
+;
++	1
+T	str=437ecccd
+o	44005ab3	426eee99
+;
++	1
+T	str=437eb333
+F
+x	6	3	43eca0c2
+o	4401dd79	4271bb66
+;
++	1
+T	str=437e999a
+p	1	l=6
+x	2	0	43ecb093
+o	440364b9	42748833
+;
++	1
+T	str=437e8000
+o	4404f074	42775500
+;
++	1
+T	str=437e6666
+o	440680aa	427a21cd
+;
++	1
+T	str=437e4ccd
+o	4408155b	427cee9a
+;
++	1
+T	str=437e3333
+x	7	5	43ece2c9
+o	4409ae87	427fbb67
+;
++	1
+T	str=437e199a
+o	440b4c2e	4281441a
+;
++	1
+T	str=437e0000
+x	3	31	43ecf9db
+o	440cee4f	4282aa80
+;
++	1
+T	str=437de666
+x	1	34	43ed08c9
+x	4	42	43ed05c0
+x	5	6	43ed085b
+o	440e94ec	428410e6
+;
++	1
+T	str=437dcccd
+o	44104003	4285774c
+;
++	1
+T	str=437db333
+F
+d	2	la=6	bl=4288cccd	pa=4288e666
+o	4411ef95	4286ddb2
+;
++	1
+T	str=437d999a
+o	4413a3a3	42884418
+;
++	1
+T	str=437d8000
+o	44155c2a	4289aa7e
+;
++	1
+T	str=437d6666
+x	0	6	43ed44b6
+o	4417192d	428b10e4
+;
++	1
+T	str=437d4ccd
+x	2	1	43ed5949
+o	4418daab	428c774a
+;
++	1
+T	str=437d3333
+o	441aa0a4	428dddb0
+;
++	1
+T	str=437d199a
+o	441c6b17	428f4416
+;
++	1
+T	str=437d0000
+o	441e3a05	4290aa7c
+;
++	1
+T	str=437ce666
+o	44200d6f	429210e2
+;
++	1
+T	str=437ccccd
+o	4421e553	42937748
+;
++	1
+T	str=437cb333
+F
+x	6	4	43ed9c82
+o	4423c1b2	4294ddae
+;
++	1
+T	str=437c999a
+x	1	35	43edb0b1
+x	3	32	43eda8b9
+x	7	6	43eda8b3
+o	4425a28c	42964414
+;
++	1
+T	str=437c8000
+x	5	7	43edb5a2
+o	442787e0	4297aa7a
+;
++	1
+T	str=437c6666
+o	442971b0	429910e0
+;
++	1
+T	str=437c4ccd
+o	442b5cbc	429973e2
+;
++	1
+T	str=437c3333
+x	4	43	43edddf9
+o	442d47c7	42997351
+;
++	1
+T	str=437c199a
+x	0	7	43edf1e0
+o	442f32ce	4299723f
+;
++	1
+T	str=437c0000
+o	44311dcf	42997048
+;
++	1
+T	str=437be666
+x	2	2	43ee0201
+o	443308c5	42996cc1
+;
++	1
+T	str=437bcccd
+o	4434f3a7	42996698
+;
++	1
+T	str=437bb333
+F
+o	4436de67	42995c18
+;
++	1
+T	str=437b999a
+o	4438c8ef	42994aac
+;
++	1
+T	str=437b8000
+o	443ab31e	42992e80
+;
++	1
+T	str=437b6666
+o	443c9cbe	42990228
+;
++	1
+T	str=437b4ccd
+x	3	33	43ee5079
+x	7	7	43ee5437
+o	443e8585	4298be3a
+;
++	1
+T	str=437b3333
+x	5	8	43ee5d4a
+o	44406d09	429858ff
+;
++	1
+T	str=437b199a
+o	444252b7	4297c65b
+;
++	1
+T	str=437b0000
+x	1	36	43ee7d8f
+o	444435d0	4296f808
+;
++	1
+T	str=437ae666
+o	44461565	4295de5d
+;
++	1
+T	str=437acccd
+x	4	44	43ee94d7
+x	6	5	43ee9761
+o	4447f050	42946999
+;
++	1
+T	str=437ab333
+F
+x	0	8	43ee9a08
+o	4449c543	42928be4
+;
++	1
+T	str=437a999a
+o	444b92cf	42903b9b
+;
++	1
+T	str=437a8000
+x	2	3	43eeb480
+o	444d577a	428d75b9
+;
++	1
+T	str=437a6666
+o	444f1331	428aa8ec
+;
++	1
+T	str=437a4ccd
+o	4450c5f1	4287dc1f
+;
++	1
+T	str=437a3333
+o	44526fbc	42850f52
+;
++	1
+T	str=437a199a
+o	44541090	42824285
+;
++	1
+T	str=437a0000
+x	3	34	43eef839
+x	7	8	43eef9fe
+o	4455a870	427eeb70
+;
++	1
+T	str=4379e666
+o	44573759	427951d6
+;
++	1
+T	str=4379cccd
+o	4458bd4d	4273b83c
+;
++	1
+T	str=4379b333
+F
+o	445a3a4a	426e1ea2
+;
++	1
+T	str=4379999a
+x	5	9	43ef275b
+o	445bae52	42688508
+;
++	1
+T	str=43798000
+x	4	45	43ef39e7
+o	445d1965	4262eb6e
+;
++	1
+T	str=43796666
+o	445e7b81	425d51d4
+;
++	1
+T	str=43794ccd
+o	445fd4a8	4257b83a
+;
++	1
+T	str=43793333
+x	0	9	43ef64ff
+x	6	6	43ef6141
+o	446124d9	42521ea0
+;
++	1
+T	str=4379199a
+x	1	37	43ef727e
+o	44626c14	424c8506
+;
++	1
+T	str=43790000
+o	4463ac65	424832d1
+;
++	1
+T	str=4378e666
+o	4464ef8c	4249f823
+;
++	1
+T	str=4378cccd
+o	4466372e	424cc4f0
+;
++	1
+T	str=4378b333
+F
+x	3	35	43efa186
+o	4467834a	424f91bd
+;
++	1
+T	str=4378999a
+x	2	4	43efb2c9
+o	4468d3e1	42525e8a
+;
++	1
+T	str=43788000
+o	446a28f3	42552b57
+;
++	1
+T	str=43786666
+x	7	9	43efc10c
+o	446b8280	4257f824
+;
++	1
+T	str=43784ccd
+o	446ce088	425ac4f1
+;
++	1
+T	str=43783333
+p	3	l=7
+x	4	0	43efddd7
+o	446e430b	425d91be
+;
++	1
+T	str=4378199a
+o	446faa09	42605e8b
+;
++	1
+T	str=43780000
+o	44711581	42632b58
+;
++	1
+T	str=4377e666
+o	44728575	4265f825
+;
++	1
+T	str=4377cccd
+x	5	10	43f00ec9
+x	6	7	43f00f97
+o	4473f9e3	4268c4f2
+;
++	1
+T	str=4377b333
+F
+d	4	ll=7
+E	lap	7
+F
+d	4	la=7
+o	447572cc	426b91bf
+;
++	1
+T	str=4377999a
+o	4476f030	426e5e8c
+;
++	1
+T	str=43778000
+x	1	38	43f03aa6
+o	4478720f	42712b59
+;
++	1
+T	str=43776666
+o	4479f869	4273f826
+;
++	1
+T	str=43774ccd
+x	0	10	43f04d0c
+o	447b833e	4276c4f3
+;
++	1
+T	str=43773333
+o	447d128d	427991c0
+;
++	1
+T	str=4377199a
+x	3	36	43f070c0
+o	447ea658	427c5e8d
+;
++	1
+T	str=43770000
+o	44801f4f	427f2b5a
+;
++	1
+T	str=4376e666
+x	4	1	43f0820d
+o	4480edaf	4280fc13
+;
++	1
+T	str=4376cccd
+o	4481be4c	42826279
+;
++	1
+T	str=4376b333
+F
+x	7	10	43f0a5f8
+o	44829127	4283c8df
+;
++	1
+T	str=4376999a
+x	2	5	43f0afc2
+o	44836640	42852f45
+;
++	1
+T	str=43768000
+x	6	8	43f0b8db
+o	44843d96	428695ab
+;
++	1
+T	str=43766666
+o	44851729	4287fc11
+;
++	1
+T	str=43764ccd
+x	5	11	43f0cea3
+o	4485f2fa	42896277
+;
++	1
+T	str=43763333
+o	4486d108	428ac8dd
+;
++	1
+T	str=4376199a
+x	1	39	43f0e7be
+o	4487b153	428c2f43
+;
++	1
+T	str=43760000
+o	448893dd	428d95a9
+;
++	1
+T	str=4375e666
+o	448978a3	428efc0f
+;
++	1
+T	str=4375cccd
+x	0	11	43f10d35
+o	448a5fa7	42906275
+;
++	1
+T	str=4375b333
+F
+x	4	2	43f1264a
+E	battle	André de Jong	Niek Lindeman	5		3f31d800	448b48e8	0	3f400000	1
+F
+o	448b48e8	4291c8db
+;
++	1
+T	str=4375999a
+o	448c3467	42932f41
+;
++	1
+T	str=43758000
+o	448d2223	429495a7
+;
++	1
+T	str=43756666
+o	448e121d	4295fc0d
+;
++	1
+T	str=43754ccd
+o	448f0454	42976273
+;
++	1
+T	str=43753333
+x	7	11	43f16488
+o	448ff8c9	4298c8d9
+;
++	1
+T	str=4375199a
+x	3	37	43f167d1
+o	4490ee50	4299746e
+;
++	1
+T	str=43750000
+x	2	6	43f17abb
+x	5	12	43f177ec
+o	4491e3d7	42997473
+;
++	1
+T	str=4374e666
+x	6	9	43f18589
+o	4492d95e	42997475
+;
++	1
+T	str=4374cccd
+x	1	40	43f18e22
+o	4493cee5	42997475
+;
++	1
+T	str=4374b333
+F
+o	4494c46c	42997476
+;
++	1
+T	str=4374999a
+o	4495b9f3	42997476
+;
++	1
+T	str=43748000
+x	0	12	43f1b6da
+o	4496af7b	42997476
+;
++	1
+T	str=43746666
+o	4497a502	42997476
+;
++	1
+T	str=43744ccd
+x	4	3	43f1d3bd
+o	44989a89	42997476
+;
++	1
+T	str=43743333
+o	44999010	42997476
+;
++	1
+T	str=4374199a
+o	449a8597	42997476
+;
++	1
+T	str=43740000
+o	449b7b1e	42997476
+;
++	1
+T	str=4373e666
+x	7	12	43f20c7c
+o	449c70a5	42997476
+;
++	1
+T	str=4373cccd
+o	449d662d	42997476
+;
++	1
+T	str=4373b333
+F
+x	5	13	43f21e3d
+o	449e5bb4	42997476
+;
++	1
+T	str=4373999a
+x	2	7	43f229cd
+x	3	38	43f230ea
+o	449f513b	42997476
+;
++	1
+T	str=43738000
+x	1	41	43f236f2
+o	44a046c2	42997476
+;
++	1
+T	str=43736666
+o	44a13c49	42997476
+;
++	1
+T	str=43734ccd
+o	44a231d0	42997476
+;
++	1
+T	str=43733333
+x	0	13	43f25dad
+o	44a32757	42997475
+;
++	1
+T	str=4373199a
+x	6	10	43f26f07
+o	44a41cdf	42997475
+;
++	1
+T	str=43730000
+o	44a51266	42997472
+;
++	1
+T	str=4372e666
+o	44a607ed	42997468
+;
++	1
+T	str=4372cccd
+o	44a6fd74	4299744d
+;
++	1
+T	str=4372b333
+F
+o	44a7f2fa	42997402
+;
++	1
+T	str=4372999a
+x	7	13	43f2b0f1
+o	44a8e87f	42997340
+;
++	1
+T	str=43728000
+o	44a9de01	4299715c
+;
++	1
+T	str=43726666
+x	4	4	43f2c51c
+x	5	14	43f2c4b2
+o	44aad37c	42996ce9
+;
++	1
+T	str=43724ccd
+x	2	8	43f2d3df
+o	44abc8e8	429962f1
+;
++	1
+T	str=43723333
+x	3	39	43f2decf
+o	44acbe31	42994daa
+;
++	1
+T	str=4372199a
+o	44adb335	42992289
+;
++	1
+T	str=43720000
+o	44aea7b4	4298cf8a
+;
++	1
+T	str=4371e666
+x	0	14	43f304a4
+x	1	42	43f304f8
+o	44af9b41	42983814
+;
++	1
+T	str=4371cccd
+o	44b08d2b	42973286
+;
++	1
+T	str=4371b333
+F
+o	44b17c6c	42958828
+;
++	1
+T	str=4371999a
+x	6	11	43f32ffc
+o	44b26795	4292fa19
+;
++	1
+T	str=43718000
+o	44b34e44	42902d4c
+;
++	1
+T	str=43716666
+o	44b43078	428d607f
+;
++	1
+T	str=43714ccd
+x	7	14	43f3558a
+o	44b50e31	428a93b2
+;
++	1
+T	str=43713333
+o	44b5e76f	4287c6e5
+;
++	1
+T	str=4371199a
+o	44b6bc33	4284fa18
+;
++	1
+T	str=43710000
+o	44b78c7b	42822d4b
+;
++	1
+T	str=4370e666
+x	3	40	43f38691
+x	5	15	43f381f7
+o	44b85849	427ec0fc
+;
++	1
+T	str=4370cccd
+o	44b91f9c	42792762
+;
++	1
+T	str=4370b333
+F
+x	2	9	43f3a1dd
+o	44b9e273	42738dc8
+;
++	1
+T	str=4370999a
+o	44baa0d0	426df42e
+;
++	1
+T	str=43708000
+x	4	5	43f3ba2c
+o	44bb5ab2	42685a94
+;
++	1
+T	str=43706666
+x	0	15	43f3c2a2
+o	44bc101a	4262c0fa
+;
++	1
+T	str=43704ccd
+o	44bcc106	425d2760
+;
++	1
+T	str=43703333
+x	1	43	43f3e00c
+x	6	12	43f3da76
+o	44bd6d77	42578dc6
+;
++	1
+T	str=4370199a
+o	44be156e	4251f42c
+;
++	1
+T	str=43700000
+o	44beb8ea	424c5a92
+;
++	1
+T	str=436fe666
+o	44bf57ea	4246c0f8
+;
++	1
+T	str=436fcccd
+x	7	15	43f41025
+o	44bff270	4241275e
+;
++	1
+T	str=436fb333
+F
+o	44c08f34	4243f42b
+;
++	1
+T	str=436f999a
+x	3	41	43f430c4
+o	44c12e34	4246c0f8
+;
++	1
+T	str=436f8000
+o	44c1cf73	42498dc5
+;
++	1
+T	str=436f6666
+o	44c272ee	424c5a92
+;
++	1
+T	str=436f4ccd
+o	44c318a7	424f275f
+;
++	1
+T	str=436f3333
+o	44c3c09e	4251f42c
+;
++	1
+T	str=436f199a
+o	44c46ad2	4254c0f9
+;
++	1
+T	str=436f0000
+x	5	16	43f473e4
+o	44c51743	42578dc6
+;
++	1
+T	str=436ee666
+x	2	10	43f48c55
+x	4	6	43f48109
+x	6	13	43f48260
+o	44c5c5f2	425a5a93
+;
++	1
+T	str=436ecccd
+x	1	44	43f498a7
+o	44c676de	425d2760
+;
++	1
+T	str=436eb333
+F
+o	44c72a08	425ff42d
+;
++	1
+T	str=436e999a
+o	44c7df6f	4262c0fa
+;
++	1
+T	str=436e8000
+x	0	16	43f4b578
+o	44c89714	42658dc7
+;
++	1
+T	str=436e6666
+o	44c950f6	42685a94
+;
++	1
+T	str=436e4ccd
+o	44ca0d15	426b2761
+;
++	1
+T	str=436e3333
+o	44cacb72	426df42e
+;
++	1
+T	str=436e199a
+o	44cb8c0d	4270c0fb
+;
++	1
+T	str=436e0000
+x	7	16	43f4fcd2
+o	44cc4ee5	42738dc8
+;
++	1
+T	str=436de666
+x	3	42	43f500b9
+o	44cd13fa	42765a95
+;
++	1
+T	str=436dcccd
+o	44cddb4d	42792762
+;
++	1
+T	str=436db333
+F
+o	44cea4dd	427bf42f
+;
++	1
+T	str=436d999a
+x	4	7	43f52d05
+x	6	14	43f52a6e
+o	44cf70aa	427ec0fc
+;
++	1
+T	str=436d8000
+x	1	45	43f53fcb
+x	5	17	43f53f83
+o	44d03eb5	4280c6e4
+;
++	1
+T	str=436d6666
+o	44d10efe	42822d4a
+;
++	1
+T	str=436d4ccd
+x	2	11	43f54dc7
+o	44d1e184	428393b0
+;
++	1
+T	str=436d3333
+o	44d2b647	4284fa16
+;
++	1
+T	str=436d199a
+o	44d38d48	4286607c
+;
++	1
+T	str=436d0000
+o	44d46686	4287c6e2
+;
++	1
+T	str=436ce666
+x	0	17	43f5817c
+o	44d54202	42892d48
+;
++	1
+T	str=436ccccd
+o	44d61fbb	428a93ae
+;
++	1
+T	str=436cb333
+F
+o	44d6ffb1	428bfa14
+;
++	1
+T	str=436c999a
+o	44d7e1e5	428d607a
+;
++	1
+T	str=436c8000
+o	44d8c657	428ec6e0
+;
++	1
+T	str=436c6666
+x	7	17	43f5c55a
+o	44d9ad05	42902d46
+;
++	1
+T	str=436c4ccd
+x	4	8	43f5d291
+o	44da95f2	429193ac
+;
++	1
+T	str=436c3333
+p	0	l=7
+x	1	0	43f5e62b
+x	3	43	43f5dd5f
+o	44db811b	4292fa12
+;
++	1
+T	str=436c199a
+x	5	18	43f5ee79
+x	6	15	43f5e9fa
+o	44dc6e83	42946078
+;
++	1
+T	str=436c0000
+x	2	12	43f5f8d4
+o	44dd5e27	4295c6de
+;
++	1
+T	str=436be666
+o	44de5009	42972d44
+;
++	1
+T	str=436bcccd
+o	44df4429	429893aa
+;
++	1
+T	str=436bb333
+F
+d	1	la=7	pa=4286b334
+o	44e039b0	42997476
+;
++	1
+T	str=436b999a
+x	0	18	43f630bd
+o	44e12f37	42997476
+;
++	1
+T	str=436b8000
+o	44e224be	42997476
+;
++	1
+T	str=436b6666
+o	44e31a45	42997476
+;
++	1
+T	str=436b4ccd
+o	44e40fcc	42997476
+;
++	1
+T	str=436b3333
+o	44e50554	42997476
+;
++	1
+T	str=436b199a
+x	7	18	43f67256
+o	44e5fadb	42997476
+;
++	1
+T	str=436b0000
+o	44e6f062	42997476
+;
++	1
+T	str=436ae666
+x	1	1	43f68c72
+o	44e7e5e9	42997476
+;
++	1
+T	str=436acccd
+x	3	44	43f696e5
+x	4	9	43f69941
+x	5	19	43f694cb
+o	44e8db70	42997476
+;
++	1
+T	str=436ab333
+F
+x	2	13	43f6a189
+o	44e9d0f7	42997476
+;
++	1
+T	str=436a999a
+o	44eac67e	42997476
+;
++	1
+T	str=436a8000
+o	44ebbc05	42997476
+;
++	1
+T	str=436a6666
+o	44ecb18d	42997476
+;
++	1
+T	str=436a4ccd
+x	0	19	43f6d790
+o	44eda714	42997476
+;
++	1
+T	str=436a3333
+x	6	16	43f6df0a
+o	44ee9c9b	42997476
+;
++	1
+T	str=436a199a
+o	44ef9222	42997476
+;
++	1
+T	str=436a0000
+o	44f087a9	42997476
+;
++	1
+T	str=4369e666
+o	44f17d30	42997476
+;
++	1
+T	str=4369cccd
+x	7	19	43f716cc
+o	44f272b7	42997476
+;
++	1
+T	str=4369b333
+F
+o	44f3683f	42997476
+;
++	1
+T	str=4369999a
+x	1	2	43f732bb
+o	44f45dc6	42997475
+;
++	1
+T	str=43698000
+x	3	45	43f73f42
+x	5	20	43f73b1b
+o	44f5534d	42997475
+;
++	1
+T	str=43696666
+x	2	14	43f74a61
+o	44f648d4	42997475
+;
++	1
+T	str=43694ccd
+o	44f73e5b	42997473
+;
++	1
+T	str=43693333
+o	44f833e2	42997470
+;
++	1
+T	str=4369199a
+o	44f92969	4299746a
+;
++	1
+T	str=43690000
+x	0	20	43f77e63
+x	4	10	43f77de5
+o	44fa1ef0	42997460
+;
++	1
+T	str=4368e666
+o	44fb1477	4299744e
+;
++	1
+T	str=4368cccd
+o	44fc09fe	4299742f
+;
++	1
+T	str=4368b333
+F
+o	44fcff84	429973fc
+;
++	1
+T	str=4368999a
+x	6	17	43f7ac1a
+o	44fdf50a	429973a7
+;
++	1
+T	str=43688000
+x	7	20	43f7bb41
+o	44feea8f	4299731c
+;
++	1
+T	str=43686666
+o	44ffe013	4299723a
+;
++	1
+T	str=43684ccd
+o	45006aca	429970d3
+;
++	1
+T	str=43683333
+x	1	3	43f7e279
+x	5	21	43f7e177
+o	4500e589	42996ea3
+;
++	1
+T	str=4368199a
+p	2	l=7
+x	3	0	43f7e701
+o	45016045	42996b43
+;
++	1
+T	str=43680000
+o	4501dafd	42996622
+;
++	1
+T	str=4367e666
+x	2	15	43f80b0e
+o	450255af	42995e79
+;
++	1
+T	str=4367cccd
+o	4502d058	42995333
+;
++	1
+T	str=4367b333
+F
+x	0	21	43f82541
+d	3	la=7	pa=42883333
+o	45034af4	429942e4
+;
++	1
+T	str=4367999a
+o	4503c57d	42992ba9
+;
++	1
+T	str=43678000
+x	4	11	43f83c50
+o	45043fed	42990b19
+;
++	1
+T	str=43676666
+o	4504ba38	4298de35
+;
++	1
+T	str=43674ccd
+o	45053453	4298a15b
+;
++	1
+T	str=43673333
+x	6	18	43f85c19
+x	7	21	43f85fc2
+o	4505ae2c	4298503e
+;
++	1
+T	str=4367199a
+o	450627b1	4297e5ff
+;
++	1
+T	str=43670000
+o	4506a0c9	42975d42
+;
++	1
+T	str=4366e666
+x	5	22	43f88b4a
+o	45071956	4296b074
+;
++	1
+T	str=4366cccd
+x	3	1	43f88f11
+o	45079138	4295da14
+;
++	1
+T	str=4366b333
+F
+o	45080848	4294d51b
+;
++	1
+T	str=4366999a
+o	45087e60	42939d89
+;
++	1
+T	str=43668000
+o	4508f354	429230cf
+;
++	1
+T	str=43666666
+o	450966f9	42908e5f
+;
++	1
+T	str=43664ccd
+x	0	22	43f8cf9b
+x	1	4	43f8d94c
+o	4509d926	428eb7ff
+;
++	1
+T	str=43663333
+x	4	12	43f8e41c
+o	450a49b4	428cb1ff
+;
++	1
+T	str=4366199a
+o	450ab884	428a833d
+;
++	1
+T	str=43660000
+o	450b257b	428834dc
+;
++	1
+T	str=4365e666
+x	2	16	43f900e9
+x	6	19	43f90403
+x	7	22	43f907b1
+o	450b9089	4285d1ef
+;
++	1
+T	str=4365cccd
+o	450bf9a8	428366c9
+;
++	1
+T	str=4365b333
+F
+o	450c60dc	4281005b
+;
++	1
+T	str=4365999a
+o	450cc632	427d5730
+;
++	1
+T	str=43658000
+x	3	2	43f9372b
+o	450d29c2	4278e9c5
+;
++	1
+T	str=43656666
+o	450d8baf	4274cf17
+;
++	1
+T	str=43654ccd
+x	5	23	43f954c5
+o	450dec20	42711b07
+;
++	1
+T	str=43653333
+o	450e4b46	426dde98
+;
++	1
+T	str=4365199a
+o	450ea956	426b278d
+;
++	1
+T	str=43650000
+o	450f0689	426900aa
+;
++	1
+T	str=4364e666
+x	4	13	43f98856
+o	450f631d	426771d5
+;
++	1
+T	str=4364cccd
+o	450fbf50	42668041
+;
++	1
+T	str=4364b333
+F
+x	0	23	43f999b2
+o	45101b63	42662eb2
+;
++	1
+T	str=4364999a
+x	6	20	43f9abed
+o	45107795	42667da5
+;
++	1
+T	str=43648000
+o	4510d427	42676b5c
+;
++	1
+T	str=43646666
+o	45113155	4268f3f2
+;
++	1
+T	str=43644ccd
+x	1	5	43f9d088
+x	2	17	43f9ce0b
+x	7	23	43f9cee4
+o	45118f5c	426b1139
+;
++	1
+T	str=43643333
+o	4511ee73	426dbab6
+;
++	1
+T	str=4364199a
+x	3	3	43f9e8fe
+o	45124eaa	42708783
+;
++	1
+T	str=43640000
+o	4512affe	42735450
+;
++	1
+T	str=4363e666
+o	45131272	4276211d
+;
++	1
+T	str=4363cccd
+o	45137604	4278edea
+;
++	1
+T	str=4363b333
+F
+x	5	24	43fa2458
+o	4513dab6	427bbab7
+;
++	1
+T	str=4363999a
+x	4	14	43fa2cb3
+o	45144085	427e8784
+;
++	1
+T	str=43638000
+o	4514a774	4280aa28
+;
++	1
+T	str=43636666
+o	45150f81	4282108e
+;
++	1
+T	str=43634ccd
+x	6	21	43fa53e3
+o	451578ad	428376f4
+;
++	1
+T	str=43633333
+o	4515e2f8	4284dd5a
+;
++	1
+T	str=4363199a
+x	0	24	43fa69dc
+o	45164e61	428643c0
+;
++	1
+T	str=43630000
+x	2	18	43fa7e33
+o	4516bae9	4287aa26
+;
++	1
+T	str=4362e666
+o	45172890	4289108c
+;
++	1
+T	str=4362cccd
+x	1	6	43fa988c
+o	45179756	428a76f2
+;
++	1
+T	str=4362b333
+F
+x	7	24	43fa9c57
+o	4518073a	428bdd58
+;
++	1
+T	str=4362999a
+o	4518783d	428d43be
+;
++	1
+T	str=43628000
+o	4518ea5f	428eaa24
+;
++	1
+T	str=43626666
+o	45195d9f	4290108a
+;
++	1
+T	str=43624ccd
+x	5	25	43fad621
+o	4519d1fe	429176f0
+;
++	1
+T	str=43623333
+x	3	4	43fae5a9
+o	451a477c	4292dd56
+;
++	1
+T	str=4362199a
+x	4	15	43fae6ff
+o	451abe19	429443bc
+;
++	1
+T	str=43620000
+x	6	22	43faff57
+o	451b35d4	4295aa22
+;
++	1
+T	str=4361e666
+o	451baeae	42971088
+;
++	1
+T	str=4361cccd
+o	451c28a7	429876ee
+;
++	1
+T	str=4361b333
+F
+x	0	25	43fb1c0a
+o	451ca32e	429928d6
+;
++	1
+T	str=4361999a
+x	2	19	43fb26e8
+o	451d1dc8	429940e1
+;
++	1
+T	str=43618000
+o	451d9870	429951cb
+;
++	1
+T	str=43616666
+x	1	7	43fb4586
+x	7	25	43fb4cc9
+o	451e1321	42995d81
+;
++	1
+T	str=43614ccd
+o	451e8dd9	4299657a
+;
++	1
+T	str=43613333
+o	451f0895	42996ad3
+;
++	1
+T	str=4361199a
+o	451f8353	42996e5a
+;
++	1
+T	str=43610000
+x	5	26	43fb7c84
+o	451ffe14	429970a6
+;
++	1
+T	str=4360e666
+o	452078d6	4299721c
+;
++	1
+T	str=4360cccd
+o	4520f398	42997309
+;
++	1
+T	str=4360b333
+F
+o	45216e5b	4299739b
+;
++	1
+T	str=4360999a
+o	4521e91e	429973f5
+;
++	1
+T	str=43608000
+o	452263e1	4299742c
+;
++	1
+T	str=43606666
+x	0	26	43fbc2ef
+x	6	23	43fbcac5
+o	4522dea5	4299744c
+;
++	1
+T	str=43604ccd
+x	2	20	43fbcf9d
+x	4	16	43fbd3de
+o	45235968	4299745f
+;
++	1
+T	str=43603333
+x	3	5	43fbe1ee
+o	4523d42c	4299746a
+;
++	1
+T	str=4360199a
+x	1	8	43fbed23
+x	7	26	43fbf14f
+o	45244eef	42997470
+;
++	1
+T	str=43600000
+o	4524c9b3	42997473
+;
++	1
+T	str=435fe666
+o	45254476	42997475
+;
++	1
+T	str=435fcccd
+o	4525bf3a	42997475
+;
++	1
+T	str=435fb333
+F
+x	5	27	43fc22d5
+o	452639fe	42997475
+;
++	1
+T	str=435f999a
+o	4526b4c1	42997476
+;
++	1
+T	str=435f8000
+o	45272f85	42997476
+;
++	1
+T	str=435f6666
+o	4527aa48	42997476
+;
++	1
+T	str=435f4ccd
+o	4528250c	42997476
+;
++	1
+T	str=435f3333
+o	45289fcf	42997476
+;
++	1
+T	str=435f199a
+x	0	27	43fc69c1
+o	45291a93	42997476
+;
++	1
+T	str=435f0000
+x	2	21	43fc785d
+o	45299557	42997476
+;
++	1
+T	str=435ee666
+o	452a101a	42997476
+;
++	1
+T	str=435ecccd
+x	7	27	43fc95c5
+o	452a8ade	42997475
+;
++	1
+T	str=435eb333
+F
+x	4	17	43fc9cc1
+x	6	24	43fc9c2e
+o	452b05a1	42997474
+;
++	1
+T	str=435e999a
+x	3	6	43fcac8b
+o	452b8065	4299746b
+;
++	1
+T	str=435e8000
+x	1	9	43fcb723
+o	452bfb28	42997451
+;
++	1
+T	str=435e6666
+x	5	28	43fcc932
+o	452c75eb	429973fe
+;
++	1
+T	str=435e4ccd
+o	452cf0ae	42997310
+;
++	1
+T	str=435e3333
+o	452d6b6e	42997086
+;
++	1
+T	str=435e199a
+o	452de62a	429969fc
+;
++	1
+T	str=435e0000
+o	452e60d8	42995a2b
+;
++	1
+T	str=435de666
+o	452edb6a	4299363a
+;
++	1
+T	str=435dcccd
+x	0	28	43fd10a1
+o	452f55be	4298e98c
+;
++	1
+T	str=435db333
+F
+x	2	22	43fd24a2
+o	452fcf98	42985049
+;
++	1
+T	str=435d999a
+o	4530488d	429731e0
+;
++	1
+T	str=435d8000
+x	7	28	43fd3a46
+o	4530bff3	42953f3e
+;
++	1
+T	str=435d6666
+x	4	18	43fd49ed
+o	4531351b	42927271
+;
++	1
+T	str=435d4ccd
+x	6	25	43fd4f26
+o	4531a806	428fa5a4
+;
++	1
+T	str=435d3333
+x	3	7	43fd5b49
+o	453218b3	428cd8d7
+;
++	1
+T	str=435d199a
+o	45328723	428a0c0a
+;
++	1
+T	str=435d0000
+o	4532f356	42873f3d
+;
++	1
+T	str=435ce666
+x	5	29	43fd82ec
+o	45335d4b	42847270
+;
++	1
+T	str=435ccccd
+o	4533c503	4281a5a3
+;
++	1
+T	str=435cb333
+F
+x	1	10	43fd9e7f
+o	45342a7d	427db1ac
+;
++	1
+T	str=435c999a
+o	45348dba	42781812
+;
++	1
+T	str=435c8000
+o	4534eeb9	42727e78
+;
++	1
+T	str=435c6666
+x	0	29	43fdcafb
+o	45354d7b	426ce4de
+;
++	1
+T	str=435c4ccd
+o	4535aa00	42674b44
+;
++	1
+T	str=435c3333
+o	45360447	4261b1aa
+;
++	1
+T	str=435c199a
+x	2	23	43fdf106
+x	4	19	43fdee27
+x	7	29	43fdf182
+o	45365c50	425c1810
+;
++	1
+T	str=435c0000
+x	6	26	43fdf721
+o	4536b21d	42567e76
+;
++	1
+T	str=435be666
+x	3	8	43fe04bb
+o	453705ab	4250e4dc
+;
++	1
+T	str=435bcccd
+o	453756fd	424b4b42
+;
++	1
+T	str=435bb333
+F
+o	4537a611	4245b1a8
+;
++	1
+T	str=435b999a
+o	4537f643	42487e75
+;
++	1
+T	str=435b8000
+o	45384794	424b4b42
+;
++	1
+T	str=435b6666
+o	45389a04	424e180f
+;
++	1
+T	str=435b4ccd
+o	4538ed93	4250e4dc
+;
++	1
+T	str=435b3333
+x	1	11	43fe5e5a
+o	45394241	4253b1a9
+;
++	1
+T	str=435b199a
+x	5	30	43fe6dd8
+o	4539980d	42567e76
+;
++	1
+T	str=435b0000
+o	4539eef8	42594b43
+;
++	1
+T	str=435ae666
+o	453a4701	425c1810
+;
++	1
+T	str=435acccd
+x	4	20	43fe9261
+o	453aa02a	425ee4dd
+;
++	1
+T	str=435ab333
+F
+x	6	27	43fe9f0b
+o	453afa71	4261b1aa
+;
++	1
+T	str=435a999a
+o	453b55d7	42647e77
+;
++	1
+T	str=435a8000
+x	0	30	43feb908
+o	453bb25b	42674b44
+;
++	1
+T	str=435a6666
+x	2	24	43fec358
+o	453c0ffe	426a1811
+;
++	1
+T	str=435a4ccd
+x	3	9	43fed1b1
+o	453c6ec0	426ce4de
+;
++	1
+T	str=435a3333
+x	7	30	43feda33
+o	453ccea1	426fb1ab
+;
++	1
+T	str=435a199a
+o	453d2fa0	42727e78
+;
++	1
+T	str=435a0000
+o	453d91be	42754b45
+;
++	1
+T	str=4359e666
+x	1	12	43ff079e
+o	453df4fb	42781812
+;
++	1
+T	str=4359cccd
+o	453e5957	427ae4df
+;
++	1
+T	str=4359b333
+F
+o	453ebed1	427db1ac
+;
++	1
+T	str=4359999a
+o	453f256a	42803f3c
+;
++	1
+T	str=43598000
+x	4	21	43ff36a6
+x	5	31	43ff357a
+o	453f8d22	4281a5a2
+;
++	1
+T	str=43596666
+x	6	28	43ff4701
+o	453ff5f8	42830c08
+;
++	1
+T	str=43594ccd
+o	45405fed	4284726e
+;
++	1
+T	str=43593333
+o	4540cb01	4285d8d4
+;
++	1
+T	str=4359199a
+o	45413734	42873f3a
+;
++	1
+T	str=43590000
+x	2	25	43ff76e6
+o	4541a485	4288a5a0
+;
++	1
+T	str=4358e666
+x	0	31	43ff832f
+o	454212f5	428a0c06
+;
++	1
+T	str=4358cccd
+o	45428284	428b726c
+;
++	1
+T	str=4358b333
+F
+x	7	31	43ffa14d
+o	4542f331	428cd8d2
+;
++	1
+T	str=4358999a
+x	1	13	43ffade4
+o	454364fd	428e3f38
+;
++	1
+T	str=43588000
+x	3	10	43ffbb6a
+o	4543d7e8	428fa59e
+;
++	1
+T	str=43586666
+o	45444bf2	42910c04
+;
++	1
+T	str=43584ccd
+o	4544c11a	4292726a
+;
++	1
+T	str=43583333
+x	4	22	43ffde58
+x	5	32	43ffe246
+o	45453761	4293d8d0
+;
++	1
+T	str=4358199a
+o	4545aec7	42953f36
+;
++	1
+T	str=43580000
+o	4546274c	4296a59c
+;
++	1
+T	str=4357e666
+x	6	29	4400017b
+o	4546a0ef	42980c02
+;
++	1
+T	str=4357cccd
+o	45471bb1	42997268
+;
++	1
+T	str=4357b333
+F
+x	2	26	44000fd6
+o	45479674	42997476
+;
++	1
+T	str=4357999a
+x	0	32	440018b4
+o	45481138	42997476
+;
++	1
+T	str=43578000
+o	45488bfb	42997476
+;
++	1
+T	str=43576666
+o	454906bf	42997476
+;
++	1
+T	str=43574ccd
+x	1	14	44002a27
+x	7	32	440026fb
+o	45498183	42997476
+;
++	1
+T	str=43573333
+o	4549fc46	42997476
+;
++	1
+T	str=4357199a
+o	454a770a	42997476
+;
++	1
+T	str=43570000
+x	3	11	44003e3f
+o	454af1cd	42997476
+;
++	1
+T	str=4356e666
+x	5	33	4400444b
+o	454b6c91	42997476
+;
++	1
+T	str=4356cccd
+o	454be754	42997476
+;
++	1
+T	str=4356b333
+F
+x	4	23	440052a1
+o	454c6218	42997476
+;
++	1
+T	str=4356999a
+o	454cdcdc	42997476
+;
++	1
+T	str=43568000
+o	454d579f	42997476
+;
++	1
+T	str=43566666
+x	2	27	44006430
+o	454dd263	42997476
+;
++	1
+T	str=43564ccd
+x	0	33	44006c1d
+o	454e4d26	42997476
+;
++	1
+T	str=43563333
+o	454ec7ea	42997476
+;
++	1
+T	str=4356199a
+x	6	30	440078da
+o	454f42ad	42997476
+;
++	1
+T	str=43560000
+x	7	33	44007a65
+o	454fbd71	42997476
+;
++	1
+T	str=4355e666
+o	45503835	42997475
+;
++	1
+T	str=4355cccd
+x	1	15	440088bd
+o	4550b2f8	42997475
+;
++	1
+T	str=4355b333
+F
+o	45512dbc	42997473
+;
++	1
+T	str=4355999a
+x	3	12	4400938c
+x	5	34	44009774
+o	4551a87f	4299746e
+;
++	1
+T	str=43558000
+o	45522343	42997464
+;
++	1
+T	str=43556666
+o	45529e06	4299744f
+;
++	1
+T	str=43554ccd
+o	455318c9	42997425
+;
++	1
+T	str=43553333
+o	4553938d	429973d1
+;
++	1
+T	str=4355199a
+x	2	28	4400b891
+x	4	24	4400b938
+o	45540e4f	4299732f
+;
++	1
+T	str=43550000
+x	0	34	4400bf87
+o	45548911	429971fb
+;
++	1
+T	str=4354e666
+o	455503d0	42996fc5
+;
++	1
+T	str=4354cccd
+o	45557e8d	42996bcf
+;
++	1
+T	str=4354b333
+F
+x	7	34	4400cdcf
+o	4555f944	429964e1
+;
++	1
+T	str=4354999a
+o	455673f2	42995911
+;
++	1
+T	str=43548000
+x	6	31	4400ddb5
+o	4556ee90	42994571
+;
++	1
+T	str=43546666
+o	45576914	429925b5
+;
++	1
+T	str=43544ccd
+x	3	13	4400e797
+x	5	35	4400eb60
+o	4557e371	4298f3b6
+;
++	1
+T	str=43543333
+o	45585d90	4298a714
+;
++	1
+T	str=4354199a
+o	4558d754	429834d4
+;
++	1
+T	str=43540000
+o	45595094	42978f4b
+;
++	1
+T	str=4353e666
+x	1	16	440100f7
+o	4559c919	4296a666
+;
++	1
+T	str=4353cccd
+o	455a409f	42956890
+;
++	1
+T	str=4353b333
+F
+x	4	25	44011157
+o	455ab6d6	4293c43f
+;
++	1
+T	str=4353999a
+x	0	35	440113b4
+x	2	29	44011703
+o	455b2b5e	4291aa31
+;
++	1
+T	str=43538000
+o	455b9dd2	428f1031
+;
++	1
+T	str=43536666
+x	7	35	44012273
+o	455c0e07	428c4364
+;
++	1
+T	str=43534ccd
+o	455c7c00	42897697
+;
++	1
+T	str=43533333
+o	455ce7bb	4286a9ca
+;
++	1
+T	str=4353199a
+x	6	32	440134d5
+o	455d5139	4283dcfd
+;
++	1
+T	str=43530000
+x	3	14	44013bb5
+o	455db879	42811030
+;
++	1
+T	str=4352e666
+o	455e1d7b	427c86c6
+;
++	1
+T	str=4352cccd
+o	455e8041	4276ed2c
+;
++	1
+T	str=4352b333
+F
+x	5	36	440151c3
+o	455ee0c9	42715392
+;
++	1
+T	str=4352999a
+o	455f3f13	426bb9f8
+;
++	1
+T	str=43528000
+o	455f9b20	4266205e
+;
++	1
+T	str=43526666
+x	1	17	4401662a
+x	4	26	4401637f
+o	455ff4ef	426086c4
+;
++	1
+T	str=43524ccd
+o	45604c81	425aed2a
+;
++	1
+T	str=43523333
+o	4560a1d6	42555390
+;
++	1
+T	str=4352199a
+o	4560f4ed	424fb9f6
+;
++	1
+T	str=43520000
+x	0	36	44017a7a
+o	456145c7	424a205c
+;
++	1
+T	str=4351e666
+o	45619463	424486c2
+;
++	1
+T	str=4351cccd
+x	6	33	440188ca
+o	4561e0c2	423eed28
+;
++	1
+T	str=4351b333
+F
+x	2	30	44018f13
+x	7	36	44018d08
+o	45622c5b	423cfdd5
+;
++	1
+T	str=4351999a
+o	45627912	423fcaa2
+;
++	1
+T	str=43518000
+x	3	15	44019b9a
+o	4562c6e9	4242976f
+;
++	1
+T	str=43516666
+o	456315dd	4245643c
+;
++	1
+T	str=43514ccd
+o	456365f1	42483109
+;
++	1
+T	str=43513333
+o	4563b723	424afdd6
+;
++	1
+T	str=4351199a
+x	4	27	4401b59d
+o	45640974	424dcaa3
+;
++	1
+T	str=43510000
+x	1	18	4401bd4d
+o	45645ce4	42509770
+;
++	1
+T	str=4350e666
+o	4564b173	4253643d
+;
++	1
+T	str=4350cccd
+x	5	37	4401cc2c
+o	45650720	4256310a
+;
++	1
+T	str=4350b333
+F
+o	45655dec	4258fdd7
+;
++	1
+T	str=4350999a
+o	4565b5d7	425bcaa4
+;
++	1
+T	str=43508000
+x	6	34	4401dcc0
+o	45660ee0	425e9771
+;
++	1
+T	str=43506666
+o	45666908	4261643e
+;
++	1
+T	str=43504ccd
+o	4566c44f	4264310b
+;
++	1
+T	str=43503333
+o	456720b4	4266fdd8
+;
++	1
+T	str=4350199a
+x	0	37	4401f558
+x	2	31	4401f456
+o	45677e39	4269caa5
+;
++	1
+T	str=43500000
+o	4567dcdc	426c9772
+;
++	1
+T	str=434fe666
+o	45683c9d	426f643f
+;
++	1
+T	str=434fcccd
+x	4	28	440207bf
+x	7	37	44020765
+o	45689d7e	4272310c
+;
++	1
+T	str=434fb333
+F
+x	1	19	44021070
+E	battle	Bas Hendriks	André de Jong	4		3f24b000	456b939b	3	bd4cc800	1
+F
+o	4568ff7d	4274fdd9
+;
++	1
+T	str=434f999a
+x	3	16	4402163c
+o	4569629b	4277caa6
+;
++	1
+T	str=434f8000
+o	4569c6d7	427a9773
+;
++	1
+T	str=434f6666
+o	456a2c33	427d6440
+;
++	1
+T	str=434f4ccd
+o	456a92ad	42801886
+;
++	1
+T	str=434f3333
+x	5	38	44023038
+x	6	35	4402317b
+o	456afa45	42817eec
+;
++	1
+T	str=434f199a
+o	456b62fd	4282e552
+;
++	1
+T	str=434f0000
+o	456bccd3	42844bb8
+;
++	1
+T	str=434ee666
+o	456c37c8	4285b21e
+;
++	1
+T	str=434ecccd
+x	2	32	44024bc1
+o	456ca3db	42871884
+;
++	1
+T	str=434eb333
+F
+o	456d110e	42887eea
+;
++	1
+T	str=434e999a
+o	456d7f5f	4289e550
+;
++	1
+T	str=434e8000
+x	0	38	440259a3
+o	456deecf	428b4bb6
+;
++	1
+T	str=434e6666
+x	1	20	44026393
+x	4	29	44026329
+o	456e5f5d	428cb21c
+;
++	1
+T	str=434e4ccd
+x	7	38	44026ae5
+o	456ed10a	428e1882
+;
++	1
+T	str=434e3333
+o	456f43d6	428f7ee8
+;
++	1
+T	str=434e199a
+o	456fb7c1	4290e54e
+;
++	1
+T	str=434e0000
+x	3	17	44027cca
+o	45702cca	42924bb4
+;
++	1
+T	str=434de666
+o	4570a2f2	4293b21a
+;
++	1
+T	str=434dcccd
+x	5	39	440286bf
+o	45711a39	42951880
+;
++	1
+T	str=434db333
+F
+o	4571929f	42967ee6
+;
++	1
+T	str=434d999a
+x	6	36	44029935
+o	45720c23	4297e54c
+;
++	1
+T	str=434d8000
+o	457286c6	42994bb2
+;
++	1
+T	str=434d6666
+x	2	33	4402a01b
+o	45730189	42997475
+;
++	1
+T	str=434d4ccd
+o	45737c4d	42997475
+;
++	1
+T	str=434d3333
+x	0	39	4402b054
+o	4573f711	42997475
+;
++	1
+T	str=434d199a
+x	1	21	4402b6bc
+o	457471d4	42997474
+;
++	1
+T	str=434d0000
+o	4574ec98	42997470
+;
++	1
+T	str=434ce666
+x	7	39	4402c133
+o	4575675b	4299746a
+;
++	1
+T	str=434ccccd
+o	4575e21f	4299745d
+;
++	1
+T	str=434cb333
+F
+o	45765ce2	42997446
+;
++	1
+T	str=434c999a
+x	3	18	4402d4d0
+x	4	30	4402d573
+o	4576d7a5	4299741c
+;
++	1
+T	str=434c8000
+x	5	40	4402d9e9
+o	45775268	429973d0
+;
++	1
+T	str=434c6666
+o	4577cd2b	4299734b
+;
++	1
+T	str=434c4ccd
+o	457847ed	42997261
+;
++	1
+T	str=434c3333
+o	4578c2ae	429970d6
+;
++	1
+T	str=434c199a
+x	2	34	4402f475
+o	45793d6c	42996e44
+;
++	1
+T	str=434c0000
+o	4579b827	42996a10
+;
++	1
+T	str=434be666
+x	0	40	440303bf
+o	457a32dd	42996355
+;
++	1
+T	str=434bcccd
+x	1	22	44030ba0
+o	457aad8b	429958c1
+;
++	1
+T	str=434bb333
+F
+o	457b282b	42994877
+;
++	1
+T	str=434b999a
+x	6	37	440314e2
+x	7	40	440314a0
+o	457ba2b8	42992fe2
+;
++	1
+T	str=434b8000
+o	457c1d27	42990b8a
+;
++	1
+T	str=434b6666
+o	457c976d	4298d6e9
+;
++	1
+T	str=434b4ccd
+x	3	19	440328db
+o	457d1177	42988c4a
+;
++	1
+T	str=434b3333
+x	5	41	44032e49
+o	457d8b2e	429824bf
+;
++	1
+T	str=434b199a
+x	4	31	44033733
+o	457e0474	42979832
+;
++	1
+T	str=434b0000
+o	457e7d26	4296ddb1
+;
++	1
+T	str=434ae666
+o	457ef516	4295ebe0
+;
++	1
+T	str=434acccd
+x	2	35	44034998
+o	457f6c11	4294b9c2
+;
++	1
+T	str=434ab333
+F
+o	457fe1dd	42933f9d
+;
++	1
+T	str=434a999a
+x	0	41	44035861
+o	45802b1f	4291781a
+;
++	1
+T	str=434a8000
+o	45806479	428f6138
+;
++	1
+T	str=434a6666
+o	45809cde	428cfd51
+;
++	1
+T	str=434a4ccd
+x	7	41	44036a06
+o	4580d433	428a535f
+;
++	1
+T	str=434a3333
+x	1	23	44037056
+o	45810a68	42878692
+;
++	1
+T	str=434a199a
+x	6	38	44037984
+o	45813f80	4284b9c5
+;
++	1
+T	str=434a0000
+x	3	20	44037ce6
+o	45817378	4281ecf8
+;
++	1
+T	pos=4	str=4349e666
+p	1	r=7
+p	2	r=8
+p	4	r=3
+p	5	r=6
+p	6	r=5
+p	7	r=4
+o	4581a652	427e4056
+;
++	1
+T	str=4349cccd
+x	4	32	44038c4c
+o	4581d80d	4278a6bc
+;
++	1
+T	str=4349b333
+F
+d	0	rk=4
+d	2	po=7	rk=7
+d	3	po=8	rk=8	re=1
+d	5	rk=3
+d	6	rk=6
+d	7	rk=5
+E	retired	Rens Mulder	3	0	
+F
+d	0	po=4
+d	5	po=3
+d	6	po=6
+d	7	po=5
+o	458208a9	42730d22
+;
++	1
+T	str=4349999a
+x	5	42	4403953f
+o	45823826	426d7388
+;
++	1
+T	str=43498000
+o	45826685	4267d9ee
+;
++	1
+T	str=43496666
+o	458293c5	42624054
+;
++	1
+T	str=43494ccd
+o	4582c006	425d44e4
+;
++	1
+T	str=43493333
+x	2	36	4403b204
+o	4582ebb6	425a7223
+;
++	1
+T	str=4349199a
+o	458316ff	42586b8f
+;
++	1
+T	str=43490000
+x	0	42	4403bfb2
+o	4583420a	425736cd
+;
++	1
+T	str=4348e666
+o	45836d02	4256d67c
+;
++	1
+T	str=4348cccd
+o	45839811	42574a88
+;
++	1
+T	str=4348b333
+F
+x	6	39	4403d084
+o	4583c361	42589059
+;
++	1
+T	str=4348999a
+x	1	24	4403d81b
+x	7	42	4403d506
+o	4583ef1b	425aa2de
+;
++	1
+T	str=43488000
+x	3	21	4403dc5c
+x	4	33	4403de68
+o	45841b65	425d6fab
+;
++	1
+T	str=43486666
+o	4584483d	42603c78
+;
++	1
+T	str=43484ccd
+o	458475a6	42630945
+;
++	1
+T	str=43483333
+o	4584a39d	4265d612
+;
++	1
+T	str=4348199a
+o	4584d224	4268a2df
+;
++	1
+T	str=43480000
+o	4585013b	426b6fac
+;
++	1
+T	str=4347e666
+x	5	43	440402bf
+o	458530e0	426e3c79
+;
++	1
+T	str=4347cccd
+o	45856115	42710946
+;
++	1
+T	str=4347b333
+F
+o	458591da	4273d613
+;
++	1
+T	str=4347999a
+o	4585c32e	4276a2e0
+;
++	1
+T	str=43478000
+o	4585f511	42796fad
+;
++	1
+T	str=43476666
+x	6	40	4404247a
+o	45862783	427c3c7a
+;
++	1
+T	str=43474ccd
+o	45865a85	427f0947
+;
++	1
+T	str=43473333
+x	0	43	44042d7b
+x	1	25	440430fc
+x	2	37	44042e4b
+x	4	34	44043085
+o	45868e16	4280eb0a
+;
++	1
+T	str=4347199a
+o	4586c237	42825170
+;
++	1
+T	str=43470000
+o	4586f6e7	4283b7d6
+;
++	1
+T	str=4346e666
+x	7	43	44044176
+o	45872c26	42851e3c
+;
++	1
+T	str=4346cccd
+o	458761f5	428684a2
+;
++	1
+T	str=4346b333
+F
+o	45879853	4287eb08
+;
++	1
+T	str=4346999a
+o	4587cf40	4289516e
+;
++	1
+T	str=43468000
+x	5	44	44045f06
+o	458806bd	428ab7d4
+;
++	1
+T	str=43466666
+o	45883ec9	428c1e3a
+;
++	1
+T	str=43464ccd
+o	45887764	428d84a0
+;
++	1
+T	str=43463333
+o	4588b08f	428eeb06
+;
++	1
+T	str=4346199a
+o	4588ea49	4290516c
+;
++	1
+T	str=43460000
+x	6	41	440479a8
+o	45892493	4291b7d2
+;
++	1
+T	str=4345e666
+x	1	26	44048428
+x	3	22	440482e1
+x	4	35	44048364
+o	45895f6c	42931e38
+;
++	1
+T	str=4345cccd
+x	0	44	440489e9
+o	45899ad4	4294849e
+;
++	1
+T	str=4345b333
+F
+x	2	38	4404932f
+o	4589d6cc	4295eb04
+;
++	1
+T	str=4345999a
+o	458a1353	4297516a
+;
++	1
+T	str=43458000
+x	7	44	44049d11
+o	458a5069	4298b7d0
+;
++	1
+T	str=43456666
+o	458a8dc9	42997073
+;
++	1
+T	str=43454ccd
+o	458acb2a	42997226
+;
++	1
+T	str=43453333
+x	5	45	4404b291
+o	458b088b	42997327
+;
++	1
+T	str=4345199a
+o	458b45ed	429973bb
+;
++	1
+T	str=43450000
+o	458b834e	42997411
+;
++	1
+T	str=4344e666
+o	458bc0b0	42997440
+;
++	1
+T	str=4344cccd
+o	458bfe12	4299745a
+;
++	1
+T	str=4344b333
+F
+o	458c3b74	42997468
+;
++	1
+T	str=4344999a
+x	1	27	4404d74b
+o	458c78d5	42997470
+;
++	1
+T	str=43448000
+x	0	45	4404ddaf
+o	458cb637	42997473
+;
++	1
+T	str=43446666
+x	6	42	4404e1c4
+o	458cf399	42997475
+;
++	1
+T	str=43444ccd
+x	2	39	4404ea6b
+x	4	36	4404e7f7
+o	458d30fb	42997475
+;
++	1
+T	str=43443333
+x	7	45	4404eff4
+o	458d6e5c	42997475
+;
++	1
+T	str=4344199a
+o	458dabbe	42997476
+;
++	1
+T	str=43440000
+o	458de920	42997476
+;
++	1
+T	str=4343e666
+p	4	l=7
+x	5	0	440505b9
+o	458e2682	42997476
+;
++	1
+T	str=4343cccd
+o	458e63e4	42997476
+;
++	1
+T	str=4343b333
+F
+d	5	la=7
+o	458ea145	42997476
+;
++	1
+T	str=4343999a
+o	458edea7	42997476
+;
++	1
+T	str=43438000
+o	458f1c09	42997476
+;
++	1
+T	str=43436666
+o	458f596b	42997476
+;
++	1
+T	str=43434ccd
+x	1	28	44052a74
+o	458f96cc	42997476
+;
++	1
+T	cl=8	lc=7	str=43433333
+p	7	l=7
+PL	42873333	0
+x	0	0	44053119
+o	40217231	42997476
+;
++	1
+T	str=4343199a
+o	4123cb3e	429a4a5e
+;
++	1
+T	str=43430000
+x	2	40	44053ec7
+o	418f9cf8	429a4a5e
+;
++	1
+T	str=4342e666
+p	6	l=7
+x	7	0	44054350
+o	41cd5450	429a4a5e
+;
++	1
+T	str=4342cccd
+o	420585d5	429a4a5e
+;
++	1
+T	str=4342b333
+F
+d	0	la=7	pa=4287199a
+x	6	43	44055033
+d	7	la=7	pa=42858000
+o	42246181	429a4a5e
+;
++	1
+T	str=4342999a
+x	5	1	440558ff
+o	42433d2d	429a4a5e
+;
++	1
+T	str=43428000
+o	426218da	429a4a5e
+;
++	1
+T	str=43426666
+x	4	37	440560be
+o	42807a43	429a4a5e
+;
++	1
+T	str=43424ccd
+o	428fe819	429a4a5e
+;
++	1
+T	str=43423333
+o	429f55f0	429a4a5e
+;
++	1
+T	str=4342199a
+o	42aec3c6	429a4a5e
+;
++	1
+T	str=43420000
+o	42be319c	429a4a5e
+;
++	1
+T	str=4341e666
+x	0	1	44058411
+o	42cd9f72	429a4a5e
+;
++	1
+T	str=4341cccd
+x	1	29	44058750
+o	42dd0d48	429a4a5e
+;
++	1
+T	str=4341b333
+F
+o	42ec7b1e	429a4a5d
+;
++	1
+T	str=4341999a
+x	2	41	4405945d
+x	7	1	44059646
+o	42fbe8f5	429a4a5d
+;
++	1
+T	str=43418000
+o	4305ab65	429a4a5a
+;
++	1
+T	str=43416666
+o	430d6250	429a4a50
+;
++	1
+T	str=43414ccd
+x	5	2	4405ac46
+o	43151939	429a4a3c
+;
++	1
+T	str=43413333
+x	6	44	4405ad0a
+o	431cd020	429a4a0a
+;
++	1
+T	str=4341199a
+o	43248701	429a499a
+;
++	1
+T	str=43410000
+o	432c3dd6	429a48a3
+;
++	1
+T	str=4340e666
+x	4	38	4405c40d
+o	4333f491	429a4699
+;
++	1
+T	str=4340cccd
+o	433bab16	429a4269
+;
++	1
+T	str=4340b333
+F
+o	43436132	429a3a27
+;
++	1
+T	str=4340999a
+x	0	2	4405d709
+o	434b1684	429a2a65
+;
++	1
+T	str=43408000
+o	4352ca62	429a0d62
+;
++	1
+T	str=43406666
+o	435a7bad	4299d9e2
+;
++	1
+T	str=43404ccd
+x	7	2	4405e84e
+o	43622891	429981c4
+;
++	1
+T	str=43403333
+o	4369ce32	4298f099
+;
++	1
+T	str=4340199a
+o	43716854	42980aa2
+;
++	1
+T	str=43400000
+x	1	30	4405fd07
+x	2	42	4405fd06
+o	4378f0f9	4296acdf
+;
++	1
+T	str=433fe666
+x	5	3	4406044b
+x	6	45	4406014a
+o	43803010	4294af27
+;
++	1
+T	str=433fcccd
+o	4383d5e3	4291e8ec
+;
++	1
+T	str=433fb333
+F
+o	438769ca	428f1c1f
+;
++	1
+T	str=433f999a
+o	438aebc6	428c4f52
+;
++	1
+T	str=433f8000
+x	4	39	440619fd
+o	438e5bd6	42898285
+;
++	1
+T	str=433f6666
+o	4391b9fb	4286b5b8
+;
++	1
+T	str=433f4ccd
+o	43950634	4283e8eb
+;
++	1
+T	str=433f3333
+x	0	3	44062ebc
+o	43984081	42811c1e
+;
++	1
+T	str=433f199a
+o	439b68e3	427c9ea2
+;
++	1
+T	str=433f0000
+x	7	3	44063eda
+o	439e7f5a	42770508
+;
++	1
+T	str=433ee666
+o	43a183e5	42716b6e
+;
++	1
+T	str=433ecccd
+o	43a47684	426bd1d4
+;
++	1
+T	str=433eb333
+F
+o	43a75738	4266383a
+;
++	1
+T	str=433e999a
+p	5	l=7
+x	6	0	4406553f
+o	43aa2601	42609ea0
+;
++	1
+T	str=433e8000
+o	43ace2dd	425b0506
+;
++	1
+T	str=433e6666
+x	1	31	44066111
+o	43af8dcf	42556b6c
+;
++	1
+T	str=433e4ccd
+x	2	43	44066beb
+x	4	40	44066c1b
+o	43b226d5	424fd1d2
+;
++	1
+T	str=433e3333
+o	43b4adef	424a3838
+;
++	1
+T	str=433e199a	lci=6
+o	43b7231e	42449e9e
+PC	0	0
+;
++	1
+T	str=433e0000	lci=-1
+o	43b98661	423f0504
+;
++	1
+T	str=433de666
+x	5	4	4406801a
+o	43bbd7b9	42396b6a
+;
++	1
+T	str=433dcccd
+o	43be1725	4233d1d0
+;
++	1
+T	str=433db333
+F
+d	6	la=7	pa=4287e666
+o	43c044a6	422e3836
+;
++	1
+T	str=433d999a
+o	43c2688b	422b37cf
+;
++	1
+T	str=433d8000
+o	43c49567	422e049c
+;
++	1
+T	str=433d6666
+o	43c6cb38	4230d169
+;
++	1
+T	str=433d4ccd
+x	0	4	4406a9d7
+x	6	1	4406a92a
+o	43c909ff	42339e36
+;
++	1
+T	str=433d3333
+o	43cb51bc	42366b03
+;
++	1
+T	str=433d199a
+x	1	32	4406b795
+x	7	4	4406b7de
+o	43cda26f	423937d0
+;
++	1
+T	str=433d0000
+x	4	41	4406bf69
+o	43cffc17	423c049d
+;
++	1
+T	str=433ce666
+o	43d25eb5	423ed16a
+;
++	1
+T	str=433ccccd
+x	2	44	4406c905
+o	43d4ca49	42419e37
+;
++	1
+T	str=433cb333
+F
+o	43d73ed3	42446b04
+;
++	1
+T	str=433c999a
+o	43d9bc52	424737d1
+;
++	1
+T	str=433c8000
+o	43dc42c7	424a049e
+;
++	1
+T	str=433c6666
+o	43ded232	424cd16b
+;
++	1
+T	str=433c4ccd
+o	43e16a93	424f9e38
+;
++	1
+T	str=433c3333
+o	43e40be9	42526b05
+;
++	1
+T	str=433c199a
+o	43e6b636	425537d2
+;
++	1
+T	str=433c0000
+x	5	5	4406fc04
+x	6	2	4406fd16
+o	43e96978	4258049f
+;
++	1
+T	str=433be666
+o	43ec25af	425ad16c
+;
++	1
+T	str=433bcccd
+x	1	33	44070ab8
+o	43eeeadd	425d9e39
+;
++	1
+T	str=433bb333
+F
+o	43f1b900	42606b06
+;
++	1
+T	str=433b999a
+o	43f49019	426337d3
+;
++	1
+T	str=433b8000
+x	2	45	44071da2
+o	43f77028	426604a0
+;
++	1
+T	str=433b6666
+x	0	5	440725a2
+x	4	42	440724da
+o	43fa592d	4268d16d
+;
++	1
+T	str=433b4ccd
+o	43fd4b27	426b9e3a
+;
++	1
+T	str=433b3333
+o	4400230b	426e6b07
+;
++	1
+T	str=433b199a
+x	7	5	440736c9
+o	4401a4fe	427137d4
+;
++	1
+T	str=433b0000
+o	44032b6c	427404a1
+;
++	1
+T	str=433ae666
+o	4404b655	4276d16e
+;
++	1
+T	str=433acccd
+o	440645b8	42799e3b
+;
++	1
+T	str=433ab333
+F
+o	4407d997	427c6b08
+;
++	1
+T	str=433a999a
+x	6	3	440755da
+o	440971f0	427f37d5
+;
++	1
+T	str=433a8000
+x	1	34	44075ddb
+o	440b0ec4	42810251
+;
++	1
+T	str=433a6666
+x	5	6	4407602e
+o	440cb014	428268b7
+;
++	1
+T	str=433a4ccd
+o	440e55de	4283cf1d
+;
++	1
+T	str=433a3333
+p	1	l=7
+x	2	0	440771fc
+o	44100022	42853583
+;
++	1
+T	str=433a199a
+o	4411aee2	42869be9
+;
++	1
+T	str=433a0000
+o	4413621d	4288024f
+;
++	1
+T	str=4339e666
+o	441519d2	428968b5
+;
++	1
+T	str=4339cccd
+x	0	6	440789b7
+o	4416d602	428acf1b
+;
++	1
+T	str=4339b333
+F
+d	2	la=7	pa=4288cccd
+x	4	43	44079123
+o	441896ae	428c3581
+;
++	1
+T	str=4339999a
+o	441a5bd4	428d9be7
+;
++	1
+T	str=43398000
+x	7	6	44079c7d
+o	441c2575	428f024d
+;
++	1
+T	str=43396666
+o	441df391	429068b3
+;
++	1
+T	str=43394ccd
+o	441fc627	4291cf19
+;
++	1
+T	str=43393333
+x	1	35	4407b1c2
+o	44219d39	4293357f
+;
++	1
+T	str=4339199a
+x	5	7	4407b6c7
+o	442378c5	42949be5
+;
++	1
+T	str=43390000
+o	442558cd	4296024b
+;
++	1
+T	str=4338e666
+o	44273d4f	429768b1
+;
++	1
+T	str=4338cccd
+x	2	1	4407c6a1
+o	4429264c	4298cf17
+;
++	1
+T	str=4338b333
+F
+o	442b13c4	429a357d
+;
++	1
+T	str=4338999a
+x	6	4	4407d3d4
+o	442d017b	429a4955
+;
++	1
+T	str=43388000
+o	442eef30	429a4858
+;
++	1
+T	str=43386666
+x	0	7	4407e038
+o	4430dcde	429a4684
+;
++	1
+T	str=43384ccd
+x	4	44	4407ecb0
+o	4432ca82	429a4337
+;
++	1
+T	str=43383333
+o	4434b813	429a3d69
+;
++	1
+T	str=4338199a
+x	7	7	4407f3d8
+o	4436a585	429a3376
+;
++	1
+T	str=43380000
+o	443892c1	429a22d9
+;
++	1
+T	str=4337e666
+o	443a7fa7	429a07d7
+;
++	1
+T	str=4337cccd
+x	5	8	44080ab7
+o	443c6c04	4299dd19
+;
++	1
+T	str=4337b333
+F
+o	443e578f	42999b45
+;
++	1
+T	str=4337999a
+x	1	36	4408181c
+o	444041de	429938af
+;
++	1
+T	str=43378000
+x	2	2	44081b4b
+o	44422a61	4298a932
+;
++	1
+T	str=43376666
+o	4444105c	4297de68
+;
++	1
+T	str=43374ccd
+o	4445f2de	4296c861
+;
++	1
+T	str=43373333
+o	4447d0c1	429556f5
+;
++	1
+T	str=4337199a
+x	0	8	440833d7
+o	4449a8b3	42937bc5
+;
++	1
+T	str=43370000
+x	4	45	44083f55
+o	444b7942	42912c97
+;
++	1
+T	str=4336e666
+o	444d40ee	428e65d5
+;
++	1
+T	str=4336cccd
+x	7	8	440846ab
+o	444effa4	428b9908
+;
++	1
+T	str=4336b333
+F
+x	6	5	440851da
+o	4450b565	4288cc3b
+;
++	1
+T	str=4336999a
+o	44526230	4285ff6e
+;
++	1
+T	str=43368000
+o	44540605	428332a1
+;
++	1
+T	str=43366666
+o	4455a0e5	428065d4
+;
++	1
+T	str=43364ccd
+o	445732cf	427b320e
+;
++	1
+T	str=43363333
+x	5	9	44086ff2
+o	4458bbc2	42759874
+;
++	1
+T	str=4336199a
+x	2	3	440874e7
+o	445a3bc1	426ffeda
+;
++	1
+T	str=43360000
+o	445bb2c9	426a6540
+;
++	1
+T	str=4335e666
+o	445d20dc	4264cba6
+;
++	1
+T	str=4335cccd
+o	445e85f9	425f320c
+;
++	1
+T	str=4335b333
+p	3	l=8
+F
+x	1	37	4408927c
+d	4	pa=4284e666	ll=8
+x	4	0	44089172
+E	lap	8
+F
+d	4	la=8
+o	445fe220	42599872
+;
++	1
+T	str=4335999a
+x	0	9	44089898
+o	44613551	4253fed8
+;
++	1
+T	str=43358000
+o	44627f8d	424e653e
+;
++	1
+T	str=43356666
+o	4463c1bc	42495dce
+;
++	1
+T	str=43354ccd
+o	446506e5	424b3990
+;
++	1
+T	str=43353333
+x	7	9	4408adef
+o	44665089	424e065d
+;
++	1
+T	str=4335199a
+x	6	6	4408b718
+o	44679ea8	4250d32a
+;
++	1
+T	str=43350000
+o	4468f141	42539ff7
+;
++	1
+T	str=4334e666
+o	446a4856	42566cc4
+;
++	1
+T	str=4334cccd
+o	446ba3e5	42593991
+;
++	1
+T	str=4334b333
+F
+o	446d03ef	425c065e
+;
++	1
+T	str=4334999a
+o	446e6874	425ed32b
+;
++	1
+T	str=43348000
+o	446fd174	42619ff8
+;
++	1
+T	str=43346666
+x	4	1	4408e3ca
+x	5	10	4408e3cb
+o	44713eef	42646cc5
+;
++	1
+T	str=43344ccd
+o	4472b0e5	42673992
+;
++	1
+T	str=43343333
+o	44742755	426a065f
+;
++	1
+T	str=4334199a
+x	1	38	4408f684
+x	2	4	4408f53d
+o	4475a241	426cd32c
+;
++	1
+T	str=43340000
+o	447721a7	426f9ff9
+;
++	1
+T	str=4333e666
+o	4478a588	42726cc6
+;
++	1
+T	str=4333cccd
+x	0	10	44090c0d
+o	447a2de4	42753993
+;
++	1
+T	str=4333b333
+F
+x	6	7	44090e67
+o	447bbabb	42780660
+;
++	1
+T	str=4333999a
+o	447d4c0d	427ad32d
+;
++	1
+T	str=43338000
+o	447ee1da	427d9ffa
+;
++	1
+T	str=43336666
+x	7	10	44092074
+o	44803e11	42803663
+;
++	1
+T	str=43334ccd
+o	44810d72	42819cc9
+;
++	1
+T	str=43333333
+o	4481df11	4283032f
+;
++	1
+T	str=4333199a
+x	4	2	44093625
+o	4482b2ed	42846995
+;
++	1
+T	str=43330000
+o	44838907	4285cffb
+;
++	1
+T	str=4332e666
+x	5	11	440943d0
+o	4484615e	42873661
+;
++	1
+T	str=4332cccd
+o	44853bf2	42889cc7
+;
++	1
+T	str=4332b333
+F
+x	1	39	44094d08
+o	448618c4	428a032d
+;
++	1
+T	str=4332999a
+o	4486f7d3	428b6993
+;
++	1
+T	str=43328000
+o	4487d920	428ccff9
+;
++	1
+T	str=43326666
+x	6	8	440962fe
+o	4488bcaa	428e365f
+;
++	1
+T	str=43324ccd
+x	0	11	44096bd7
+o	4489a272	428f9cc5
+;
++	1
+T	str=43323333
+o	448a8a77	4291032b
+;
++	1
+T	str=4332199a
+x	2	5	44097509
+o	448b74b9	42926991
+;
++	1
+T	str=43320000
+x	7	11	44097f93
+o	448c6139	4293cff7
+;
++	1
+T	str=4331e666
+o	448d4ff7	4295365d
+;
++	1
+T	str=4331cccd
+o	448e40f1	42969cc3
+;
++	1
+T	str=4331b333
+F
+x	4	3	44098d1f
+o	448f342a	42980329
+;
++	1
+T	str=4331999a
+x	5	12	4409988d
+o	4490299f	4299698f
+;
++	1
+T	str=43318000
+o	4491207d	429a4a58
+;
++	1
+T	str=43316666
+x	1	40	4409a02c
+o	4492175a	429a4a5c
+;
++	1
+T	str=43314ccd
+o	44930e38	429a4a5d
+;
++	1
+T	str=43313333
+o	44940515	429a4a5d
+;
++	1
+T	str=4331199a
+o	4494fbf2	429a4a5e
+;
++	1
+T	str=43310000
+o	4495f2d0	429a4a5e
+;
++	1
+T	str=4330e666
+x	0	12	4409c058
+o	4496e9ad	429a4a5e
+;
++	1
+T	str=4330cccd
+x	6	9	4409c943
+o	4497e08a	429a4a5e
+;
++	1
+T	str=4330b333
+F
+o	4498d768	429a4a5e
+;
++	1
+T	str=4330999a
+x	7	12	4409d360
+o	4499ce45	429a4a5e
+;
++	1
+T	str=43308000
+x	2	6	4409db30
+o	449ac523	429a4a5e
+;
++	1
+T	str=43306666
+o	449bbc00	429a4a5e
+;
++	1
+T	str=43304ccd
+x	5	13	4409ebd2
+o	449cb2dd	429a4a5e
+;
++	1
+T	str=43303333
+o	449da9bb	429a4a5e
+;
++	1
+T	str=4330199a
+x	1	41	4409f486
+o	449ea098	429a4a5e
+;
++	1
+T	str=43300000
+o	449f9776	429a4a5e
+;
++	1
+T	str=432fe666
+x	4	4	440a0614
+o	44a08e53	429a4a5e
+;
++	1
+T	str=432fcccd
+o	44a18530	429a4a5e
+;
++	1
+T	str=432fb333
+F
+o	44a27c0e	429a4a5e
+;
++	1
+T	str=432f999a
+x	0	13	440a134d
+o	44a372eb	429a4a5d
+;
++	1
+T	str=432f8000
+o	44a469c8	429a4a5d
+;
++	1
+T	str=432f6666
+x	7	13	440a257b
+o	44a560a6	429a4a58
+;
++	1
+T	str=432f4ccd
+o	44a65783	429a4a4b
+;
++	1
+T	str=432f3333
+x	2	7	440a331e
+o	44a74e60	429a4a24
+;
++	1
+T	str=432f199a
+o	44a8453c	429a49bc
+;
++	1
+T	str=432f0000
+x	5	14	440a3f28
+x	6	10	440a3df3
+o	44a93c17	429a48b0
+;
++	1
+T	str=432ee666
+o	44aa32ee	429a4620
+;
++	1
+T	str=432ecccd
+o	44ab29bb	429a4029
+;
++	1
+T	str=432eb333
+F
+o	44ac2073	429a32f3
+;
++	1
+T	str=432e999a
+o	44ad16fe	429a1729
+;
++	1
+T	str=432e8000
+x	1	42	440a5b75
+o	44ae0d31	4299dfa6
+;
++	1
+T	str=432e6666
+x	0	14	440a6654
+o	44af02bb	42997677
+;
++	1
+T	str=432e4ccd
+o	44aff718	4298b9c2
+;
++	1
+T	str=432e3333
+o	44b0e974	429779c9
+;
++	1
+T	str=432e199a
+x	7	14	440a78ad
+o	44b1d89f	42957a93
+;
++	1
+T	str=432e0000
+x	4	5	440a7f1c
+o	44b2c34e	4292adc6
+;
++	1
+T	str=432de666
+o	44b3a983	428fe0f9
+;
++	1
+T	str=432dcccd
+x	2	8	440a8874
+o	44b48b3d	428d142c
+;
++	1
+T	str=432db333
+F
+o	44b5687c	428a475f
+;
++	1
+T	str=432d999a
+o	44b64140	42877a92
+;
++	1
+T	str=432d8000
+x	5	15	440a9df4
+x	6	11	440a9e67
+o	44b71589	4284adc5
+;
++	1
+T	str=432d6666
+o	44b7e558	4281e0f8
+;
++	1
+T	str=432d4ccd
+o	44b8b0ab	427e2856
+;
++	1
+T	str=432d3333
+o	44b97784	42788ebc
+;
++	1
+T	str=432d199a
+o	44ba39e1	4272f522
+;
++	1
+T	str=432d0000
+o	44baf7c4	426d5b88
+;
++	1
+T	str=432ce666
+x	0	15	440ac4b4
+o	44bbb12c	4267c1ee
+;
++	1
+T	str=432ccccd
+x	1	43	440ac8ee
+o	44bc6619	42622854
+;
++	1
+T	str=432cb333
+F
+o	44bd168b	425c8eba
+;
++	1
+T	str=432c999a
+o	44bdc283	4256f520
+;
++	1
+T	str=432c8000
+x	7	15	440adb62
+o	44be69ff	42515b86
+;
++	1
+T	str=432c6666
+x	4	6	440ae1bc
+o	44bf0d01	424bc1ec
+;
++	1
+T	str=432c4ccd
+o	44bfab87	42462852
+;
++	1
+T	str=432c3333
+x	2	9	440aeff0
+o	44c04b66	4247d696
+;
++	1
+T	str=432c199a
+x	6	12	440af39b
+o	44c0ed82	424aa363
+;
++	1
+T	str=432c0000
+o	44c191dc	424d7030
+;
++	1
+T	str=432be666
+o	44c23873	42503cfd
+;
++	1
+T	str=432bcccd
+o	44c2e148	425309ca
+;
++	1
+T	str=432bb333
+F
+o	44c38c5a	4255d697
+;
++	1
+T	str=432b999a
+x	5	16	440b159d
+o	44c439aa	4258a364
+;
++	1
+T	str=432b8000
+o	44c4e937	425b7031
+;
++	1
+T	str=432b6666
+x	1	44	440b2530
+o	44c59b01	425e3cfe
+;
++	1
+T	str=432b4ccd
+o	44c64f09	426109cb
+;
++	1
+T	str=432b3333
+o	44c7054e	4263d698
+;
++	1
+T	str=432b199a
+x	4	7	440b3757
+o	44c7bdd1	4266a365
+;
++	1
+T	str=432b0000
+x	0	16	440b3bdf
+o	44c87891	42697032
+;
++	1
+T	str=432ae666
+o	44c9358e	426c3cff
+;
++	1
+T	str=432acccd
+x	6	13	440b4784
+o	44c9f4ca	426f09cc
+;
++	1
+T	str=432ab333
+F
+o	44cab642	4271d699
+;
++	1
+T	str=432a999a
+x	7	16	440b586e
+o	44cb79f8	4274a366
+;
++	1
+T	str=432a8000
+o	44cc3feb	42777033
+;
++	1
+T	str=432a6666
+x	2	10	440b6592
+o	44cd081c	427a3d00
+;
++	1
+T	str=432a4ccd
+o	44cdd28a	427d09cd
+;
++	1
+T	str=432a3333
+o	44ce9f36	427fd69a
+;
++	1
+T	str=432a199a
+x	1	45	440b78b7
+o	44cf6e1f	428151b3
+;
++	1
+T	str=432a0000
+x	5	17	440b7a36
+o	44d03f46	4282b819
+;
++	1
+T	str=4329e666
+o	44d112aa	42841e7f
+;
++	1
+T	str=4329cccd
+x	4	8	440b8a59
+o	44d1e84b	428584e5
+;
++	1
+T	str=4329b333
+F
+o	44d2c02a	4286eb4b
+;
++	1
+T	str=4329999a
+o	44d39a46	428851b1
+;
++	1
+T	str=43298000
+x	6	14	440b9b81
+o	44d476a0	4289b817
+;
++	1
+T	str=43296666
+x	0	17	440ba045
+o	44d55537	428b1e7d
+;
++	1
+T	str=43294ccd
+o	44d6360c	428c84e3
+;
++	1
+T	str=43293333
+o	44d7191e	428deb49
+;
++	1
+T	str=4329199a
+o	44d7fe6d	428f51af
+;
++	1
+T	str=43290000
+x	7	17	440bbf79
+o	44d8e5fa	4290b815
+;
++	1
+T	str=4328e666
+o	44d9cfc5	42921e7b
+;
++	1
+T	str=4328cccd
+p	0	l=8
+x	1	0	440bcbda
+x	2	11	440bc682
+o	44dabbcc	429384e1
+;
++	1
+T	str=4328b333
+F
+d	1	la=8	pa=4286cccd
+x	5	18	440bd109
+o	44dbaa12	4294eb47
+;
++	1
+T	str=4328999a
+o	44dc9a94	429651ad
+;
++	1
+T	str=43288000
+o	44dd8d55	4297b813
+;
++	1
+T	str=43286666
+o	44de8252	42991e79
+;
++	1
+T	str=43284ccd
+o	44df792f	429a4a5e
+;
++	1
+T	str=43283333
+x	4	9	440bee12
+o	44e0700d	429a4a5e
+;
++	1
+T	str=4328199a
+x	0	18	440bf6ef
+o	44e166ea	429a4a5e
+;
++	1
+T	str=43280000
+x	6	15	440bfb38
+o	44e25dc8	429a4a5e
+;
++	1
+T	str=4327e666
+o	44e354a5	429a4a5e
+;
++	1
+T	str=4327cccd
+o	44e44b82	429a4a5e
+;
++	1
+T	str=4327b333
+F
+o	44e54260	429a4a5e
+;
++	1
+T	str=4327999a
+x	7	18	440c17aa
+o	44e6393d	429a4a5e
+;
++	1
+T	str=43278000
+x	1	1	440c1f16
+x	2	12	440c1c44
+o	44e7301b	429a4a5e
+;
++	1
+T	str=43276666
+x	5	19	440c244e
+o	44e826f8	429a4a5e
+;
++	1
+T	str=43274ccd
+o	44e91dd5	429a4a5e
+;
++	1
+T	str=43273333
+o	44ea14b3	429a4a5e
+;
++	1
+T	str=4327199a
+o	44eb0b90	429a4a5e
+;
++	1
+T	str=43270000
+o	44ec026e	429a4a5e
+;
++	1
+T	str=4326e666
+o	44ecf94b	429a4a5e
+;
++	1
+T	str=4326cccd
+x	0	19	440c49e4
+o	44edf028	429a4a5e
+;
++	1
+T	str=4326b333
+F
+o	44eee706	429a4a5e
+;
++	1
+T	str=4326999a
+o	44efdde3	429a4a5e
+;
++	1
+T	str=43268000
+o	44f0d4c0	429a4a5e
+;
++	1
+T	str=43266666
+x	4	10	440c60b3
+o	44f1cb9e	429a4a5e
+;
++	1
+T	str=43264ccd
+x	7	19	440c69a9
+o	44f2c27b	429a4a5e
+;
++	1
+T	str=43263333
+x	1	2	440c7253
+x	2	13	440c70eb
+o	44f3b959	429a4a5d
+;
++	1
+T	str=4326199a
+x	5	20	440c7794
+x	6	16	440c75bc
+o	44f4b036	429a4a5d
+;
++	1
+T	str=43260000
+o	44f5a713	429a4a5d
+;
++	1
+T	str=4325e666
+o	44f69df1	429a4a5d
+;
++	1
+T	str=4325cccd
+o	44f794ce	429a4a5a
+;
++	1
+T	str=4325b333
+F
+o	44f88bab	429a4a56
+;
++	1
+T	str=4325999a
+o	44f98289	429a4a4f
+;
++	1
+T	str=43258000
+x	0	20	440c9cda
+o	44fa7966	429a4a42
+;
++	1
+T	str=43256666
+o	44fb7043	429a4a2c
+;
++	1
+T	str=43254ccd
+o	44fc6720	429a4a08
+;
++	1
+T	str=43253333
+o	44fd5dfc	429a49c9
+;
++	1
+T	str=4325199a
+o	44fe54d8	429a4961
+;
++	1
+T	str=43250000
+x	7	20	440cbba1
+o	44ff4bb3	429a48b6
+;
++	1
+T	str=4324e666
+x	2	14	440cc5a4
+x	4	11	440cc015
+o	45002146	429a47a5
+;
++	1
+T	str=4324cccd
+x	1	3	440cca4e
+x	5	21	440ccadf
+o	45009cb1	429a45f4
+;
++	1
+T	str=4324b333
+F
+o	4501181a	429a434e
+;
++	1
+T	str=4324999a
+o	45019380	429a3f3f
+;
++	1
+T	str=43248000
+x	6	17	440cdc49
+o	45020ee1	429a391d
+;
++	1
+T	str=43246666
+o	45028a3a	429a2ffc
+;
++	1
+T	str=43244ccd
+o	45030589	429a22a1
+;
++	1
+T	str=43243333
+x	0	21	440cefd6
+o	450380c9	429a0f62
+;
++	1
+T	str=4324199a
+o	4503fbf3	4299f41b
+;
++	1
+T	str=43240000
+o	450476fe	4299ce19
+;
++	1
+T	str=4323e666
+o	4504f1df	429999fe
+;
++	1
+T	str=4323cccd
+o	45056c89	429953c4
+;
++	1
+T	str=4323b333
+F
+x	7	21	440d0d9e
+o	4505e6e8	4298f6c4
+;
++	1
+T	str=4323999a
+x	4	12	440d1425
+o	450660e6	42987dc2
+;
++	1
+T	str=43238000
+x	5	22	440d1fe4
+o	4506da69	4297e320
+;
++	1
+T	str=43236666
+o	45075350	42972126
+;
++	1
+T	str=43234ccd
+x	2	15	440d266b
+o	4507cb78	42963265
+;
++	1
+T	str=43233333
+o	450842ba	42951228
+;
++	1
+T	str=4323199a
+x	6	18	440d3449
+o	4508b8eb	4293bcfe
+;
++	1
+T	str=43230000
+o	45092ddf	4292313e
+;
++	1
+T	str=4322e666
+x	0	22	440d448c
+x	1	4	440d4614
+o	4509a16b	42906f7d
+;
++	1
+T	str=4322cccd
+o	450a1367	428e7ad3
+;
++	1
+T	str=4322b333
+F
+o	450a83ae	428c58fe
+;
++	1
+T	str=4322999a
+o	450af223	428a1242
+;
++	1
+T	str=43228000
+o	450b5eb1	4287b10b
+;
++	1
+T	str=43226666
+x	7	22	440d6150
+o	450bc94c	42854165
+;
++	1
+T	str=43224ccd
+x	4	13	440d667d
+o	450c31f2	4282d05d
+;
++	1
+T	str=43223333
+o	450c98af	42806b45
+;
++	1
+T	str=4322199a
+o	450cfd94	427c3e1a
+;
++	1
+T	str=43220000
+o	450d60c1	4277efbb
+;
++	1
+T	str=4321e666
+x	5	23	440d84c5
+o	450dc25b	427400ff
+;
++	1
+T	str=4321cccd
+x	6	19	440d8832
+o	450e2290	427084aa
+;
++	1
+T	str=4321b333
+F
+o	450e8194	426d8a3a
+;
++	1
+T	str=4321999a
+o	450edfa0	426b1e01
+;
++	1
+T	str=43218000
+o	450f3cf1	42694944
+;
++	1
+T	str=43216666
+x	2	16	440da2a5
+o	450f99c5	42681279
+;
++	1
+T	str=43214ccd
+x	0	23	440da90b
+o	450ff65d	42677d78
+;
++	1
+T	str=43213333
+o	451052fc	42678baf
+;
++	1
+T	str=4321199a
+x	4	14	440db8e8
+o	4510afe1	42683c40
+;
++	1
+T	str=43210000
+o	45110d4c	42698c0f
+;
++	1
+T	str=4320e666
+x	1	5	440dc232
+x	7	23	440dc498
+o	45116b7b	426b75b8
+;
++	1
+T	str=4320cccd
+o	4511caa8	426df180
+;
++	1
+T	str=4320b333
+F
+o	45122af4	4270be4d
+;
++	1
+T	str=4320999a
+o	45128c5f	42738b1a
+;
++	1
+T	str=43208000
+x	6	20	440ddc1d
+o	4512eee9	427657e7
+;
++	1
+T	str=43206666
+o	45135291	427924b4
+;
++	1
+T	str=43204ccd
+x	5	24	440decb0
+o	4513b758	427bf181
+;
++	1
+T	str=43203333
+o	45141d3e	427ebe4e
+;
++	1
+T	str=4320199a
+o	45148442	4280c58d
+;
++	1
+T	str=43200000
+o	4514ec65	42822bf3
+;
++	1
+T	str=431fe666
+o	451555a7	42839259
+;
++	1
+T	str=431fcccd
+x	2	17	440e0a0e
+o	4515c008	4284f8bf
+;
++	1
+T	str=431fb333
+F
+x	0	24	440e109c
+o	45162b87	42865f25
+;
++	1
+T	str=431f999a
+x	4	15	440e1664
+o	45169825	4287c58b
+;
++	1
+T	str=431f8000
+o	451705e2	42892bf1
+;
++	1
+T	str=431f6666
+o	451774bd	428a9257
+;
++	1
+T	str=431f4ccd
+x	1	6	440e2678
+x	7	24	440e2b06
+o	4517e4b8	428bf8bd
+;
++	1
+T	str=431f3333
+x	6	21	440e300c
+o	451855d1	428d5f23
+;
++	1
+T	str=431f199a
+o	4518c808	428ec589
+;
++	1
+T	str=431f0000
+o	45193b5e	42902bef
+;
++	1
+T	str=431ee666
+x	5	25	440e45a6
+o	4519afd4	42919255
+;
++	1
+T	str=431ecccd
+o	451a2567	4292f8bb
+;
++	1
+T	str=431eb333
+F
+o	451a9c1a	42945f21
+;
++	1
+T	str=431e999a
+o	451b13eb	4295c587
+;
++	1
+T	str=431e8000
+o	451b8cdb	42972bed
+;
++	1
+T	str=431e6666
+x	2	18	440e62a4
+o	451c06ea	42989253
+;
++	1
+T	str=431e4ccd
+x	0	25	440e695e
+o	451c8215	4299f619
+;
++	1
+T	str=431e3333
+o	451cfd56	429a10c7
+;
++	1
+T	str=431e199a
+o	451d78a5	429a2399
+;
++	1
+T	str=431e0000
+x	1	7	440e7d1e
+o	451df3ff	429a30a6
+;
++	1
+T	str=431de666
+x	6	22	440e85bb
+x	7	25	440e830d
+o	451e6f61	429a398e
+;
++	1
+T	str=431dcccd
+x	4	16	440e8c5d
+o	451eeac7	429a3f8a
+;
++	1
+T	str=431db333
+F
+o	451f6630	429a4380
+;
++	1
+T	str=431d999a
+x	5	26	440e98f5
+o	451fe19b	429a4613
+;
++	1
+T	str=431d8000
+o	45205d08	429a47ba
+;
++	1
+T	str=431d6666
+o	4520d875	429a48c3
+;
++	1
+T	str=431d4ccd
+o	452153e3	429a4969
+;
++	1
+T	str=431d3333
+o	4521cf51	429a49cd
+;
++	1
+T	str=431d199a
+x	2	19	440eb74b
+o	45224ac0	429a4a0b
+;
++	1
+T	str=431d0000
+x	0	26	440ebc5d
+o	4522c62e	429a4a2e
+;
++	1
+T	str=431ce666
+o	4523419d	429a4a44
+;
++	1
+T	str=431ccccd
+o	4523bd0c	429a4a50
+;
++	1
+T	str=431cb333
+F
+x	1	8	440ed104
+o	4524387a	429a4a56
+;
++	1
+T	str=431c999a
+x	7	26	440ed511
+o	4524b3e9	429a4a5b
+;
++	1
+T	str=431c8000
+o	45252f58	429a4a5d
+;
++	1
+T	str=431c6666
+o	4525aac6	429a4a5d
+;
++	1
+T	str=431c4ccd
+x	5	27	440eec3a
+x	6	23	440eeb65
+o	45262635	429a4a5d
+;
++	1
+T	str=431c3333
+x	4	17	440ef02e
+o	4526a1a4	429a4a5d
+;
++	1
+T	str=431c199a
+o	45271d12	429a4a5e
+;
++	1
+T	str=431c0000
+o	45279881	429a4a5e
+;
++	1
+T	str=431be666
+o	452813f0	429a4a5e
+;
++	1
+T	str=431bcccd
+x	2	20	440f0bf2
+o	45288f5e	429a4a5e
+;
++	1
+T	str=431bb333
+F
+x	0	27	440f0f52
+o	45290acd	429a4a5e
+;
++	1
+T	str=431b999a
+o	4529863c	429a4a5e
+;
++	1
+T	str=431b8000
+o	452a01aa	429a4a5e
+;
++	1
+T	str=431b6666
+o	452a7d19	429a4a5d
+;
++	1
+T	str=431b4ccd
+x	7	27	440f2709
+o	452af888	429a4a5c
+;
++	1
+T	str=431b3333
+o	452b73f7	429a4a55
+;
++	1
+T	str=431b199a
+x	1	9	440f362f
+o	452bef65	429a4a3d
+;
++	1
+T	str=431b0000
+x	5	28	440f3f85
+o	452c6ad3	429a49f3
+;
++	1
+T	str=431ae666
+o	452ce641	429a4919
+;
++	1
+T	str=431acccd
+x	4	18	440f4670
+o	452d61ad	429a46bc
+;
++	1
+T	str=431ab333
+F
+o	452ddd14	429a409b
+;
++	1
+T	str=431a999a
+x	6	24	440f540c
+o	452e586f	429a31a0
+;
++	1
+T	str=431a8000
+o	452ed3ae	429a0f46
+;
++	1
+T	str=431a6666
+x	0	28	440f624e
+x	2	21	440f609f
+o	452f4eb2	4299c55f
+;
++	1
+T	str=431a4ccd
+o	452fc940	4299307a
+;
++	1
+T	str=431a3333
+o	453042ed	4298182a
+;
++	1
+T	str=431a199a
+x	7	28	440f7907
+o	4530bb10	42962cd4
+;
++	1
+T	str=431a0000
+o	453130f7	42936007
+;
++	1
+T	str=4319e666
+o	4531a4a0	4290933a
+;
++	1
+T	str=4319cccd
+o	4532160b	428dc66d
+;
++	1
+T	str=4319b333
+F
+o	45328539	428af9a0
+;
++	1
+T	str=4319999a
+x	4	19	440f98c9
+o	4532f22a	42882cd3
+;
++	1
+T	str=43198000
+x	5	29	440f9c80
+o	45335cdd	42856006
+;
++	1
+T	str=43196666
+o	4533c553	42829339
+;
++	1
+T	str=43194ccd
+x	1	10	440fa9fc
+o	45342b8b	427f8cd8
+;
++	1
+T	str=43193333
+x	6	25	440fad7f
+o	45348f86	4279f33e
+;
++	1
+T	str=4319199a
+x	2	22	440fb712
+o	4534f144	427459a4
+;
++	1
+T	str=43190000
+x	0	29	440fbee0
+o	453550c4	426ec00a
+;
++	1
+T	str=4318e666
+o	4535ae06	42692670
+;
++	1
+T	str=4318cccd
+o	4536090c	42638cd6
+;
++	1
+T	str=4318b333
+F
+o	453661d3	425df33c
+;
++	1
+T	str=4318999a
+x	7	29	440fd443
+o	4536b85d	425859a2
+;
++	1
+T	str=43188000
+o	45370caa	4252c008
+;
++	1
+T	str=43186666
+o	45375eba	424d266e
+;
++	1
+T	str=43184ccd
+x	4	20	440feb22
+o	4537aecd	42483066
+;
++	1
+T	str=43183333
+o	4537ffff	424afd33
+;
++	1
+T	str=4318199a
+o	45385250	424dca00
+;
++	1
+T	str=43180000
+o	4538a5bf	425096cd
+;
++	1
+T	str=4317e666
+x	6	26	44100171
+o	4538fa4e	4253639a
+;
++	1
+T	str=4317cccd
+x	1	11	441009fa
+o	45394ffb	42563067
+;
++	1
+T	str=4317b333
+F
+x	5	30	44101181
+o	4539a6c6	4258fd34
+;
++	1
+T	str=4317999a
+o	4539feb1	425bca01
+;
++	1
+T	str=43178000
+x	2	23	44101da0
+o	453a57ba	425e96ce
+;
++	1
+T	str=43176666
+o	453ab1e2	4261639b
+;
++	1
+T	str=43174ccd
+o	453b0d28	42643068
+;
++	1
+T	str=43173333
+o	453b698e	4266fd35
+;
++	1
+T	str=4317199a
+x	0	30	441034bc
+o	453bc712	4269ca02
+;
++	1
+T	str=43170000
+x	4	21	44103d81
+o	453c25b4	426c96cf
+;
++	1
+T	str=4316e666
+o	453c8576	426f639c
+;
++	1
+T	str=4316cccd
+x	7	30	4410473c
+o	453ce656	42723069
+;
++	1
+T	str=4316b333
+F
+o	453d4855	4274fd36
+;
++	1
+T	str=4316999a
+x	6	27	4410555b
+o	453dab72	4277ca03
+;
++	1
+T	str=43168000
+x	1	12	44105eaf
+o	453e0faf	427a96d0
+;
++	1
+T	str=43166666
+o	453e750a	427d639d
+;
++	1
+T	str=43164ccd
+o	453edb83	42801835
+;
++	1
+T	str=43163333
+o	453f431c	42817e9b
+;
++	1
+T	str=4316199a
+x	5	31	441074d6
+o	453fabd3	4282e501
+;
++	1
+T	str=43160000
+o	454015a9	42844b67
+;
++	1
+T	str=4315e666
+o	4540809e	4285b1cd
+;
++	1
+T	str=4315cccd
+x	2	24	4410871f
+o	4540ecb1	42871833
+;
++	1
+T	str=4315b333
+F
+x	4	22	44109197
+o	454159e3	42887e99
+;
++	1
+T	str=4315999a
+x	0	31	44109920
+o	4541c834	4289e4ff
+;
++	1
+T	str=43158000
+o	454237a3	428b4b65
+;
++	1
+T	str=43156666
+o	4542a832	428cb1cb
+;
++	1
+T	str=43154ccd
+x	6	28	4410a94b
+x	7	31	4410a9bb
+o	454319df	428e1831
+;
++	1
+T	str=43153333
+x	1	13	4410b1eb
+o	45438caa	428f7e97
+;
++	1
+T	str=4315199a
+o	45440095	4290e4fd
+;
++	1
+T	str=43150000
+o	4544759e	42924b63
+;
++	1
+T	str=4314e666
+o	4544ebc6	4293b1c9
+;
++	1
+T	str=4314cccd
+x	5	32	4410cb05
+o	4545630c	4295182f
+;
++	1
+T	str=4314b333
+F
+o	4545db71	42967e95
+;
++	1
+T	str=4314999a
+o	454654f5	4297e4fb
+;
++	1
+T	str=43148000
+o	4546cf98	42994b61
+;
++	1
+T	str=43146666
+x	2	25	4410e11f
+o	45474b07	429a4a5e
+;
++	1
+T	str=43144ccd
+o	4547c676	429a4a5e
+;
++	1
+T	str=43143333
+x	0	32	4410efc9
+o	454841e4	429a4a5e
+;
++	1
+T	str=4314199a
+x	4	23	4410f556
+o	4548bd53	429a4a5e
+;
++	1
+T	str=43140000
+x	7	32	4410ff6c
+o	454938c2	429a4a5e
+;
++	1
+T	str=4313e666
+x	1	14	44110537
+o	4549b430	429a4a5e
+;
++	1
+T	str=4313cccd
+x	6	29	44110733
+o	454a2f9f	429a4a5e
+;
++	1
+T	str=4313b333
+F
+o	454aab0e	429a4a5e
+;
++	1
+T	str=4313999a
+o	454b267c	429a4a5e
+;
++	1
+T	str=43138000
+x	5	33	44111e4a
+o	454ba1eb	429a4a5e
+;
++	1
+T	str=43136666
+o	454c1d5a	429a4a5e
+;
++	1
+T	str=43134ccd
+o	454c98c8	429a4a5e
+;
++	1
+T	str=43133333
+o	454d1437	429a4a5e
+;
++	1
+T	str=4313199a
+x	2	26	441135cf
+o	454d8fa6	429a4a5e
+;
++	1
+T	str=43130000
+o	454e0b15	429a4a5e
+;
++	1
+T	str=4312e666
+x	0	33	441142be
+o	454e8683	429a4a5e
+;
++	1
+T	str=4312cccd
+o	454f01f2	429a4a5e
+;
++	1
+T	str=4312b333
+F
+x	7	33	44115262
+o	454f7d61	429a4a5e
+;
++	1
+T	str=4312999a
+o	454ff8cf	429a4a5d
+;
++	1
+T	str=43128000
+x	4	24	44115c33
+o	4550743e	429a4a5d
+;
++	1
+T	str=43126666
+x	1	15	441163f3
+o	4550efad	429a4a5d
+;
++	1
+T	str=43124ccd
+o	45516b1b	429a4a5a
+;
++	1
+T	str=43123333
+x	5	34	44117190
+o	4551e68a	429a4a52
+;
++	1
+T	str=4312199a
+o	455261f9	429a4a44
+;
++	1
+T	str=43120000
+x	6	30	44117ec3
+o	4552dd67	429a4a25
+;
++	1
+T	str=4311e666
+o	455358d6	429a49e9
+;
++	1
+T	str=4311cccd
+x	2	27	44118a76
+o	4553d443	429a4971
+;
++	1
+T	str=4311b333
+F
+o	45544fb1	429a488a
+;
++	1
+T	str=4311999a
+x	0	34	441195b5
+o	4554cb1d	429a46dc
+;
++	1
+T	str=43118000
+o	45554686	429a43cb
+;
++	1
+T	str=43116666
+x	7	34	4411a558
+o	4555c1eb	429a3e5c
+;
++	1
+T	str=43114ccd
+o	45563d49	429a34f3
+;
++	1
+T	str=43113333
+o	4556b89a	429a2518
+;
++	1
+T	str=4311199a
+x	4	25	4411b483
+o	455733d6	429a0b14
+;
++	1
+T	str=43110000
+o	4557aef0	4299e181
+;
++	1
+T	str=4310e666
+x	5	35	4411c598
+o	455829d7	4299a0df
+;
++	1
+T	str=4310cccd
+o	4558a470	42993f1e
+;
++	1
+T	str=4310b333
+F
+o	45591e96	4298af74
+;
++	1
+T	str=4310999a
+o	45599818	4297e26a
+;
++	1
+T	str=43108000
+x	1	16	4411dbae
+x	2	28	4411df23
+o	455a10b7	4296c683
+;
++	1
+T	str=43106666
+x	6	31	4411e3d5
+o	455a8825	4295498c
+;
++	1
+T	str=43104ccd
+x	0	35	4411e96f
+o	455afe07	42935ab4
+;
++	1
+T	str=43103333
+o	455b71f8	4290ed21
+;
++	1
+T	str=4310199a
+o	455be3ac	428e2054
+;
++	1
+T	str=43100000
+x	7	35	4411f99d
+o	455c5322	428b5387
+;
++	1
+T	str=430fe666
+o	455cc05a	428886ba
+;
++	1
+T	str=430fcccd
+x	4	26	441206e5
+o	455d2b55	4285b9ed
+;
++	1
+T	str=430fb333
+F
+o	455d9413	4282ed20
+;
++	1
+T	str=430f999a
+o	455dfa93	42802053
+;
++	1
+T	str=430f8000
+o	455e5ed6	427aa70c
+;
++	1
+T	str=430f6666
+o	455ec0dc	42750d72
+;
++	1
+T	str=430f4ccd
+x	5	36	44122c26
+o	455f20a3	426f73d8
+;
++	1
+T	str=430f3333
+o	455f7e2e	4269da3e
+;
++	1
+T	str=430f199a
+o	455fd97b	426440a4
+;
++	1
+T	str=430f0000
+x	2	29	44123dfd
+x	6	32	44123b0f
+o	4560328b	425ea70a
+;
++	1
+T	str=430ee666
+x	1	17	4412405d
+o	4560895d	42590d70
+;
++	1
+T	str=430ecccd
+o	4560ddf2	425373d6
+;
++	1
+T	str=430eb333
+F
+x	0	36	44124f72
+o	45613049	424dda3c
+;
++	1
+T	str=430e999a
+x	4	27	4412593f
+o	45618063	424840a2
+;
++	1
+T	str=430e8000
+o	4561ce3f	4242a708
+;
++	1
+T	str=430e6666
+x	7	36	44126418
+o	456219f4	423d439c
+;
++	1
+T	str=430e4ccd
+o	456266c7	42401069
+;
++	1
+T	str=430e3333
+o	4562b4b9	4242dd36
+;
++	1
+T	str=430e199a
+o	456303ca	4245aa03
+;
++	1
+T	str=430e0000
+o	456353fa	424876d0
+;
++	1
+T	str=430de666
+o	4563a548	424b439d
+;
++	1
+T	str=430dcccd
+o	4563f7b5	424e106a
+;
++	1
+T	str=430db333
+F
+x	6	33	44128ef8
+o	45644b40	4250dd37
+;
++	1
+T	str=430d999a
+x	1	18	4412973c
+o	45649feb	4253aa04
+;
++	1
+T	str=430d8000
+o	4564f5b4	425676d1
+;
++	1
+T	str=430d6666
+o	45654c9c	4259439e
+;
++	1
+T	str=430d4ccd
+x	4	28	4412ab9d
+x	5	37	4412a6c3
+o	4565a4a2	425c106b
+;
++	1
+T	str=430d3333
+o	4565fdc8	425edd38
+;
++	1
+T	str=430d199a
+x	2	30	4412b73e
+o	4566580c	4261aa05
+;
++	1
+T	str=430d0000
+o	4566b36e	426476d2
+;
++	1
+T	str=430ce666
+o	45670ff0	4267439f
+;
++	1
+T	str=430ccccd
+x	0	37	4412c9af
+o	45676d90	426a106c
+;
++	1
+T	str=430cb333
+F
+o	4567cc4f	426cdd39
+;
++	1
+T	str=430c999a
+o	45682c2d	426faa06
+;
++	1
+T	str=430c8000
+x	7	37	4412de29
+o	45688d29	427276d3
+;
++	1
+T	str=430c6666
+x	6	34	4412e2e2
+o	4568ef44	427543a0
+;
++	1
+T	str=430c4ccd
+x	1	19	4412ea77
+o	4569527e	4278106d
+;
++	1
+T	str=430c3333
+o	4569b6d6	427add3a
+;
++	1
+T	str=430c199a
+o	456a1c4d	427daa07
+;
++	1
+T	str=430c0000
+o	456a82e3	42803b6a
+;
++	1
+T	str=430be666
+o	456aea98	4281a1d0
+;
++	1
+T	str=430bcccd
+x	4	29	44130760
+x	5	38	44130aea
+o	456b536b	42830836
+;
++	1
+T	str=430bb333
+F
+o	456bbd5d	42846e9c
+;
++	1
+T	str=430b999a
+o	456c286e	4285d502
+;
++	1
+T	str=430b8000
+x	2	31	44131d54
+o	456c949e	42873b68
+;
++	1
+T	str=430b6666
+o	456d01ec	4288a1ce
+;
++	1
+T	str=430b4ccd
+o	456d7059	428a0834
+;
++	1
+T	str=430b3333
+x	0	38	44132db3
+o	456ddfe5	428b6e9a
+;
++	1
+T	str=430b199a
+x	6	35	44133793
+o	456e508f	428cd500
+;
++	1
+T	str=430b0000
+x	1	20	44133db2
+o	456ec258	428e3b66
+;
++	1
+T	str=430ae666
+x	7	38	44134183
+o	456f3540	428fa1cc
+;
++	1
+T	str=430acccd
+o	456fa947	42910832
+;
++	1
+T	str=430ab333
+F
+o	45701e6c	42926e98
+;
++	1
+T	str=430a999a
+o	457094b0	4293d4fe
+;
++	1
+T	str=430a8000
+o	45710c13	42953b64
+;
++	1
+T	str=430a6666
+x	5	39	44136184
+o	45718494	4296a1ca
+;
++	1
+T	str=430a4ccd
+o	4571fe34	42980830
+;
++	1
+T	str=430a3333
+o	457278f3	42996e96
+;
++	1
+T	str=430a199a
+x	2	32	4413753c
+o	4572f462	429a4a5d
+;
++	1
+T	str=430a0000
+x	4	30	44137b31
+o	45736fd0	429a4a5d
+;
++	1
+T	str=4309e666
+x	0	39	44138428
+o	4573eb3f	429a4a5d
+;
++	1
+T	str=4309cccd
+o	457466ae	429a4a5c
+;
++	1
+T	str=4309b333
+F
+x	1	21	441390f4
+o	4574e21c	429a4a59
+;
++	1
+T	str=4309999a
+x	7	39	44139773
+o	45755d8b	429a4a53
+;
++	1
+T	str=43098000
+x	6	36	44139f3e
+o	4575d8fa	429a4a47
+;
++	1
+T	str=43096666
+o	45765468	429a4a30
+;
++	1
+T	str=43094ccd
+o	4576cfd7	429a4a08
+;
++	1
+T	str=43093333
+o	45774b45	429a49be
+;
++	1
+T	str=4309199a
+x	5	40	4413b4cb
+o	4577c6b3	429a493b
+;
++	1
+T	str=43090000
+o	45784220	429a4857
+;
++	1
+T	str=4308e666
+o	4578bd8c	429a46d2
+;
++	1
+T	str=4308cccd
+x	2	33	4413c9e3
+o	457938f5	429a4447
+;
++	1
+T	str=4308b333
+F
+o	4579b45c	429a401c
+;
++	1
+T	str=4308999a
+x	0	40	4413d720
+o	457a2fbd	429a3968
+;
++	1
+T	str=43088000
+x	4	31	4413de26
+o	457aab16	429a2ed7
+;
++	1
+T	str=43086666
+x	1	22	4413e5f0
+o	457b2661	429a1e88
+;
++	1
+T	str=43084ccd
+x	7	40	4413e96c
+o	457ba199	429a05da
+;
++	1
+T	str=43083333
+o	457c1cb4	4299e147
+;
++	1
+T	str=4308199a
+o	457c97a4	4299ac31
+;
++	1
+T	str=43080000
+o	457d1258	429960c7
+;
++	1
+T	str=4307e666
+o	457d8cb8	4298f7f3
+;
++	1
+T	str=4307cccd
+x	5	41	44140948
+o	457e06a6	42986972
+;
++	1
+T	str=4307b333
+F
+o	457e7ffc	4297ac1b
+;
++	1
+T	str=4307999a
+o	457ef88e	4296b662
+;
++	1
+T	str=43078000
+x	2	34	44141e8a
+x	6	37	44141ad8
+o	457f7027	42957f17
+;
++	1
+T	str=43076666
+o	457fe68c	4293fe63
+;
++	1
+T	str=43074ccd
+x	0	41	44142b4c
+o	45802dbf	42922ee5
+;
++	1
+T	str=43073333
+o	4580675f	42900ec6
+;
++	1
+T	str=4307199a
+x	4	32	441433ec
+o	4580a005	428da086
+;
++	1
+T	str=43070000
+x	7	41	44143e71
+o	4580d797	428aeb9b
+;
++	1
+T	str=4306e666
+o	45810e09	42881ece
+;
++	1
+T	str=4306cccd
+x	1	23	44144ac5
+o	4581435d	42855201
+;
++	1
+T	str=4306b333
+F
+o	45817793	42828534
+;
++	1
+T	str=4306999a
+o	4581aaa9	427f70ce
+;
++	1
+T	str=43068000
+o	4581dca1	4279d734
+;
++	1
+T	str=43066666
+o	45820d7a	42743d9a
+;
++	1
+T	str=43064ccd
+o	45823d35	426ea400
+;
++	1
+T	str=43063333
+x	5	42	44147067
+o	45826bd0	42690a66
+;
++	1
+T	str=4306199a
+x	2	35	441473f8
+o	4582994d	426370cc
+;
++	1
+T	str=43060000
+x	6	38	44147f6f
+o	4582c5b8	425e1436
+;
++	1
+T	str=4305e666
+x	4	33	44148645
+o	4582f195	425b5343
+;
++	1
+T	str=4305cccd
+o	45831d0f	425962db
+;
++	1
+T	str=4305b333
+F
+x	0	42	441491f8
+o	45834851	42584841
+;
++	1
+T	str=4305999a
+o	45837385	425805b9
+;
++	1
+T	str=43058000
+o	45839ed8	42589acc
+;
++	1
+T	str=43056666
+o	4583ca72	425a0481
+;
++	1
+T	str=43054ccd
+x	7	42	4414a93f
+o	4583f67e	425c3d27
+;
++	1
+T	str=43053333
+x	1	24	4414b2a4
+o	4584231a	425f09f4
+;
++	1
+T	str=4305199a
+o	45845045	4261d6c1
+;
++	1
+T	str=43050000
+o	45847dff	4264a38e
+;
++	1
+T	str=4304e666
+o	4584ac49	4267705b
+;
++	1
+T	str=4304cccd
+o	4584db22	426a3d28
+;
++	1
+T	str=4304b333
+F
+o	45850a8a	426d09f5
+;
++	1
+T	str=4304999a
+x	4	34	4414d89f
+x	6	39	4414d669
+o	45853a82	426fd6c2
+;
++	1
+T	str=43048000
+x	2	36	4414dce2
+x	5	43	4414de0a
+o	45856b09	4272a38f
+;
++	1
+T	str=43046666
+o	45859c20	4275705c
+;
++	1
+T	str=43044ccd
+o	4585cdc5	42783d29
+;
++	1
+T	str=43043333
+o	4585fffb	427b09f6
+;
++	1
+T	str=4304199a
+o	458632bf	427dd6c3
+;
++	1
+T	str=43040000
+x	0	43	4414ff3e
+o	45866613	428051c8
+;
++	1
+T	str=4303e666
+o	458699f6	4281b82e
+;
++	1
+T	str=4303cccd
+x	1	25	44150b95
+o	4586ce69	42831e94
+;
++	1
+T	str=4303b333
+F
+o	4587036b	428484fa
+;
++	1
+T	str=4303999a
+x	7	43	4415155e
+o	458738fc	4285eb60
+;
++	1
+T	str=43038000
+o	45876f1d	428751c6
+;
++	1
+T	str=43036666
+o	4587a5cd	4288b82c
+;
++	1
+T	str=43034ccd
+x	4	35	44152bb9
+x	6	40	44152a54
+o	4587dd0d	428a1e92
+;
++	1
+T	str=43033333
+o	458814db	428b84f8
+;
++	1
+T	str=4303199a
+o	45884d39	428ceb5e
+;
++	1
+T	str=43030000
+x	5	44	44153a66
+o	45888627	428e51c4
+;
++	1
+T	str=4302e666
+o	4588bfa4	428fb82a
+;
++	1
+T	str=4302cccd
+o	4588f9b0	42911e90
+;
++	1
+T	str=4302b333
+F
+o	4589344c	429284f6
+;
++	1
+T	str=4302999a
+x	2	37	44155998
+o	45896f77	4293eb5c
+;
++	1
+T	str=43028000
+x	0	44	44155b5f
+x	1	26	44155eda
+o	4589ab31	429551c2
+;
++	1
+T	str=43026666
+o	4589e77b	4296b828
+;
++	1
+T	str=43024ccd
+o	458a2454	42981e8e
+;
++	1
+T	str=43023333
+x	7	44	441570cc
+o	458a61bc	429984f4
+;
++	1
+T	str=4302199a
+o	458a9f72	429a46e9
+;
++	1
+T	str=43020000
+x	6	41	44157f77
+o	458add28	429a4864
+;
++	1
+T	str=4301e666
+o	458b1adf	429a4942
+;
++	1
+T	str=4301cccd
+o	458b5896	429a49c3
+;
++	1
+T	str=4301b333
+F
+x	4	36	441590c0
+x	5	45	44158e0c
+o	458b964e	429a4a0b
+;
++	1
+T	str=4301999a
+o	458bd405	429a4a32
+;
++	1
+T	str=43018000
+o	458c11bc	429a4a47
+;
++	1
+T	str=43016666
+o	458c4f74	429a4a53
+;
++	1
+T	str=43014ccd
+o	458c8d2b	429a4a59
+;
++	1
+T	str=43013333
+x	0	45	4415aec1
+x	1	27	4415b215
+o	458ccae2	429a4a5c
+;
++	1
+T	str=4301199a
+o	458d089a	429a4a5d
+;
++	1
+T	str=43010000
+x	2	38	4415beb1
+o	458d4651	429a4a5d
+;
++	1
+T	str=4300e666
+x	7	45	4415c354
+o	458d8408	429a4a5d
+;
++	1
+T	str=4300cccd
+o	458dc1c0	429a4a5e
+;
++	1
+T	str=4300b333
+F
+o	458dff77	429a4a5e
+;
++	1
+T	str=4300999a
+o	458e3d2e	429a4a5e
+;
++	1
+T	str=43008000
+o	458e7ae6	429a4a5e
+;
++	1
+T	str=43006666
+p	4	l=8
+x	5	0	4415e151
+o	458eb89d	429a4a5e
+;
++	1
+T	str=43004ccd
+x	6	42	4415e782
+o	458ef654	429a4a5e
+;
++	1
+T	str=43003333
+o	458f340c	429a4a5e
+;
++	1
+T	str=4300199a
+o	458f71c3	429a4a5e
+;
++	1
+T	str=43000000
+o	458faf7a	429a4a5e
+;
++	1
+T	cl=9	lc=8	str=42ffcccd
+p	7	l=8
+PL	4286999a	1
+x	0	0	441601b7
+x	1	28	44160556
+o	40b4c71f	429a4a5e
+;
++	1
+T	str=42ff999a
+x	4	37	441609d3
+o	4155c630	429a3b49
+;
++	1
+T	str=42ff6666
+F
+d	0	la=8	pa=4286e666
+d	5	la=8	pa=4286e666
+o	41a89468	429a3b49
+;
++	1
+T	str=42ff3333
+p	6	l=8
+x	2	39	4416161d
+x	7	0	4416154c
+o	41e645b9	429a3b49
+;
++	1
+T	str=42ff0000
+o	4211fb85	429a3b49
+;
++	1
+T	str=42fecccd
+o	4230d42d	429a3b49
+;
++	1
+T	str=42fe999a
+o	424facd5	429a3b49
+;
++	1
+T	str=42fe6666
+o	426e857d	429a3b49
+;
++	1
+T	str=42fe3333
+x	5	1	44163443
+o	4286af13	429a3b49
+;
++	1
+T	str=42fe0000
+o	42961b67	429a3b49
+;
++	1
+T	str=42fdcccd
+o	42a587bb	429a3b49
+;
++	1
+T	str=42fd999a
+o	42b4f40f	429a3b49
+;
++	1
+T	str=42fd6666
+F
+d	7	la=8	pa=42864ccd
+o	42c46063	429a3b49
+;
++	1
+T	str=42fd3333
+x	0	1	441654b4
+x	6	43	441655e3
+o	42d3ccb7	429a3b49
+;
++	1
+T	str=42fd0000
+o	42e3390b	429a3b48
+;
++	1
+T	str=42fccccd
+x	1	29	44166247
+o	42f2a55f	429a3b48
+;
++	1
+T	str=42fc999a
+x	2	40	44166ac6
+x	7	1	441667a0
+o	430108da	429a3b47
+;
++	1
+T	str=42fc6666
+x	4	38	44166d47
+o	4308bf03	429a3b42
+;
++	1
+T	str=42fc3333
+o	4310752c	429a3b34
+;
++	1
+T	str=42fc0000
+o	43182b54	429a3b16
+;
++	1
+T	str=42fbcccd
+o	431fe178	429a3ad1
+;
++	1
+T	str=42fb999a
+x	5	2	44168732
+o	43279794	429a3a37
+;
++	1
+T	str=42fb6666
+F
+E	battle	André de Jong	Niek Lindeman	4		3e976000	432f4da0	2	3e999900	1
+F
+o	432f4da0	429a38ea
+;
++	1
+T	str=42fb3333
+o	43370389	429a3631
+;
++	1
+T	str=42fb0000
+o	433eb92b	429a30b2
+;
++	1
+T	str=42facccd
+o	43466e45	429a25fd
+;
++	1
+T	str=42fa999a
+x	0	2	4416a7b4
+o	434e225c	429a11da
+;
++	1
+T	str=42fa6666
+x	6	44	4416b2b0
+o	4355d4a0	4299ed50
+;
++	1
+T	str=42fa3333
+o	435d83b2	4299ad66
+;
++	1
+T	str=42fa0000
+x	7	2	4416b9fd
+o	43652d61	429941ad
+;
++	1
+T	str=42f9cccd
+x	2	41	4416c0a9
+x	4	39	4416c350
+o	436cce54	429892f0
+;
++	1
+T	str=42f9999a
+o	437461a7	42978283
+;
++	1
+T	str=42f96666
+F
+o	437be09b	4295eb0e
+;
++	1
+T	str=42f93333
+x	1	30	4416d77f
+o	4381a131	4293a38f
+;
++	1
+T	str=42f90000
+x	5	3	4416ded3
+o	43854029	4290d6c2
+;
++	1
+T	str=42f8cccd
+o	4388cd36	428e09f5
+;
++	1
+T	str=42f8999a
+o	438c4857	428b3d28
+;
++	1
+T	str=42f86666
+o	438fb18c	4288705b
+;
++	1
+T	str=42f83333
+o	439308d6	4285a38e
+;
++	1
+T	str=42f80000
+x	0	3	4416ff67
+o	43964e34	4282d6c1
+;
++	1
+T	str=42f7cccd
+o	439981a7	428009f4
+;
++	1
+T	str=42f7999a
+x	6	45	441706e6
+o	439ca32f	427a7a4e
+;
++	1
+T	str=42f76666
+F
+x	7	3	441710f8
+o	439fb2cb	4274e0b4
+;
++	1
+T	str=42f73333
+x	4	40	441715ab
+o	43a2b07b	426f471a
+;
++	1
+T	str=42f70000
+o	43a59c40	4269ad80
+;
++	1
+T	str=42f6cccd
+o	43a87619	426413e6
+;
++	1
+T	str=42f6999a
+x	2	42	441729bd
+o	43ab3e07	425e7a4c
+;
++	1
+T	str=42f66666
+o	43adf409	4258e0b2
+;
++	1
+T	str=42f63333
+o	43b09820	42534718
+;
++	1
+T	str=42f60000
+x	1	31	44173b0b
+o	43b32a4b	424dad7e
+;
++	1
+T	str=42f5cccd
+o	43b5aa8b	424813e4
+;
++	1
+T	str=42f5999a
+o	43b818df	42427a4a
+;
++	1
+T	str=42f56666
+F
+o	43ba7547	423ce0b0
+;
++	1
+T	str=42f53333
+x	5	4	44175987
+o	43bcbfc4	42374716
+;
++	1
+T	str=42f50000
+p	5	l=8
+x	6	0	44175ad1
+o	43bef856	4231ad7c
+;
++	1
+T	str=42f4cccd
+o	43c11efc	422c13e2
+;
++	1
+T	str=42f4999a
+x	4	41	44176938
+o	43c34e98	422ee0af
+;
++	1
+T	str=42f46666
+o	43c58729	4231ad7c
+;
++	1
+T	str=42f43333
+o	43c7c8b1	42347a49
+;
++	1
+T	str=42f40000
+x	0	4	44177a34
+o	43ca132e	42374716
+;
++	1
+T	str=42f3cccd
+o	43cc66a0	423a13e3
+;
++	1
+T	str=42f3999a
+x	7	4	44178a3e
+o	43cec309	423ce0b0
+;
++	1
+T	str=42f36666
+F
+x	1	32	44179152
+d	6	la=8	pa=42883333
+o	43d12867	423fad7d
+;
++	1
+T	str=42f33333
+x	2	43	441798fc
+o	43d396bc	42427a4a
+;
++	1
+T	str=42f30000
+o	43d60e05	42454717
+;
++	1
+T	str=42f2cccd
+o	43d88e45	424813e4
+;
++	1
+T	str=42f2999a
+o	43db177a	424ae0b1
+;
++	1
+T	str=42f26666
+x	6	1	4417aedf
+o	43dda9a6	424dad7e
+;
++	1
+T	str=42f23333
+o	43e044c7	42507a4b
+;
++	1
+T	str=42f20000
+o	43e2e8dd	42534718
+;
++	1
+T	str=42f1cccd
+o	43e595ea	425613e5
+;
++	1
+T	str=42f1999a
+o	43e84bec	4258e0b2
+;
++	1
+T	str=42f16666
+F
+x	4	42	4417cf02
+o	43eb0ae4	425bad7f
+;
++	1
+T	str=42f13333
+x	5	5	4417d450
+o	43edd2d2	425e7a4c
+;
++	1
+T	str=42f10000
+o	43f0a3b5	42614719
+;
++	1
+T	str=42f0cccd
+x	1	33	4417e48d
+o	43f37d8f	426413e6
+;
++	1
+T	str=42f0999a
+o	43f6605e	4266e0b3
+;
++	1
+T	str=42f06666
+o	43f94c22	4269ad80
+;
++	1
+T	str=42f03333
+x	0	5	4417f4b9
+x	2	44	4417f64a
+o	43fc40dd	426c7a4d
+;
++	1
+T	str=42f00000
+o	43ff3e8d	426f471a
+;
++	1
+T	str=42efcccd
+x	6	2	441802f1
+x	7	5	441804dc
+o	4401229a	427213e7
+;
++	1
+T	str=42ef999a
+o	4402aa68	4274e0b4
+;
++	1
+T	str=42ef6666
+F
+o	440436b0	4277ad81
+;
++	1
+T	str=42ef3333
+o	4405c774	427a7a4e
+;
++	1
+T	str=42ef0000
+o	44075cb3	427d471b
+;
++	1
+T	str=42eecccd
+o	4408f66c	428009f4
+;
++	1
+T	str=42ee999a
+o	440a94a0	4281705a
+;
++	1
+T	str=42ee6666
+o	440c3750	4282d6c0
+;
++	1
+T	str=42ee3333
+x	1	34	441837c9
+x	5	6	441837e1
+o	440dde7a	42843d26
+;
++	1
+T	str=42ee0000
+x	4	43	44183b8f
+o	440f8a1f	4285a38c
+;
++	1
+T	str=42edcccd
+o	44113a3e	428709f2
+;
++	1
+T	str=42ed999a
+x	2	45	44184b2c
+o	4412eed9	42887058
+;
++	1
+T	str=42ed6666
+F
+o	4414a7ef	4289d6be
+;
++	1
+T	str=42ed3333
+x	0	6	44185825
+o	4416657f	428b3d24
+;
++	1
+T	str=42ed0000
+x	6	3	44185be3
+o	4418278b	428ca38a
+;
++	1
+T	str=42eccccd
+o	4419ee11	428e09f0
+;
++	1
+T	str=42ec999a
+x	7	6	44186854
+o	441bb912	428f7056
+;
++	1
+T	str=42ec6666
+o	441d888e	4290d6bc
+;
++	1
+T	str=42ec3333
+o	441f5c85	42923d22
+;
++	1
+T	str=42ec0000
+o	442134f6	4293a388
+;
++	1
+T	str=42ebcccd
+o	442311e3	429509ee
+;
++	1
+T	str=42eb999a
+x	1	35	44188bc8
+o	4424f34a	42967054
+;
++	1
+T	str=42eb6666
+F
+x	5	7	44188e18
+o	4426d92d	4297d6ba
+;
++	1
+T	str=42eb3333
+x	4	44	44189741
+o	4428c38a	42993d20
+;
++	1
+T	str=42eb0000
+p	1	l=8
+x	2	0	44189fd3
+o	442ab113	429a3ad5
+;
++	1
+T	str=42eacccd
+o	442c9e9a	429a3a61
+;
++	1
+T	str=42ea999a
+o	442e8c1f	429a3983
+;
++	1
+T	str=42ea6666
+x	0	7	4418ae4e
+o	4430799f	429a37e4
+;
++	1
+T	str=42ea3333
+o	44326715	429a34f5
+;
++	1
+T	str=42ea0000
+x	7	7	4418be85
+o	4434547b	429a2fc5
+;
++	1
+T	str=42e9cccd
+o	443641c4	429a26d5
+;
++	1
+T	str=42e9999a
+o	44382edd	429a17d5
+;
++	1
+T	str=42e96666
+F
+d	2	la=8	pa=4289199a
+o	443a1ba8	4299ff52
+;
++	1
+T	str=42e93333
+o	443c07f5	4299d853
+;
++	1
+T	str=42e90000
+x	6	4	4418da65
+o	443df382	42999bee
+;
++	1
+T	str=42e8cccd
+x	5	8	4418e1b0
+o	443fddec	429940fd
+;
++	1
+T	str=42e8999a
+x	4	45	4418ea1b
+o	4441c6ab	4298bbdc
+;
++	1
+T	str=42e86666
+x	1	36	4418f247
+o	4443ad0d	4297fe98
+;
++	1
+T	str=42e83333
+x	2	1	4418f483
+o	4445902b	4296f97f
+;
++	1
+T	str=42e80000
+o	44476eed	42959c5a
+;
++	1
+T	str=42e7cccd
+x	0	8	441901f6
+o	44494807	4293d83f
+;
++	1
+T	str=42e7999a
+o	444b1a0d	4291a1ea
+;
++	1
+T	str=42e76666
+F
+x	7	8	441912b0
+o	444ce381	428ef43d
+;
++	1
+T	str=42e73333
+o	444ea3ff	428c2770
+;
++	1
+T	str=42e70000
+o	44505b88	42895aa3
+;
++	1
+T	str=42e6cccd
+o	44520a1a	42868dd6
+;
++	1
+T	str=42e6999a
+o	4453afb7	4283c109
+;
++	1
+T	str=42e66666
+o	44554c5e	4280f43c
+;
++	1
+T	str=42e63333
+o	4456e010	427c4ede
+;
++	1
+T	str=42e60000
+p	3	l=9
+x	4	0	44193c74
+o	44586acb	4276b544
+;
++	1
+T	str=42e5cccd
+x	5	9	44194659
+o	4459ec91	42711baa
+;
++	1
+T	str=42e5999a
+x	2	2	44194935
+o	445b6561	426b8210
+;
++	1
+T	str=42e56666
+F
+d	4	pa=42853333	ll=9
+E	lap	9
+F
+d	4	la=9
+o	445cd53c	4265e876
+;
++	1
+T	str=42e53333
+x	6	5	441958e8
+o	445e3c20	42604edc
+;
++	1
+T	str=42e50000
+o	445f9a0f	425ab542
+;
++	1
+T	str=42e4cccd
+o	4460ef08	42551ba8
+;
++	1
+T	str=42e4999a
+x	0	9	441966ba
+o	44623b0b	424f820e
+;
++	1
+T	str=42e46666
+x	1	37	44196cd4
+o	44637e19	4249e874
+;
++	1
+T	str=42e43333
+o	4464c25e	424aab52
+;
++	1
+T	str=42e40000
+x	7	9	44197bf3
+o	44660af6	424d5eaa
+;
++	1
+T	str=42e3cccd
+o	44675808	42502b77
+;
++	1
+T	str=42e3999a
+o	4468a995	4252f844
+;
++	1
+T	str=42e36666
+F
+x	4	1	44198eaf
+o	4469ff9d	4255c511
+;
++	1
+T	str=42e33333
+o	446b5a20	425891de
+;
++	1
+T	str=42e30000
+o	446cb91e	425b5eab
+;
++	1
+T	str=42e2cccd
+x	2	3	4419a2d9
+o	446e1c97	425e2b78
+;
++	1
+T	str=42e2999a
+o	446f848b	4260f845
+;
++	1
+T	str=42e26666
+o	4470f0f9	4263c512
+;
++	1
+T	str=42e23333
+o	447261e3	426691df
+;
++	1
+T	str=42e20000
+x	5	10	4419b9c1
+x	6	6	4419be66
+o	4473d747	42695eac
+;
++	1
+T	str=42e1cccd
+o	44755126	426c2b79
+;
++	1
+T	str=42e1999a
+o	4476cf80	426ef846
+;
++	1
+T	str=42e16666
+F
+x	1	38	4419d0f1
+o	44785255	4271c513
+;
++	1
+T	str=42e13333
+o	4479d9a5	427491e0
+;
++	1
+T	str=42e10000
+x	0	10	4419da39
+o	447b656f	42775ead
+;
++	1
+T	str=42e0cccd
+x	4	2	4419e0ea
+o	447cf5b5	427a2b7a
+;
++	1
+T	str=42e0999a
+o	447e8a75	427cf847
+;
++	1
+T	str=42e06666
+x	7	10	4419eef1
+o	448011d8	427fc514
+;
++	1
+T	str=42e03333
+o	4480e0b4	428148f0
+;
++	1
+T	str=42e00000
+o	4481b1cc	4282af56
+;
++	1
+T	str=42dfcccd
+o	44828522	428415bc
+;
++	1
+T	str=42df999a
+o	44835ab5	42857c22
+;
++	1
+T	str=42df6666
+F
+o	44843286	4286e288
+;
++	1
+T	str=42df3333
+x	5	11	441a1983
+x	6	7	441a15dc
+o	44850c95	428848ee
+;
++	1
+T	str=42df0000
+o	4485e8e0	4289af54
+;
++	1
+T	str=42decccd
+x	2	4	441a22fd
+o	4486c769	428b15ba
+;
++	1
+T	str=42de999a
+x	1	39	441a2784
+o	4487a830	428c7c20
+;
++	1
+T	str=42de6666
+o	44888b34	428de286
+;
++	1
+T	str=42de3333
+x	4	3	441a37c1
+o	44897076	428f48ec
+;
++	1
+T	str=42de0000
+x	0	11	441a3a08
+o	448a57f4	4290af52
+;
++	1
+T	str=42ddcccd
+o	448b41b1	429215b8
+;
++	1
+T	str=42dd999a
+o	448c2dab	42937c1e
+;
++	1
+T	str=42dd6666
+F
+x	7	11	441a4e58
+o	448d1be2	4294e284
+;
++	1
+T	str=42dd3333
+o	448e0c57	429648ea
+;
++	1
+T	str=42dd0000
+o	448eff09	4297af50
+;
++	1
+T	str=42dccccd
+o	448ff3f8	429915b6
+;
++	1
+T	str=42dc999a
+x	6	8	441a6a9a
+o	4490eabd	429a3b41
+;
++	1
+T	str=42dc6666
+x	5	12	441a6dfa
+o	4491e183	429a3b46
+;
++	1
+T	str=42dc3333
+o	4492d848	429a3b48
+;
++	1
+T	str=42dc0000
+x	1	40	441a7ac2
+o	4493cf0d	429a3b48
+;
++	1
+T	str=42dbcccd
+o	4494c5d2	429a3b49
+;
++	1
+T	str=42db999a
+o	4495bc98	429a3b49
+;
++	1
+T	str=42db6666
+F
+x	0	12	441a8e8c
+o	4496b35d	429a3b49
+;
++	1
+T	str=42db3333
+o	4497aa22	429a3b49
+;
++	1
+T	str=42db0000
+o	4498a0e7	429a3b49
+;
++	1
+T	str=42dacccd
+x	2	5	441aa205
+x	7	12	441aa26b
+o	449997ad	429a3b49
+;
++	1
+T	str=42da999a
+o	449a8e72	429a3b49
+;
++	1
+T	str=42da6666
+x	4	4	441ab09e
+o	449b8537	429a3b49
+;
++	1
+T	str=42da3333
+o	449c7bfc	429a3b49
+;
++	1
+T	str=42da0000
+o	449d72c2	429a3b49
+;
++	1
+T	str=42d9cccd
+x	5	13	441ac0e7
+o	449e6987	429a3b49
+;
++	1
+T	str=42d9999a
+o	449f604c	429a3b49
+;
++	1
+T	str=42d96666
+F
+x	1	41	441acf35
+x	6	9	441ad122
+o	44a05711	429a3b49
+;
++	1
+T	str=42d93333
+o	44a14dd7	429a3b49
+;
++	1
+T	str=42d90000
+o	44a2449c	429a3b49
+;
++	1
+T	str=42d8cccd
+x	0	13	441ae18a
+o	44a33b61	429a3b48
+;
++	1
+T	str=42d8999a
+o	44a43226	429a3b48
+;
++	1
+T	str=42d86666
+o	44a528ec	429a3b45
+;
++	1
+T	str=42d83333
+x	7	13	441af4c5
+o	44a61fb1	429a3b3a
+;
++	1
+T	str=42d80000
+o	44a71676	429a3b1a
+;
++	1
+T	str=42d7cccd
+o	44a80d3a	429a3ac7
+;
++	1
+T	str=42d7999a
+x	2	6	441b07c8
+o	44a903fd	429a39ef
+;
++	1
+T	str=42d76666
+F
+o	44a9fabd	429a37d6
+;
++	1
+T	str=42d73333
+x	5	14	441b13e5
+o	44aaf175	429a32e5
+;
++	1
+T	str=42d70000
+o	44abe81b	429a27d4
+;
++	1
+T	str=42d6cccd
+o	44acde9b	429a104a
+;
++	1
+T	str=42d6999a
+x	4	5	441b2aca
+o	44add4d0	4299e0b6
+;
++	1
+T	str=42d66666
+o	44aeca72	4299857f
+;
++	1
+T	str=42d63333
+x	0	14	441b349a
+x	1	42	441b3647
+o	44afbf0b	4298dfc7
+;
++	1
+T	str=42d60000
+o	44b0b1dd	4297c320
+;
++	1
+T	str=42d5cccd
+x	6	10	441b45fe
+o	44b1a1cd	4295f605
+;
++	1
+T	str=42d5999a
+x	7	14	441b4730
+o	44b28d5a	429337f1
+;
++	1
+T	str=42d56666
+F
+o	44b3746c	42906b24
+;
++	1
+T	str=42d53333
+o	44b45703	428d9e57
+;
++	1
+T	str=42d50000
+x	2	7	441b5f88
+o	44b5351f	428ad18a
+;
++	1
+T	str=42d4cccd
+o	44b60ec0	428804bd
+;
++	1
+T	str=42d4999a
+o	44b6e3e6	428537f0
+;
++	1
+T	str=42d46666
+x	5	15	441b723f
+o	44b7b492	42826b23
+;
++	1
+T	str=42d43333
+o	44b880c2	427f3cac
+;
++	1
+T	str=42d40000
+o	44b94878	4279a312
+;
++	1
+T	str=42d3cccd
+o	44ba0bb3	42740978
+;
++	1
+T	str=42d3999a
+o	44baca73	426e6fde
+;
++	1
+T	str=42d36666
+F
+x	0	15	441b930a
+x	4	6	441b8e07
+o	44bb84b8	4268d644
+;
++	1
+T	str=42d33333
+o	44bc3a82	42633caa
+;
++	1
+T	str=42d30000
+o	44bcebd1	425da310
+;
++	1
+T	str=42d2cccd
+x	1	43	441ba3de
+o	44bd98a5	42580976
+;
++	1
+T	str=42d2999a
+x	6	11	441ba687
+x	7	15	441ba696
+o	44be40ff	42526fdc
+;
++	1
+T	str=42d26666
+o	44bee4dd	424cd642
+;
++	1
+T	str=42d23333
+x	2	8	441bb4e7
+o	44bf8441	42473ca8
+;
++	1
+T	str=42d20000
+o	44c02139	424435cd
+;
++	1
+T	str=42d1cccd
+o	44c0c06e	4247029a
+;
++	1
+T	str=42d1999a
+o	44c161e1	4249cf67
+;
++	1
+T	str=42d16666
+F
+o	44c20591	424c9c34
+;
++	1
+T	str=42d13333
+o	44c2ab7f	424f6901
+;
++	1
+T	str=42d10000
+o	44c353aa	425235ce
+;
++	1
+T	str=42d0cccd
+x	4	7	441be3ed
+o	44c3fe12	4255029b
+;
++	1
+T	str=42d0999a
+x	5	16	441be9d3
+o	44c4aab8	4257cf68
+;
++	1
+T	str=42d06666
+o	44c5599c	425a9c35
+;
++	1
+T	str=42d03333
+o	44c60abc	425d6902
+;
++	1
+T	str=42d00000
+x	6	12	441bfbd6
+o	44c6be1b	426035cf
+;
++	1
+T	str=42cfcccd
+x	1	44	441c0034
+o	44c773b6	4263029c
+;
++	1
+T	str=42cf999a
+x	0	16	441c0b49
+o	44c82b8f	4265cf69
+;
++	1
+T	str=42cf6666
+F
+o	44c8e5a6	42689c36
+;
++	1
+T	str=42cf3333
+o	44c9a1fa	426b6903
+;
++	1
+T	str=42cf0000
+x	2	9	441c1c71
+x	7	16	441c1fab
+o	44ca608b	426e35d0
+;
++	1
+T	str=42cecccd
+o	44cb215a	4271029d
+;
++	1
+T	str=42ce999a
+o	44cbe467	4273cf6a
+;
++	1
+T	str=42ce6666
+o	44cca9b0	42769c37
+;
++	1
+T	str=42ce3333
+x	4	8	441c36d0
+o	44cd7138	42796904
+;
++	1
+T	str=42ce0000
+o	44ce3afc	427c35d1
+;
++	1
+T	str=42cdcccd
+o	44cf06fe	427f029e
+;
++	1
+T	str=42cd999a
+o	44cfd53e	4280e7b5
+;
++	1
+T	str=42cd6666
+F
+x	5	17	441c4e9b
+x	6	13	441c4fe6
+o	44d0a5bb	42824e1b
+;
++	1
+T	str=42cd3333
+x	1	45	441c53d0
+o	44d17875	4283b481
+;
++	1
+T	str=42cd0000
+o	44d24d6d	42851ae7
+;
++	1
+T	str=42cccccd
+o	44d324a2	4286814d
+;
++	1
+T	str=42cc999a
+o	44d3fe15	4287e7b3
+;
++	1
+T	str=42cc6666
+x	0	17	441c7096
+o	44d4d9c5	42894e19
+;
++	1
+T	str=42cc3333
+o	44d5b7b3	428ab47f
+;
++	1
+T	str=42cc0000
+o	44d697de	428c1ae5
+;
++	1
+T	str=42cbcccd
+x	7	17	441c8512
+o	44d77a46	428d814b
+;
++	1
+T	str=42cb999a
+o	44d85eec	428ee7b1
+;
++	1
+T	str=42cb6666
+F
+x	2	10	441c921e
+o	44d945d0	42904e17
+;
++	1
+T	str=42cb3333
+o	44da2ef0	4291b47d
+;
++	1
+T	str=42cb0000
+x	4	9	441c9a55
+o	44db1a4f	42931ae3
+;
++	1
+T	str=42cacccd
+x	5	18	441ca57a
+x	6	14	441ca408
+o	44dc07ea	42948149
+;
++	1
+T	str=42ca999a
+p	0	l=9
+x	1	0	441ca70b
+o	44dcf7c3	4295e7af
+;
++	1
+T	str=42ca6666
+o	44dde9da	42974e15
+;
++	1
+T	str=42ca3333
+o	44dede2e	4298b47b
+;
++	1
+T	str=42ca0000
+o	44dfd4bf	429a1ae1
+;
++	1
+T	str=42c9cccd
+o	44e0cb85	429a3b49
+;
++	1
+T	str=42c9999a
+x	0	18	441cc7c3
+o	44e1c24a	429a3b49
+;
++	1
+T	str=42c96666
+F
+d	1	la=9	pa=4286e666
+o	44e2b90f	429a3b49
+;
++	1
+T	str=42c93333
+o	44e3afd4	429a3b49
+;
++	1
+T	str=42c90000
+x	7	18	441cdc41
+o	44e4a69a	429a3b49
+;
++	1
+T	str=42c8cccd
+o	44e59d5f	429a3b49
+;
++	1
+T	str=42c8999a
+o	44e69424	429a3b49
+;
++	1
+T	str=42c86666
+x	2	11	441cf314
+o	44e78ae9	429a3b49
+;
++	1
+T	str=42c83333
+x	5	19	441cf868
+o	44e881af	429a3b49
+;
++	1
+T	str=42c80000
+x	1	1	441cfa5f
+o	44e97874	429a3b49
+;
++	1
+T	str=42c7cccd
+x	6	15	441d03f1
+o	44ea6f39	429a3b49
+;
++	1
+T	str=42c7999a
+x	4	10	441d0ccb
+o	44eb65fe	429a3b49
+;
++	1
+T	str=42c76666
+F
+o	44ec5cc4	429a3b49
+;
++	1
+T	str=42c73333
+o	44ed5389	429a3b49
+;
++	1
+T	str=42c70000
+x	0	19	441d1ac1
+o	44ee4a4e	429a3b49
+;
++	1
+T	str=42c6cccd
+o	44ef4113	429a3b49
+;
++	1
+T	str=42c6999a
+o	44f037d9	429a3b49
+;
++	1
+T	str=42c66666
+x	7	19	441d2e9a
+o	44f12e9e	429a3b49
+;
++	1
+T	str=42c63333
+o	44f22563	429a3b49
+;
++	1
+T	str=42c60000
+o	44f31c28	429a3b49
+;
++	1
+T	str=42c5cccd
+o	44f412ee	429a3b48
+;
++	1
+T	str=42c5999a
+x	2	12	441d48dd
+x	5	20	441d4b55
+o	44f509b3	429a3b48
+;
++	1
+T	str=42c56666
+F
+x	1	2	441d4db7
+o	44f60078	429a3b48
+;
++	1
+T	str=42c53333
+o	44f6f73d	429a3b47
+;
++	1
+T	str=42c50000
+o	44f7ee03	429a3b44
+;
++	1
+T	str=42c4cccd
+o	44f8e4c8	429a3b3f
+;
++	1
+T	str=42c4999a
+x	4	11	441d6c13
+o	44f9db8d	429a3b35
+;
++	1
+T	str=42c46666
+x	0	20	441d6dbf
+o	44fad252	429a3b26
+;
++	1
+T	str=42c43333
+o	44fbc917	429a3b0b
+;
++	1
+T	str=42c40000
+x	6	16	441d7da8
+o	44fcbfdc	429a3adf
+;
++	1
+T	str=42c3cccd
+x	7	20	441d80f4
+o	44fdb6a0	429a3a94
+;
++	1
+T	str=42c3999a
+o	44fead63	429a3a17
+;
++	1
+T	str=42c36666
+F
+o	44ffa425	429a394c
+;
++	1
+T	str=42c33333
+o	45004d73	429a380a
+;
++	1
+T	str=42c30000
+x	2	13	441d9d8e
+x	5	21	441d9e48
+o	4500c8d1	429a360d
+;
++	1
+T	str=42c2cccd
+x	1	3	441da5cc
+o	4501442d	429a32f7
+;
++	1
+T	str=42c2999a
+o	4501bf85	429a2e41
+;
++	1
+T	str=42c26666
+o	45023ad8	429a272e
+;
++	1
+T	str=42c23333
+o	4502b622	429a1cb7
+;
++	1
+T	str=42c20000
+o	45033160	429a0d7b
+;
++	1
+T	str=42c1cccd
+x	0	21	441dc0c2
+x	4	12	441dc00c
+o	4503ac8c	4299f7ab
+;
++	1
+T	str=42c1999a
+o	450427a0	4299d8f3
+;
++	1
+T	str=42c16666
+F
+o	4504a292	4299ae62
+;
++	1
+T	str=42c13333
+x	7	21	441dd354
+o	45051d56	42997462
+;
++	1
+T	str=42c10000
+o	450597db	429926b7
+;
++	1
+T	str=42c0cccd
+x	6	17	441de36b
+o	4506120f	4298c083
+;
++	1
+T	str=42c0999a
+o	45068bd9	42983c5e
+;
++	1
+T	str=42c06666
+x	2	14	441df24f
+x	5	22	441df2f3
+o	4507051c	4297949e
+;
++	1
+T	str=42c03333
+o	45077db9	4296c39b
+;
++	1
+T	str=42c00000
+o	4507f589	4295c417
+;
++	1
+T	str=42bfcccd
+o	45086c64	429491c3
+;
++	1
+T	str=42bf999a
+o	4508e21f	429329c4
+;
++	1
+T	str=42bf6666
+F
+x	4	13	441e1245
+o	4509568e	42918b2f
+;
++	1
+T	str=42bf3333
+x	0	22	441e1582
+o	4509c987	428fb76f
+;
++	1
+T	str=42bf0000
+o	450a3ae3	428db28e
+;
++	1
+T	str=42becccd
+x	1	4	441e2188
+o	450aaa7f	428b8329
+;
++	1
+T	str=42be999a
+x	7	22	441e28cd
+o	450b1841	42893257
+;
++	1
+T	str=42be6666
+o	450b8417	4286cb1f
+;
++	1
+T	str=42be3333
+o	450bedf8	428459f6
+;
++	1
+T	str=42be0000
+x	6	18	441e3b05
+o	450c55e8	4281ec13
+;
++	1
+T	str=42bdcccd
+o	450cbbf4	427f1d56
+;
++	1
+T	str=42bd999a
+o	450d2033	427a9ce6
+;
++	1
+T	str=42bd6666
+F
+x	2	15	441e5323
+o	450d82c5	42766e3c
+;
++	1
+T	str=42bd3333
+x	5	23	441e5769
+o	450de3d5	4272a603
+;
++	1
+T	str=42bd0000
+o	450e4390	426f55bb
+;
++	1
+T	str=42bccccd
+x	4	14	441e6490
+o	450ea22f	426c8bdd
+;
++	1
+T	str=42bc999a
+o	450effea	426a538b
+;
++	1
+T	str=42bc6666
+o	450f5cff	4268b519
+;
++	1
+T	str=42bc3333
+o	450fb9ae	4267b607
+;
++	1
+T	str=42bc0000
+x	0	23	441e7a0a
+o	45101638	42675950
+;
++	1
+T	str=42bbcccd
+o	451072df	42679f92
+;
++	1
+T	str=42bb999a
+o	4510cfe2	42688733
+;
++	1
+T	str=42bb6666
+F
+x	6	19	441e8f16
+x	7	23	441e903c
+o	45112d80	426a0c49
+;
++	1
+T	str=42bb3333
+o	45118bf7	426c28ab
+;
++	1
+T	str=42bb0000
+x	1	5	441e9c90
+o	4511eb7f	426ed3ce
+;
++	1
+T	str=42bacccd
+o	45124c25	4271a09b
+;
++	1
+T	str=42ba999a
+o	4512adeb	42746d68
+;
++	1
+T	str=42ba6666
+o	451310cf	42773a35
+;
++	1
+T	str=42ba3333
+o	451374d2	427a0702
+;
++	1
+T	str=42ba0000
+x	5	24	441ebeef
+o	4513d9f3	427cd3cf
+;
++	1
+T	str=42b9cccd
+x	4	15	441ec1dc
+o	45144033	427fa09c
+;
++	1
+T	str=42b9999a
+o	4514a792	428136b4
+;
++	1
+T	str=42b96666
+F
+x	2	16	441ecf62
+o	45151010	42829d1a
+;
++	1
+T	str=42b93333
+o	451579ac	42840380
+;
++	1
+T	str=42b90000
+o	4515e467	428569e6
+;
++	1
+T	str=42b8cccd
+x	0	24	441ee1a3
+x	6	20	441ee326
+o	45165041	4286d04c
+;
++	1
+T	str=42b8999a
+o	4516bd3a	428836b2
+;
++	1
+T	str=42b86666
+o	45172b51	42899d18
+;
++	1
+T	str=42b83333
+x	7	24	441ef71d
+o	45179a87	428b037e
+;
++	1
+T	str=42b80000
+o	45180adc	428c69e4
+;
++	1
+T	str=42b7cccd
+x	1	6	441f0043
+o	45187c4f	428dd04a
+;
++	1
+T	str=42b7999a
+o	4518eee1	428f36b0
+;
++	1
+T	str=42b76666
+F
+o	45196292	42909d16
+;
++	1
+T	str=42b73333
+x	5	25	441f17a9
+o	4519d762	4292037c
+;
++	1
+T	str=42b70000
+o	451a4d50	429369e2
+;
++	1
+T	str=42b6cccd
+o	451ac45d	4294d048
+;
++	1
+T	str=42b6999a
+o	451b3c89	429636ae
+;
++	1
+T	str=42b66666
+o	451bb5d3	42979d14
+;
++	1
+T	str=42b63333
+x	2	17	441f36ca
+x	4	16	441f381a
+x	6	21	441f373d
+o	451c303d	4299037a
+;
++	1
+T	str=42b60000
+x	0	25	441f3a6c
+o	451cab64	4299f106
+;
++	1
+T	str=42b5cccd
+o	451d269e	429a08c9
+;
++	1
+T	str=42b5999a
+o	451da1e6	429a1973
+;
++	1
+T	str=42b56666
+F
+x	7	25	441f4f6d
+o	451e1d36	429a24f1
+;
++	1
+T	str=42b53333
+x	1	7	441f56a3
+o	451e988d	429a2cc0
+;
++	1
+T	str=42b50000
+o	451f13e9	429a31f8
+;
++	1
+T	str=42b4cccd
+o	451f8f46	429a3567
+;
++	1
+T	str=42b4999a
+x	5	26	441f6a9f
+o	45200aa6	429a37a0
+;
++	1
+T	str=42b46666
+o	45208607	429a390a
+;
++	1
+T	str=42b43333
+o	45210169	429a39ed
+;
++	1
+T	str=42b40000
+o	45217cca	429a3a7a
+;
++	1
+T	str=42b3cccd
+o	4521f82d	429a3ad0
+;
++	1
+T	str=42b3999a
+o	4522738f	429a3b02
+;
++	1
+T	str=42b36666
+F
+x	0	26	441f8d72
+x	2	18	441f8f61
+x	6	22	441f8d13
+o	4522eef2	429a3b21
+;
++	1
+T	str=42b33333
+o	45236a54	429a3b32
+;
++	1
+T	str=42b30000
+x	4	17	441f9c49
+o	4523e5b7	429a3b3d
+;
++	1
+T	str=42b2cccd
+x	7	26	441fa1d2
+o	45246119	429a3b43
+;
++	1
+T	str=42b2999a
+x	1	8	441faaa4
+o	4524dc7c	429a3b46
+;
++	1
+T	str=42b26666
+o	452557df	429a3b48
+;
++	1
+T	str=42b23333
+o	4525d341	429a3b48
+;
++	1
+T	str=42b20000
+x	5	27	441fbd8c
+o	45264ea4	429a3b48
+;
++	1
+T	str=42b1cccd
+o	4526ca07	429a3b49
+;
++	1
+T	str=42b1999a
+o	45274569	429a3b49
+;
++	1
+T	str=42b16666
+F
+o	4527c0cc	429a3b49
+;
++	1
+T	str=42b13333
+o	45283c2e	429a3b49
+;
++	1
+T	str=42b10000
+o	4528b791	429a3b49
+;
++	1
+T	str=42b0cccd
+x	0	27	441fe070
+x	2	19	441fe410
+o	452932f4	429a3b49
+;
++	1
+T	str=42b0999a
+o	4529ae56	429a3b49
+;
++	1
+T	str=42b06666
+x	4	18	441ff2ba
+x	6	23	441ff2eb
+o	452a29b9	429a3b49
+;
++	1
+T	str=42b03333
+x	7	27	441ff42b
+o	452aa51c	429a3b48
+;
++	1
+T	str=42b00000
+o	452b207e	429a3b46
+;
++	1
+T	str=42afcccd
+o	452b9be1	429a3b3b
+;
++	1
+T	str=42af999a
+o	452c1743	429a3b17
+;
++	1
+T	str=42af6666
+F
+x	1	9	44200ff8
+x	5	28	4420107f
+E	battle	Bas Hendriks	André de Jong	3		3f0b9000	452f33fd	5	00000000	1
+F
+o	452c92a5	429a3aae
+;
++	1
+T	str=42af3333
+o	452d0e07	429a397d
+;
++	1
+T	str=42af0000
+o	452d8965	429a3642
+;
++	1
+T	str=42aecccd
+o	452e04bd	429a2e08
+;
++	1
+T	str=42ae999a
+o	452e8005	429a1a59
+;
++	1
+T	str=42ae6666
+o	452efb2a	4299ee23
+;
++	1
+T	str=42ae3333
+x	0	28	44203374
+x	2	20	442038c1
+o	452f7605	42999102
+;
++	1
+T	str=42ae0000
+o	452ff04c	4298d966
+;
++	1
+T	str=42adcccd
+x	4	19	442044f3
+o	45306986	42978785
+;
++	1
+T	str=42ad999a
+x	7	28	4420468b
+o	4530e0f0	42954536
+;
++	1
+T	str=42ad6666
+F
+o	4531561d	42927869
+;
++	1
+T	str=42ad3333
+o	4531c90d	428fab9c
+;
++	1
+T	str=42ad0000
+x	6	24	44205bc0
+o	453239bf	428cdecf
+;
++	1
+T	str=42accccd
+o	4532a834	428a1202
+;
++	1
+T	str=42ac999a
+o	4533146b	42874535
+;
++	1
+T	str=42ac6666
+x	5	29	44206d14
+o	45337e65	42847868
+;
++	1
+T	str=42ac3333
+o	4533e622	4281ab9b
+;
++	1
+T	str=42ac0000
+o	45344ba1	427dbd9c
+;
++	1
+T	str=42abcccd
+x	1	10	442083e7
+o	4534aee2	42782402
+;
++	1
+T	str=42ab999a
+o	45350fe7	42728a68
+;
++	1
+T	str=42ab6666
+F
+x	0	29	4420900c
+x	2	21	44208d77
+o	45356ead	426cf0ce
+;
++	1
+T	str=42ab3333
+x	4	20	4420972d
+o	4535cb37	42675734
+;
++	1
+T	str=42ab0000
+o	45362582	4261bd9a
+;
++	1
+T	str=42aacccd
+x	7	29	4420a247
+o	45367d91	425c2400
+;
++	1
+T	str=42aa999a
+o	4536d362	42568a66
+;
++	1
+T	str=42aa6666
+o	453726f5	4250f0cc
+;
++	1
+T	str=42aa3333
+x	6	25	4420b552
+o	4537784b	424b5732
+;
++	1
+T	str=42aa0000
+o	4537caa6	424de3c7
+;
++	1
+T	str=42a9cccd
+o	45381e20	4250b094
+;
++	1
+T	str=42a9999a
+o	453872b9	42537d61
+;
++	1
+T	str=42a96666
+F
+o	4538c870	42564a2e
+;
++	1
+T	str=42a93333
+o	45391f46	425916fb
+;
++	1
+T	str=42a90000
+o	4539773b	425be3c8
+;
++	1
+T	str=42a8cccd
+x	1	11	4420e3f7
+x	2	22	4420e3f2
+x	5	30	4420e29b
+o	4539d04e	425eb095
+;
++	1
+T	str=42a8999a
+x	4	21	4420e96c
+o	453a2a80	42617d62
+;
++	1
+T	str=42a86666
+o	453a85d1	42644a2f
+;
++	1
+T	str=42a83333
+o	453ae241	426716fc
+;
++	1
+T	str=42a80000
+o	453b3fcf	4269e3c9
+;
++	1
+T	str=42a7cccd
+x	0	30	44210457
+o	453b9e7c	426cb096
+;
++	1
+T	str=42a7999a
+x	6	26	4421096b
+o	453bfe48	426f7d63
+;
++	1
+T	str=42a76666
+F
+o	453c5f32	42724a30
+;
++	1
+T	str=42a73333
+x	7	30	4421157a
+o	453cc13c	427516fd
+;
++	1
+T	str=42a70000
+o	453d2464	4277e3ca
+;
++	1
+T	str=42a6cccd
+o	453d88aa	427ab097
+;
++	1
+T	str=42a6999a
+o	453dee10	427d7d64
+;
++	1
+T	str=42a66666
+o	453e5494	42802518
+;
++	1
+T	str=42a63333
+x	1	12	442138bf
+o	453ebc36	42818b7e
+;
++	1
+T	str=42a60000
+x	4	22	44213d62
+o	453f24f8	4282f1e4
+;
++	1
+T	str=42a5cccd
+o	453f8ed8	4284584a
+;
++	1
+T	str=42a5999a
+x	2	23	44214a8b
+x	5	31	442146a6
+o	453ff9d7	4285beb0
+;
++	1
+T	str=42a56666
+F
+o	454065f5	42872516
+;
++	1
+T	str=42a53333
+o	4540d331	42888b7c
+;
++	1
+T	str=42a50000
+x	6	27	44215d7c
+o	4541418c	4289f1e2
+;
++	1
+T	str=42a4cccd
+o	4541b106	428b5848
+;
++	1
+T	str=42a4999a
+x	0	31	44216740
+o	4542219f	428cbeae
+;
++	1
+T	str=42a46666
+o	45429356	428e2514
+;
++	1
+T	str=42a43333
+x	7	31	442177e2
+o	4543062c	428f8b7a
+;
++	1
+T	str=42a40000
+o	45437a21	4290f1e0
+;
++	1
+T	str=42a3cccd
+o	4543ef34	42925846
+;
++	1
+T	str=42a3999a
+x	1	13	44218c14
+o	45446566	4293beac
+;
++	1
+T	str=42a36666
+F
+o	4544dcb7	42952512
+;
++	1
+T	str=42a33333
+o	45455527	42968b78
+;
++	1
+T	str=42a30000
+x	5	32	44219d1e
+o	4545ceb5	4297f1de
+;
++	1
+T	str=42a2cccd
+x	4	23	4421a0fa
+o	45464962	42995844
+;
++	1
+T	str=42a2999a
+o	4546c4c5	429a3b49
+;
++	1
+T	str=42a26666
+x	6	28	4421b192
+o	45474027	429a3b49
+;
++	1
+T	str=42a23333
+x	2	24	4421b415
+o	4547bb8a	429a3b49
+;
++	1
+T	str=42a20000
+x	0	32	4421bd27
+o	454836ec	429a3b49
+;
++	1
+T	str=42a1cccd
+o	4548b24f	429a3b49
+;
++	1
+T	str=42a1999a
+o	45492db2	429a3b49
+;
++	1
+T	str=42a16666
+F
+x	7	32	4421cd89
+o	4549a914	429a3b49
+;
++	1
+T	str=42a13333
+o	454a2477	429a3b49
+;
++	1
+T	str=42a10000
+x	1	14	4421df7b
+o	454a9fda	429a3b49
+;
++	1
+T	str=42a0cccd
+o	454b1b3c	429a3b49
+;
++	1
+T	str=42a0999a
+o	454b969f	429a3b49
+;
++	1
+T	str=42a06666
+x	5	33	4421f00b
+o	454c1201	429a3b49
+;
++	1
+T	str=42a03333
+o	454c8d64	429a3b49
+;
++	1
+T	str=42a00000
+o	454d08c7	429a3b49
+;
++	1
+T	str=429fcccd
+o	454d8429	429a3b49
+;
++	1
+T	str=429f999a
+x	4	24	442207b2
+o	454dff8c	429a3b49
+;
++	1
+T	str=429f6666
+F
+x	0	33	44221025
+x	2	25	44220e1c
+x	6	29	44220fa5
+o	454e7aef	429a3b49
+;
++	1
+T	str=429f3333
+o	454ef651	429a3b49
+;
++	1
+T	str=429f0000
+o	454f71b4	429a3b49
+;
++	1
+T	str=429ecccd
+x	7	33	44222087
+o	454fed16	429a3b48
+;
++	1
+T	str=429e999a
+o	45506879	429a3b48
+;
++	1
+T	str=429e6666
+o	4550e3dc	429a3b48
+;
++	1
+T	str=429e3333
+o	45515f3e	429a3b45
+;
++	1
+T	str=429e0000
+x	1	15	44223e60
+o	4551daa1	429a3b3e
+;
++	1
+T	str=429dcccd
+x	5	34	442242f8
+o	45525603	429a3b2f
+;
++	1
+T	str=429d999a
+o	4552d166	429a3b13
+;
++	1
+T	str=429d6666
+F
+o	45534cc8	429a3ada
+;
++	1
+T	str=429d3333
+o	4553c82a	429a3a6b
+;
++	1
+T	str=429d0000
+x	4	25	44225fea
+o	4554438b	429a3992
+;
++	1
+T	str=429ccccd
+x	0	34	44226323
+x	2	26	442262d5
+o	4554beeb	429a37fd
+;
++	1
+T	str=429c999a
+o	45553a49	429a351a
+;
++	1
+T	str=429c6666
+o	4555b5a3	429a2ff6
+;
++	1
+T	str=429c3333
+x	7	34	44227385
+o	455630f5	429a270d
+;
++	1
+T	str=429c0000
+o	4556ac3b	429a17ff
+;
++	1
+T	str=429bcccd
+o	4557276e	4299ff39
+;
++	1
+T	str=429b999a
+x	6	30	44228685
+o	4557a281	4299d78b
+;
++	1
+T	str=429b6666
+F
+o	45581d62	429999b1
+;
++	1
+T	str=429b3333
+x	5	35	442296a9
+o	455897f9	42993be7
+;
++	1
+T	str=429b0000
+o	45591220	4298b1ad
+;
++	1
+T	str=429acccd
+o	45598baa	4297ebd4
+;
++	1
+T	str=429a999a
+o	455a0457	4296d90a
+;
++	1
+T	str=429a6666
+x	4	26	4422b22c
+o	455a7bdd	4295672d
+;
++	1
+T	str=429a3333
+x	0	35	4422b6e5
+x	1	16	4422b672
+x	2	27	4422b785
+o	455af1e1	42938521
+;
++	1
+T	str=429a0000
+o	455b65ff	42912591
+;
++	1
+T	str=4299cccd
+o	455bd7e0	428e58c4
+;
++	1
+T	str=4299999a
+x	7	35	4422c7e3
+o	455c4783	428b8bf7
+;
++	1
+T	str=42996666
+F
+o	455cb4e9	4288bf2a
+;
++	1
+T	str=42993333
+o	455d2011	4285f25d
+;
++	1
+T	str=42990000
+o	455d88fc	42832590
+;
++	1
+T	str=4298cccd
+o	455defa9	428058c3
+;
++	1
+T	str=4298999a
+x	6	31	4422eae5
+o	455e5419	427b17ec
+;
++	1
+T	str=42986666
+o	455eb64c	42757e52
+;
++	1
+T	str=42983333
+o	455f1641	426fe4b8
+;
++	1
+T	str=42980000
+x	5	36	4422fca0
+o	455f73f9	426a4b1e
+;
++	1
+T	str=4297cccd
+x	4	27	44230465
+o	455fcf73	4264b184
+;
++	1
+T	str=4297999a
+x	2	28	44230c3b
+o	456028b0	425f17ea
+;
++	1
+T	str=42976666
+F
+o	45607faf	42597e50
+;
++	1
+T	str=42973333
+o	4560d471	4253e4b6
+;
++	1
+T	str=42970000
+x	0	36	44231cfb
+x	1	17	44231b5a
+o	456126f5	424e4b1c
+;
++	1
+T	str=4296cccd
+o	4561773c	4248b182
+;
++	1
+T	str=4296999a
+o	4561c546	424317e8
+;
++	1
+T	str=42966666
+x	7	36	442332ce
+o	45621112	423d7e4e
+;
++	1
+T	str=42963333
+o	45625df3	424032e1
+;
++	1
+T	str=42960000
+o	4562abf3	4242ffae
+;
++	1
+T	str=4295cccd
+x	6	32	442341ce
+o	4562fb11	4245cc7b
+;
++	1
+T	str=4295999a
+o	45634b4f	42489948
+;
++	1
+T	str=42956666
+F
+o	45639cab	424b6615
+;
++	1
+T	str=42953333
+x	4	28	442356a5
+o	4563ef26	424e32e2
+;
++	1
+T	str=42950000
+o	456442bf	4250ffaf
+;
++	1
+T	str=4294cccd
+o	45649777	4253cc7c
+;
++	1
+T	str=4294999a
+x	2	29	44236b20
+o	4564ed4e	42569949
+;
++	1
+T	str=42946666
+x	1	18	4423725a
+o	45654444	42596616
+;
++	1
+T	str=42943333
+x	5	37	442376aa
+o	45659c58	425c32e3
+;
++	1
+T	str=42940000
+o	4565f58b	425effb0
+;
++	1
+T	str=4293cccd
+o	45664fdd	4261cc7d
+;
++	1
+T	str=4293999a
+o	4566ab4e	4264994a
+;
++	1
+T	str=42936666
+F
+o	456707dd	42676617
+;
++	1
+T	str=42933333
+x	0	37	44239709
+x	6	33	442395de
+o	4567658b	426a32e4
+;
++	1
+T	str=42930000
+o	4567c457	426cffb1
+;
++	1
+T	str=4292cccd
+o	45682443	426fcc7e
+;
++	1
+T	str=4292999a
+o	4568854d	4272994b
+;
++	1
+T	str=42926666
+x	4	29	4423b240
+x	7	37	4423ad53
+o	4568e776	42756618
+;
++	1
+T	str=42923333
+o	45694abd	427832e5
+;
++	1
+T	str=42920000
+o	4569af24	427affb2
+;
++	1
+T	str=4291cccd
+x	1	19	4423c5af
+o	456a14a9	427dcc7f
+;
++	1
+T	str=4291999a
+o	456a7b4c	42804ca6
+;
++	1
+T	str=42916666
+F
+o	456ae30f	4281b30c
+;
++	1
+T	str=42913333
+o	456b4bf0	42831972
+;
++	1
+T	str=42910000
+x	5	38	4423da8e
+o	456bb5f0	42847fd8
+;
++	1
+T	str=4290cccd
+x	2	30	4423e4be
+o	456c210e	4285e63e
+;
++	1
+T	str=4290999a
+x	6	34	4423e9ef
+o	456c8d4c	42874ca4
+;
++	1
+T	str=42906666
+o	456cfaa8	4288b30a
+;
++	1
+T	str=42903333
+o	456d6922	428a1970
+;
++	1
+T	str=42900000
+x	0	38	4423faea
+o	456dd8bc	428b7fd6
+;
++	1
+T	str=428fcccd
+o	456e4974	428ce63c
+;
++	1
+T	str=428f999a
+o	456ebb4b	428e4ca2
+;
++	1
+T	str=428f6666
+F
+x	7	38	442410e4
+o	456f2e41	428fb308
+;
++	1
+T	str=428f3333
+x	1	20	44241906
+o	456fa255	4291196e
+;
++	1
+T	str=428f0000
+o	45701788	42927fd4
+;
++	1
+T	str=428ecccd
+o	45708dda	4293e63a
+;
++	1
+T	str=428e999a
+x	4	30	44242681
+o	4571054a	42954ca0
+;
++	1
+T	str=428e6666
+x	5	39	442430f1
+o	45717dda	4296b306
+;
++	1
+T	str=428e3333
+o	4571f788	4298196c
+;
++	1
+T	str=428e0000
+x	6	35	44243ec6
+o	45727254	42997fd2
+;
++	1
+T	str=428dcccd
+o	4572edb7	429a3b48
+;
++	1
+T	str=428d999a
+x	2	31	44244b1e
+o	45736919	429a3b48
+;
++	1
+T	str=428d6666
+F
+x	0	39	4424514f
+o	4573e47c	429a3b48
+;
++	1
+T	str=428d3333
+o	45745fdf	429a3b47
+;
++	1
+T	str=428d0000
+o	4574db41	429a3b44
+;
++	1
+T	str=428ccccd
+o	457556a4	429a3b3e
+;
++	1
+T	str=428c999a
+x	1	21	44246c61
+x	7	39	44246702
+o	4575d206	429a3b31
+;
++	1
+T	str=428c6666
+o	45764d69	429a3b1c
+;
++	1
+T	str=428c3333
+o	4576c8cb	429a3af5
+;
++	1
+T	str=428c0000
+o	4577442d	429a3aae
+;
++	1
+T	str=428bcccd
+x	5	40	442483df
+o	4577bf8f	429a3a2f
+;
++	1
+T	str=428b999a
+x	4	31	442489fb
+o	45783af0	429a3951
+;
++	1
+T	str=428b6666
+F
+o	4578b650	429a37d9
+;
++	1
+T	str=428b3333
+o	457931ae	429a3562
+;
++	1
+T	str=428b0000
+o	4579ad09	429a3155
+;
++	1
+T	str=428acccd
+x	0	40	4424a44e
+x	2	32	4424a32b
+o	457a285e	429a2ad1
+;
++	1
+T	str=428a999a
+x	6	36	4424a6ab
+o	457aa3ab	429a208b
+;
++	1
+T	str=428a6666
+o	457b1eec	429a10a7
+;
++	1
+T	str=428a3333
+x	7	40	4424b95e
+o	457b9a19	4299f896
+;
++	1
+T	str=428a0000
+o	457c152a	4299d4e1
+;
++	1
+T	str=4289cccd
+x	1	22	4424c179
+o	457c9011	4299a0ff
+;
++	1
+T	str=4289999a
+o	457d0abd	42995733
+;
++	1
+T	str=42896666
+F
+o	457d8517	4298f07f
+;
++	1
+T	str=42893333
+x	5	41	4424d803
+o	457dff01	429864b5
+;
++	1
+T	str=42890000
+o	457e7857	4297aaba
+;
++	1
+T	str=4288cccd
+x	4	32	4424e009
+o	457ef0eb	4296b902
+;
++	1
+T	str=4288999a
+o	457f6889	4295865c
+;
++	1
+T	str=42886666
+o	457fdef9	42940ad5
+;
++	1
+T	str=42883333
+x	0	41	4424f882
+x	2	33	4424f7dc
+o	458029fd	429240d4
+;
++	1
+T	str=42880000
+o	458063a5	42902648
+;
++	1
+T	str=4287cccd
+o	45809c58	428dbd77
+;
++	1
+T	str=4287999a
+o	4580d3f7	428b0d4e
+;
++	1
+T	str=42876666
+F
+x	7	41	44250ce9
+o	45810a77	42884081
+;
++	1
+T	str=42873333
+o	45813fd8	428573b4
+;
++	1
+T	str=42870000
+o	4581741b	4282a6e7
+;
++	1
+T	str=4286cccd
+x	6	37	44252284
+o	4581a73f	427fb434
+;
++	1
+T	str=4286999a
+x	1	23	4425266b
+o	4581d944	427a1a9a
+;
++	1
+T	str=42866666
+x	4	33	44253242
+o	45820a2b	42748100
+;
++	1
+T	str=42863333
+o	458239f3	426ee766
+;
++	1
+T	str=42860000
+x	5	42	44253ea3
+o	4582689c	42694dcc
+;
++	1
+T	str=4285cccd
+o	45829626	4263b432
+;
++	1
+T	str=4285999a
+x	2	34	44254c8c
+o	4582c298	425e37c3
+;
++	1
+T	str=42856666
+F
+o	4582ee7a	425b68f0
+;
++	1
+T	str=42853333
+o	458319f5	425969e3
+;
++	1
+T	str=42850000
+x	0	42	44255f3b
+o	45834535	42584029
+;
++	1
+T	str=4284cccd
+o	45837065	4257ee2a
+;
++	1
+T	str=4284999a
+o	45839baf	425873ab
+;
++	1
+T	str=42846666
+x	7	42	442572f7
+o	4583c73f	4259cdd1
+;
++	1
+T	str=42843333
+o	4583f33d	425bf73f
+;
++	1
+T	str=42840000
+o	45841fcb	425ec40c
+;
++	1
+T	str=4283cccd
+x	4	34	4425847b
+o	45844ce8	426190d9
+;
++	1
+T	str=4283999a
+x	6	38	4425873b
+o	45847a94	42645da6
+;
++	1
+T	str=42836666
+F
+x	1	24	44258e6a
+o	4584a8d0	42672a73
+;
++	1
+T	str=42833333
+o	4584d79b	4269f740
+;
++	1
+T	str=42830000
+o	458506f5	426cc40d
+;
++	1
+T	str=4282cccd
+x	2	35	4425a204
+o	458536df	426f90da
+;
++	1
+T	str=4282999a
+x	5	43	4425abdf
+o	45856758	42725da7
+;
++	1
+T	str=42826666
+o	45859861	42752a74
+;
++	1
+T	str=42823333
+o	4585c9f9	4277f741
+;
++	1
+T	str=42820000
+o	4585fc20	427ac40e
+;
++	1
+T	str=4281cccd
+o	45862ed6	427d90db
+;
++	1
+T	str=4281999a
+x	0	43	4425cc8a
+o	4586621c	42802ed4
+;
++	1
+T	str=42816666
+F
+o	458695f2	4281953a
+;
++	1
+T	str=42813333
+x	4	35	4425d777
+o	4586ca56	4282fba0
+;
++	1
+T	str=42810000
+x	6	39	4425de4e
+x	7	43	4425df87
+o	4586ff4a	42846206
+;
++	1
+T	str=4280cccd
+o	458734ce	4285c86c
+;
++	1
+T	str=4280999a
+x	1	25	4425e771
+o	45876ae0	42872ed2
+;
++	1
+T	str=42806666
+o	4587a182	42889538
+;
++	1
+T	str=42803333
+o	4587d8b4	4289fb9e
+;
++	1
+T	str=42800000
+o	45881075	428b6204
+;
++	1
+T	str=427f999a
+o	458848c5	428cc86a
+;
++	1
+T	str=427f3333
+x	2	36	44260b01
+x	5	44	442607fa
+o	458881a4	428e2ed0
+;
++	1
+T	str=427ecccd
+F
+o	4588bb13	428f9536
+;
++	1
+T	str=427e6666
+o	4588f511	4290fb9c
+;
++	1
+T	str=427e0000
+o	45892f9f	42926202
+;
++	1
+T	str=427d999a
+o	45896abc	4293c868
+;
++	1
+T	str=427d3333
+x	0	44	442628ae
+o	4589a668	42952ece
+;
++	1
+T	str=427ccccd
+x	6	40	4426325f
+o	4589e2a4	42969534
+;
++	1
+T	str=427c6666
+o	458a1f6f	4297fb9a
+;
++	1
+T	str=427c0000
+x	1	26	44263ad0
+x	4	36	44263c3f
+x	7	44	44263b39
+o	458a5cc9	42996200
+;
++	1
+T	str=427b999a
+o	458a9a79	429a37ab
+;
++	1
+T	str=427b3333
+o	458ad82a	429a3937
+;
++	1
+T	str=427acccd
+F
+o	458b15db	429a3a1f
+;
++	1
+T	str=427a6666
+o	458b538c	429a3aa5
+;
++	1
+T	str=427a0000
+x	5	45	44265b54
+o	458b913d	429a3af0
+;
++	1
+T	str=4279999a
+o	458bceee	429a3b19
+;
++	1
+T	str=42793333
+o	458c0c9f	429a3b30
+;
++	1
+T	str=4278cccd
+o	458c4a51	429a3b3d
+;
++	1
+T	str=42786666
+o	458c8802	429a3b43
+;
++	1
+T	str=42780000
+x	0	45	44267c17
+o	458cc5b3	429a3b47
+;
++	1
+T	str=4277999a
+o	458d0365	429a3b48
+;
++	1
+T	str=42773333
+x	2	37	442687bf
+x	6	41	442687ab
+o	458d4116	429a3b48
+;
++	1
+T	str=4276cccd
+F
+x	1	27	44268e25
+x	7	45	44268e55
+o	458d7ec7	429a3b48
+;
++	1
+T	str=42766666
+o	458dbc79	429a3b49
+;
++	1
+T	str=42760000
+o	458dfa2a	429a3b49
+;
++	1
+T	str=4275999a
+o	458e37db	429a3b49
+;
++	1
+T	str=42753333
+o	458e758c	429a3b49
+;
++	1
+T	str=4274cccd
+p	4	l=9
+x	5	0	4426ae41
+o	458eb33e	429a3b49
+;
++	1
+T	str=42746666
+x	4	37	4426b507
+o	458ef0ef	429a3b49
+;
++	1
+T	str=42740000
+o	458f2ea0	429a3b49
+;
++	1
+T	str=4273999a
+o	458f6c52	429a3b49
+;
++	1
+T	str=42733333
+o	458faa03	429a3b49
+;
++	1
+T	cl=10	lc=9	str=4272cccd
+p	7	l=9
+PL	42866666	1
+F
+d	0	la=9	bl=42866666	pa=42868000
+x	0	0	4426cf15
+d	5	la=9	bl=42866666	pa=4286b333
+o	409ed188	429a3b49
+;
++	1
+T	str=42726666
+o	414a306c	42997992
+;
++	1
+T	str=42720000
+o	41a27c0a	42997992
+;
++	1
+T	str=4271999a
+p	6	l=9
+x	1	28	4426e181
+x	7	0	4426e15c
+o	41dfdfde	42997992
+;
++	1
+T	str=42713333
+o	420ea1d9	42997992
+;
++	1
+T	str=4270cccd
+x	2	38	4426ecdc
+x	6	42	4426efec
+o	422d53c3	42997992
+;
++	1
+T	str=42706666
+o	424c05ad	42997992
+;
++	1
+T	str=42700000
+o	426ab797	42997992
+;
++	1
+T	str=426f999a
+x	5	1	44270173
+o	4284b4c1	42997992
+;
++	1
+T	str=426f3333
+o	42940db6	42997992
+;
++	1
+T	str=426ecccd
+F
+d	7	la=9	pa=42868000
+o	42a366ab	42997992
+;
++	1
+T	str=426e6666
+x	4	38	44271851
+o	42b2bfa0	42997992
+;
++	1
+T	str=426e0000
+o	42c21895	42997992
+;
++	1
+T	str=426d999a
+x	0	1	44272276
+o	42d1718a	42997992
+;
++	1
+T	str=426d3333
+o	42e0ca7e	42997991
+;
++	1
+T	str=426ccccd
+o	42f02373	42997991
+;
++	1
+T	str=426c6666
+x	7	1	442734c3
+o	42ff7c68	42997991
+;
++	1
+T	str=426c0000
+x	1	29	44273e91
+o	43076aae	4299798c
+;
++	1
+T	str=426b999a
+x	2	39	4427444b
+o	430f1728	42997981
+;
++	1
+T	str=426b3333
+o	4316c3a0	42997968
+;
++	1
+T	str=426acccd
+F
+o	431e7016	4299792d
+;
++	1
+T	str=426a6666
+x	5	2	442754ac
+o	43261c85	429978a9
+;
++	1
+T	str=426a0000
+x	6	43	44275e7c
+o	432dc8e5	4299778b
+;
++	1
+T	str=4269999a
+o	43357528	42997533
+;
++	1
+T	str=42693333
+o	433d212e	42997074
+;
++	1
+T	str=4268cccd
+x	4	39	44276e40
+o	4344ccbd	4299672e
+;
++	1
+T	str=42686666
+x	0	2	442775df
+o	434c776b	429955a8
+;
++	1
+T	str=42680000
+o	43542081	429935b8
+;
++	1
+T	str=4267999a
+o	435bc6c9	4298fd8d
+;
++	1
+T	str=42673333
+x	7	2	442786d8
+o	4363684d	42989e5a
+;
++	1
+T	str=4266cccd
+F
+o	436b020c	429802ed
+;
++	1
+T	str=42666666
+x	2	40	442798fd
+o	43728f98	42970ee5
+;
++	1
+T	str=42660000
+o	437a0abe	42959efc
+;
++	1
+T	str=4265999a
+o	4380b5a8	42938b73
+;
++	1
+T	str=42653333
+x	5	3	4427ac9f
+o	43845406	4290bea6
+;
++	1
+T	str=4264cccd
+o	4387e078	428df1d9
+;
++	1
+T	str=42646666
+x	1	30	4427b50e
+o	438b5aff	428b250c
+;
++	1
+T	str=42640000
+x	6	44	4427bb64
+o	438ec39a	4288583f
+;
++	1
+T	str=4263999a
+x	4	40	4427c07b
+o	43921a4a	42858b72
+;
++	1
+T	str=42633333
+o	43955f0e	4282bea5
+;
++	1
+T	str=4262cccd
+F
+x	0	3	4427ce0f
+o	439891e6	427fe3b0
+;
++	1
+T	str=42626666
+o	439bb2d3	427a4a16
+;
++	1
+T	str=42620000
+x	7	3	4427dd5d
+o	439ec1d5	4274b07c
+;
++	1
+T	str=4261999a
+o	43a1beeb	426f16e2
+;
++	1
+T	str=42613333
+o	43a4aa16	42697d48
+;
++	1
+T	str=4260cccd
+x	2	41	4427eeeb
+o	43a78354	4263e3ae
+;
++	1
+T	str=42606666
+o	43aa4aa8	425e4a14
+;
++	1
+T	str=42600000
+o	43ad0010	4258b07a
+;
++	1
+T	str=425f999a
+o	43afa38c	425316e0
+;
++	1
+T	str=425f3333
+o	43b2351d	424d7d46
+;
++	1
+T	str=425ecccd
+F
+x	6	45	44280fbe
+o	43b4b4c2	4247e3ac
+;
++	1
+T	str=425e6666
+x	4	41	442813e6
+o	43b7227c	42424a12
+;
++	1
+T	str=425e0000
+x	1	31	442819bb
+o	43b97e4b	423cb078
+;
++	1
+T	str=425d999a
+o	43bbc82d	423716de
+;
++	1
+T	str=425d3333
+x	5	4	44282812
+o	43be0025	42317d44
+;
++	1
+T	str=425ccccd
+o	43c02630	422be3aa
+;
++	1
+T	str=425c6666
+o	43c24532	4229b093
+;
++	1
+T	str=425c0000
+o	43c46d2a	422c7d60
+;
++	1
+T	str=425b999a
+o	43c69e17	422f4a2d
+;
++	1
+T	str=425b3333
+x	0	4	44284a60
+o	43c8d7fa	423216fa
+;
++	1
+T	str=425acccd
+F
+o	43cb1ad3	4234e3c7
+;
++	1
+T	str=425a6666
+x	2	42	44285809
+x	7	4	4428566f
+o	43cd66a2	4237b094
+;
++	1
+T	str=425a0000
+o	43cfbb66	423a7d61
+;
++	1
+T	str=4259999a
+p	5	l=9
+x	6	0	442863ce
+o	43d21920	423d4a2e
+;
++	1
+T	str=42593333
+o	43d47fd0	424016fb
+;
++	1
+T	str=4258cccd
+x	1	32	4428709c
+o	43d6ef76	4242e3c8
+;
++	1
+T	str=42586666
+x	4	42	4428797f
+o	43d96812	4245b095
+;
++	1
+T	str=42580000
+o	43dbe9a3	42487d62
+;
++	1
+T	str=4257999a
+o	43de742a	424b4a2f
+;
++	1
+T	str=42573333
+o	43e107a6	424e16fc
+;
++	1
+T	str=4256cccd
+F
+d	6	la=9
+o	43e3a419	4250e3c9
+;
++	1
+T	str=42566666
+o	43e64981	4253b096
+;
++	1
+T	str=42560000
+o	43e8f7df	42567d63
+;
++	1
+T	str=4255999a
+x	5	5	4428a313
+o	43ebaf33	42594a30
+;
++	1
+T	str=42553333
+o	43ee6f7d	425c16fd
+;
++	1
+T	str=4254cccd
+o	43f138bc	425ee3ca
+;
++	1
+T	str=42546666
+x	6	1	4428b7db
+o	43f40af1	4261b097
+;
++	1
+T	str=42540000
+o	43f6e61c	42647d64
+;
++	1
+T	str=4253999a
+x	1	33	4428c3f1
+o	43f9ca3d	42674a31
+;
++	1
+T	str=42533333
+x	0	5	4428c6dc
+x	2	43	4428c74d
+o	43fcb753	426a16fe
+;
++	1
+T	str=4252cccd
+F
+o	43ffad5f	426ce3cb
+;
++	1
+T	str=42526666
+x	7	5	4428d6dc
+o	44015630	426fb098
+;
++	1
+T	str=42520000
+o	4402da2c	42727d65
+;
++	1
+T	str=4251999a
+x	4	43	4428e5e8
+o	440462a3	42754a32
+;
++	1
+T	str=42513333
+o	4405ef95	427816ff
+;
++	1
+T	str=4250cccd
+o	44078101	427ae3cc
+;
++	1
+T	str=42506666
+o	440916e8	427db099
+;
++	1
+T	str=42500000
+o	440ab14b	42803eb3
+;
++	1
+T	str=424f999a
+o	440c5028	4281a519
+;
++	1
+T	str=424f3333
+x	5	6	442906c1
+x	6	2	44290bea
+o	440df380	42830b7f
+;
++	1
+T	str=424ecccd
+F
+o	440f9b53	428471e5
+;
++	1
+T	str=424e6666
+x	1	34	44291747
+o	441147a0	4285d84b
+;
++	1
+T	str=424e0000
+o	4412f869	42873eb1
+;
++	1
+T	str=424d999a
+x	2	44	4429249f
+o	4414adac	4288a517
+;
++	1
+T	str=424d3333
+x	0	6	44292b4d
+o	4416676b	428a0b7d
+;
++	1
+T	str=424ccccd
+o	441825a4	428b71e3
+;
++	1
+T	str=424c6666
+o	4419e858	428cd849
+;
++	1
+T	str=424c0000
+x	7	6	44293d5b
+o	441baf87	428e3eaf
+;
++	1
+T	str=424b999a
+x	4	44	44294183
+o	441d7b31	428fa515
+;
++	1
+T	str=424b3333
+o	441f4b56	42910b7b
+;
++	1
+T	str=424acccd
+F
+o	44211ff5	429271e1
+;
++	1
+T	str=424a6666
+o	4422f910	4293d847
+;
++	1
+T	str=424a0000
+x	5	7	44295d18
+o	4424d6a5	42953ead
+;
++	1
+T	str=4249999a
+x	6	3	442964d0
+o	4426b8b5	4296a513
+;
++	1
+T	str=42493333
+x	1	35	44296b61
+o	44289f41	42980b79
+;
++	1
+T	str=4248cccd
+o	442a8a47	429971df
+;
++	1
+T	str=42486666
+x	2	45	44297988
+o	442c7562	429978b7
+;
++	1
+T	str=42480000
+o	442e607c	429977e6
+;
++	1
+T	str=4247999a
+x	0	7	44298214
+o	44304b90	42997661
+;
++	1
+T	str=42473333
+o	4432369c	4299739f
+;
++	1
+T	str=4246cccd
+F
+o	44342198	42996ec0
+;
++	1
+T	str=42466666
+x	4	45	44299441
+x	7	7	44299535
+o	44360c79	4299665e
+;
++	1
+T	str=42460000
+o	4437f72d	4299584a
+;
++	1
+T	str=4245999a
+o	4439e198	42994146
+;
++	1
+T	str=42453333
+o	443bcb8d	42991c9e
+;
++	1
+T	str=4244cccd
+x	5	8	4429b0fa
+o	443db4cc	4298e3d0
+;
++	1
+T	str=42446666
+o	443f9cf9	42988e21
+;
++	1
+T	str=42440000
+o	44418394	4298107b
+;
++	1
+T	str=4243999a
+o	444367f3	42975d77
+;
++	1
+T	str=42433333
+o	44454939	429665dc
+;
++	1
+T	str=4242cccd
+p	1	l=9
+F
+x	1	36	4429d20e
+d	2	la=9	pa=42898000
+x	2	0	4429ce37
+o	44472658	429519bf
+;
++	1
+T	str=42426666
+x	0	8	4429d627
+o	4448fe12	42936a2f
+;
++	1
+T	str=42420000
+o	444acf03	42914b71
+;
++	1
+T	str=4241999a
+x	6	4	4429e2b2
+o	444c97b5	428eb767
+;
++	1
+T	str=42413333
+p	3	l=10
+x	4	0	4429e67a
+x	7	8	4429e919
+o	444e5770	428bea9a
+;
++	1
+T	str=4240cccd
+o	44500e36	42891dcd
+;
++	1
+T	str=42406666
+o	4451bc06	42865100
+;
++	1
+T	str=42400000
+o	445360e0	42838433
+;
++	1
+T	str=423f999a
+o	4454fcc5	4280b766
+;
++	1
+T	str=423f3333
+o	44568fb3	427bd532
+;
++	1
+T	str=423ecccd
+F
+d	4	pa=42856666	ll=10
+E	lap	10
+F
+d	4	la=10
+o	445819ac	42763b98
+;
++	1
+T	str=423e6666
+x	5	9	442a161d
+o	44599ab0	4270a1fe
+;
++	1
+T	str=423e0000
+o	445b12bd	426b0864
+;
++	1
+T	str=423d999a
+x	2	1	442a227a
+o	445c81d5	42656eca
+;
++	1
+T	str=423d3333
+o	445de7f7	425fd530
+;
++	1
+T	str=423ccccd
+o	445f4523	425a3b96
+;
++	1
+T	str=423c6666
+x	4	1	442a38c0
+o	44609959	4254a1fc
+;
++	1
+T	str=423c0000
+x	0	9	442a3b96
+o	4461e49a	424f0862
+;
++	1
+T	str=423b999a
+o	446326e5	42496ec8
+;
++	1
+T	str=423b3333
+x	1	37	442a4cc1
+o	446468b3	4249212f
+;
++	1
+T	str=423acccd
+F
+o	4465ae54	424b8487
+;
++	1
+T	str=423a6666
+x	7	9	442a53f7
+o	4466f870	424e5154
+;
++	1
+T	str=423a0000
+x	6	5	442a5f6f
+o	44684706	42511e21
+;
++	1
+T	str=4239999a
+o	44699a18	4253eaee
+;
++	1
+T	str=42393333
+o	446af1a4	4256b7bb
+;
++	1
+T	str=4238cccd
+o	446c4dac	42598488
+;
++	1
+T	str=42386666
+x	2	2	442a76b8
+o	446dae2e	425c5155
+;
++	1
+T	str=42380000
+o	446f132b	425f1e22
+;
++	1
+T	str=4237999a
+o	44707ca3	4261eaef
+;
++	1
+T	str=42373333
+x	4	2	442a8b07
+x	5	10	442a89e4
+o	4471ea95	4264b7bc
+;
++	1
+T	str=4236cccd
+F
+o	44735d03	42678489
+;
++	1
+T	str=42366666
+o	4474d3ec	426a5156
+;
++	1
+T	str=42360000
+o	44764f4f	426d1e23
+;
++	1
+T	str=4235999a
+o	4477cf2d	426feaf0
+;
++	1
+T	str=42353333
+o	44795386	4272b7bd
+;
++	1
+T	str=4234cccd
+x	0	10	442aaf9c
+x	1	38	442ab0ef
+o	447adc5b	4275848a
+;
++	1
+T	str=42346666
+o	447c69a9	42785157
+;
++	1
+T	str=42340000
+o	447dfb73	427b1e24
+;
++	1
+T	str=4233999a
+x	6	6	442ac401
+o	447f91b8	427deaf1
+;
++	1
+T	str=42333333
+x	7	10	442ac670
+o	4480963c	42805bdf
+;
++	1
+T	str=4232cccd
+F
+x	2	3	442acfd8
+o	448165d9	4281c245
+;
++	1
+T	str=42326666
+o	448237b4	428328ab
+;
++	1
+T	str=42320000
+o	44830bcc	42848f11
+;
++	1
+T	str=4231999a
+x	4	3	442ae1f3
+o	4483e221	4285f577
+;
++	1
+T	str=42313333
+x	5	11	442ae9df
+o	4484bab4	42875bdd
+;
++	1
+T	str=4230cccd
+o	44859585	4288c243
+;
++	1
+T	str=42306666
+o	44867293	428a28a9
+;
++	1
+T	str=42300000
+o	448751de	428b8f0f
+;
++	1
+T	str=422f999a
+o	44883367	428cf575
+;
++	1
+T	str=422f3333
+x	1	39	442b0790
+o	4489172d	428e5bdb
+;
++	1
+T	str=422ecccd
+F
+x	0	11	442b0fb7
+o	4489fd30	428fc241
+;
++	1
+T	str=422e6666
+o	448ae571	429128a7
+;
++	1
+T	str=422e0000
+x	6	7	442b1b03
+o	448bcff0	42928f0d
+;
++	1
+T	str=422d999a
+x	7	11	442b2586
+o	448cbcac	4293f573
+;
++	1
+T	str=422d3333
+o	448daba5	42955bd9
+;
++	1
+T	str=422ccccd
+o	448e9cdc	4296c23f
+;
++	1
+T	str=422c6666
+o	448f9050	429828a5
+;
++	1
+T	str=422c0000
+x	5	12	442b3e91
+o	449085df	42997987
+;
++	1
+T	str=422b999a
+o	44917b6f	4299798e
+;
++	1
+T	str=422b3333
+o	449270fe	42997991
+;
++	1
+T	str=422acccd
+F
+x	2	4	442b4ea2
+o	4493668d	42997991
+;
++	1
+T	str=422a6666
+o	44945c1d	42997991
+;
++	1
+T	str=422a0000
+x	1	40	442b5ae8
+x	4	4	442b5afa
+o	449551ac	42997992
+;
++	1
+T	str=4229999a
+x	0	12	442b648b
+o	4496473b	42997992
+;
++	1
+T	str=42293333
+o	44973ccb	42997992
+;
++	1
+T	str=4228cccd
+x	6	8	442b6fbd
+o	4498325a	42997992
+;
++	1
+T	str=42286666
+x	7	12	442b794e
+o	449927e9	42997992
+;
++	1
+T	str=42280000
+o	449a1d79	42997992
+;
++	1
+T	str=4227999a
+o	449b1308	42997992
+;
++	1
+T	str=42273333
+o	449c0897	42997992
+;
++	1
+T	str=4226cccd
+F
+x	5	13	442b91c8
+o	449cfe26	42997992
+;
++	1
+T	str=42266666
+o	449df3b6	42997992
+;
++	1
+T	str=42260000
+o	449ee945	42997992
+;
++	1
+T	str=4225999a
+o	449fded4	42997992
+;
++	1
+T	str=42253333
+o	44a0d464	42997992
+;
++	1
+T	str=4224cccd
+x	1	41	442baf75
+o	44a1c9f3	42997992
+;
++	1
+T	str=42246666
+x	0	13	442bb7f2
+o	44a2bf82	42997992
+;
++	1
+T	str=42240000
+o	44a3b512	42997991
+;
++	1
+T	str=4223999a
+o	44a4aaa1	42997990
+;
++	1
+T	str=42233333
+x	7	13	442bcb3d
+o	44a5a030	4299798a
+;
++	1
+T	str=4222cccd
+F
+x	2	5	442bccdd
+o	44a695bf	42997978
+;
++	1
+T	str=42226666
+x	4	5	442bd4f5
+x	6	9	442bd63c
+o	44a78b4e	42997947
+;
++	1
+T	str=42220000
+o	44a880dc	429978c3
+;
++	1
+T	str=4221999a
+x	5	14	442be510
+o	44a97668	42997778
+;
++	1
+T	str=42213333
+o	44aa6bef	4299745b
+;
++	1
+T	str=4220cccd
+o	44ab616b	42996d38
+;
++	1
+T	str=42206666
+o	44ac56cd	42995da9
+;
++	1
+T	str=42200000
+o	44ad4bfc	42993d6f
+;
++	1
+T	str=421f999a
+o	44ae40c6	4298fe08
+;
++	1
+T	str=421f3333
+x	0	14	442c0b6a
+o	44af34d2	429887ad
+;
++	1
+T	str=421ecccd
+F
+o	44b02790	4297b667
+;
++	1
+T	str=421e6666
+x	1	42	442c16ac
+o	44b1181e	429658bb
+;
++	1
+T	str=421e0000
+x	7	14	442c1dec
+o	44b2053b	4294322c
+;
++	1
+T	str=421d999a
+o	44b2eddd	4291655f
+;
++	1
+T	str=421d3333
+o	44b3d204	428e9892
+;
++	1
+T	str=421ccccd
+x	2	6	442c3234
+o	44b4b1b1	428bcbc5
+;
++	1
+T	str=421c6666
+x	4	6	442c3818
+o	44b58ce2	4288fef8
+;
++	1
+T	str=421c0000
+o	44b66399	4286322b
+;
++	1
+T	str=421b999a
+x	5	15	442c43c5
+o	44b735d5	4283655e
+;
++	1
+T	str=421b3333
+x	6	10	442c4b18
+o	44b80396	42809891
+;
++	1
+T	str=421acccd
+F
+o	44b8ccdc	427b9788
+;
++	1
+T	str=421a6666
+o	44b991a7	4275fdee
+;
++	1
+T	str=421a0000
+o	44ba51f7	42706454
+;
++	1
+T	str=4219999a
+o	44bb0dcd	426acaba
+;
++	1
+T	str=42193333
+x	0	15	442c6a63
+o	44bbc527	42653120
+;
++	1
+T	str=4218cccd
+o	44bc7807	425f9786
+;
++	1
+T	str=42186666
+o	44bd266b	4259fdec
+;
++	1
+T	str=42180000
+o	44bdd055	42546452
+;
++	1
+T	str=4217999a
+x	1	43	442c8461
+x	7	15	442c8157
+o	44be75c4	424ecab8
+;
++	1
+T	str=42173333
+x	2	7	442c89a2
+o	44bf16b8	4249311e
+;
++	1
+T	str=4216cccd
+F
+x	4	7	442c8df5
+o	44bfb332	42439784
+;
++	1
+T	str=42166666
+o	44c051e8	42466451
+;
++	1
+T	str=42160000
+o	44c0f2dc	4249311e
+;
++	1
+T	str=4215999a
+o	44c1960e	424bfdeb
+;
++	1
+T	str=42153333
+x	6	11	442caba3
+o	44c23b7d	424ecab8
+;
++	1
+T	str=4214cccd
+o	44c2e329	42519785
+;
++	1
+T	str=42146666
+o	44c38d13	42546452
+;
++	1
+T	str=42140000
+x	5	16	442cbb89
+o	44c4393a	4257311f
+;
++	1
+T	str=4213999a
+o	44c4e79f	4259fdec
+;
++	1
+T	str=42133333
+o	44c59841	425ccab9
+;
++	1
+T	str=4212cccd
+F
+o	44c64b21	425f9786
+;
++	1
+T	str=42126666
+o	44c7003e	42626453
+;
++	1
+T	str=42120000
+x	2	8	442cde8c
+o	44c7b798	42653120
+;
++	1
+T	str=4211999a
+x	0	16	442ce27f
+x	1	44	442ce0c9
+x	4	8	442ce0e3
+o	44c87130	4267fded
+;
++	1
+T	str=42113333
+o	44c92d06	426acaba
+;
++	1
+T	str=4210cccd
+o	44c9eb19	426d9787
+;
++	1
+T	str=42106666
+o	44caab69	42706454
+;
++	1
+T	str=42100000
+x	7	16	442cff64
+o	44cb6df7	42733121
+;
++	1
+T	str=420f999a
+x	6	12	442d00f0
+o	44cc32c2	4275fdee
+;
++	1
+T	str=420f3333
+o	44ccf9ca	4278cabb
+;
++	1
+T	str=420ecccd
+F
+o	44cdc310	427b9788
+;
++	1
+T	str=420e6666
+o	44ce8e94	427e6455
+;
++	1
+T	str=420e0000
+o	44cf5c55	42809891
+;
++	1
+T	str=420d999a
+x	5	17	442d2044
+o	44d02c53	4281fef7
+;
++	1
+T	str=420d3333
+o	44d0fe8f	4283655d
+;
++	1
+T	str=420ccccd
+o	44d1d308	4284cbc3
+;
++	1
+T	str=420c6666
+x	1	45	442d347c
+o	44d2a9bf	42863229
+;
++	1
+T	str=420c0000
+o	44d382b3	4287988f
+;
++	1
+T	str=420b999a
+x	2	9	442d455e
+x	4	9	442d448a
+o	44d45de4	4288fef5
+;
++	1
+T	str=420b3333
+x	0	17	442d4762
+o	44d53b53	428a655b
+;
++	1
+T	str=420acccd
+F
+o	44d61b00	428bcbc1
+;
++	1
+T	str=420a6666
+x	6	13	442d54fd
+o	44d6fcea	428d3227
+;
++	1
+T	str=420a0000
+o	44d7e111	428e988d
+;
++	1
+T	str=4209999a
+o	44d8c776	428ffef3
+;
++	1
+T	str=42093333
+x	7	17	442d66e1
+o	44d9b018	42916559
+;
++	1
+T	str=4208cccd
+o	44da9af7	4292cbbf
+;
++	1
+T	str=42086666
+x	5	18	442d7727
+o	44db8814	42943225
+;
++	1
+T	str=42080000
+o	44dc776f	4295988b
+;
++	1
+T	str=4207999a
+o	44dd6907	4296fef1
+;
++	1
+T	str=42073333
+p	0	l=10
+x	1	0	442d87d1
+o	44de5cdc	42986557
+;
++	1
+T	str=4206cccd
+F
+d	1	la=10	pa=42870000
+o	44df526b	42997992
+;
++	1
+T	str=42066666
+o	44e047fb	42997992
+;
++	1
+T	str=42060000
+x	0	18	442d9e66
+o	44e13d8a	42997992
+;
++	1
+T	str=4205999a
+o	44e23319	42997992
+;
++	1
+T	str=42053333
+x	6	14	442da91c
+o	44e328a9	42997992
+;
++	1
+T	str=4204cccd
+o	44e41e38	42997992
+;
++	1
+T	str=42046666
+x	4	10	442db71e
+o	44e513c7	42997992
+;
++	1
+T	str=42040000
+x	2	10	442dba6e
+x	7	18	442dbf5a
+o	44e60957	42997992
+;
++	1
+T	str=4203999a
+o	44e6fee6	42997992
+;
++	1
+T	str=42033333
+x	5	19	442dca5e
+o	44e7f475	42997992
+;
++	1
+T	str=4202cccd
+F
+o	44e8ea04	42997992
+;
++	1
+T	str=42026666
+o	44e9df94	42997992
+;
++	1
+T	str=42020000
+x	1	1	442ddb1e
+o	44ead523	42997992
+;
++	1
+T	str=4201999a
+o	44ebcab2	42997992
+;
++	1
+T	str=42013333
+o	44ecc042	42997992
+;
++	1
+T	str=4200cccd
+x	0	19	442df1cc
+o	44edb5d1	42997992
+;
++	1
+T	str=42006666
+o	44eeab60	42997992
+;
++	1
+T	str=42000000
+o	44efa0f0	42997992
+;
++	1
+T	str=41ff3333
+o	44f0967f	42997992
+;
++	1
+T	str=41fe6666
+x	6	15	442e0900
+o	44f18c0e	42997992
+;
++	1
+T	str=41fd999a
+F
+x	7	19	442e1157
+o	44f2819e	42997992
+;
++	1
+T	str=41fccccd
+x	4	11	442e1676
+o	44f3772d	42997992
+;
++	1
+T	str=41fc0000
+x	2	11	442e1b0f
+x	5	20	442e1d95
+o	44f46cbc	42997991
+;
++	1
+T	str=41fb3333
+o	44f5624c	42997991
+;
++	1
+T	str=41fa6666
+o	44f657db	42997991
+;
++	1
+T	str=41f9999a
+x	1	2	442e2e6c
+o	44f74d6a	4299798f
+;
++	1
+T	str=41f8cccd
+o	44f842f9	4299798c
+;
++	1
+T	str=41f80000
+o	44f93889	42997986
+;
++	1
+T	str=41f73333
+x	0	20	442e4533
+o	44fa2e18	4299797b
+;
++	1
+T	str=41f66666
+o	44fb23a7	42997968
+;
++	1
+T	str=41f5999a
+F
+o	44fc1936	42997949
+;
++	1
+T	str=41f4cccd
+o	44fd0ec4	42997914
+;
++	1
+T	str=41f40000
+o	44fe0452	429978bc
+;
++	1
+T	str=41f33333
+x	7	20	442e6346
+o	44fef9df	4299782d
+;
++	1
+T	str=41f26666
+x	4	12	442e6a7c
+o	44ffef6b	42997744
+;
++	1
+T	str=41f1999a
+x	2	12	442e707d
+x	5	21	442e70d2
+o	4500727a	429975d4
+;
++	1
+T	str=41f0cccd
+o	4500ed3d	42997393
+;
++	1
+T	str=41f00000
+o	450167fd	4299701b
+;
++	1
+T	str=41ef3333
+x	6	16	442e8356
+o	4501e2b9	42996ad7
+;
++	1
+T	str=41ee6666
+x	1	3	442e8676
+o	45025d6f	429962fd
+;
++	1
+T	str=41ed999a
+F
+o	4502d81b	42995772
+;
++	1
+T	str=41eccccd
+x	0	21	442e98a0
+o	450352ba	429946c1
+;
++	1
+T	str=41ec0000
+o	4503cd46	42992eff
+;
++	1
+T	str=41eb3333
+o	450447b7	42990dbe
+;
++	1
+T	str=41ea6666
+o	4504c204	4298dff1
+;
++	1
+T	str=41e9999a
+o	45053c1f	4298a1ea
+;
++	1
+T	str=41e8cccd
+x	7	21	442eb53b
+o	4505b5f8	42984f53
+;
++	1
+T	str=41e80000
+x	4	13	442ebcc2
+o	45062f7b	4297e344
+;
++	1
+T	str=41e73333
+x	2	13	442ec4b9
+x	5	22	442ec5c9
+o	4506a88e	4297585a
+;
++	1
+T	str=41e66666
+o	45072116	4296a8ff
+;
++	1
+T	str=41e5999a
+F
+o	450798ef	4295cfb2
+;
++	1
+T	str=41e4cccd
+o	45080ff5	4294c781
+;
++	1
+T	str=41e40000
+o	450885ff	42938c76
+;
++	1
+T	str=41e33333
+o	4508fae2	42921c28
+;
++	1
+T	str=41e26666
+x	6	17	442ee9a2
+o	45096e74	4290762b
+;
++	1
+T	str=41e1999a
+x	0	22	442eedc9
+o	4509e08b	428e9c68
+;
++	1
+T	str=41e0cccd
+o	450a5101	428c9360
+;
++	1
+T	str=41e00000
+o	450abfb5	428a6218
+;
++	1
+T	str=41df3333
+x	1	4	442f0235
+o	450b2c91	428811e4
+;
++	1
+T	str=41de6666
+x	7	22	442f08e6
+o	450b9782	4285addb
+;
++	1
+T	str=41dd999a
+F
+x	4	14	442f0f1a
+o	450c0084	42834276
+;
++	1
+T	str=41dccccd
+x	2	14	442f1907
+o	450c679b	4280dca3
+;
++	1
+T	str=41dc0000
+o	450cccd6	427d12b0
+;
++	1
+T	str=41db3333
+o	450d304d	4278a9c0
+;
++	1
+T	str=41da6666
+x	5	23	442f2a99
+o	450d9222	427494fd
+;
++	1
+T	str=41d9999a
+o	450df27f	4270e827
+;
++	1
+T	str=41d8cccd
+o	450e5193	426db3f8
+;
++	1
+T	str=41d80000
+o	450eaf96	426b0613
+;
++	1
+T	str=41d73333
+x	6	18	442f4186
+o	450f0cc0	4268e8f8
+;
++	1
+T	str=41d66666
+o	450f694e	42676468
+;
++	1
+T	str=41d5999a
+F
+x	0	23	442f52d1
+o	450fc581	42667d6f
+;
++	1
+T	str=41d4cccd
+o	45102196	426636a4
+;
++	1
+T	str=41d40000
+o	45107dd0	4266905f
+;
++	1
+T	str=41d33333
+o	4510da6d	426788bc
+;
++	1
+T	str=41d26666
+x	4	15	442f6c81
+x	7	23	442f6c24
+o	451137ac	42691bad
+;
++	1
+T	str=41d1999a
+o	451195c6	426b42e7
+;
++	1
+T	str=41d0cccd
+x	2	15	442f7935
+o	4511f4f5	426df5af
+;
++	1
+T	str=41d00000
+x	1	5	442f7d98
+o	45125543	4270c27c
+;
++	1
+T	str=41cf3333
+o	4512b6b0	42738f49
+;
++	1
+T	str=41ce6666
+o	4513193b	42765c16
+;
++	1
+T	str=41cd999a
+F
+x	5	24	442f9273
+o	45137ce5	427928e3
+;
++	1
+T	str=41cccccd
+x	6	19	442f9593
+o	4513e1ae	427bf5b0
+;
++	1
+T	str=41cc0000
+o	45144795	427ec27d
+;
++	1
+T	str=41cb3333
+o	4514ae9b	4280c7a5
+;
++	1
+T	str=41ca6666
+o	451516c0	42822e0b
+;
++	1
+T	str=41c9999a
+o	45158004	42839471
+;
++	1
+T	str=41c8cccd
+o	4515ea66	4284fad7
+;
++	1
+T	str=41c80000
+x	0	24	442fbae3
+o	451655e7	4286613d
+;
++	1
+T	str=41c73333
+o	4516c286	4287c7a3
+;
++	1
+T	str=41c66666
+o	45173045	42892e09
+;
++	1
+T	str=41c5999a
+F
+x	7	24	442fd286
+o	45179f22	428a946f
+;
++	1
+T	str=41c4cccd
+o	45180f1e	428bfad5
+;
++	1
+T	str=41c40000
+o	45188039	428d613b
+;
++	1
+T	str=41c33333
+x	1	6	442fe179
+x	4	16	442fe2f4
+o	4518f272	428ec7a1
+;
++	1
+T	str=41c26666
+x	5	25	442feb61
+x	6	20	442fe99f
+o	451965ca	42902e07
+;
++	1
+T	str=41c1999a
+o	4519da41	4291946d
+;
++	1
+T	str=41c0cccd
+x	2	16	442ff42e
+o	451a4fd6	4292fad3
+;
++	1
+T	str=41c00000
+o	451ac68a	42946139
+;
++	1
+T	str=41bf3333
+o	451b3e5d	4295c79f
+;
++	1
+T	str=41be6666
+o	451bb74f	42972e05
+;
++	1
+T	str=41bd999a
+F
+o	451c315f	4298946b
+;
++	1
+T	str=41bccccd
+x	0	25	443013f7
+o	451cabec	42992fef
+;
++	1
+T	str=41bc0000
+o	451d268b	42994766
+;
++	1
+T	str=41bb3333
+o	451da138	429957e4
+;
++	1
+T	str=41ba6666
+x	7	25	44302a84
+o	451e1bee	4299634b
+;
++	1
+T	str=41b9999a
+o	451e96aa	42996b0b
+;
++	1
+T	str=41b8cccd
+x	1	7	443037f0
+o	451f116a	4299703d
+;
++	1
+T	str=41b80000
+x	5	26	44303ea1
+x	6	21	44303db2
+o	451f8c2d	429973aa
+;
++	1
+T	str=41b73333
+o	452006f2	429975e1
+;
++	1
+T	str=41b66666
+x	4	17	44304747
+o	452081b8	4299774d
+;
++	1
+T	str=41b5999a
+F
+o	4520fc7e	42997832
+;
++	1
+T	str=41b4cccd
+o	45217745	429978bf
+;
++	1
+T	str=41b40000
+x	2	17	44305ade
+o	4521f20c	42997916
+;
++	1
+T	str=41b33333
+o	45226cd4	4299794a
+;
++	1
+T	str=41b26666
+x	0	26	44306766
+o	4522e79b	4299796a
+;
++	1
+T	str=41b1999a
+o	45236263	4299797b
+;
++	1
+T	str=41b0cccd
+o	4523dd2b	42997986
+;
++	1
+T	str=41b00000
+x	7	26	44307c80
+o	452457f2	4299798c
+;
++	1
+T	str=41af3333
+o	4524d2ba	4299798f
+;
++	1
+T	str=41ae6666
+x	1	8	44308be6
+o	45254d81	42997991
+;
++	1
+T	str=41ad999a
+F
+x	5	27	443091d8
+o	4525c849	42997991
+;
++	1
+T	str=41accccd
+x	6	22	44309384
+o	45264311	42997991
+;
++	1
+T	str=41ac0000
+x	4	18	44309dce
+o	4526bdd8	42997992
+;
++	1
+T	str=41ab3333
+o	452738a0	42997992
+;
++	1
+T	str=41aa6666
+o	4527b368	42997992
+;
++	1
+T	str=41a9999a
+x	2	18	4430b2fd
+o	45282e2f	42997992
+;
++	1
+T	str=41a8cccd
+o	4528a8f7	42997992
+;
++	1
+T	str=41a80000
+x	0	27	4430bacd
+o	452923bf	42997992
+;
++	1
+T	str=41a73333
+o	45299e86	42997992
+;
++	1
+T	str=41a66666
+o	452a194e	42997992
+;
++	1
+T	str=41a5999a
+F
+x	7	27	4430ce70
+o	452a9416	42997991
+;
++	1
+T	str=41a4cccd
+o	452b0edd	4299798f
+;
++	1
+T	str=41a40000
+o	452b89a5	42997986
+;
++	1
+T	str=41a33333
+x	5	28	4430e515
+o	452c046d	42997969
+;
++	1
+T	str=41a26666
+o	452c7f34	42997910
+;
++	1
+T	str=41a1999a
+x	1	9	4430f131
+x	4	19	4430f014
+o	452cf9fa	4299780f
+;
++	1
+T	str=41a0cccd
+x	6	23	4430f959
+o	452d74be	42997552
+;
++	1
+T	str=41a00000
+o	452def7d	42996e50
+;
++	1
+T	str=419f3333
+o	452e6a2e	42995d70
+;
++	1
+T	str=419e6666
+x	2	19	44310739
+o	452ee4c1	42993744
+;
++	1
+T	str=419d999a
+F
+x	0	28	44310e3a
+o	452f5f13	4298e63a
+;
++	1
+T	str=419ccccd
+o	452fd8e3	42984508
+;
++	1
+T	str=419c0000
+o	453051c5	42971964
+;
++	1
+T	str=419b3333
+x	7	28	44312081
+o	4530c907	42951290
+;
++	1
+T	str=419a6666
+o	45313e0b	429245c3
+;
++	1
+T	str=4199999a
+o	4531b0d2	428f78f6
+;
++	1
+T	str=4198cccd
+o	4532215c	428cac29
+;
++	1
+T	str=41980000
+o	45328fa8	4289df5c
+;
++	1
+T	str=41973333
+x	4	20	4431425a
+x	5	29	44314201
+o	4532fbb7	4287128f
+;
++	1
+T	str=41966666
+o	45336589	428445c2
+;
++	1
+T	str=4195999a
+F
+o	4533cd1d	428178f5
+;
++	1
+T	str=4194cccd
+o	45343273	427d5850
+;
++	1
+T	str=41940000
+x	2	20	44315b76
+o	4534958c	4277beb6
+;
++	1
+T	str=41933333
+x	1	10	44316513
+x	6	24	44316229
+o	4534f668	4272251c
+;
++	1
+T	str=41926666
+x	0	29	44316b61
+o	45355506	426c8b82
+;
++	1
+T	str=4191999a
+o	4535b167	4266f1e8
+;
++	1
+T	str=4190cccd
+o	45360b8a	4261584e
+;
++	1
+T	str=41900000
+x	7	29	44317bb7
+o	45366370	425bbeb4
+;
++	1
+T	str=418f3333
+o	4536b919	4256251a
+;
++	1
+T	str=418e6666
+o	45370c84	42508b80
+;
++	1
+T	str=418d999a
+F
+o	45375db1	424af1e6
+;
++	1
+T	str=418ccccd
+x	4	21	443194a5
+o	4537ad40	4246e5a7
+;
++	1
+T	str=418c0000
+o	4537fdee	4249b274
+;
++	1
+T	str=418b3333
+o	45384fba	424c7f41
+;
++	1
+T	str=418a6666
+o	4538a2a6	424f4c0e
+;
++	1
+T	str=4189999a
+x	2	21	4431afb7
+o	4538f6b0	425218db
+;
++	1
+T	str=4188cccd
+x	5	30	4431b751
+o	45394bd8	4254e5a8
+;
++	1
+T	str=41880000
+x	6	25	4431bbb8
+o	4539a220	4257b275
+;
++	1
+T	str=41873333
+x	1	11	4431c51a
+o	4539f986	425a7f42
+;
++	1
+T	str=41866666
+o	453a520b	425d4c0f
+;
++	1
+T	str=4185999a
+F
+o	453aabae	426018dc
+;
++	1
+T	str=4184cccd
+o	453b0670	4262e5a9
+;
++	1
+T	str=41840000
+o	453b6251	4265b276
+;
++	1
+T	str=41833333
+x	0	30	4431e20b
+o	453bbf51	42687f43
+;
++	1
+T	str=41826666
+x	4	22	4431e8a8
+o	453c1d6f	426b4c10
+;
++	1
+T	str=4181999a
+x	7	30	4431ee0c
+o	453c7cad	426e18dd
+;
++	1
+T	str=4180cccd
+o	453cdd08	4270e5aa
+;
++	1
+T	str=41800000
+o	453d3e83	4273b277
+;
++	1
+T	str=417e6666
+x	2	22	443205ba
+o	453da11c	42767f44
+;
++	1
+T	str=417ccccd
+o	453e04d4	42794c11
+;
++	1
+T	str=417b3333
+F
+x	6	26	44320fce
+o	453e69ab	427c18de
+;
++	1
+T	str=4179999a
+o	453ecfa1	427ee5ab
+;
++	1
+T	str=41780000
+x	1	12	443219da
+x	5	31	44321af7
+o	453f36b5	4280d93c
+;
++	1
+T	str=41766666
+o	453f9ee8	42823fa2
+;
++	1
+T	str=4174cccd
+o	45400839	4283a608
+;
++	1
+T	str=41733333
+o	454072aa	42850c6e
+;
++	1
+T	str=4171999a
+o	4540de39	428672d4
+;
++	1
+T	str=41700000
+o	45414ae7	4287d93a
+;
++	1
+T	str=416e6666
+o	4541b8b3	42893fa0
+;
++	1
+T	str=416ccccd
+x	0	31	443246d2
+x	4	23	44324c50
+o	4542279e	428aa606
+;
++	1
+T	str=416b3333
+F
+x	7	31	443250ef
+o	454297a8	428c0c6c
+;
++	1
+T	str=4169999a
+o	454308d1	428d72d2
+;
++	1
+T	str=41680000
+o	45437b18	428ed938
+;
++	1
+T	str=41666666
+x	6	27	443263da
+o	4543ee7e	42903f9e
+;
++	1
+T	str=4164cccd
+x	2	23	44326bc7
+o	45446303	4291a604
+;
++	1
+T	str=41633333
+x	1	13	44326d26
+x	5	32	44327148
+o	4544d8a7	42930c6a
+;
++	1
+T	str=4161999a
+o	45454f69	429472d0
+;
++	1
+T	str=41600000
+o	4545c74a	4295d936
+;
++	1
+T	str=415e6666
+o	4546404a	42973f9c
+;
++	1
+T	str=415ccccd
+o	4546ba68	4298a602
+;
++	1
+T	str=415b3333
+F
+o	45473530	42997992
+;
++	1
+T	str=4159999a
+o	4547aff7	42997992
+;
++	1
+T	str=41580000
+x	0	32	44329dc6
+o	45482abf	42997992
+;
++	1
+T	str=41566666
+o	4548a587	42997992
+;
++	1
+T	str=4154cccd
+x	7	32	4432a787
+o	4549204e	42997992
+;
++	1
+T	str=41533333
+x	4	24	4432b315
+o	45499b16	42997992
+;
++	1
+T	str=4151999a
+x	6	28	4432b7ee
+o	454a15de	42997992
+;
++	1
+T	str=41500000
+o	454a90a5	42997992
+;
++	1
+T	str=414e6666
+x	1	14	4432c083
+x	5	33	4432c47f
+o	454b0b6d	42997992
+;
++	1
+T	str=414ccccd
+o	454b8635	42997992
+;
++	1
+T	str=414b3333
+F
+o	454c00fc	42997992
+;
++	1
+T	str=4149999a
+x	2	24	4432d4cd
+o	454c7bc4	42997992
+;
++	1
+T	str=41480000
+o	454cf68b	42997992
+;
++	1
+T	str=41466666
+o	454d7153	42997992
+;
++	1
+T	str=4144cccd
+o	454dec1b	42997992
+;
++	1
+T	str=41433333
+x	0	33	4432f12c
+o	454e66e2	42997992
+;
++	1
+T	str=4141999a
+o	454ee1aa	42997992
+;
++	1
+T	str=41400000
+x	7	33	4432faee
+o	454f5c72	42997992
+;
++	1
+T	str=413e6666
+o	454fd739	42997991
+;
++	1
+T	str=413ccccd
+x	4	25	44330b52
+o	45505201	42997991
+;
++	1
+T	str=413b3333
+F
+o	4550ccc9	42997991
+;
++	1
+T	str=4139999a
+x	5	34	443317b7
+x	6	29	443315fb
+o	45514790	4299798f
+;
++	1
+T	str=41380000
+x	1	15	44331f63
+o	4551c258	42997989
+;
++	1
+T	str=41366666
+o	45523d20	4299797d
+;
++	1
+T	str=4134cccd
+o	4552b7e7	42997965
+;
++	1
+T	str=41333333
+x	2	25	44332e7e
+o	455332ae	42997934
+;
++	1
+T	str=4131999a
+o	4553ad76	429978d2
+;
++	1
+T	str=41300000
+o	4554283c	42997819
+;
++	1
+T	str=412e6666
+x	0	34	44334493
+o	4554a301	429976ba
+;
++	1
+T	str=412ccccd
+o	45551dc5	42997439
+;
++	1
+T	str=412b3333
+F
+x	7	34	44334e55
+o	45559885	42996fc1
+;
++	1
+T	str=4129999a
+o	4556133e	429967f9
+;
++	1
+T	str=41280000
+x	4	26	44335da3
+o	45568ded	42995aca
+;
++	1
+T	str=41266666
+o	4557088b	42994503
+;
++	1
+T	str=4124cccd
+x	5	35	44336bb1
+o	4557830c	429921fa
+;
++	1
+T	str=41233333
+o	4557fd62	4298eb19
+;
++	1
+T	str=4121999a
+o	45587775	42989779
+;
++	1
+T	str=41200000
+o	4558f124	42981b8a
+;
++	1
+T	str=411e6666
+x	2	26	443382c2
+o	45596a45	42976910
+;
++	1
+T	str=411ccccd
+o	4559e29f	42966f8d
+;
++	1
+T	str=411b3333
+F
+x	6	30	44338cdb
+o	455a59e9	42951d3f
+;
++	1
+T	str=4119999a
+x	0	35	443398be
+x	1	16	4433980d
+o	455acfd0	429360e9
+;
++	1
+T	str=41180000
+o	455b43f4	42912c1c
+;
++	1
+T	str=41166666
+x	7	35	4433a2ad
+o	455bb5ec	428e75fe
+;
++	1
+T	str=4114cccd
+o	455c25a6	428ba931
+;
++	1
+T	str=41133333
+x	4	27	4433afe9
+o	455c9323	4288dc64
+;
++	1
+T	str=4111999a
+o	455cfe63	42860f97
+;
++	1
+T	str=41100000
+o	455d6765	428342ca
+;
++	1
+T	str=410e6666
+o	455dce2a	428075fd
+;
++	1
+T	str=410ccccd
+o	455e32b1	427b5260
+;
++	1
+T	str=410b3333
+F
+x	5	36	4433d229
+o	455e94fb	4275b8c6
+;
++	1
+T	str=4109999a
+x	2	27	4433d6fe
+o	455ef508	42701f2c
+;
++	1
+T	str=41080000
+o	455f52d7	426a8592
+;
++	1
+T	str=41066666
+o	455fae68	4264ebf8
+;
++	1
+T	str=4104cccd
+o	456007bc	425f525e
+;
++	1
+T	str=41033333
+x	6	31	4433f13d
+o	45605ed3	4259b8c4
+;
++	1
+T	str=4101999a
+o	4560b3ac	42541f2a
+;
++	1
+T	str=41000000
+x	0	36	4433ff83
+x	1	17	4433fd7b
+o	45610648	424e8590
+;
++	1
+T	str=40fccccd
+x	4	28	44340235
+o	456156a7	4248ebf6
+;
++	1
+T	str=40f9999a
+x	7	36	44340b07
+o	4561a4c8	4243525c
+;
++	1
+T	str=40f66666
+F
+o	4561f0ab	423db8c2
+;
++	1
+T	str=40f33333
+o	45623c8d	423db5d4
+;
++	1
+T	str=40f00000
+o	4562898e	424082a1
+;
++	1
+T	str=40eccccd
+o	4562d7ae	42434f6e
+;
++	1
+T	str=40e9999a
+x	2	28	44342b40
+o	456326ed	42461c3b
+;
++	1
+T	str=40e66666
+o	4563774a	4248e908
+;
++	1
+T	str=40e33333
+o	4563c8c6	424bb5d5
+;
++	1
+T	str=40e00000
+o	45641b60	424e82a2
+;
++	1
+T	str=40dccccd
+o	45646f1a	42514f6f
+;
++	1
+T	str=40d9999a
+x	5	37	44344cad
+x	6	32	44344826
+o	4564c3f2	42541c3c
+;
++	1
+T	str=40d66666
+F
+o	456519e9	4256e909
+;
++	1
+T	str=40d33333
+x	1	18	443454c5
+o	456570fe	4259b5d6
+;
++	1
+T	str=40d00000
+x	4	29	44345dd9
+o	4565c933	425c82a3
+;
++	1
+T	str=40cccccd
+o	45662286	425f4f70
+;
++	1
+T	str=40c9999a
+o	45667cf7	42621c3d
+;
++	1
+T	str=40c66666
+o	4566d888	4264e90a
+;
++	1
+T	str=40c33333
+o	45673537	4267b5d7
+;
++	1
+T	str=40c00000
+x	0	37	44347a56
+o	45679305	426a82a4
+;
++	1
+T	str=40bccccd
+o	4567f1f1	426d4f71
+;
++	1
+T	str=40b9999a
+x	2	29	4434898c
+x	7	37	443489bf
+o	456851fd	42701c3e
+;
++	1
+T	str=40b66666
+F
+E	battle	André de Jong	Niek Lindeman	4		3e769000	4568b327	3	00000000	1
+F
+o	4568b327	4272e90b
+;
++	1
+T	str=40b33333
+o	4569156f	4275b5d8
+;
++	1
+T	str=40b00000
+x	6	33	44349c33
+o	456978d7	427882a5
+;
++	1
+T	str=40accccd
+o	4569dd5d	427b4f72
+;
++	1
+T	str=40a9999a
+x	1	19	4434a811
+o	456a4302	427e1c3f
+;
++	1
+T	str=40a66666
+x	5	38	4434b0c6
+o	456aa9c5	42807486
+;
++	1
+T	str=40a33333
+o	456b11a8	4281daec
+;
++	1
+T	str=40a00000
+o	456b7aa9	42834152
+;
++	1
+T	str=409ccccd
+o	456be4c9	4284a7b8
+;
++	1
+T	str=4099999a
+o	456c5007	42860e1e
+;
++	1
+T	str=40966666
+F
+x	4	30	4434d12c
+o	456cbc64	42877484
+;
++	1
+T	str=40933333
+o	456d29e0	4288daea
+;
++	1
+T	str=40900000
+x	0	38	4434de95
+o	456d987b	428a4150
+;
++	1
+T	str=408ccccd
+o	456e0834	428ba7b6
+;
++	1
+T	str=4089999a
+o	456e790c	428d0e1c
+;
++	1
+T	str=40866666
+x	6	34	4434f03f
+x	7	38	4434f040
+o	456eeb03	428e7482
+;
++	1
+T	str=40833333
+o	456f5e19	428fdae8
+;
++	1
+T	str=40800000
+x	1	20	4434fb5d
+o	456fd24d	4291414e
+;
++	1
+T	str=4079999a
+x	2	30	443500d5
+o	457047a0	4292a7b4
+;
++	1
+T	str=40733333
+x	5	39	44350757
+o	4570be12	42940e1a
+;
++	1
+T	str=406ccccd
+F
+o	457135a2	42957480
+;
++	1
+T	str=40666666
+o	4571ae51	4296dae6
+;
++	1
+T	str=40600000
+o	4572281f	4298414c
+;
++	1
+T	str=4059999a
+o	4572a2e7	42997991
+;
++	1
+T	str=40533333
+o	45731dae	42997991
+;
++	1
+T	str=404ccccd
+o	45739876	42997991
+;
++	1
+T	str=40466666
+x	0	39	44353543
+x	4	31	443533cb
+o	4574133e	42997991
+;
++	1
+T	str=40400000
+o	45748e05	4299798f
+;
++	1
+T	str=4039999a
+x	6	35	44354512
+o	457508cd	4299798b
+;
++	1
+T	str=40333333
+x	7	39	4435481b
+o	45758394	42997984
+;
++	1
+T	str=402ccccd
+F
+x	1	21	44354eaf
+o	4575fe5c	42997975
+;
++	1
+T	str=40266666
+o	45767923	4299795a
+;
++	1
+T	str=40200000
+x	5	40	44355a90
+o	4576f3eb	4299792a
+;
++	1
+T	str=4019999a
+x	2	31	44356574
+o	45776eb2	429978d3
+;
++	1
+T	str=40133333
+o	4577e978	4299783b
+;
++	1
+T	str=400ccccd
+o	4578643e	42997735
+;
++	1
+T	str=40066666
+o	4578df03	42997577
+;
++	1
+T	str=40000000
+o	457959c5	42997294
+;
++	1
+T	str=3ff33333
+o	4579d483	42996de2
+;
++	1
+T	str=3fe66666
+x	0	40	443588ab
+x	4	32	4435895f
+o	457a4f3b	42996665
+;
++	1
+T	str=3fd9999a
+F
+o	457ac9ea	42995aaf
+;
++	1
+T	str=3fcccccd
+o	457b448b	429948bb
+;
++	1
+T	str=3fc00000
+x	7	40	44359aff
+o	457bbf16	42992dc3
+;
++	1
+T	str=3fb33333
+x	1	22	4435a3bd
+o	457c3981	42990615
+;
++	1
+T	str=3fa66666
+o	457cb3bf	4298cce6
+;
++	1
+T	str=3f99999a
+x	5	41	4435aefe
+x	6	36	4435acf2
+o	457d2dbc	42987c36
+;
++	1
+T	str=3f8ccccd
+o	457da75f	42980ccf
+;
++	1
+T	str=3f800000
+x	2	32	4435bc89
+o	457e208b	42977663
+;
++	1
+T	str=3f666666
+o	457e9918	4296afd2
+;
++	1
+T	str=3f4ccccd
+o	457f10d7	4295afc5
+;
++	1
+T	str=3f333333
+F
+o	457f8795	42946d74
+;
++	1
+T	str=3f19999a
+o	457ffd17	4292e196
+;
++	1
+T	str=3f000000
+x	0	41	4435dd4b
+x	4	33	4435dba6
+o	4580388e	4291077e
+;
++	1
+T	str=3ecccccd
+o	458071b4	428ede31
+;
++	1
+T	str=3e99999a
+o	4580a9de	428c68fe
+;
++	1
+T	str=3e4ccccd
+x	7	41	4435f085
+o	4580e0f1	4289b008
+;
++	1
+T	str=3dcccccd
+o	458116e6	4286e33b
+;
++	1
+T	str=00000000
+o	45814bbb	4284166e
+;
++	1
+o	45817f72	428149a1
+;
++	1
+x	1	23	443608a4
+o	4581b20b	427cf9a8
+;
++	1
+F
+x	2	33	443610c4
+o	4581e384	4277600e
+;
++	1
+x	5	42	4436160a
+o	458213df	4271c674
+;
++	1
+o	4582431c	426c2cda
+;
++	1
+o	45827139	42669340
+;
++	1
+x	6	37	443628c5
+o	45829e38	4260f9a6
+;
++	1
+x	4	34	44362dec
+o	4582ca55	425c90a1
+;
++	1
+o	4582f5ea	4259ecf2
+;
++	1
+o	45832122	4258172e
+;
++	1
+x	0	42	44364497
+o	45834c26	4257142c
+;
++	1
+o	45837721	4256e5e5
+;
++	1
+F
+o	4583a23d	42578bab
+;
++	1
+o	4583cda4	42590257
+;
++	1
+x	7	42	44365bfa
+o	4583f97e	425b4437
+;
++	1
+x	2	34	44366500
+o	458425e8	425e1104
+;
++	1
+o	458452e1	4260ddd1
+;
++	1
+x	1	24	44367098
+o	4584806a	4263aa9e
+;
++	1
+o	4584ae82	4266776b
+;
++	1
+o	4584dd29	42694438
+;
++	1
+x	4	35	443680f3
+x	5	43	4436839c
+o	45850c60	426c1105
+;
++	1
+o	45853c25	426eddd2
+;
++	1
+F
+x	6	38	44368d79
+o	45856c7b	4271aa9f
+;
++	1
+o	45859d5f	4274776c
+;
++	1
+o	4585ced4	42774439
+;
++	1
+o	458600d7	427a1106
+;
++	1
+o	4586336a	427cddd3
+;
++	1
+x	0	43	4436b261
+o	4586668c	427faaa0
+;
++	1
+o	45869a3d	42813bb6
+;
++	1
+x	2	35	4436ba02
+o	4586ce7e	4282a21c
+;
++	1
+o	4587034e	42840882
+;
++	1
+x	1	25	4436c99a
+x	7	43	4436c812
+o	458738ae	42856ee8
+;
++	1
+F
+o	45876e9d	4286d54e
+;
++	1
+o	4587a51b	42883bb4
+;
++	1
+x	5	44	4436dfee
+o	4587dc29	4289a21a
+;
++	1
+x	4	36	4436e5cb
+x	6	39	4436e489
+o	458813c6	428b0880
+;
++	1
+o	45884bf2	428c6ee6
+;
++	1
+o	458884ae	428dd54c
+;
++	1
+o	4588bdf9	428f3bb2
+;
++	1
+o	4588f7d3	4290a218
+;
++	1
+o	4589323d	4292087e
+;
++	1
+o	45896d36	42936ee4
+;
++	1
+F
+x	0	44	44370ed2
+o	4589a8bf	4294d54a
+;
++	1
+o	4589e4d7	42963bb0
+;
++	1
+x	1	26	44371cef
+o	458a217e	4297a216
+;
++	1
+x	2	36	44372232
+x	7	44	44372379
+o	458a5eb5	4299087c
+;
++	1
+o	458a9c17	42997608
+;
++	1
+o	458ad97a	4299778b
+;
++	1
+x	5	45	44373386
+x	6	40	44373898
+o	458b16dd	4299786e
+;
++	1
+o	458b5441	429978f0
+;
++	1
+o	458b91a5	4299793a
+;
++	1
+o	458bcf08	42997963
+;
++	1
+F
+o	458c0c6c	4299797a
+;
++	1
+o	458c49d0	42997986
+;
++	1
+x	4	37	44375edd
+o	458c8734	4299798c
+;
++	1
+x	0	45	44376296
+o	458cc498	42997990
+;
++	1
+o	458d01fb	42997991
+;
++	1
+x	1	27	4437703a
+o	458d3f5f	42997991
+;
++	1
+x	7	45	443775fa
+o	458d7cc3	42997991
+;
++	1
+o	458dba27	42997992
+;
++	1
+o	458df78b	42997992
+;
++	1
+p	4	l=10
+x	5	0	443786bd
+o	458e34ef	42997992
+;
++	1
+F
+d	5	la=10	pa=4286999a
+x	6	41	44378ddf
+o	458e7252	42997992
+;
++	1
+o	458eafb6	42997992
+;
++	1
+x	2	37	44379e4b
+o	458eed1a	42997992
+;
++	1
+o	458f2a7e	42997992
+;
++	1
+o	458f67e2	42997992
+;
++	1
+o	458fa546	42997992
+;
++	1
+T	cl=11	lc=10
+p	7	l=10
+PL	42873333	0
+x	0	0	4437b5fd
+o	408aa569	42997992
+;
++	1
+o	4140b3bd	429a394a
+;
++	1
+x	1	28	4437c38c
+x	4	38	4437c255
+o	419e0a62	429a394a
+;
++	1
+p	6	l=10
+x	7	0	4437c83e
+o	41dbbae6	429a394a
+;
++	1
+F
+d	0	la=10	pa=4286cccc
+d	7	la=10	pa=4286cccc
+o	420cb5b5	429a394a
+;
++	1
+o	422b8df7	429a394a
+;
++	1
+x	5	1	4437d9d1
+o	424a6639	429a394a
+;
++	1
+o	42693e7b	429a394a
+;
++	1
+o	42840b5f	429a394a
+;
++	1
+o	42937780	429a394a
+;
++	1
+x	6	42	4437f61b
+o	42a2e3a1	429a394a
+;
++	1
+o	42b24fc2	429a394a
+;
++	1
+x	2	38	44380321
+o	42c1bbe3	429a394a
+;
++	1
+x	0	1	44380900
+o	42d12804	429a394a
+;
++	1
+F
+o	42e09424	429a3949
+;
++	1
+x	4	39	44381862
+o	42f00045	429a3949
+;
++	1
+x	7	1	44381b3e
+o	42ff6c66	429a3949
+;
++	1
+x	1	29	443820a2
+o	43076c43	429a3944
+;
++	1
+o	430f2253	429a3939
+;
++	1
+x	5	2	44382ce3
+o	4316d861	429a391e
+;
++	1
+o	431e8e6d	429a38e3
+;
++	1
+o	43264471	429a385d
+;
++	1
+o	432dfa67	429a3738
+;
++	1
+o	4335b03e	429a34d0
+;
++	1
+F
+o	433d65d7	429a2fee
+;
++	1
+o	43451af5	429a265c
+;
++	1
+x	0	2	44385c01
+x	2	39	44385a50
+o	434ccf2c	429a1440
+;
++	1
+x	6	43	443864a6
+o	435481bb	4299f332
+;
++	1
+x	4	40	44386aaa
+o	435c3161	4299b8ff
+;
++	1
+x	7	2	44386d9c
+o	4363dc18	42995646
+;
++	1
+o	436b7ebf	4298b510
+;
++	1
+o	437314bf	4297b7fd
+;
++	1
+x	5	3	443884ac
+o	437a97af	42963ab6
+;
++	1
+o	4380ff8e	42941488
+;
++	1
+F
+o	4384a159	429147bb
+;
++	1
+x	1	30	443896df
+o	43883139	428e7aee
+;
++	1
+o	438baf2d	428bae21
+;
++	1
+o	438f1b35	4288e154
+;
++	1
+o	43927552	42861487
+;
++	1
+x	2	40	4438ae8d
+o	4395bd84	428347ba
+;
++	1
+x	0	3	4438b3b8
+o	4398f3c9	42807aed
+;
++	1
+x	4	41	4438be23
+o	439c1824	427b5c40
+;
++	1
+x	6	44	4438c18c
+x	7	3	4438c48f
+o	439f2a93	4275c2a6
+;
++	1
+o	43a22b16	4270290c
+;
++	1
+F
+o	43a519ae	426a8f72
+;
++	1
+o	43a7f65a	4264f5d8
+;
++	1
+o	43aac11b	425f5c3e
+;
++	1
+o	43ad79f0	4259c2a4
+;
++	1
+o	43b020da	4254290a
+;
++	1
+o	43b2b5d8	424e8f70
+;
++	1
+o	43b538eb	4248f5d6
+;
++	1
+x	1	31	4438fb3f
+x	5	4	4438ffd7
+o	43b7aa12	42435c3c
+;
++	1
+x	2	41	44390405
+o	43ba094e	423dc2a2
+;
++	1
+o	43bc569e	42382908
+;
++	1
+F
+o	43be9202	42328f6e
+;
++	1
+x	6	45	443915e3
+o	43c0bb7b	422cf5d4
+;
++	1
+o	43c2e701	422d99ad
+;
++	1
+x	4	42	443923d2
+o	43c51b7c	4230667a
+;
++	1
+o	43c758ed	42333347
+;
++	1
+x	0	4	44392ea3
+o	43c99f53	42360014
+;
++	1
+o	43cbeeb0	4238cce1
+;
++	1
+x	7	4	44393db2
+o	43ce4702	423b99ae
+;
++	1
+o	43d0a84a	423e667b
+;
++	1
+o	43d31288	42413348
+;
++	1
+F
+x	1	32	443951f7
+o	43d585bb	42440015
+;
++	1
+o	43d801e4	4246cce2
+;
++	1
+o	43da8703	424999af
+;
++	1
+o	43dd1518	424c667c
+;
++	1
+p	5	l=10
+x	2	42	44396c81
+x	6	0	443969ef
+o	43dfac23	424f3349
+;
++	1
+o	43e24c23	42520016
+;
++	1
+o	43e4f519	4254cce3
+;
++	1
+x	5	5	44397b32
+o	43e7a705	425799b0
+;
++	1
+o	43ea61e6	425a667d
+;
++	1
+o	43ed25be	425d334a
+;
++	1
+F
+x	4	43	4439904b
+d	6	la=10
+o	43eff28b	42600017
+;
++	1
+o	43f2c84d	4262cce4
+;
++	1
+o	43f5a706	426599b1
+;
++	1
+x	1	33	4439a543
+o	43f88eb4	4268667e
+;
++	1
+x	0	5	4439a98a
+o	43fb7f59	426b334b
+;
++	1
+o	43fe78f2	426e0018
+;
++	1
+x	7	5	4439b804
+o	4400bdc1	4270cce5
+;
++	1
+x	6	1	4439bda6
+o	44024384	427399b2
+;
++	1
+o	4403cdc1	4276667f
+;
++	1
+o	44055c7a	4279334c
+;
++	1
+F
+o	4406efad	427c0019
+;
++	1
+o	4408875b	427ecce6
+;
++	1
+x	2	43	4439db3e
+x	5	6	4439df0f
+o	440a2385	4280ccd9
+;
++	1
+o	440bc429	4282333f
+;
++	1
+x	4	44	4439ebf4
+o	440d6947	428399a5
+;
++	1
+o	440f12e1	4285000b
+;
++	1
+x	1	34	4439f890
+o	4410c0f6	42866671
+;
++	1
+o	44127385	4287ccd7
+;
++	1
+o	44142a90	4289333d
+;
++	1
+o	4415e615	428a99a3
+;
++	1
+F
+x	0	6	443a0d2c
+x	6	2	443a115b
+o	4417a615	428c0009
+;
++	1
+o	44196a90	428d666f
+;
++	1
+x	7	6	443a1b54
+o	441b3386	428eccd5
+;
++	1
+o	441d00f7	4290333b
+;
++	1
+o	441ed2e2	429199a1
+;
++	1
+o	4420a949	42930007
+;
++	1
+x	2	44	443a3840
+x	5	7	443a3576
+o	4422842a	4294666d
+;
++	1
+x	4	45	443a3ebe
+o	44246386	4295ccd3
+;
++	1
+o	4426475d	42973339
+;
++	1
+x	1	35	443a4c9e
+o	44282faf	4298999f
+;
++	1
+F
+o	442a1c7c	429a0005
+;
++	1
+o	442c09fe	429a388d
+;
++	1
+o	442df77d	429a37d6
+;
++	1
+x	0	7	443a636e
+o	442fe4f9	429a367d
+;
++	1
+x	6	3	443a69df
+o	4431d26c	429a3408
+;
++	1
+x	7	7	443a716e
+o	4433bfd1	429a2fa5
+;
++	1
+o	4435ad1e	429a280b
+;
++	1
+o	44379a42	429a1b2d
+;
++	1
+o	44398722	429a05fb
+;
++	1
+x	2	45	443a8cbf
+x	5	8	443a8931
+o	443b7395	4299e3fb
+;
++	1
+p	3	l=11
+F
+d	4	pa=42854ccc	ll=11
+x	4	0	443a9104
+E	lap	11
+F
+d	4	la=11	fi=1
+E	finish	Floris van Dieren	1	0	1	11	-		0
+F
+o	443d5f5e	4299aee8
+;
++	1
+o	443f4a26	42995e4c
+;
++	1
+o	44413370	4298e746
+;
++	1
+o	44431a98	42983c8c
+;
++	1
+o	4444fec8	42974edc
+;
++	1
+x	1	36	443ab332
+o	4446def5	42960dfd
+;
++	1
+x	0	8	443ab718
+o	4448b9e3	42946a66
+;
++	1
+o	444a8e2e	42925778
+;
++	1
+x	7	8	443ac577
+o	444c5a5a	428fcdf9
+;
++	1
+o	444e1d91	428d012c
+;
++	1
+F
+o	444fd7d3	428a345f
+;
++	1
+o	4451891e	42876792
+;
++	1
+o	44533174	42849ac5
+;
++	1
+p	1	l=10
+x	2	0	443ae0fb
+o	4454d0d4	4281cdf8
+;
++	1
+x	6	4	443ae70d
+o	4456673e	427e0256
+;
++	1
+x	4	1	443af057
+x	5	9	443aee13
+o	4457f4b2	427868bc
+;
++	1
+o	44597931	4272cf22
+;
++	1
+o	445af4ba	426d3588
+;
++	1
+o	445c674d	42679bee
+;
++	1
+o	445dd0ea	42620254
+;
++	1
+F
+d	2	la=10	bl=4288999a	pa=4289199a	fi=1
+E	finish	Luuk Zonneveld	7	0	8	0	3f9fee00		0
+F
+o	445f3191	425c68ba
+;
++	1
+o	44608943	4256cf20
+;
++	1
+x	0	9	443b1bdf
+o	4461d7ff	42513586
+;
++	1
+o	44631dc6	424b9bec
+;
++	1
+o	44646111	424a0ee8
+;
++	1
+x	1	37	443b2de0
+x	7	9	443b2dad
+o	4465a82c	424c712a
+;
++	1
+o	4466f3c2	424f3df7
+;
++	1
+o	446843d4	42520ac4
+;
++	1
+x	2	1	443b4235
+o	44699860	4254d791
+;
++	1
+o	446af167	4257a45e
+;
++	1
+F
+o	446c4ee9	425a712b
+;
++	1
+o	446db0e5	425d3df8
+;
++	1
+o	446f175d	42600ac5
+;
++	1
+x	5	10	443b61a8
+x	6	5	443b642b
+o	44708250	4262d792
+;
++	1
+o	4471f1bd	4265a45f
+;
++	1
+o	447365a5	4268712c
+;
++	1
+x	4	2	443b747c
+o	4474de08	426b3df9
+;
++	1
+o	44765ae6	426e0ac6
+;
++	1
+o	4477dc3f	4270d793
+;
++	1
+o	44796213	4273a460
+;
++	1
+F
+x	0	10	443b8f5d
+x	1	38	443b9211
+o	447aec62	4276712d
+;
++	1
+o	447c7b2b	42793dfa
+;
++	1
+o	447e0e70	427c0ac7
+;
++	1
+x	7	10	443ba09f
+o	447fa62f	427ed794
+;
++	1
+o	4480a135	4280d230
+;
++	1
+o	4481718f	42823896
+;
++	1
+o	44824427	42839efc
+;
++	1
+o	448318fd	42850562
+;
++	1
+x	5	11	443bc188
+o	4483f00f	42866bc8
+;
++	1
+x	2	2	443bca38
+x	6	6	443bc8f4
+o	4484c960	4287d22e
+;
++	1
+F
+o	4485a4ed	42893894
+;
++	1
+o	448682b9	428a9efa
+;
++	1
+o	448762c1	428c0560
+;
++	1
+o	44884507	428d6bc6
+;
++	1
+x	1	39	443be8af
+o	4489298b	428ed22c
+;
++	1
+x	0	11	443bef33
+o	448a104c	42903892
+;
++	1
+o	448af94a	42919ef8
+;
++	1
+x	7	11	443bfffd
+o	448be486	4293055e
+;
++	1
+o	448cd1ff	42946bc4
+;
++	1
+x	4	3	443c099f
+o	448dc1b6	4295d22a
+;
++	1
+F
+o	448eb3aa	42973890
+;
++	1
+x	5	12	443c161c
+o	448fa7db	42989ef6
+;
++	1
+x	6	7	443c1ffb
+o	44909e4a	429a055c
+;
++	1
+o	4491950c	429a3946
+;
++	1
+o	44928bce	429a3949
+;
++	1
+o	44938290	429a3949
+;
++	1
+o	44947952	429a3949
+;
++	1
+x	1	40	443c3bfd
+o	44957015	429a394a
+;
++	1
+x	0	12	443c43bb
+o	449666d7	429a394a
+;
++	1
+o	44975d99	429a394a
+;
++	1
+F
+o	4498545b	429a394a
+;
++	1
+x	7	12	443c5457
+o	44994b1d	429a394a
+;
++	1
+o	449a41df	429a394a
+;
++	1
+x	2	3	443c636b
+o	449b38a1	429a394a
+;
++	1
+x	5	13	443c692c
+o	449c2f63	429a394a
+;
++	1
+o	449d2625	429a394a
+;
++	1
+x	6	8	443c745a
+o	449e1ce7	429a394a
+;
++	1
+o	449f13a9	429a394a
+;
++	1
+o	44a00a6b	429a394a
+;
++	1
+o	44a1012d	429a394a
+;
++	1
+F
+x	1	41	443c9081
+o	44a1f7ef	429a394a
+;
++	1
+x	0	13	443c96bb
+o	44a2eeb1	429a3949
+;
++	1
+o	44a3e573	429a3949
+;
++	1
+o	44a4dc36	429a3947
+;
++	1
+x	7	13	443ca756
+o	44a5d2f8	429a3940
+;
++	1
+o	44a6c9b9	429a3928
+;
++	1
+o	44a7c07b	429a38eb
+;
++	1
+x	5	14	443cbc4e
+o	44a8b73b	429a3849
+;
++	1
+o	44a9adf9	429a36b2
+;
++	1
+o	44aaa4b1	429a32e4
+;
++	1
+F
+o	44ab9b5b	429a2a3c
+;
++	1
+o	44ac91e7	429a1786
+;
++	1
+x	6	9	443cda47
+o	44ad8836	4299f119
+;
++	1
+o	44ae7e0c	4299a631
+;
++	1
+x	0	14	443ce9cb
+o	44af7306	42991bc8
+;
++	1
+o	44b0667c	429829cc
+;
++	1
+x	1	42	443cf7a8
+o	44b15773	42969a79
+;
++	1
+x	7	14	443cfa88
+o	44b2448a	42942e66
+;
++	1
+o	44b32d26	42916199
+;
++	1
+o	44b41147	428e94cc
+;
++	1
+F
+o	44b4f0ee	428bc7ff
+;
++	1
+o	44b5cc19	4288fb32
+;
++	1
+x	5	15	443d1ace
+o	44b6a2ca	42862e65
+;
++	1
+o	44b77500	42836198
+;
++	1
+x	4	4	443d2928
+o	44b842ba	428094cb
+;
++	1
+o	44b90bfa	427b8ffc
+;
++	1
+o	44b9d0c0	4275f662
+;
++	1
+o	44ba910a	42705cc8
+;
++	1
+o	44bb4cd9	426ac32e
+;
++	1
+x	0	15	443d482f
+o	44bc042e	42652994
+;
++	1
+F
+x	6	10	443d4eb4
+o	44bcb707	425f8ffa
+;
++	1
+o	44bd6566	4259f660
+;
++	1
+x	7	15	443d5ca1
+o	44be0f4a	42545cc6
+;
++	1
+x	1	43	443d6553
+o	44beb4b3	424ec32c
+;
++	1
+o	44bf55a1	42492992
+;
++	1
+o	44bff214	42438ff8
+;
++	1
+o	44c090c4	42465cc5
+;
++	1
+o	44c131b2	42492992
+;
++	1
+o	44c1d4de	424bf65f
+;
++	1
+x	2	4	443d8a55
+o	44c27a47	424ec32c
+;
++	1
+F
+o	44c321ed	42518ff9
+;
++	1
+x	5	16	443d936a
+o	44c3cbd1	42545cc6
+;
++	1
+o	44c477f2	42572993
+;
++	1
+o	44c52651	4259f660
+;
++	1
+o	44c5d6ed	425cc32d
+;
++	1
+x	6	11	443daf00
+o	44c689c7	425f8ffa
+;
++	1
+o	44c73ede	42625cc7
+;
++	1
+o	44c7f632	42652994
+;
++	1
+x	0	16	443dc057
+x	1	44	443dc1b1
+o	44c8afc4	4267f661
+;
++	1
+o	44c96b94	426ac32e
+;
++	1
+F
+x	4	5	443dd155
+o	44ca29a0	426d8ffb
+;
++	1
+o	44cae9eb	42705cc8
+;
++	1
+x	7	16	443dda2d
+o	44cbac72	42732995
+;
++	1
+o	44cc7137	4275f662
+;
++	1
+o	44cd383a	4278c32f
+;
++	1
+o	44ce017a	427b8ffc
+;
++	1
+x	5	17	443df900
+o	44ceccf7	427e5cc9
+;
++	1
+o	44cf9ab2	428094cb
+;
++	1
+x	6	12	443e040c
+o	44d06aaa	4281fb31
+;
++	1
+o	44d13ce0	42836197
+;
++	1
+F
+E	battle	Bas Hendriks	André de Jong	3		3f33b400	44d814c3	7	bdccc800	1
+F
+o	44d21153	4284c7fd
+;
++	1
+x	1	45	443e155e
+o	44d2e804	42862e63
+;
++	1
+o	44d3c0f2	428794c9
+;
++	1
+x	0	17	443e2594
+o	44d49c1e	4288fb2f
+;
++	1
+o	44d57986	428a6195
+;
++	1
+o	44d6592d	428bc7fb
+;
++	1
+x	2	5	443e3448
+o	44d73b11	428d2e61
+;
++	1
+o	44d81f32	428e94c7
+;
++	1
+x	7	17	443e41ea
+o	44d90591	428ffb2d
+;
++	1
+o	44d9ee2d	42916193
+;
++	1
+F
+x	5	18	443e5059
+o	44dad906	4292c7f9
+;
++	1
+x	6	13	443e57c0
+o	44dbc61d	42942e5f
+;
++	1
+x	4	6	443e5a6c
+o	44dcb572	429594c5
+;
++	1
+o	44dda704	4296fb2b
+;
++	1
+p	0	l=11
+x	1	0	443e68aa
+o	44de9ad3	42986191
+;
++	1
+o	44df90e0	4299c7f7
+;
++	1
+o	44e087a2	429a394a
+;
++	1
+x	0	18	443e7cb9
+o	44e17e64	429a394a
+;
++	1
+o	44e27526	429a394a
+;
++	1
+o	44e36be8	429a394a
+;
++	1
+F
+d	1	la=11	fi=1
+E	finish	Niels Kuipers	2	0	5	0	4175e980		0
+F
+o	44e462aa	429a394a
+;
++	1
+o	44e5596c	429a394a
+;
++	1
+x	7	18	443e9a8c
+o	44e6502e	429a394a
+;
++	1
+x	5	19	443ea369
+o	44e746f0	429a394a
+;
++	1
+x	6	14	443eab85
+o	44e83db2	429a394a
+;
++	1
+o	44e93474	429a394a
+;
++	1
+o	44ea2b36	429a394a
+;
++	1
+o	44eb21f8	429a394a
+;
++	1
+x	2	6	443ec114
+o	44ec18ba	429a394a
+;
++	1
+x	1	1	443ec8e2
+o	44ed0f7c	429a394a
+;
++	1
+F
+x	0	19	443ecfb8
+o	44ee063f	429a394a
+;
++	1
+o	44eefd01	429a394a
+;
++	1
+o	44eff3c3	429a394a
+;
++	1
+x	4	7	443ee37c
+o	44f0ea85	429a394a
+;
++	1
+o	44f1e147	429a394a
+;
++	1
+x	7	19	443eece6
+o	44f2d809	429a394a
+;
++	1
+x	5	20	443ef679
+o	44f3cecb	429a3949
+;
++	1
+o	44f4c58d	429a3949
+;
++	1
+o	44f5bc4f	429a3949
+;
++	1
+x	6	15	443f0aec
+o	44f6b311	429a3949
+;
++	1
+F
+o	44f7a9d3	429a3946
+;
++	1
+o	44f8a095	429a3942
+;
++	1
+o	44f99757	429a393b
+;
++	1
+x	0	20	443f22b7
+o	44fa8e19	429a392c
+;
++	1
+o	44fb84db	429a3915
+;
++	1
+o	44fc7b9c	429a38ef
+;
++	1
+o	44fd725d	429a38ae
+;
++	1
+x	7	20	443f3f39
+o	44fe691e	429a3841
+;
++	1
+o	44ff5fdd	429a3791
+;
++	1
+x	5	21	443f4990
+o	45002b4d	429a3673
+;
++	1
+F
+x	1	2	443f4ee4
+x	2	7	443f4ddb
+o	4500a6ab	429a34b2
+;
++	1
+o	45012206	429a31f6
+;
++	1
+o	45019d5e	429a2dc3
+;
++	1
+o	450218b0	429a276f
+;
++	1
+o	450293fc	429a1e07
+;
++	1
+x	4	8	443f6dbb
+o	45030f3c	429a1047
+;
++	1
+x	0	21	443f75bc
+o	45038a6c	4299fc82
+;
++	1
+o	45040586	4299e085
+;
++	1
+x	6	16	443f83af
+o	45048081	4299b992
+;
++	1
+o	4504fb51	42998441
+;
++	1
+F
+x	7	21	443f9191
+o	450575e8	42993c84
+;
++	1
+o	4505f033	4298dda3
+;
++	1
+x	5	22	443f9e61
+o	45066a1b	4298625f
+;
++	1
+o	4506e386	4297c518
+;
++	1
+o	45075c53	42970018
+;
++	1
+o	4507d45e	42960dfc
+;
++	1
+o	45084b80	4294ea27
+;
++	1
+o	4508c18d	42939146
+;
++	1
+o	4509365c	429201dc
+;
++	1
+x	0	22	443fca7c
+o	4509a9bf	42903c9e
+;
++	1
+F
+o	450a1b90	428e44e3
+;
++	1
+o	450a8baa	428c208c
+;
++	1
+x	2	8	443fdbd9
+o	450af9f1	4289d80a
+;
++	1
+x	1	3	443fe5f5
+x	7	22	443fe5a0
+o	450b664f	428775e6
+;
++	1
+x	6	17	443fe8e7
+o	450bd0ba	42850646
+;
++	1
+o	450c3932	42829633
+;
++	1
+o	450c9fc2	428032f6
+;
++	1
+o	450d047c	427bd2e6
+;
++	1
+x	5	23	44400300
+o	450d6781	42778b70
+;
++	1
+o	450dc8f6	4273a4e4
+;
++	1
+F
+o	450e290a	427031c2
+;
++	1
+o	450e87f1	426d4149
+;
++	1
+x	4	9	44401c65
+o	450ee5e4	426adf91
+;
++	1
+o	450f4320	426915a9
+;
++	1
+o	450f9fe4	4267e9d5
+;
++	1
+x	0	23	44402f05
+o	450ffc70	42675fbf
+;
++	1
+o	45105907	426778ae
+;
++	1
+o	4510b5e9	4268339d
+;
++	1
+x	6	18	44404027
+o	45111354	42698d50
+;
++	1
+x	7	23	44404959
+o	45117188	426b8038
+;
++	1
+F
+o	4511d0bd	426e0483
+;
++	1
+o	45123110	4270d150
+;
++	1
+o	45129283	42739e1d
+;
++	1
+o	4512f514	42766aea
+;
++	1
+x	5	24	44406aaf
+o	451358c4	427937b7
+;
++	1
+o	4513bd92	427c0484
+;
++	1
+o	45142380	427ed151
+;
++	1
+o	45148a8c	4280cf0f
+;
++	1
+o	4514f2b7	42823575
+;
++	1
+o	45155c00	42839bdb
+;
++	1
+F
+x	2	9	44408f45
+o	4515c668	42850241
+;
++	1
+x	0	24	444096a1
+x	6	19	444093da
+o	451631ef	428668a7
+;
++	1
+o	45169e95	4287cf0d
+;
++	1
+o	45170c59	42893573
+;
++	1
+o	45177b3c	428a9bd9
+;
++	1
+x	7	24	4440b02f
+o	4517eb3e	428c023f
+;
++	1
+o	45185c5f	428d68a5
+;
++	1
+o	4518ce9e	428ecf0b
+;
++	1
+x	5	25	4440c384
+o	451941fc	42903571
+;
++	1
+o	4519b678	42919bd7
+;
++	1
+F
+x	4	10	4440cdab
+o	451a2c14	4293023d
+;
++	1
+o	451aa2ce	429468a3
+;
++	1
+o	451b1aa7	4295cf09
+;
++	1
+o	451b939e	4297356f
+;
++	1
+x	6	20	4440e78d
+o	451c0db5	42989bd5
+;
++	1
+x	0	25	4440ef6a
+o	451c88d4	4299e6c5
+;
++	1
+o	451d0407	429a00ef
+;
++	1
+o	451d7f4a	429a135f
+;
++	1
+o	451dfa97	429a2027
+;
++	1
+x	1	4	44410914
+x	7	25	4441087a
+o	451e75eb	429a28df
+;
++	1
+F
+o	451ef144	429a2eb8
+;
++	1
+x	5	26	4441169e
+o	451f6c9f	429a3296
+;
++	1
+o	451fe7fd	429a3519
+;
++	1
+o	4520635c	429a36b5
+;
++	1
+o	4520debc	429a37ba
+;
++	1
+o	45215a1c	429a385a
+;
++	1
+o	4521d57d	429a38bc
+;
++	1
+x	6	21	44413b47
+o	452250dd	429a38f8
+;
++	1
+x	0	26	44414272
+x	2	10	44414528
+o	4522cc3e	429a391a
+;
++	1
+o	4523479f	429a392f
+;
++	1
+F
+o	4523c300	429a393c
+;
++	1
+x	4	11	44415836
+o	45243e61	429a3943
+;
++	1
+x	7	26	44415ad8
+o	4524b9c2	429a3947
+;
++	1
+o	45253523	429a3949
+;
++	1
+x	5	27	444169ae
+o	4525b084	429a3949
+;
++	1
+o	45262be5	429a3949
+;
++	1
+o	4526a746	429a3949
+;
++	1
+o	452722a7	429a394a
+;
++	1
+o	45279e08	429a394a
+;
++	1
+o	45281969	429a394a
+;
++	1
+F
+x	6	22	444190c0
+o	452894ca	429a394a
+;
++	1
+x	0	27	44419571
+o	4529102b	429a394a
+;
++	1
+o	45298b8c	429a394a
+;
++	1
+o	452a06ed	429a394a
+;
++	1
+o	452a824f	429a3949
+;
++	1
+x	1	5	4441b219
+x	7	27	4441ad2b
+o	452afdb0	429a3948
+;
++	1
+o	452b7911	429a3941
+;
++	1
+x	5	28	4441bcc5
+o	452bf471	429a3926
+;
++	1
+o	452c6fd2	429a38d8
+;
++	1
+o	452ceb32	429a37f5
+;
++	1
+F
+o	452d6690	429a3582
+;
++	1
+x	2	11	4441d372
+o	452de1e9	429a2f26
+;
++	1
+o	452e5d36	429a1fac
+;
++	1
+x	4	12	4441e147
+o	452ed866	4299fc44
+;
++	1
+x	0	28	4441e876
+o	452f5359	4299b051
+;
++	1
+o	452fcdd3	429917bb
+;
++	1
+x	6	23	4441f625
+o	45304767	4297f94f
+;
++	1
+x	7	28	4441ff83
+o	4530bf6b	429604c1
+;
++	1
+o	45313531	429337f4
+;
++	1
+o	4531a8ba	42906b27
+;
++	1
+F
+o	45321a05	428d9e5a
+;
++	1
+x	5	29	44421982
+o	45328913	428ad18d
+;
++	1
+o	4532f5e4	428804c0
+;
++	1
+o	45336077	428537f3
+;
++	1
+o	4533c8cd	42826b26
+;
++	1
+o	45342ee5	427f3cb2
+;
++	1
+o	453492c0	4279a318
+;
++	1
+x	1	6	44423cf9
+o	4534f45d	4274097e
+;
++	1
+x	0	29	44424513
+o	453553bd	426e6fe4
+;
++	1
+o	4535b0e0	4268d64a
+;
++	1
+F
+o	45360bc5	42633cb0
+;
++	1
+o	4536646d	425da316
+;
++	1
+x	6	24	44425e8f
+x	7	29	44425b39
+o	4536bad7	4258097c
+;
++	1
+x	2	12	44426039
+o	45370f04	42526fe2
+;
++	1
+x	4	13	44426a57
+o	453760f3	424cd648
+;
++	1
+o	4537b131	42489b47
+;
++	1
+o	4538028e	424b6814
+;
++	1
+o	45385509	424e34e1
+;
++	1
+o	4538a8a4	425101ae
+;
++	1
+o	4538fd5d	4253ce7b
+;
++	1
+F
+x	5	30	44428f77
+o	45395334	42569b48
+;
++	1
+o	4539aa2b	42596815
+;
++	1
+o	453a0240	425c34e2
+;
++	1
+o	453a5b74	425f01af
+;
++	1
+o	453ab5c6	4261ce7c
+;
++	1
+o	453b1138	42649b49
+;
++	1
+x	6	25	4442b7db
+o	453b6dc8	42676816
+;
++	1
+x	0	30	4442bad9
+o	453bcb77	426a34e3
+;
++	1
+o	453c2a44	426d01b0
+;
++	1
+x	1	7	4442c7d3
+o	453c8a30	426fce7d
+;
++	1
+F
+x	7	30	4442cea9
+o	453ceb3b	42729b4a
+;
++	1
+o	453d4d65	42756817
+;
++	1
+o	453db0ad	427834e4
+;
++	1
+o	453e1514	427b01b1
+;
++	1
+o	453e7a9a	427dce7e
+;
++	1
+x	2	13	4442ecff
+o	453ee13e	42804da5
+;
++	1
+x	4	14	4442f388
+x	5	31	4442f3ce
+o	453f4902	4281b40b
+;
++	1
+o	453fb1e4	42831a71
+;
++	1
+o	45401be4	428480d7
+;
++	1
+x	6	26	44430b97
+o	45408704	4285e73d
+;
++	1
+F
+o	4540f342	42874da3
+;
++	1
+o	4541609f	4288b409
+;
++	1
+x	0	31	44431f20
+o	4541cf1a	428a1a6f
+;
++	1
+o	45423eb4	428b80d5
+;
++	1
+o	4542af6d	428ce73b
+;
++	1
+x	7	31	4443314e
+o	45432145	428e4da1
+;
++	1
+o	4543943c	428fb407
+;
++	1
+o	45440851	42911a6d
+;
++	1
+o	45447d85	429280d3
+;
++	1
+x	5	32	44434a75
+o	4544f3d7	4293e739
+;
++	1
+F
+o	45456b48	42954d9f
+;
++	1
+x	1	8	444353e0
+o	4545e3d8	4296b405
+;
++	1
+x	6	27	44435f4a
+o	45465d87	42981a6b
+;
++	1
+o	4546d855	429980d1
+;
++	1
+o	454753b6	429a394a
+;
++	1
+o	4547cf17	429a394a
+;
++	1
+x	0	32	444375bd
+o	45484a78	429a394a
+;
++	1
+x	2	14	444379e7
+o	4548c5d9	429a394a
+;
++	1
+o	4549413a	429a394a
+;
++	1
+x	7	32	44438712
+o	4549bc9b	429a394a
+;
++	1
+F
+o	454a37fc	429a394a
+;
++	1
+o	454ab35d	429a394a
+;
++	1
+x	5	33	44439d86
+o	454b2ebe	429a394a
+;
++	1
+o	454baa1f	429a394a
+;
++	1
+o	454c2580	429a394a
+;
++	1
+x	6	28	4443b303
+o	454ca0e1	429a394a
+;
++	1
+x	4	15	4443b36d
+o	454d1c42	429a394a
+;
++	1
+o	454d97a3	429a394a
+;
++	1
+o	454e1304	429a394a
+;
++	1
+x	0	33	4443c8bc
+o	454e8e65	429a394a
+;
++	1
+F
+o	454f09c6	429a394a
+;
++	1
+o	454f8527	429a394a
+;
++	1
+x	7	33	4443da12
+o	45500088	429a3949
+;
++	1
+o	45507be9	429a3949
+;
++	1
+o	4550f74a	429a3949
+;
++	1
+x	5	34	4443f096
+o	455172ab	429a3945
+;
++	1
+o	4551ee0c	429a393e
+;
++	1
+o	4552696d	429a392d
+;
++	1
+x	1	9	444404d6
+o	4552e4ce	429a390d
+;
++	1
+o	4553602f	429a38ce
+;
++	1
+F
+x	6	29	44441092
+o	4553db8f	429a3852
+;
++	1
+o	455456ef	429a3763
+;
++	1
+x	0	34	44441bbb
+o	4554d24d	429a35a5
+;
++	1
+o	45554da8	429a327a
+;
++	1
+o	4555c8ff	429a2cde
+;
++	1
+x	7	34	44442d11
+o	4556444f	429a232d
+;
++	1
+o	4556bf91	429a12df
+;
++	1
+x	2	15	44443f54
+o	45573abe	4299f826
+;
++	1
+x	5	35	4444446b
+o	4557b5c9	4299cd8a
+;
++	1
+o	4558309f	42998b66
+;
++	1
+F
+o	4558ab25	4299278e
+;
++	1
+o	45592536	42989510
+;
++	1
+o	45599e9f	4297c45d
+;
++	1
+o	455a1723	4296a3ed
+;
++	1
+o	455a8e71	42952194
+;
++	1
+x	0	35	44446f7e
+o	455b042e	42932cb1
+;
++	1
+o	455b77f5	4290b8bc
+;
++	1
+o	455be97e	428debef
+;
++	1
+x	7	35	44448183
+o	455c58cb	428b1f22
+;
++	1
+x	4	16	44448933
+x	6	30	444486fd
+o	455cc5d9	42885255
+;
++	1
+F
+o	455d30aa	42858588
+;
++	1
+o	455d993e	4282b8bb
+;
++	1
+o	455dff95	427fd7dc
+;
++	1
+o	455e63ae	427a3e42
+;
++	1
+x	5	36	4444aaa5
+o	455ec589	4274a4a8
+;
++	1
+o	455f2527	426f0b0e
+;
++	1
+x	1	10	4444b84d
+o	455f8288	42697174
+;
++	1
+o	455fddab	4263d7da
+;
++	1
+o	45603690	425e3e40
+;
++	1
+o	45608d39	4258a4a6
+;
++	1
+F
+o	4560e1a4	42530b0c
+;
++	1
+x	0	36	4444d591
+o	456133d1	424d7172
+;
++	1
+o	456183c1	4247d7d8
+;
++	1
+o	4561d173	42423e3e
+;
++	1
+x	6	31	4444eb49
+o	45621d2d	423d4f0b
+;
++	1
+x	7	36	4444ecea
+o	45626a04	42401bd8
+;
++	1
+o	4562b7fb	4242e8a5
+;
++	1
+o	45630711	4245b572
+;
++	1
+o	45635745	4248823f
+;
++	1
+o	4563a897	424b4f0c
+;
++	1
+F
+o	4563fb09	424e1bd9
+;
++	1
+x	2	16	444518fd
+x	4	17	4445150a
+o	45644e99	4250e8a6
+;
++	1
+o	4564a348	4253b573
+;
++	1
+x	5	37	444524de
+o	4564f916	42568240
+;
++	1
+o	45655002	42594f0d
+;
++	1
+o	4565a80d	425c1bda
+;
++	1
+o	45660137	425ee8a7
+;
++	1
+o	45665b80	4261b574
+;
++	1
+x	1	11	444544a6
+x	6	32	44454211
+o	4566b6e7	42648241
+;
++	1
+o	4567136d	42674f0e
+;
++	1
+F
+x	0	37	44454fd9
+o	45677112	426a1bdb
+;
++	1
+o	4567cfd5	426ce8a8
+;
++	1
+o	45682fb8	426fb575
+;
++	1
+o	456890b9	42728242
+;
++	1
+x	7	37	44456776
+o	4568f2d8	42754f0f
+;
++	1
+o	45695616	42781bdc
+;
++	1
+o	4569ba74	427ae8a9
+;
++	1
+o	456a1fef	427db576
+;
++	1
+o	456a868a	42804121
+;
++	1
+x	5	38	444588d5
+o	456aee43	4281a787
+;
++	1
+F
+o	456b571b	42830ded
+;
++	1
+x	6	33	444595c5
+o	456bc112	42847453
+;
++	1
+x	4	18	44459e1b
+o	456c2c27	4285dab9
+;
++	1
+o	456c985b	4287411f
+;
++	1
+x	2	17	4445a7c1
+o	456d05ae	4288a785
+;
++	1
+o	456d741f	428a0deb
+;
++	1
+x	0	38	4445b3e2
+o	456de3b0	428b7451
+;
++	1
+o	456e545f	428cdab7
+;
++	1
+o	456ec62c	428e411d
+;
++	1
+x	7	38	4445cb06
+o	456f3919	428fa783
+;
++	1
+F
+x	1	12	4445cf81
+o	456fad24	42910de9
+;
++	1
+o	4570224e	4292744f
+;
++	1
+x	5	39	4445df4a
+o	45709896	4293dab5
+;
++	1
+o	45710ffe	4295411b
+;
++	1
+x	6	34	4445e978
+o	45718884	4296a781
+;
++	1
+o	45720228	42980de7
+;
++	1
+o	45727cec	4299744d
+;
++	1
+o	4572f84d	429a3949
+;
++	1
+o	457373ae	429a3949
+;
++	1
+x	0	39	44460a5c
+o	4573ef0f	429a3949
+;
++	1
+F
+o	45746a70	429a3948
+;
++	1
+o	4574e5d1	429a3945
+;
++	1
+o	45756132	429a393e
+;
++	1
+x	7	39	44462121
+o	4575dc93	429a3931
+;
++	1
+x	4	19	4446272b
+o	457657f4	429a391a
+;
++	1
+x	5	40	4446325c
+o	4576d355	429a38f1
+;
++	1
+x	2	18	44463487
+o	45774eb5	429a38a6
+;
++	1
+x	6	35	44463df2
+o	4577ca15	429a3822
+;
++	1
+o	45784575	429a373a
+;
++	1
+o	4578c0d3	429a35b1
+;
++	1
+F
+o	45793c2f	429a331d
+;
++	1
+o	4579b787	429a2ee5
+;
++	1
+x	0	40	44465d5d
+x	1	13	44465a5c
+o	457a32db	429a281d
+;
++	1
+o	457aae26	429a1d71
+;
++	1
+o	457b2963	429a0cf9
+;
++	1
+o	457ba48d	4299f411
+;
++	1
+x	7	40	44467375
+o	457c1f99	4299cf2f
+;
++	1
+o	457c9a7a	429999b0
+;
++	1
+o	457d151f	42994dbd
+;
++	1
+x	5	41	444686a1
+o	457d8f6f	4298e43b
+;
++	1
+F
+o	457e094d	429854e9
+;
++	1
+o	457e8292	42979698
+;
++	1
+o	457efb12	42969fc4
+;
++	1
+x	6	36	4446a541
+o	457f7297	42956743
+;
++	1
+o	457fe8e8	4293e551
+;
++	1
+x	0	41	4446b192
+x	4	20	4446b03b
+o	45802ee3	4292149b
+;
++	1
+o	45806877	428ff357
+;
++	1
+o	4580a113	428d8439
+;
++	1
+x	2	19	4446c14d
+o	4580d899	428ace9b
+;
++	1
+x	7	41	4446c6fa
+o	45810f00	428801ce
+;
++	1
+F
+o	45814448	42853501
+;
++	1
+o	45817872	42826834
+;
++	1
+o	4581ab7d	427f36ce
+;
++	1
+x	1	14	4446e557
+o	4581dd69	42799d34
+;
++	1
+o	45820e36	4274039a
+;
++	1
+x	5	42	4446ed76
+o	45823de5	426e6a00
+;
++	1
+o	45826c75	4268d066
+;
++	1
+o	458299e7	426336cc
+;
++	1
+o	4582c64a	425df0ce
+;
++	1
+o	4582f221	425b333a
+;
++	1
+F
+o	45831d96	425945ec
+;
++	1
+x	0	42	4447184c
+o	458348d2	42582e33
+;
++	1
+o	45837402	4257ee4e
+;
++	1
+x	6	37	44472086
+o	45839f50	425885b8
+;
++	1
+o	4583cae6	4259f169
+;
++	1
+x	7	42	44472ce9
+o	4583f6ef	425c2bb6
+;
++	1
+x	4	21	44473957
+o	45842387	425ef883
+;
++	1
+o	458450af	4261c550
+;
++	1
+o	45847e65	4264921d
+;
++	1
+o	4584acac	42675eea
+;
++	1
+F
+x	2	20	44474e14
+o	4584db81	426a2bb7
+;
++	1
+o	45850ae6	426cf884
+;
++	1
+x	5	43	44475ad6
+o	45853ada	426fc551
+;
++	1
+o	45856b5e	4272921e
+;
++	1
+o	45859c71	42755eeb
+;
++	1
+o	4585ce13	42782bb8
+;
++	1
+o	45860045	427af885
+;
++	1
+o	45863306	427dc552
+;
++	1
+x	0	43	4447859c
+x	6	38	444784f4
+o	45866656	4280490f
+;
++	1
+o	45869a36	4281af75
+;
++	1
+F
+o	4586cea5	428315db
+;
++	1
+x	7	43	4447996f
+o	458703a4	42847c41
+;
++	1
+o	45873932	4285e2a7
+;
++	1
+o	45876f4f	4287490d
+;
++	1
+x	1	15	4447a7f8
+o	4587a5fb	4288af73
+;
++	1
+o	4587dd37	428a15d9
+;
++	1
+x	5	44	4447b706
+o	45881503	428b7c3f
+;
++	1
+o	45884d5d	428ce2a5
+;
++	1
+x	4	22	4447c56f
+o	45888647	428e490b
+;
++	1
+o	4588bfc1	428faf71
+;
++	1
+F
+o	4588f9ca	429115d7
+;
++	1
+o	45893462	42927c3d
+;
++	1
+x	2	21	4447dae5
+x	6	39	4447dbcd
+o	45896f89	4293e2a3
+;
++	1
+x	0	44	4447e1c4
+o	4589ab40	42954909
+;
++	1
+o	4589e786	4296af6f
+;
++	1
+o	458a245c	429815d5
+;
++	1
+x	7	44	4447f51b
+o	458a61c0	42997c3b
+;
++	1
+o	458a9f70	429a35d5
+;
++	1
+o	458add1f	429a374f
+;
++	1
+x	5	45	44480a7d
+o	458b1acf	429a382d
+;
++	1
+F
+o	458b5880	429a38ae
+;
++	1
+o	458b9630	429a38f6
+;
++	1
+o	458bd3e1	429a391c
+;
++	1
+o	458c1191	429a3932
+;
++	1
+o	458c4f41	429a393f
+;
++	1
+x	6	40	44482f82
+o	458c8cf2	429a3945
+;
++	1
+x	0	45	4448352d
+o	458ccaa3	429a3948
+;
++	1
+o	458d0853	429a3949
+;
++	1
+o	458d4604	429a3949
+;
++	1
+x	7	45	444847ee
+o	458d83b4	429a3949
+;
++	1
+F
+o	458dc165	429a394a
+;
++	1
+o	458dff15	429a394a
+;
++	1
+p	4	l=11
+x	5	0	44485d8e
+o	458e3cc6	429a394a
+;
++	1
+o	458e7a76	429a394a
+;
++	1
+x	2	22	44486aca
+x	4	23	44486bed
+o	458eb827	429a394a
+;
++	1
+o	458ef5d7	429a394a
+;
++	1
+o	458f3388	429a394a
+;
++	1
+x	1	16	44487fa5
+o	458f7138	429a394a
+;
++	1
+x	6	41	4448846f
+o	458faee9	429a394a
+;
++	1
+T	rs=3	cl=12	lc=11
+p	7	l=11
+PL	4286999a	0
+x	0	0	4448882c
+o	40b264cf	429a394a
+;
++	1
+F
+d	0	la=11	pa=4286e666
+d	5	la=11	pa=4286b334	fi=1
+E	finish	Bas Hendriks	3	0	3	0	425cc8a0		0
+F
+d	0	fi=1
+E	finish	André de Jong	4	1	4	0	425f7280		0
+F
+o	415255ff	42976c7d
+;
++	1
+o	41a49e12	42949fb0
+;
++	1
+p	6	l=11
+x	7	0	44489a91
+o	41def26d	4291d2e3
+;
++	1
+o	420c1408	428f0616
+;
++	1
+o	42281f7d	428c3949
+;
++	1
+o	42439b96	42896c7c
+;
++	1
+o	425e8852	42869faf
+;
++	1
+x	5	1	4448be0a
+o	4278e5b3	4283d2e2
+;
++	1
+o	428959db	42810615
+;
++	1
+o	4295f92f	427c7290
+;
++	1
+F
+d	7	la=11	pa=4286e666	fi=1
+E	finish	Niek Lindeman	5	0	2	0	426098d0		0
+F
+o	42a250d5	4276d8f6
+;
++	1
+o	42ae60cd	42713f5c
+;
++	1
+o	42ba2917	426ba5c2
+;
++	1
+o	42c5a9b2	42660c28
+;
++	1
+x	0	1	4448e7bb
+x	6	42	4448ec29
+o	42d0e2a0	4260728e
+;
++	1
+o	42dbd3df	425ad8f4
+;
++	1
+o	42e67d71	42553f5a
+;
++	1
+x	7	1	4448fed4
+o	42f0df54	424fa5c0
+;
++	1
+o	42faf989	424a0c26
+;
++	1
+o	43026608	4244728c
+;
++	1
+F
+x	1	17	44490cdf
+o	43072b74	423ed8f2
+;
++	1
+x	2	23	444915cf
+x	4	24	444913c7
+o	430bcd0a	42393f58
+;
++	1
+o	43106c69	4238e6ef
+;
++	1
+o	43150bc8	4238e6d6
+;
++	1
+o	4319ab26	4238e6ad
+;
++	1
+o	431e4a82	4238e669
+;
++	1
+o	4322e9dc	4238e5fe
+;
++	1
+o	43278931	4238e550
+;
++	1
+x	5	2	4449442c
+o	432c2880	4238e43e
+;
++	1
+o	4330c7c3	4238e294
+;
++	1
+F
+o	433566f7	4238e006
+;
++	1
+o	433a0611	4238dc25
+;
++	1
+x	6	43	44495a49
+o	433ea506	4238d652
+;
++	1
+o	434343c5	4238cdb7
+;
++	1
+o	4347e232	4238c121
+;
++	1
+x	0	2	44496cf6
+o	434c802c	4238aef7
+;
++	1
+o	43511d7f	42389518
+;
++	1
+o	4355b9eb	423870bd
+;
++	1
+x	7	2	4449863a
+o	435a5513	42383e50
+;
++	1
+o	435eee82	4237f94c
+;
++	1
+F
+o	4363859c	42379c27
+;
++	1
+x	1	18	444997b9
+o	4368199d	4237202d
+;
++	1
+o	436ca98d	42367d86
+;
++	1
+x	4	25	4449a059
+o	4371343c	4235ab40
+;
++	1
+o	4375b839	42349f7e
+;
++	1
+o	437a33d1	42334fd1
+;
++	1
+x	6	44	4449b6ea
+o	437ea50f	4231b1b7
+;
++	1
+o	438184df	422fbb42
+;
++	1
+x	2	24	4449c22f
+o	4383afb8	422d63da
+;
++	1
+o	4385d1c9	422aa52e
+;
++	1
+F
+o	4387e9bc	42277bf0
+;
++	1
+o	4389f63d	4223e88c
+;
++	1
+x	5	3	4449db20
+o	438bf609	421fef93
+;
++	1
+o	438de7f5	421b99c7
+;
++	1
+o	438fcb01	4216f3cf
+;
++	1
+o	43919e5f	42120d7a
+;
++	1
+o	4393617c	420cf8d7
+;
++	1
+o	439513ff	4207c8ff
+;
++	1
+x	0	3	444a039d
+o	4396b5cf	42029108
+;
++	1
+x	6	45	444a0af1
+o	4398470c	41fac5ff
+;
++	1
+F
+o	4399c809	41f09e3c
+;
++	1
+o	439b3947	41e6c69c
+;
++	1
+x	7	3	444a1ba2
+o	439c9b69	41dd55c2
+;
++	1
+x	1	19	444a2293
+o	439def32	41d45d32
+;
++	1
+x	4	26	444a2976
+o	439f3574	41cbe973
+;
++	1
+o	43a06f12	41c402d3
+;
++	1
+o	43a19cf5	41bcadd7
+;
++	1
+o	43a2c008	41b5ec12
+;
++	1
+o	43a3d936	41afbcc4
+;
++	1
+o	43a4e966	41aa1d77
+;
++	1
+F
+x	2	25	444a528d
+o	43a5f176	41a50a83
+;
++	1
+o	43a6f243	41a07f98
+;
++	1
+p	5	l=11
+x	6	0	444a5ea5
+o	43a7ec9c	419c77e7
+;
++	1
+o	43a8e14d	4198eeac
+;
++	1
+o	43a9d119	4195df21
+;
++	1
+o	43aabcba	419344de
+;
++	1
+o	43aba4e6	41911bdb
+;
++	1
+o	43ac8a4e	418f608b
+;
++	1
+o	43ad6d9a	418e0fec
+;
++	1
+o	43ae4f73	418d2792
+;
++	1
+F
+d	6	la=11	pa=4287e666	fi=1
+E	finish	Thijs Visser	6	0	7	0	427cda10		0
+F
+o	43af307c	418ca5ab
+;
++	1
+o	43b01158	418c88ff
+;
++	1
+o	43b0f2a6	418cd0f5
+;
++	1
+o	43b1d508	418d7d91
+;
++	1
+o	43b2b921	418e8f71
+;
++	1
+x	1	20	444aad6e
+x	4	27	444ab287
+o	43b39f94	419007c4
+;
++	1
+o	43b48908	4191e845
+;
++	1
+o	43b57626	4194333b
+;
++	1
+x	6	1	444ac093
+o	43b6679f	4196eb5c
+;
++	1
+o	43b75e25	419a13cd
+;
++	1
+F
+o	43b85a72	419dafff
+;
++	1
+o	43b95d44	41a1c39a
+;
++	1
+x	2	26	444adf61
+o	43ba6762	41a6524c
+;
++	1
+o	43bb7994	41ab5fb4
+;
++	1
+o	43bc94ac	41b0eef6
+;
++	1
+o	43bdb8ba	41b68890
+;
++	1
+o	43bee5bd	41bc222a
+;
++	1
+x	5	4	444afdfc
+o	43c01bb7	41c1bbc4
+;
++	1
+o	43c15aa6	41c7555e
+;
++	1
+o	43c2a28a	41cceef8
+;
++	1
+F
+o	43c3f365	41d28892
+;
++	1
+o	43c54d35	41d8222c
+;
++	1
+o	43c6affb	41ddbbc6
+;
++	1
+x	0	4	444b25e9
+o	43c81bb7	41e35560
+;
++	1
+o	43c99069	41e8eefa
+;
++	1
+o	43cb0e10	41ee8894
+;
++	1
+x	1	21	444b3853
+o	43cc94ad	41f4222e
+;
++	1
+x	4	28	444b3ba3
+x	7	4	444b3bac
+o	43ce2440	41f9bbc8
+;
++	1
+o	43cfbcc8	41ff5562
+;
++	1
+x	6	2	444b48c6
+o	43d15e47	4202777e
+;
++	1
+F
+o	43d308bb	4205444b
+;
++	1
+o	43d4bc25	42081118
+;
++	1
+o	43d67885	420adde5
+;
++	1
+o	43d83dda	420daab2
+;
++	1
+x	2	27	444b6c28
+o	43da0c25	4210777f
+;
++	1
+o	43dbe366	4213444c
+;
++	1
+o	43ddc39d	42161119
+;
++	1
+o	43dfacc9	4218dde6
+;
++	1
+o	43e19eec	421baab3
+;
++	1
+o	43e39a04	421e7780
+;
++	1
+F
+o	43e59e11	4221444d
+;
++	1
+o	43e7ab15	4224111a
+;
++	1
+o	43e9c10e	4226dde7
+;
++	1
+o	43ebdffd	4229aab4
+;
++	1
+x	5	5	444ba6ec
+o	43ee07e2	422c7781
+;
++	1
+o	43f038bd	422f444e
+;
++	1
+o	43f2728d	4232111b
+;
++	1
+o	43f4b553	4234dde8
+;
++	1
+x	1	22	444bc63f
+o	43f7010f	4237aab5
+;
++	1
+o	43f94f97	42388aa7
+;
++	1
+F
+x	0	5	444bceb6
+o	43fb9e7c	4238a78e
+;
++	1
+o	43fdeda3	4238bbf0
+;
++	1
+o	44001e7b	4238ca22
+;
++	1
+x	6	3	444be15c
+x	7	5	444be3f4
+o	44014635	4238d3e4
+;
++	1
+o	44026df9	4238da81
+;
++	1
+o	440395c4	4238deef
+;
++	1
+x	2	28	444bf8fa
+o	4404bd93	4238e1de
+;
++	1
+x	4	29	444bfcbb
+o	4405e566	4238e3c8
+;
++	1
+o	44070d3b	4238e503
+;
++	1
+o	44083511	4238e5cd
+;
++	1
+F
+o	44095ce8	4238e64c
+;
++	1
+o	440a84bf	4238e69a
+;
++	1
+o	440bac97	4238e6cb
+;
++	1
+o	440cd46f	4238e6e9
+;
++	1
+o	440dfc47	4238e6fa
+;
++	1
+x	5	6	444c31ae
+o	440f241f	4238e705
+;
++	1
+o	44104bf7	4238e70b
+;
++	1
+o	441173cf	4238e70e
+;
++	1
+o	44129ba7	4238e711
+;
++	1
+o	4413c37f	4238e711
+;
++	1
+F
+o	4414eb57	4238e711
+;
++	1
+x	0	6	444c5930
+o	4416132f	4238e711
+;
++	1
+o	44173b08	4238e712
+;
++	1
+o	441862e0	4238e712
+;
++	1
+o	44198ab8	4238e712
+;
++	1
+x	1	23	444c6eed
+x	7	6	444c6d4b
+o	441ab290	4238e712
+;
++	1
+o	441bda68	4238e711
+;
++	1
+o	441d0240	4238e711
+;
++	1
+o	441e2a18	4238e711
+;
++	1
+o	441f51f0	4238e711
+;
++	1
+F
+o	442079c8	4238e711
+;
++	1
+o	4421a1a1	4238e70e
+;
++	1
+o	4422c979	4238e70b
+;
++	1
+o	4423f151	4238e705
+;
++	1
+o	44251929	4238e6fe
+;
++	1
+o	44264101	4238e6f0
+;
++	1
+o	442768d8	4238e6dc
+;
++	1
+x	5	7	444cbc6a
+o	442890b0	4238e6bd
+;
++	1
+x	2	29	444cc238
+o	4429b887	4238e690
+;
++	1
+o	442ae05e	4238e64d
+;
++	1
+F
+o	442c0834	4238e5e8
+;
++	1
+o	442d300a	4238e555
+;
++	1
+o	442e57de	4238e47d
+;
++	1
+x	0	7	444ce3a3
+x	4	30	444ce44c
+o	442f7fb0	4238e346
+;
++	1
+o	4430a77f	4238e185
+;
++	1
+o	4431cf4a	4238df0c
+;
++	1
+x	7	7	444cf69c
+o	4432f710	4238db8f
+;
++	1
+o	44341ece	4238d6b4
+;
++	1
+o	44354681	4238d002
+;
++	1
+x	6	4	444d0735
+o	44366e26	4238c6da
+;
++	1
+F
+o	443795b6	4238ba77
+;
++	1
+x	1	24	444d18f6
+o	4438bd2c	4238a9db
+;
++	1
+o	4439e47f	423893ca
+;
++	1
+o	443b0ba4	423876c2
+;
++	1
+o	443c328c	423850f6
+;
++	1
+o	443d5926	42382038
+;
++	1
+o	443e7f5c	4237e1fe
+;
++	1
+o	443fa515	4237935c
+;
++	1
+o	4440ca30	42373107
+;
++	1
+x	5	8	444d4858
+o	4441ee88	4236b758
+;
++	1
+F
+o	444311f3	42362266
+;
++	1
+o	4444343c	42356e0b
+;
++	1
+o	4445552c	4234961b
+;
++	1
+o	44467484	42339680
+;
++	1
+o	444791fc	42326b70
+;
++	1
+x	0	8	444d6f49
+x	4	31	444d71a7
+o	4448ad4c	423111aa
+;
++	1
+o	4449c623	422f86ab
+;
++	1
+o	444adc32	422dc8ee
+;
++	1
+x	7	8	444d811b
+o	444bef25	422bd817
+;
++	1
+o	444cfead	4229b52a
+;
++	1
+F
+o	444e0a7e	4227628e
+;
++	1
+o	444f1251	4224e41a
+;
++	1
+o	445015ea	42223f09
+;
++	1
+o	44511513	421f79c0
+;
++	1
+x	1	25	444da75b
+o	44520fa5	421c9bab
+;
++	1
+x	2	30	444dad90
+x	6	5	444db0e2
+o	44530587	4219acec
+;
++	1
+o	4453f6aa	4216b607
+;
++	1
+o	4454e310	4213bfa9
+;
++	1
+o	4455cac7	4210d254
+;
++	1
+o	4456adea	420df627
+;
++	1
+F
+o	44578ca2	420b32ad
+;
++	1
+o	44586720	42088eb2
+;
++	1
+o	44593da0	42061048
+;
++	1
+o	445a1068	4203bca1
+;
++	1
+o	445adfc1	42019824
+;
++	1
+o	445babff	41ff4cf0
+;
++	1
+x	5	9	444df926
+o	445c7576	41fbd512
+;
++	1
+x	4	32	444dfab8
+o	445d3c81	41f8cd56
+;
++	1
+o	445e017b	41f63946
+;
++	1
+o	445ec4c5	41f41b89
+;
++	1
+F
+o	445f86bd	41f275f1
+;
++	1
+o	446047c4	41f149bb
+;
++	1
+x	0	9	444e1fba
+o	4461083e	41f09794
+;
++	1
+o	4461c88a	41f05fb4
+;
++	1
+o	4462890c	41f0a1ec
+;
++	1
+x	1	26	444e3243
+x	7	9	444e3017
+o	44634a24	41f15da8
+;
++	1
+o	44640c32	41f291f4
+;
++	1
+x	2	31	444e3d8c
+x	6	6	444e3d21
+o	4464cf96	41f43d6d
+;
++	1
+o	446594ae	41f65e36
+;
++	1
+o	44665bd6	41f8f1dd
+;
++	1
+F
+o	44672567	41fbf54c
+;
++	1
+o	4467f1b8	41ff6496
+;
++	1
+o	4468c11a	42019d77
+;
++	1
+o	446993dc	4203b934
+;
++	1
+o	446a6a46	420601fa
+;
++	1
+o	446b4498	42087396
+;
++	1
+o	446c230d	420b0926
+;
++	1
+o	446d05d5	420dbd12
+;
++	1
+x	4	33	444e83c8
+o	446ded17	42108916
+;
++	1
+o	446ed8d4	421355e3
+;
++	1
+F
+o	446fc90b	421622b0
+;
++	1
+o	4470bdbe	4218ef7d
+;
++	1
+o	4471b6eb	421bbc4a
+;
++	1
+o	4472b493	421e8917
+;
++	1
+x	5	10	444eac77
+o	4473b6b6	422155e4
+;
++	1
+o	4474bd54	422422b1
+;
++	1
+o	4475c829	4226c546
+;
++	1
+x	1	27	444ebd1e
+o	4476d6bb	42291b42
+;
++	1
+o	4477e8c2	422b4462
+;
++	1
+x	2	32	444eca53
+x	6	7	444ec95a
+o	4478fdf2	422d3dca
+;
++	1
+F
+x	0	10	444ed2b2
+o	447a15fb	422f05f4
+;
++	1
+o	447b3090	42309c9f
+;
++	1
+o	447c4d61	423202c5
+;
++	1
+x	7	10	444ee1aa
+o	447d6c25	42333a5f
+;
++	1
+o	447e8c95	4234463c
+;
++	1
+o	447fae71	423529cf
+;
++	1
+o	448068c0	4235e8ea
+;
++	1
+o	4480fac6	42368790
+;
++	1
+o	44818d34	423709cf
+;
++	1
+o	44821ff7	42377392
+;
++	1
+F
+x	4	34	444f0cda
+o	4482b2fe	4237c886
+;
++	1
+o	4483463b	42380c0d
+;
++	1
+o	4483d9a2	4238412a
+;
++	1
+o	44846d2a	42386a85
+;
++	1
+o	448500cc	42388a66
+;
++	1
+o	44859482	4238a2ba
+;
++	1
+x	5	11	444f38b1
+o	44862846	4238b51e
+;
++	1
+o	4486bc15	4238c2e0
+;
++	1
+o	44874fec	4238cd13
+;
++	1
+x	1	28	444f4803
+o	4487e3c9	4238d48f
+;
++	1
+F
+o	448877ab	4238da02
+;
++	1
+x	2	33	444f5719
+x	6	8	444f56ca
+o	44890b90	4238ddef
+;
++	1
+x	0	11	444f5ea4
+o	44899f77	4238e0bc
+;
++	1
+o	448a335f	4238e2b6
+;
++	1
+x	7	11	444f6c76
+o	448ac749	4238e41a
+;
++	1
+o	448b5b33	4238e510
+;
++	1
+o	448bef1e	4238e5ba
+;
++	1
+o	448c830a	4238e62d
+;
++	1
+o	448d16f5	4238e67b
+;
++	1
+o	448daae1	4238e6b0
+;
++	1
+F
+o	448e3ecd	4238e6d2
+;
++	1
+x	4	35	444f9745
+o	448ed2b9	4238e6ea
+;
++	1
+o	448f66a5	4238e6f9
+;
++	1
+o	448ffa91	4238e702
+;
++	1
+o	44908e7d	4238e708
+;
++	1
+o	44912269	4238e70d
+;
++	1
+o	4491b655	4238e710
+;
++	1
+o	44924a41	4238e711
+;
++	1
+x	5	12	444fc36c
+o	4492de2d	4238e711
+;
++	1
+o	44937219	4238e711
+;
++	1
+F
+o	44940605	4238e711
+;
++	1
+o	449499f1	4238e712
+;
++	1
+o	44952ddd	4238e712
+;
++	1
+x	2	34	444fe3df
+o	4495c1c9	4238e712
+;
++	1
+x	0	12	444fe917
+o	449655b5	4238e712
+;
++	1
+o	4496e9a1	4238e712
+;
++	1
+x	7	12	444ff5c7
+o	44977d8e	4238e712
+;
++	1
+o	4498117a	4238e712
+;
++	1
+o	4498a566	4238e712
+;
++	1
+x	6	9	44500981
+o	44993952	4238e712
+;
++	1
+F
+x	1	29	44500d2b
+o	4499cd3e	4238e712
+;
++	1
+o	449a612a	4238e712
+;
++	1
+o	449af516	4238e712
+;
++	1
+o	449b8902	4238e712
+;
++	1
+o	449c1cee	4238e712
+;
++	1
+o	449cb0da	4238e712
+;
++	1
+o	449d44c6	4238e712
+;
++	1
+o	449dd8b2	4238e712
+;
++	1
+o	449e6c9e	4238e712
+;
++	1
+o	449f008a	4238e712
+;
++	1
+F
+x	4	36	44504dd1
+x	5	13	44504e28
+o	449f9476	4238e712
+;
++	1
+o	44a02862	4238e712
+;
++	1
+o	44a0bc4e	4238e712
+;
++	1
+o	44a1503b	4238e712
+;
++	1
+o	44a1e427	4238e712
+;
++	1
+x	2	35	4450720b
+o	44a27813	4238e712
+;
++	1
+x	0	13	4450738b
+o	44a30bff	4238e711
+;
++	1
+x	7	13	44507f18
+o	44a39feb	4238e711
+;
++	1
+o	44a433d7	4238e711
+;
++	1
+o	44a4c7c3	4238e70d
+;
++	1
+F
+o	44a55baf	4238e707
+;
++	1
+o	44a5ef9b	4238e6fb
+;
++	1
+END	Floris van Dieren	Floris van Dieren	4284cccd

@@ -200,42 +200,7 @@
       "cc_plan_dab_quiet": "The plan for a corner when Jack does not count down (the brake trainer's beeps do, or the count-down is switched off): the same as the key without _quiet, and that he says after the corner how it went.",
       "cc_plan_lift_quiet": "The plan for a corner when Jack does not count down (the brake trainer's beeps do, or the count-down is switched off): the same as the key without _quiet, and that he says after the corner how it went.",
       "cc_plan_linked_quiet": "The plan for a corner when Jack does not count down (the brake trainer's beeps do, or the count-down is switched off): the same as the key without _quiet, and that he says after the corner how it went.",
-      "cc_plan_flat_quiet": "The plan for a corner when Jack does not count down (the brake trainer's beeps do, or the count-down is switched off): the same as the key without _quiet, and that he says after the corner how it went.",
-      "cc_ct_best": "Corner remark (CornerCoach.CornerTalk): the quickest pass of the corner so far. {0} = the corner, {1} = the seconds.",
-      "cc_ct_lifted": "Corner remark: a lift in a corner the best pass takes flat. {0} = the corner.",
-      "cc_ct_exit_best": "Corner remark: faster out of a corner before a straight than on the best pass. {0} = the corner, {1} = km/h.",
-      "cc_ct_exit_good": "Corner remark: as fast out of a corner before a long straight as on the best pass. {0} = the corner.",
-      "cc_ct_exit_lifted": "Corner remark: slow exit, on the throttle and off it again. {0} = the corner.",
-      "cc_ct_exit_late": "Corner remark: slow exit, the throttle came late. {0} = the corner, {1} = metres.",
-      "cc_ct_exit_slow": "Corner remark: slow exit, without one cause in the throttle. {0} = the corner, {1} = km/h.",
-      "cc_ct_apex_good": "Corner remark: more speed at the slowest point, and kept to the exit. {0} = the corner, {1} = km/h.",
-      "cc_ct_apex_slow": "Corner remark: slower at the slowest point than on the best pass. {0} = the corner, {1} = km/h.",
-      "cc_ct_line_in": "Corner remark: inside the best line at the turn-in. {0} = the corner, {1} = metres.",
-      "cc_ct_line_apex": "Corner remark: outside the best line at the apex. {0} = the corner, {1} = metres.",
-      "cc_ct_line_out": "Corner remark: inside the best line at the exit, road left. {0} = the corner, {1} = metres.",
-      "cc_ct_turnin_early": "Corner remark: turned in early. {0} = the corner, {1} = metres.",
-      "cc_ct_turnin_late": "Corner remark: turned in late. {0} = the corner, {1} = metres.",
-      "cc_ct_line_good": "Corner remark: on the best line at turn-in, apex and exit. {0} = the corner.",
-      "cc_ct_line_better": "Corner remark: the line Jack asked for a few laps ago. {0} = the corner.",
-      "cc_ct_shift_slow": "Corner remark: heavy stop, more time between the downshifts than on the best pass. {0} = the corner.",
-      "cc_ct_shift_late": "Corner remark: the last downshift came after the turn-in, on the best pass before it. {0} = the corner.",
-      "cc_ct_shift_rushed": "Corner remark: fast corner, the downshift came much sooner after the brake than on the best pass. {0} = the corner.",
-      "cc_ct_shift_good": "Corner remark: quick downshifts in a heavy stop, or what Jack asked for. {0} = the corner.",
-      "cc_ct_ahead_heavy": "On a long straight with nothing to say about the corner behind: a heavy stop is coming. Once per corner a session. {0} = the corner, {1} = the speed at the slowest point.",
-      "cc_ct_ahead_fast": "The same before a fast corner with a little braking. {0} = the corner, {1} = the speed at the slowest point.",
-      "rc_halfway": "Race, at the line: half the distance (8 laps or more).",
-      "rc_ten_laps": "Race: ten laps to go (25 laps or more).",
-      "rc_five_laps": "Race: five laps to go (12 laps or more).",
-      "rc_final_laps": "Race: three laps to go, in laps or on the clock. {0} = 3.",
-      "rc_two_laps": "Race: two laps to go, only when three was not certain (a clock too close to call).",
-      "rc_last_lap": "Race: the last lap begins.",
-      "rc_finish_win": "The flag: won (in the class). {0} and {1} are not used.",
-      "rc_finish_podium": "The flag: second or third of six cars or more. {0} = P2 or P3.",
-      "rc_finish_gained": "The flag: two or more places up on the grid. {0} = the place (P8), {1} = the places gained.",
-      "rc_finish_lost": "The flag: three or more places down. {0} = the place.",
-      "rc_finish_place": "The flag: about where the race began. {0} = the place.",
-      "rc_finish_plain": "The flag, in a game that gives no place.",
-      "rc_finish_next": "After the finish line: the corner with the most time left. {0} = the corner."
+      "cc_plan_flat_quiet": "The plan for a corner when Jack does not count down (the brake trainer's beeps do, or the count-down is switched off): the same as the key without _quiet, and that he says after the corner how it went."
     },
     "Carlo": {
       "ce_rejoin_traffic": "Verkeer bij het uitkomen van de pits. {0} = \"two GT4 cars\", \"a GT3 car\" of de naam van een tegenstander.",
@@ -1438,14 +1403,10 @@
         "Lap after lap on the same pace. Perfect race driving."
       ],
       "rc_final_laps": [
-        "{0} laps to go. Hit your marks, no risks, bring it home.",
-        "{0} more laps. Keep your focus now.",
-        "OK, {0} laps to go. Stay calm and drive it corner by corner."
+        "{0} laps to go. Hit your marks, no risks, bring it home."
       ],
       "rc_last_lap": [
-        "This is the last lap. Concentrate on every corner and bring it home.",
-        "Last lap! One more clean one.",
-        "Final lap. Smooth hands, no risks, all the way to the line."
+        "Last lap. Stay focused, one corner at a time."
       ],
       "rc_mistake": [
         "Shake it off. Reset and focus on the next corner.",
@@ -2368,141 +2329,6 @@
       "cc_straight_cost": [
         "{0} of that goes on the straight after it.",
         "The exit costs you {0} down the straight after it."
-      ],
-      "cc_ct_best": [
-        "That's your quickest yet through {0}, {1} better.",
-        "{0}: the best one so far, by {1}. Do that again."
-      ],
-      "cc_ct_lifted": [
-        "You lifted in {0}. It's flat, keep your foot in.",
-        "{0} is flat. Trust the car and stay on the throttle."
-      ],
-      "cc_ct_exit_best": [
-        "Great exit out of {0}! {1} faster onto the straight than your best.",
-        "That's how you leave {0}. {1} more, and you keep it all the way down the straight.",
-        "Superb drive out of {0}, {1} up on your best."
-      ],
-      "cc_ct_exit_good": [
-        "Good exit out of {0}. Clean on the power.",
-        "Nice drive out of {0}.",
-        "{0}: a strong exit, just what the straight needs."
-      ],
-      "cc_ct_exit_lifted": [
-        "Too early on the power out of {0}, you had to lift again. Wait, then commit.",
-        "You had to come back off the throttle out of {0}. A moment later, and then all the way."
-      ],
-      "cc_ct_exit_late": [
-        "You can be on the power sooner out of {0}. That was {1} later than your best.",
-        "The throttle came {1} late out of {0}, and the straight pays for it."
-      ],
-      "cc_ct_exit_slow": [
-        "You left {0} {1} slower than on your best. Give up a little on the way in for a faster way out.",
-        "Out of {0} you were {1} down. Think of the exit first there."
-      ],
-      "cc_ct_apex_good": [
-        "You carried {1} more through {0}, and you kept it. Well done!",
-        "More speed through {0}, {1} up. The car can take it."
-      ],
-      "cc_ct_apex_slow": [
-        "There's more speed in {0}. You were {1} slower in the middle than on your best.",
-        "{1} too slow through the middle of {0}. Let the car roll."
-      ],
-      "cc_ct_line_in": [
-        "Your line into {0} was {1} too far inside. Start it wider and the corner opens up.",
-        "Use the full width before {0}. You were {1} inside your best line."
-      ],
-      "cc_ct_line_apex": [
-        "You missed the apex in {0} by {1}. Bring the car closer to the inside.",
-        "{0}: {1} away from the apex. Look at the inside kerb sooner."
-      ],
-      "cc_ct_line_out": [
-        "You left {1} of road unused on the way out of {0}. Let the car run wide.",
-        "Out of {0}, open the steering and use the road. There was {1} left."
-      ],
-      "cc_ct_turnin_early": [
-        "You turned into {0} {1} too early. Wait for it, and aim for a later apex.",
-        "Patience into {0}. You turned in {1} early."
-      ],
-      "cc_ct_turnin_late": [
-        "You turned into {0} {1} late. Start turning a little sooner.",
-        "The turn-in at {0} came {1} late. That makes the corner tighter than it is."
-      ],
-      "cc_ct_line_good": [
-        "Right on your best line through {0}: in, apex and out.",
-        "Nicely placed through {0}. That's the line.",
-        "That's the line through {0}. Keep it there."
-      ],
-      "cc_ct_line_better": [
-        "That's a better line through {0}. Keep that.",
-        "Much better placed in {0} this time."
-      ],
-      "cc_ct_shift_slow": [
-        "The downshifts into {0} came too slowly. It's a heavy stop: hard on the brake, and the gears quickly one after the other.",
-        "Quicker down the gears for {0}. Brake hard, and take the next gear as soon as the revs allow it."
-      ],
-      "cc_ct_shift_late": [
-        "You were still shifting down when you turned into {0}. Get the gears done while the car is straight.",
-        "Finish the downshifts before you turn into {0}. Then the car is settled for the corner."
-      ],
-      "cc_ct_shift_rushed": [
-        "{0} is a fast corner, no hurry with the gears. Settle the car on the brake first, then shift.",
-        "Too quick down the gears into {0}. Brake, let the revs drop, then shift."
-      ],
-      "cc_ct_shift_good": [
-        "Good downshifts into {0}, quick and in time.",
-        "That's how you come down the gears for {0}. Well done!"
-      ],
-      "cc_ct_ahead_heavy": [
-        "{0} is next, a heavy stop, down to {1}. Hard on the brake at once, and the gears quickly one after the other.",
-        "Heavy braking coming up for {0}, down to {1}. Commit to the pedal, and shift as fast as the revs allow."
-      ],
-      "cc_ct_ahead_fast": [
-        "{0} is next, a fast one, {1} in the middle. Brake short, stay calm with the gears and keep the car settled.",
-        "Next up is {0}. {1} at the apex, so calm hands and no hurry with the gears."
-      ],
-      "rc_halfway": [
-        "That's half the race. Same rhythm, same focus.",
-        "Halfway. Keep doing what you're doing, one corner at a time."
-      ],
-      "rc_ten_laps": [
-        "Ten laps to go. Stay in your rhythm.",
-        "Ten more laps. Plenty of time, no need to force anything."
-      ],
-      "rc_five_laps": [
-        "Five laps to go. Keep your focus, every corner counts.",
-        "Five more laps. Stay sharp and keep hitting your marks."
-      ],
-      "rc_two_laps": [
-        "Two laps to go. Keep your focus.",
-        "Two more laps. Nothing silly now, drive it as you've been driving it."
-      ],
-      "rc_finish_win": [
-        "That's the flag, and you won it! Brilliant drive. Bring it in.",
-        "You won the race! First across the line. Enjoy this lap and bring it in."
-      ],
-      "rc_finish_podium": [
-        "That's the flag. {0}, on the podium! Great driving, bring it in.",
-        "{0} at the flag, and that's a podium! Well done. Take it easy on the way in."
-      ],
-      "rc_finish_gained": [
-        "That's the flag. {0}, {1} places up on where you started. Great driving, bring it in.",
-        "The race is over. You made up {1} places and finish {0}. Well driven, bring it in."
-      ],
-      "rc_finish_lost": [
-        "That's the flag. {0}. Not what we came for, but you brought it home. Bring it in.",
-        "The race is over, {0}. A hard one. Take a breath, bring it in, and we'll look at it."
-      ],
-      "rc_finish_place": [
-        "That's the flag. {0}. Good work, bring it in.",
-        "The race is over, you finish {0}. You saw it through, well done. Bring it in."
-      ],
-      "rc_finish_plain": [
-        "That's the flag, the race is over. Good work, bring it in.",
-        "The race is over. Well done. Take it easy on the way in."
-      ],
-      "rc_finish_next": [
-        "Next time we start with {0}, there's still time in it.",
-        "For next time: {0}. That's where the most is left."
       ]
     },
     "Carlo": {
@@ -6285,14 +6111,10 @@
         "Ronde na ronde hetzelfde tempo. Perfect racerijden."
       ],
       "rc_final_laps": [
-        "Nog {0} ronden te gaan. Raak je markeringen, geen risico's, breng het thuis.",
-        "Nog {0} ronden. Houd nu je focus.",
-        "Oké, nog {0} ronden. Blijf rustig en rijd bocht voor bocht."
+        "Nog {0} ronden te gaan. Raak je markeringen, geen risico's, breng het thuis."
       ],
       "rc_last_lap": [
-        "Dit is de laatste ronde. Concentreer je op elke bocht en breng het thuis.",
-        "Laatste ronde! Nog één schone.",
-        "De laatste ronde. Rustige handen, geen risico's, tot aan de streep."
+        "Laatste ronde. Blijf gefocust, bocht voor bocht."
       ],
       "rc_mistake": [
         "Schud het van je af. Reset en focus op de volgende bocht.",
@@ -7265,141 +7087,6 @@
       "cc_straight_cost": [
         "Daarvan gaat {0} verloren op het rechte stuk erna.",
         "De uitgang kost je {0} op het rechte stuk erna."
-      ],
-      "cc_ct_best": [
-        "Dat is je snelste tot nu toe door {0}, {1} beter.",
-        "{0}: de beste tot nu toe, met {1}. Nog een keer zo."
-      ],
-      "cc_ct_lifted": [
-        "Je ging van het gas in {0}. Het is volgas, houd je voet erin.",
-        "{0} is volgas. Vertrouw de auto en blijf op het gas."
-      ],
-      "cc_ct_exit_best": [
-        "Geweldige uitgang uit {0}! {1} sneller het rechte stuk op dan je beste.",
-        "Zo kom je {0} uit. {1} meer, en dat houd je het hele rechte stuk.",
-        "Prachtig uit {0} weg, {1} boven je beste."
-      ],
-      "cc_ct_exit_good": [
-        "Goede uitgang uit {0}. Netjes op het gas.",
-        "Mooi uit {0} weg.",
-        "{0}: een sterke uitgang, precies wat het rechte stuk nodig heeft."
-      ],
-      "cc_ct_exit_lifted": [
-        "Te vroeg op het gas uit {0}, je moest er weer af. Wacht, en ga er dan voluit voor.",
-        "Je moest uit {0} weer van het gas. Een tel later, en dan helemaal."
-      ],
-      "cc_ct_exit_late": [
-        "Je kunt uit {0} eerder op het gas. Dat was {1} later dan je beste.",
-        "Het gas kwam {1} te laat uit {0}, en daar betaalt het rechte stuk voor."
-      ],
-      "cc_ct_exit_slow": [
-        "Je kwam {0} uit met {1} minder dan bij je beste. Lever aan de ingang iets in voor een snellere uitgang.",
-        "Uit {0} zat je {1} lager. Denk daar eerst aan de uitgang."
-      ],
-      "cc_ct_apex_good": [
-        "Je nam {1} meer mee door {0}, en je hield het vast. Goed gedaan!",
-        "Meer snelheid door {0}, {1} erbij. De auto kan het hebben."
-      ],
-      "cc_ct_apex_slow": [
-        "Er zit meer snelheid in {0}. Je was in het midden {1} langzamer dan bij je beste.",
-        "{1} te langzaam door het midden van {0}. Laat de auto rollen."
-      ],
-      "cc_ct_line_in": [
-        "Je lijn naar {0} lag {1} te ver binnen. Begin wijder, dan gaat de bocht open.",
-        "Gebruik de volle breedte voor {0}. Je zat {1} binnen je beste lijn."
-      ],
-      "cc_ct_line_apex": [
-        "Je miste de apex in {0} met {1}. Breng de auto dichter naar de binnenkant.",
-        "{0}: {1} van de apex af. Kijk eerder naar de binnenste kerb."
-      ],
-      "cc_ct_line_out": [
-        "Je liet {1} baan liggen bij het uitkomen van {0}. Laat de auto uitlopen.",
-        "Uit {0}: draai het stuur open en gebruik de baan. Er was nog {1} over."
-      ],
-      "cc_ct_turnin_early": [
-        "Je stuurde {1} te vroeg in voor {0}. Wacht even, en mik op een latere apex.",
-        "Geduld voor {0}. Je stuurde {1} te vroeg in."
-      ],
-      "cc_ct_turnin_late": [
-        "Je stuurde {1} te laat in voor {0}. Begin iets eerder met sturen.",
-        "Het insturen bij {0} kwam {1} te laat. Zo wordt de bocht krapper dan hij is."
-      ],
-      "cc_ct_line_good": [
-        "Precies op je beste lijn door {0}: in, apex en uit.",
-        "Mooi geplaatst door {0}. Dat is de lijn.",
-        "Dat is de lijn door {0}. Houd hem daar."
-      ],
-      "cc_ct_line_better": [
-        "Dat is een betere lijn door {0}. Zo houden.",
-        "Veel beter geplaatst in {0} deze keer."
-      ],
-      "cc_ct_shift_slow": [
-        "Het terugschakelen voor {0} ging te langzaam. Het is een zware remzone: hard op de rem, en de versnellingen snel achter elkaar.",
-        "Sneller terugschakelen voor {0}. Rem hard, en pak de volgende versnelling zodra het toerental het toelaat."
-      ],
-      "cc_ct_shift_late": [
-        "Je was nog aan het terugschakelen toen je {0} instuurde. Doe het schakelen terwijl de auto recht staat.",
-        "Wees klaar met terugschakelen voor je {0} instuurt. Dan ligt de auto rustig voor de bocht."
-      ],
-      "cc_ct_shift_rushed": [
-        "{0} is een snelle bocht, geen haast met schakelen. Zet de auto eerst rustig op de rem, schakel dan.",
-        "Te snel teruggeschakeld voor {0}. Rem, laat het toerental zakken, schakel dan."
-      ],
-      "cc_ct_shift_good": [
-        "Goed teruggeschakeld voor {0}, snel en op tijd.",
-        "Zo schakel je terug voor {0}. Goed gedaan!"
-      ],
-      "cc_ct_ahead_heavy": [
-        "{0} komt eraan, een zware remzone, terug naar {1}. Meteen hard op de rem, en de versnellingen snel achter elkaar.",
-        "Zwaar remmen voor {0}, terug naar {1}. Ga er vol voor op het pedaal, en schakel zo snel als het toerental toelaat."
-      ],
-      "cc_ct_ahead_fast": [
-        "{0} komt eraan, een snelle, {1} in het midden. Rem kort, blijf rustig met schakelen en houd de auto stabiel.",
-        "Nu komt {0}. {1} bij de apex, dus rustige handen en geen haast met schakelen."
-      ],
-      "rc_halfway": [
-        "De helft van de race zit erop. Zelfde ritme, zelfde focus.",
-        "Halverwege. Blijf doen wat je doet, bocht voor bocht."
-      ],
-      "rc_ten_laps": [
-        "Nog tien ronden. Blijf in je ritme.",
-        "Nog tien ronden te gaan. Tijd genoeg, je hoeft niets te forceren."
-      ],
-      "rc_five_laps": [
-        "Nog vijf ronden. Houd je focus, elke bocht telt.",
-        "Nog vijf ronden te gaan. Blijf scherp en raak je markeringen."
-      ],
-      "rc_two_laps": [
-        "Nog twee ronden. Houd je focus.",
-        "Nog twee ronden te gaan. Geen gekke dingen nu, rijd zoals je al de hele tijd rijdt."
-      ],
-      "rc_finish_win": [
-        "Daar is de vlag, en je hebt gewonnen! Briljant gereden. Breng hem binnen.",
-        "Je hebt de race gewonnen! Als eerste over de streep. Geniet van deze ronde en breng hem binnen."
-      ],
-      "rc_finish_podium": [
-        "Daar is de vlag. {0}, op het podium! Geweldig gereden, breng hem binnen.",
-        "{0} bij de vlag, en dat is een podium! Goed gedaan. Rustig aan naar binnen."
-      ],
-      "rc_finish_gained": [
-        "Daar is de vlag. {0}, {1} plaatsen hoger dan waar je startte. Geweldig gereden, breng hem binnen.",
-        "De race is voorbij. Je won {1} plaatsen en finisht als {0}. Goed gereden, breng hem binnen."
-      ],
-      "rc_finish_lost": [
-        "Daar is de vlag. {0}. Niet waar we voor kwamen, maar je hebt hem thuisgebracht. Breng hem binnen.",
-        "De race is voorbij, {0}. Een zware. Haal even adem, breng hem binnen, dan kijken we ernaar."
-      ],
-      "rc_finish_place": [
-        "Daar is de vlag. {0}. Goed werk, breng hem binnen.",
-        "De race is voorbij, je finisht als {0}. Je hebt hem uitgereden, goed gedaan. Breng hem binnen."
-      ],
-      "rc_finish_plain": [
-        "Daar is de vlag, de race is voorbij. Goed werk, breng hem binnen.",
-        "De race is voorbij. Goed gedaan. Rustig aan naar binnen."
-      ],
-      "rc_finish_next": [
-        "Volgende keer beginnen we met {0}, daar zit nog tijd in.",
-        "Voor de volgende keer: {0}. Daar ligt het meeste nog."
       ]
     },
     "Carlo": {
@@ -11186,14 +10873,10 @@
         "Runde für Runde im gleichen Tempo. Perfektes Rennfahren."
       ],
       "rc_final_laps": [
-        "Noch {0} Runden. Triff deine Marken, keine Risiken, bring es nach Hause.",
-        "{0} Runden noch. Jetzt konzentriert bleiben.",
-        "Okay, noch {0} Runden. Bleib ruhig und fahr Kurve für Kurve."
+        "Noch {0} Runden. Triff deine Marken, keine Risiken, bring es nach Hause."
       ],
       "rc_last_lap": [
-        "Das ist die letzte Runde. Konzentrier dich auf jede Kurve und bring es nach Hause.",
-        "Letzte Runde! Noch eine saubere.",
-        "Die letzte Runde. Ruhige Hände, keine Risiken, bis zur Linie."
+        "Letzte Runde. Bleib konzentriert, Kurve für Kurve."
       ],
       "rc_mistake": [
         "Schüttel es ab. Reset und konzentriere dich auf die nächste Kurve.",
@@ -12160,141 +11843,6 @@
       "cc_straight_cost": [
         "Davon gehen {0} auf der Geraden danach verloren.",
         "Der Ausgang kostet dich {0} auf der Geraden danach."
-      ],
-      "cc_ct_best": [
-        "Das war dein schnellstes Mal durch {0}, {1} besser.",
-        "{0}: das beste Mal bisher, um {1}. Mach das noch mal."
-      ],
-      "cc_ct_lifted": [
-        "Du bist in {0} vom Gas gegangen. Das geht voll, bleib drauf.",
-        "{0} geht voll. Vertrau dem Auto und bleib am Gas."
-      ],
-      "cc_ct_exit_best": [
-        "Super Ausgang aus {0}! {1} schneller auf die Gerade als bei deinem besten Mal.",
-        "So kommt man aus {0}. {1} mehr, und das behältst du die ganze Gerade.",
-        "Stark aus {0} heraus, {1} über deinem besten Mal."
-      ],
-      "cc_ct_exit_good": [
-        "Guter Ausgang aus {0}. Sauber am Gas.",
-        "Schön aus {0} heraus.",
-        "{0}: ein starker Ausgang, genau das braucht die Gerade."
-      ],
-      "cc_ct_exit_lifted": [
-        "Zu früh am Gas aus {0}, du musstest wieder runter. Warte, dann zieh es durch.",
-        "Du musstest aus {0} wieder vom Gas. Einen Moment später, und dann ganz."
-      ],
-      "cc_ct_exit_late": [
-        "Du kannst aus {0} früher ans Gas. Das war {1} später als bei deinem besten Mal.",
-        "Das Gas kam {1} zu spät aus {0}, und dafür zahlt die Gerade."
-      ],
-      "cc_ct_exit_slow": [
-        "Aus {0} warst du {1} langsamer als bei deinem besten Mal. Gib am Eingang etwas her für einen schnelleren Ausgang.",
-        "Aus {0} fehlten dir {1}. Denk dort zuerst an den Ausgang."
-      ],
-      "cc_ct_apex_good": [
-        "Du hast {1} mehr durch {0} mitgenommen und gehalten. Gut gemacht!",
-        "Mehr Tempo durch {0}, {1} mehr. Das Auto hält das."
-      ],
-      "cc_ct_apex_slow": [
-        "In {0} steckt mehr Tempo. Du warst in der Mitte {1} langsamer als bei deinem besten Mal.",
-        "{1} zu langsam durch die Mitte von {0}. Lass das Auto rollen."
-      ],
-      "cc_ct_line_in": [
-        "Deine Linie vor {0} lag {1} zu weit innen. Fang weiter außen an, dann öffnet sich die Kurve.",
-        "Nutze vor {0} die volle Breite. Du warst {1} innerhalb deiner besten Linie."
-      ],
-      "cc_ct_line_apex": [
-        "Du hast den Scheitelpunkt in {0} um {1} verfehlt. Bring das Auto näher nach innen.",
-        "{0}: {1} vom Scheitelpunkt weg. Schau früher auf den inneren Kerb."
-      ],
-      "cc_ct_line_out": [
-        "Am Ausgang von {0} hast du {1} Strecke verschenkt. Lass das Auto hinaustragen.",
-        "Aus {0} heraus das Lenkrad öffnen und die Strecke nutzen. Da waren noch {1}."
-      ],
-      "cc_ct_turnin_early": [
-        "Du hast in {0} {1} zu früh eingelenkt. Warte und ziel auf einen späteren Scheitelpunkt.",
-        "Geduld vor {0}. Du hast {1} zu früh eingelenkt."
-      ],
-      "cc_ct_turnin_late": [
-        "Du hast in {0} {1} zu spät eingelenkt. Fang etwas früher an zu lenken.",
-        "Das Einlenken bei {0} kam {1} zu spät. So wird die Kurve enger, als sie ist."
-      ],
-      "cc_ct_line_good": [
-        "Genau auf deiner besten Linie durch {0}: rein, Scheitelpunkt und raus.",
-        "Schön platziert durch {0}. Das ist die Linie.",
-        "Das ist die Linie durch {0}. Behalt sie."
-      ],
-      "cc_ct_line_better": [
-        "Das ist eine bessere Linie durch {0}. Behalt das bei.",
-        "Diesmal viel besser platziert in {0}."
-      ],
-      "cc_ct_shift_slow": [
-        "Das Runterschalten vor {0} war zu langsam. Das ist eine harte Bremszone: fest auf die Bremse und die Gänge schnell nacheinander.",
-        "Schneller runterschalten vor {0}. Brems hart und nimm den nächsten Gang, sobald die Drehzahl es zulässt."
-      ],
-      "cc_ct_shift_late": [
-        "Du hast noch runtergeschaltet, als du in {0} eingelenkt hast. Schalte fertig, solange das Auto gerade ist.",
-        "Sei mit dem Runterschalten fertig, bevor du in {0} einlenkst. Dann liegt das Auto ruhig."
-      ],
-      "cc_ct_shift_rushed": [
-        "{0} ist eine schnelle Kurve, keine Eile mit den Gängen. Erst das Auto auf der Bremse beruhigen, dann schalten.",
-        "Zu schnell runtergeschaltet vor {0}. Bremsen, Drehzahl fallen lassen, dann schalten."
-      ],
-      "cc_ct_shift_good": [
-        "Gut runtergeschaltet vor {0}, schnell und rechtzeitig.",
-        "So schaltet man vor {0} runter. Gut gemacht!"
-      ],
-      "cc_ct_ahead_heavy": [
-        "Als Nächstes {0}, eine harte Bremszone, runter auf {1}. Sofort fest auf die Bremse und die Gänge schnell nacheinander.",
-        "Gleich hart bremsen für {0}, runter auf {1}. Trau dich aufs Pedal und schalte so schnell, wie die Drehzahl es zulässt."
-      ],
-      "cc_ct_ahead_fast": [
-        "Als Nächstes {0}, eine schnelle, {1} in der Mitte. Kurz bremsen, ruhig schalten und das Auto stabil halten.",
-        "Jetzt kommt {0}. {1} am Scheitelpunkt, also ruhige Hände und keine Eile beim Schalten."
-      ],
-      "rc_halfway": [
-        "Das halbe Rennen ist geschafft. Gleicher Rhythmus, gleicher Fokus.",
-        "Halbzeit. Mach weiter so, Kurve für Kurve."
-      ],
-      "rc_ten_laps": [
-        "Noch zehn Runden. Bleib in deinem Rhythmus.",
-        "Zehn Runden noch. Genug Zeit, du musst nichts erzwingen."
-      ],
-      "rc_five_laps": [
-        "Noch fünf Runden. Bleib konzentriert, jede Kurve zählt.",
-        "Fünf Runden noch. Bleib wach und triff deine Marken."
-      ],
-      "rc_two_laps": [
-        "Noch zwei Runden. Bleib konzentriert.",
-        "Zwei Runden noch. Jetzt nichts Verrücktes, fahr weiter wie bisher."
-      ],
-      "rc_finish_win": [
-        "Das ist die Flagge, und du hast gewonnen! Brillant gefahren. Komm an die Box.",
-        "Du hast das Rennen gewonnen! Platz eins an der Linie. Genieß diese Runde und komm an die Box."
-      ],
-      "rc_finish_podium": [
-        "Das ist die Flagge. {0}, auf dem Podium! Super gefahren, komm an die Box.",
-        "{0} an der Flagge, und das ist ein Podium! Gut gemacht. Ganz ruhig zurück."
-      ],
-      "rc_finish_gained": [
-        "Das ist die Flagge. {0}, {1} Plätze besser als am Start. Super gefahren, komm an die Box.",
-        "Das Rennen ist vorbei. Du hast {1} Plätze gutgemacht und wirst {0}. Gut gefahren, komm an die Box."
-      ],
-      "rc_finish_lost": [
-        "Das ist die Flagge. {0}. Nicht das, was wir wollten, aber du hast es nach Hause gebracht. Komm an die Box.",
-        "Das Rennen ist vorbei, {0}. Ein hartes. Atme durch, komm an die Box, dann schauen wir es uns an."
-      ],
-      "rc_finish_place": [
-        "Das ist die Flagge. {0}. Gute Arbeit, komm an die Box.",
-        "Das Rennen ist vorbei, du wirst {0}. Du hast es durchgezogen, gut gemacht. Komm an die Box."
-      ],
-      "rc_finish_plain": [
-        "Das ist die Flagge, das Rennen ist vorbei. Gute Arbeit, komm an die Box.",
-        "Das Rennen ist vorbei. Gut gemacht. Ganz ruhig zurück."
-      ],
-      "rc_finish_next": [
-        "Nächstes Mal fangen wir mit {0} an, da steckt noch Zeit drin.",
-        "Für das nächste Mal: {0}. Da liegt noch am meisten."
       ]
     },
     "Carlo": {
@@ -16073,14 +15621,10 @@
         "Tour après tour au même rythme. De la conduite de course parfaite."
       ],
       "rc_final_laps": [
-        "Encore {0} tours. Touche tes repères, pas de risques, ramène-la à la maison.",
-        "Plus que {0} tours. Garde ta concentration.",
-        "OK, encore {0} tours. Reste calme, un virage après l'autre."
+        "Encore {0} tours. Touche tes repères, pas de risques, ramène-la à la maison."
       ],
       "rc_last_lap": [
-        "C'est le dernier tour. Concentre-toi sur chaque virage et ramène-la à la maison.",
-        "Dernier tour ! Encore un tour propre.",
-        "Le dernier tour. Des mains douces, pas de risques, jusqu'à la ligne."
+        "Dernier tour. Garde la concentration, un virage à la fois."
       ],
       "rc_mistake": [
         "Oublie ça. Réinitialise-toi et concentre-toi sur le prochain virage.",
@@ -17047,141 +16591,6 @@
       "cc_straight_cost": [
         "Là-dessus, {0} partent dans la ligne droite qui suit.",
         "La sortie te coûte {0} dans la ligne droite qui suit."
-      ],
-      "cc_ct_best": [
-        "C'est ton passage le plus rapide dans {0}, {1} de mieux.",
-        "{0} : le meilleur jusqu'ici, de {1}. Refais pareil."
-      ],
-      "cc_ct_lifted": [
-        "Tu as levé le pied dans {0}. Ça passe à fond, garde le pied dedans.",
-        "{0} se passe à fond. Fais confiance à la voiture et reste sur l'accélérateur."
-      ],
-      "cc_ct_exit_best": [
-        "Superbe sortie de {0} ! {1} de plus dans la ligne droite que ton meilleur passage.",
-        "C'est comme ça qu'on sort de {0}. {1} de plus, et tu les gardes toute la ligne droite.",
-        "Magnifique sortie de {0}, {1} de mieux que ta meilleure."
-      ],
-      "cc_ct_exit_good": [
-        "Bonne sortie de {0}. Propre à l'accélération.",
-        "Belle sortie de {0}.",
-        "{0} : une sortie solide, juste ce qu'il faut pour la ligne droite."
-      ],
-      "cc_ct_exit_lifted": [
-        "Trop tôt sur les gaz en sortie de {0}, tu as dû relever. Attends, puis engage-toi.",
-        "Tu as dû lâcher les gaz en sortie de {0}. Un instant plus tard, et ensuite à fond."
-      ],
-      "cc_ct_exit_late": [
-        "Tu peux remettre les gaz plus tôt en sortie de {0}. C'était {1} plus tard que ton meilleur passage.",
-        "Les gaz sont arrivés {1} trop tard en sortie de {0}, et la ligne droite le paie."
-      ],
-      "cc_ct_exit_slow": [
-        "En sortie de {0}, tu avais {1} de moins que sur ton meilleur passage. Cède un peu à l'entrée pour mieux sortir.",
-        "En sortie de {0}, il te manquait {1}. Pense d'abord à la sortie à cet endroit."
-      ],
-      "cc_ct_apex_good": [
-        "Tu as gardé {1} de plus dans {0}, jusqu'au bout. Bien joué !",
-        "Plus de vitesse dans {0}, {1} de plus. La voiture l'accepte."
-      ],
-      "cc_ct_apex_slow": [
-        "Il y a plus de vitesse dans {0}. Au milieu, tu avais {1} de moins que sur ton meilleur passage.",
-        "Il manquait {1} au milieu de {0}. Laisse rouler la voiture."
-      ],
-      "cc_ct_line_in": [
-        "Ta trajectoire vers {0} était {1} trop à l'intérieur. Pars plus large et le virage s'ouvre.",
-        "Utilise toute la largeur avant {0}. Tu étais {1} à l'intérieur de ta meilleure trajectoire."
-      ],
-      "cc_ct_line_apex": [
-        "Tu as raté la corde de {0}, de {1}. Rapproche la voiture de l'intérieur.",
-        "{0} : à {1} de la corde. Regarde plus tôt le vibreur intérieur."
-      ],
-      "cc_ct_line_out": [
-        "Tu as laissé {1} de piste en sortie de {0}. Laisse la voiture s'élargir.",
-        "En sortie de {0}, ouvre le volant et utilise la piste. Il restait {1}."
-      ],
-      "cc_ct_turnin_early": [
-        "Tu as braqué dans {0} {1} trop tôt. Attends et vise une corde plus tardive.",
-        "Patience avant {0}. Tu as braqué {1} trop tôt."
-      ],
-      "cc_ct_turnin_late": [
-        "Tu as braqué dans {0} {1} trop tard. Commence à tourner un peu plus tôt.",
-        "Le braquage à {0} est venu {1} trop tard. Le virage devient plus serré qu'il ne l'est."
-      ],
-      "cc_ct_line_good": [
-        "Pile sur ta meilleure trajectoire dans {0} : entrée, corde et sortie.",
-        "Bon placement dans {0}. C'est la bonne trajectoire.",
-        "C'est la trajectoire pour {0}. Garde-la."
-      ],
-      "cc_ct_line_better": [
-        "Meilleure trajectoire dans {0}. Garde ça.",
-        "Bien meilleur placement dans {0} cette fois."
-      ],
-      "cc_ct_shift_slow": [
-        "Les rétrogradages pour {0} étaient trop lents. C'est un gros freinage : fort sur la pédale, et les rapports vite l'un après l'autre.",
-        "Rétrograde plus vite pour {0}. Freine fort et prends le rapport suivant dès que le régime le permet."
-      ],
-      "cc_ct_shift_late": [
-        "Tu rétrogradais encore en braquant dans {0}. Termine les rapports tant que la voiture est droite.",
-        "Finis de rétrograder avant de braquer dans {0}. La voiture est alors bien posée."
-      ],
-      "cc_ct_shift_rushed": [
-        "{0} est un virage rapide, rien ne presse pour les rapports. Pose d'abord la voiture sur les freins, puis rétrograde.",
-        "Rétrogradage trop rapide pour {0}. Freine, laisse tomber le régime, puis passe le rapport."
-      ],
-      "cc_ct_shift_good": [
-        "Bons rétrogradages pour {0}, rapides et à temps.",
-        "C'est comme ça qu'on rétrograde pour {0}. Bien joué !"
-      ],
-      "cc_ct_ahead_heavy": [
-        "Prochain virage, {0}, un gros freinage jusqu'à {1}. Fort sur les freins tout de suite, et les rapports vite l'un après l'autre.",
-        "Gros freinage en vue pour {0}, jusqu'à {1}. Engage-toi sur la pédale et rétrograde aussi vite que le régime le permet."
-      ],
-      "cc_ct_ahead_fast": [
-        "Prochain virage, {0}, un rapide, {1} au milieu. Freine court, reste calme avec les rapports et garde la voiture posée.",
-        "Voici {0}. {1} à la corde, donc des mains calmes et pas de précipitation avec les rapports."
-      ],
-      "rc_halfway": [
-        "La moitié de la course est faite. Même rythme, même concentration.",
-        "Mi-course. Continue comme ça, un virage à la fois."
-      ],
-      "rc_ten_laps": [
-        "Encore dix tours. Reste dans ton rythme.",
-        "Plus que dix tours. Tu as le temps, inutile de forcer."
-      ],
-      "rc_five_laps": [
-        "Encore cinq tours. Garde ta concentration, chaque virage compte.",
-        "Plus que cinq tours. Reste vif et touche tes repères."
-      ],
-      "rc_two_laps": [
-        "Encore deux tours. Garde ta concentration.",
-        "Plus que deux tours. Pas de folie, continue comme tu roules depuis le début."
-      ],
-      "rc_finish_win": [
-        "C'est le drapeau, et tu as gagné ! Course brillante. Ramène-la aux stands.",
-        "Tu as gagné la course ! En tête sur la ligne. Profite de ce tour et ramène-la aux stands."
-      ],
-      "rc_finish_podium": [
-        "C'est le drapeau. {0}, sur le podium ! Superbe pilotage, ramène-la aux stands.",
-        "{0} au drapeau, et c'est un podium ! Bien joué. Rentre tranquillement."
-      ],
-      "rc_finish_gained": [
-        "C'est le drapeau. {0}, {1} places de mieux qu'au départ. Superbe pilotage, ramène-la aux stands.",
-        "La course est finie. Tu as gagné {1} places et tu termines {0}. Bien roulé, ramène-la aux stands."
-      ],
-      "rc_finish_lost": [
-        "C'est le drapeau. {0}. Pas ce qu'on voulait, mais tu l'as ramenée. Rentre aux stands.",
-        "La course est finie, {0}. Une course difficile. Respire, rentre aux stands, et on regardera ça."
-      ],
-      "rc_finish_place": [
-        "C'est le drapeau. {0}. Bon travail, ramène-la aux stands.",
-        "La course est finie, tu termines {0}. Tu es allé au bout, bien joué. Ramène-la aux stands."
-      ],
-      "rc_finish_plain": [
-        "C'est le drapeau, la course est finie. Bon travail, ramène-la aux stands.",
-        "La course est finie. Bien joué. Rentre tranquillement."
-      ],
-      "rc_finish_next": [
-        "La prochaine fois, on commence par {0}, il y reste du temps.",
-        "Pour la prochaine fois : {0}. C'est là qu'il reste le plus."
       ]
     },
     "Carlo": {
@@ -20960,14 +20369,10 @@
         "Vuelta tras vuelta al mismo ritmo. Conducción de carrera perfecta."
       ],
       "rc_final_laps": [
-        "Quedan {0} vueltas. Clava tus marcas, sin riesgos, llévala a casa.",
-        "{0} vueltas más. Mantén ahora la concentración.",
-        "Vale, quedan {0} vueltas. Calma y curva a curva."
+        "Quedan {0} vueltas. Clava tus marcas, sin riesgos, llévala a casa."
       ],
       "rc_last_lap": [
-        "Esta es la última vuelta. Concéntrate en cada curva y llévalo a casa.",
-        "¡Última vuelta! Una más, limpia.",
-        "La última vuelta. Manos suaves, sin riesgos, hasta la meta."
+        "Última vuelta. Mantén la concentración, curva a curva."
       ],
       "rc_mistake": [
         "Sacúdetelo. Reinicia y concéntrate en la siguiente curva.",
@@ -21934,141 +21339,6 @@
       "cc_straight_cost": [
         "De eso, {0} se van en la recta siguiente.",
         "La salida te cuesta {0} en la recta siguiente."
-      ],
-      "cc_ct_best": [
-        "Es tu pasada más rápida por {0}, {1} mejor.",
-        "{0}: la mejor hasta ahora, por {1}. Repítelo."
-      ],
-      "cc_ct_lifted": [
-        "Levantaste en {0}. Va a fondo, mantén el pie.",
-        "{0} va a fondo. Confía en el coche y sigue en el acelerador."
-      ],
-      "cc_ct_exit_best": [
-        "¡Gran salida de {0}! {1} más en la recta que en tu mejor pasada.",
-        "Así se sale de {0}. {1} más, y los conservas toda la recta.",
-        "Magnífica salida de {0}, {1} por encima de tu mejor."
-      ],
-      "cc_ct_exit_good": [
-        "Buena salida de {0}. Limpio con el acelerador.",
-        "Bonita salida de {0}.",
-        "{0}: una salida fuerte, justo lo que pide la recta."
-      ],
-      "cc_ct_exit_lifted": [
-        "Demasiado pronto con el acelerador al salir de {0}, tuviste que levantar. Espera y luego ve a por todas.",
-        "Tuviste que soltar el acelerador al salir de {0}. Un instante más tarde, y entonces a fondo."
-      ],
-      "cc_ct_exit_late": [
-        "Puedes acelerar antes al salir de {0}. Fueron {1} más tarde que en tu mejor pasada.",
-        "El acelerador llegó {1} tarde al salir de {0}, y la recta lo paga."
-      ],
-      "cc_ct_exit_slow": [
-        "Saliste de {0} con {1} menos que en tu mejor pasada. Cede un poco en la entrada para salir más rápido.",
-        "Al salir de {0} te faltaban {1}. Ahí piensa primero en la salida."
-      ],
-      "cc_ct_apex_good": [
-        "Llevaste {1} más por {0}, y los mantuviste. ¡Bien hecho!",
-        "Más velocidad por {0}, {1} más. El coche lo aguanta."
-      ],
-      "cc_ct_apex_slow": [
-        "Hay más velocidad en {0}. En el medio ibas {1} más lento que en tu mejor pasada.",
-        "Faltaban {1} en el medio de {0}. Deja rodar el coche."
-      ],
-      "cc_ct_line_in": [
-        "Tu línea hacia {0} iba {1} demasiado por dentro. Empieza más abierto y la curva se abre.",
-        "Usa todo el ancho antes de {0}. Ibas {1} por dentro de tu mejor línea."
-      ],
-      "cc_ct_line_apex": [
-        "Fallaste el vértice de {0} por {1}. Acerca más el coche al interior.",
-        "{0}: a {1} del vértice. Mira antes el piano interior."
-      ],
-      "cc_ct_line_out": [
-        "Dejaste {1} de pista sin usar al salir de {0}. Deja que el coche se abra.",
-        "Al salir de {0}, abre el volante y usa la pista. Quedaban {1}."
-      ],
-      "cc_ct_turnin_early": [
-        "Giraste en {0} {1} demasiado pronto. Espera y busca un vértice más tardío.",
-        "Paciencia en {0}. Giraste {1} demasiado pronto."
-      ],
-      "cc_ct_turnin_late": [
-        "Giraste en {0} {1} tarde. Empieza a girar un poco antes.",
-        "El giro en {0} llegó {1} tarde. Así la curva se hace más cerrada de lo que es."
-      ],
-      "cc_ct_line_good": [
-        "Justo en tu mejor línea por {0}: entrada, vértice y salida.",
-        "Buena colocación por {0}. Esa es la línea.",
-        "Esa es la línea por {0}. Mantenla ahí."
-      ],
-      "cc_ct_line_better": [
-        "Mejor línea por {0}. Sigue así.",
-        "Mucho mejor colocación en {0} esta vez."
-      ],
-      "cc_ct_shift_slow": [
-        "Las reducciones para {0} fueron demasiado lentas. Es una frenada fuerte: duro al freno y las marchas rápido, una tras otra.",
-        "Reduce más rápido para {0}. Frena fuerte y mete la siguiente marcha en cuanto lo permitan las revoluciones."
-      ],
-      "cc_ct_shift_late": [
-        "Aún estabas reduciendo cuando giraste en {0}. Termina las marchas con el coche recto.",
-        "Acaba las reducciones antes de girar en {0}. Así el coche va asentado."
-      ],
-      "cc_ct_shift_rushed": [
-        "{0} es una curva rápida, sin prisa con las marchas. Primero asienta el coche con el freno y luego reduce.",
-        "Reduciste demasiado rápido para {0}. Frena, deja caer las revoluciones y luego cambia."
-      ],
-      "cc_ct_shift_good": [
-        "Buenas reducciones para {0}, rápidas y a tiempo.",
-        "Así se reduce para {0}. ¡Bien hecho!"
-      ],
-      "cc_ct_ahead_heavy": [
-        "Ahora viene {0}, una frenada fuerte, hasta {1}. Duro al freno desde el principio y las marchas rápido, una tras otra.",
-        "Frenada fuerte para {0}, hasta {1}. Pisa sin dudar y reduce tan rápido como permitan las revoluciones."
-      ],
-      "cc_ct_ahead_fast": [
-        "Ahora viene {0}, una rápida, {1} en el medio. Frena corto, calma con las marchas y mantén el coche asentado.",
-        "La siguiente es {0}. {1} en el vértice, así que manos tranquilas y sin prisa con las marchas."
-      ],
-      "rc_halfway": [
-        "Ya va media carrera. Mismo ritmo, misma concentración.",
-        "Mitad de carrera. Sigue haciendo lo que haces, curva a curva."
-      ],
-      "rc_ten_laps": [
-        "Quedan diez vueltas. Sigue en tu ritmo.",
-        "Diez vueltas más. Hay tiempo de sobra, no hace falta forzar."
-      ],
-      "rc_five_laps": [
-        "Quedan cinco vueltas. Mantén la concentración, cada curva cuenta.",
-        "Cinco vueltas más. Sigue alerta y clava tus marcas."
-      ],
-      "rc_two_laps": [
-        "Quedan dos vueltas. Mantén la concentración.",
-        "Dos vueltas más. Nada de locuras, conduce como lo vienes haciendo."
-      ],
-      "rc_finish_win": [
-        "¡Es la bandera, y has ganado! Carrera brillante. Tráelo a boxes.",
-        "¡Has ganado la carrera! En primer lugar en la meta. Disfruta de esta vuelta y tráelo a boxes."
-      ],
-      "rc_finish_podium": [
-        "Es la bandera. ¡{0}, en el podio! Gran conducción, tráelo a boxes.",
-        "¡{0} en la bandera, y eso es podio! Bien hecho. Vuelve con calma."
-      ],
-      "rc_finish_gained": [
-        "Es la bandera. {0}, {1} puestos mejor que en la salida. Gran conducción, tráelo a boxes.",
-        "La carrera ha terminado. Ganaste {1} puestos y acabas {0}. Bien conducido, tráelo a boxes."
-      ],
-      "rc_finish_lost": [
-        "Es la bandera. {0}. No es lo que buscábamos, pero lo trajiste a casa. Entra a boxes.",
-        "La carrera ha terminado, {0}. Una dura. Respira, entra a boxes y lo miramos."
-      ],
-      "rc_finish_place": [
-        "Es la bandera. {0}. Buen trabajo, tráelo a boxes.",
-        "La carrera ha terminado, acabas {0}. Llegaste hasta el final, bien hecho. Tráelo a boxes."
-      ],
-      "rc_finish_plain": [
-        "Es la bandera, la carrera ha terminado. Buen trabajo, tráelo a boxes.",
-        "La carrera ha terminado. Bien hecho. Vuelve con calma."
-      ],
-      "rc_finish_next": [
-        "La próxima vez empezamos con {0}, ahí aún hay tiempo.",
-        "Para la próxima: {0}. Ahí es donde más queda."
       ]
     },
     "Carlo": {
@@ -25837,14 +25107,10 @@
         "Giro dopo giro allo stesso passo. Guida da gara perfetta."
       ],
       "rc_final_laps": [
-        "Mancano {0} giri. Centra i tuoi segni, niente rischi, portala a casa.",
-        "Ancora {0} giri. Adesso tieni la concentrazione.",
-        "Ok, mancano {0} giri. Calma, una curva alla volta."
+        "Mancano {0} giri. Centra i tuoi segni, niente rischi, portala a casa."
       ],
       "rc_last_lap": [
-        "Questo è l'ultimo giro. Concentrati su ogni curva e portala a casa.",
-        "Ultimo giro! Ancora uno pulito.",
-        "L'ultimo giro. Mani morbide, niente rischi, fino al traguardo."
+        "Ultimo giro. Mantieni la concentrazione, una curva alla volta."
       ],
       "rc_mistake": [
         "Scrollalo di dosso. Resetta e concentrati sulla prossima curva.",
@@ -26811,141 +26077,6 @@
       "cc_straight_cost": [
         "Di questo, {0} se ne vanno sul rettilineo dopo.",
         "L'uscita ti costa {0} sul rettilineo successivo."
-      ],
-      "cc_ct_best": [
-        "{0}: il tuo passaggio più veloce finora, {1} meglio.",
-        "{0}: il migliore finora, di {1}. Rifallo così."
-      ],
-      "cc_ct_lifted": [
-        "{0}: hai alzato il piede. Si fa in pieno, tieni giù.",
-        "{0}: si fa in pieno. Fidati della macchina e resta sul gas."
-      ],
-      "cc_ct_exit_best": [
-        "{0}: gran bella uscita! {1} in più sul rettilineo rispetto al tuo miglior passaggio.",
-        "{0}: è così che si esce. {1} in più, e li tieni per tutto il rettilineo.",
-        "{0}: uscita splendida, {1} sopra la tua migliore."
-      ],
-      "cc_ct_exit_good": [
-        "{0}: buona uscita. Pulito sul gas.",
-        "{0}: bella uscita.",
-        "{0}: un'uscita forte, proprio quello che serve al rettilineo."
-      ],
-      "cc_ct_exit_lifted": [
-        "{0}: troppo presto sul gas in uscita, hai dovuto alzare. Aspetta, poi vai deciso.",
-        "{0}: in uscita hai dovuto mollare il gas. Un attimo dopo, e poi tutto."
-      ],
-      "cc_ct_exit_late": [
-        "{0}: in uscita puoi dare gas prima. Era {1} più tardi del tuo miglior passaggio.",
-        "{0}: il gas è arrivato {1} in ritardo, e lo paga il rettilineo."
-      ],
-      "cc_ct_exit_slow": [
-        "{0}: in uscita avevi {1} in meno del tuo miglior passaggio. Cedi qualcosa in ingresso per uscire più forte.",
-        "{0}: in uscita ti mancavano {1}. Lì pensa prima all'uscita."
-      ],
-      "cc_ct_apex_good": [
-        "{0}: hai portato {1} in più, e li hai tenuti. Ben fatto!",
-        "{0}: più velocità, {1} in più. La macchina li regge."
-      ],
-      "cc_ct_apex_slow": [
-        "{0}: c'è più velocità. A centro curva avevi {1} in meno del tuo miglior passaggio.",
-        "{0}: mancavano {1} a centro curva. Lascia scorrere la macchina."
-      ],
-      "cc_ct_line_in": [
-        "{0}: la tua traiettoria in ingresso era {1} troppo interna. Parti più largo e la curva si apre.",
-        "{0}: usa tutta la larghezza prima della curva. Eri {1} all'interno della tua traiettoria migliore."
-      ],
-      "cc_ct_line_apex": [
-        "{0}: hai mancato la corda di {1}. Porta la macchina più vicino all'interno.",
-        "{0}: a {1} dalla corda. Guarda prima il cordolo interno."
-      ],
-      "cc_ct_line_out": [
-        "{0}: in uscita hai lasciato {1} di pista. Lascia allargare la macchina.",
-        "{0}: in uscita apri lo sterzo e usa la pista. Ne restavano {1}."
-      ],
-      "cc_ct_turnin_early": [
-        "{0}: hai girato {1} troppo presto. Aspetta e punta a una corda più tarda.",
-        "{0}: pazienza. Hai girato {1} troppo presto."
-      ],
-      "cc_ct_turnin_late": [
-        "{0}: hai girato {1} in ritardo. Comincia a sterzare un po' prima.",
-        "{0}: l'inserimento è arrivato {1} in ritardo. Così la curva diventa più stretta di quello che è."
-      ],
-      "cc_ct_line_good": [
-        "{0}: proprio sulla tua traiettoria migliore, ingresso, corda e uscita.",
-        "{0}: ben posizionata. Quella è la traiettoria.",
-        "{0}: quella è la traiettoria. Tienila lì."
-      ],
-      "cc_ct_line_better": [
-        "{0}: traiettoria migliore. Continua così.",
-        "{0}: stavolta molto meglio posizionata."
-      ],
-      "cc_ct_shift_slow": [
-        "{0}: scalate troppo lente. È una staccata forte: deciso sul freno, e le marce veloci una dopo l'altra.",
-        "{0}: scala più in fretta. Frena forte e metti la marcia successiva appena i giri lo permettono."
-      ],
-      "cc_ct_shift_late": [
-        "{0}: stavi ancora scalando mentre giravi. Finisci le marce con la macchina dritta.",
-        "{0}: finisci di scalare prima di girare. Così la macchina è assestata per la curva."
-      ],
-      "cc_ct_shift_rushed": [
-        "{0}: è una curva veloce, nessuna fretta con le marce. Prima assesta la macchina sul freno, poi scala.",
-        "{0}: scalata troppo in fretta. Frena, lascia scendere i giri, poi cambia."
-      ],
-      "cc_ct_shift_good": [
-        "{0}: buone scalate, veloci e in tempo.",
-        "{0}: è così che si scala. Ben fatto!"
-      ],
-      "cc_ct_ahead_heavy": [
-        "Ora arriva {0}, una staccata forte, giù fino a {1}. Subito deciso sul freno, e le marce veloci una dopo l'altra.",
-        "Staccata forte in arrivo, {0}, giù fino a {1}. Vai deciso sul pedale e scala più in fretta che i giri permettono."
-      ],
-      "cc_ct_ahead_fast": [
-        "Ora arriva {0}, una curva veloce, {1} a centro curva. Frenata corta, calma con le marce e macchina stabile.",
-        "La prossima è {0}. {1} alla corda, quindi mani calme e nessuna fretta con le marce."
-      ],
-      "rc_halfway": [
-        "Metà gara è fatta. Stesso ritmo, stessa concentrazione.",
-        "Metà gara. Continua così, una curva alla volta."
-      ],
-      "rc_ten_laps": [
-        "Mancano dieci giri. Resta nel tuo ritmo.",
-        "Ancora dieci giri. C'è tempo, non serve forzare."
-      ],
-      "rc_five_laps": [
-        "Mancano cinque giri. Resta concentrato, ogni curva conta.",
-        "Ancora cinque giri. Resta lucido e centra i tuoi segni."
-      ],
-      "rc_two_laps": [
-        "Mancano due giri. Tieni la concentrazione.",
-        "Ancora due giri. Niente follie, guida come hai fatto finora."
-      ],
-      "rc_finish_win": [
-        "Ecco la bandiera, e hai vinto! Gara brillante. Riportala ai box.",
-        "Hai vinto la gara! In testa al traguardo. Goditi questo giro e riportala ai box."
-      ],
-      "rc_finish_podium": [
-        "Ecco la bandiera. {0}, sul podio! Grande guida, riportala ai box.",
-        "{0} alla bandiera, ed è podio! Ben fatto. Rientra con calma."
-      ],
-      "rc_finish_gained": [
-        "Ecco la bandiera. {0}, {1} posizioni meglio che al via. Grande guida, riportala ai box.",
-        "La gara è finita. Hai guadagnato {1} posizioni e chiudi {0}. Ben guidato, riportala ai box."
-      ],
-      "rc_finish_lost": [
-        "Ecco la bandiera. {0}. Non è quello che volevamo, ma l'hai portata a casa. Rientra ai box.",
-        "La gara è finita, {0}. Una gara dura. Respira, rientra ai box e poi la guardiamo."
-      ],
-      "rc_finish_place": [
-        "Ecco la bandiera. {0}. Buon lavoro, riportala ai box.",
-        "La gara è finita, chiudi {0}. Sei arrivato in fondo, ben fatto. Riportala ai box."
-      ],
-      "rc_finish_plain": [
-        "Ecco la bandiera, la gara è finita. Buon lavoro, riportala ai box.",
-        "La gara è finita. Ben fatto. Rientra con calma."
-      ],
-      "rc_finish_next": [
-        "La prossima volta cominciamo da {0}, lì c'è ancora tempo.",
-        "Per la prossima volta: {0}. Lì resta di più da trovare."
       ]
     },
     "Carlo": {
@@ -30662,14 +29793,10 @@
         "Okrążenie za okrążeniem w tym samym tempie. Idealna jazda wyścigowa."
       ],
       "rc_final_laps": [
-        "Zostało okrążeń: {0}. Trafiaj w punkty, bez ryzyka, dowieź to do mety.",
-        "Okrążeń do końca: {0}. Teraz trzymaj skupienie.",
-        "Dobrze, zostało okrążeń: {0}. Spokojnie, zakręt po zakręcie."
+        "Zostało okrążeń: {0}. Trafiaj w punkty, bez ryzyka, dowieź to do mety."
       ],
       "rc_last_lap": [
-        "To jest ostatnie okrążenie. Skup się na każdym zakręcie i dowieź to do mety.",
-        "Ostatnie okrążenie! Jeszcze jedno czyste.",
-        "Ostatnie okrążenie. Spokojne ręce, bez ryzyka, aż do linii."
+        "Ostatnie okrążenie. Skup się, zakręt po zakręcie."
       ],
       "rc_mistake": [
         "Otrząśnij się. Reset i skup się na następnym zakręcie.",
@@ -31580,141 +30707,6 @@
       "cc_straight_cost": [
         "Z tego {0} ucieka na prostej za zakrętem.",
         "Wyjście kosztuje cię {0} na kolejnej prostej."
-      ],
-      "cc_ct_best": [
-        "{0}: twój najszybszy przejazd do tej pory, lepiej o {1}.",
-        "{0}: najlepiej jak dotąd, o {1}. Zrób to jeszcze raz."
-      ],
-      "cc_ct_lifted": [
-        "{0}: noga zeszła z gazu. Tu jedzie się na pełnym gazie, trzymaj.",
-        "{0}: tu jest pełny gaz. Zaufaj autu i zostań na gazie."
-      ],
-      "cc_ct_exit_best": [
-        "{0}: świetne wyjście! Na prostej więcej o {1} niż w najlepszym przejeździe.",
-        "{0}: tak się stąd wychodzi. Więcej o {1}, i masz to przez całą prostą.",
-        "{0}: znakomite wyjście, lepiej o {1} od najlepszego."
-      ],
-      "cc_ct_exit_good": [
-        "{0}: dobre wyjście. Czysto na gazie.",
-        "{0}: ładne wyjście.",
-        "{0}: mocne wyjście, tego właśnie potrzebuje prosta."
-      ],
-      "cc_ct_exit_lifted": [
-        "{0}: na wyjściu gaz za wcześnie, trzeba było odpuścić. Poczekaj, a potem zdecydowanie.",
-        "{0}: na wyjściu trzeba było zejść z gazu. Chwilę później, a potem do końca."
-      ],
-      "cc_ct_exit_late": [
-        "{0}: na wyjściu możesz wcześniej na gaz. To było {1} później niż w najlepszym przejeździe.",
-        "{0}: gaz {1} za późno, i płaci za to prosta."
-      ],
-      "cc_ct_exit_slow": [
-        "{0}: wyjście wolniejsze o {1} niż w najlepszym przejeździe. Oddaj trochę na wejściu, żeby szybciej wyjść.",
-        "{0}: na wyjściu wolniej o {1}. Tu myśl najpierw o wyjściu."
-      ],
-      "cc_ct_apex_good": [
-        "{0}: szybciej o {1}, i to utrzymane do końca. Dobra robota!",
-        "{0}: więcej prędkości, szybciej o {1}. Auto to wytrzyma."
-      ],
-      "cc_ct_apex_slow": [
-        "{0}: jest tu więcej prędkości. W środku było wolniej o {1} niż w najlepszym przejeździe.",
-        "{0}: w środku zakrętu za wolno o {1}. Pozwól autu się toczyć."
-      ],
-      "cc_ct_line_in": [
-        "{0}: wejście {1} za bardzo od wewnątrz. Zacznij szerzej, a zakręt się otworzy.",
-        "{0}: użyj całej szerokości przed zakrętem. Było {1} wewnątrz twojej najlepszej linii."
-      ],
-      "cc_ct_line_apex": [
-        "{0}: apeks miniony o {1}. Prowadź auto bliżej wewnętrznej.",
-        "{0}: {1} od apeksu. Wcześniej patrz na wewnętrzny krawężnik."
-      ],
-      "cc_ct_line_out": [
-        "{0}: na wyjściu zostało {1} wolnej drogi. Pozwól autu wyjechać szeroko.",
-        "{0}: na wyjściu odkręć kierownicę i użyj całej drogi. Zostało jeszcze {1}."
-      ],
-      "cc_ct_turnin_early": [
-        "{0}: skręt {1} za wcześnie. Poczekaj i celuj w późniejszy apeks.",
-        "{0}: cierpliwie. Skręt był {1} za wcześnie."
-      ],
-      "cc_ct_turnin_late": [
-        "{0}: skręt {1} za późno. Zacznij skręcać trochę wcześniej.",
-        "{0}: wejście w zakręt {1} za późno. Tak robi się ciaśniejszy, niż jest."
-      ],
-      "cc_ct_line_good": [
-        "{0}: dokładnie po twojej najlepszej linii, wejście, apeks i wyjście.",
-        "{0}: dobrze ustawione auto. To jest ta linia.",
-        "{0}: to jest ta linia. Trzymaj ją."
-      ],
-      "cc_ct_line_better": [
-        "{0}: lepsza linia. Trzymaj tak.",
-        "{0}: tym razem dużo lepsze ustawienie auta."
-      ],
-      "cc_ct_shift_slow": [
-        "{0}: redukcje za wolne. To mocne hamowanie: zdecydowanie na hamulec, a biegi szybko jeden po drugim.",
-        "{0}: szybciej redukuj. Hamuj mocno i bierz następny bieg, gdy tylko obroty na to pozwolą."
-      ],
-      "cc_ct_shift_late": [
-        "{0}: redukcje trwały jeszcze przy skręcaniu. Skończ z biegami, póki auto jedzie prosto.",
-        "{0}: skończ redukcje, zanim skręcisz. Wtedy auto jest spokojne w zakręcie."
-      ],
-      "cc_ct_shift_rushed": [
-        "{0}: to szybki zakręt, bez pośpiechu z biegami. Najpierw uspokój auto hamulcem, potem redukuj.",
-        "{0}: redukcja za szybka. Hamuj, poczekaj, aż spadną obroty, i dopiero wtedy zmień bieg."
-      ],
-      "cc_ct_shift_good": [
-        "{0}: dobre redukcje, szybkie i na czas.",
-        "{0}: tak się redukuje. Dobra robota!"
-      ],
-      "cc_ct_ahead_heavy": [
-        "Teraz {0}: mocne hamowanie, w środku {1}. Od razu zdecydowanie na hamulec, a biegi szybko jeden po drugim.",
-        "Zbliża się mocne hamowanie, {0}, w środku {1}. Śmiało na pedał i redukuj tak szybko, jak pozwalają obroty."
-      ],
-      "cc_ct_ahead_fast": [
-        "Teraz {0}: szybki zakręt, w środku {1}. Krótko hamuj, spokojnie z biegami i trzymaj auto stabilnie.",
-        "Następny jest {0}. Na apeksie {1}, więc spokojne ręce i bez pośpiechu z biegami."
-      ],
-      "rc_halfway": [
-        "Połowa wyścigu za nami. Ten sam rytm, to samo skupienie.",
-        "Półmetek. Rób dalej to, co robisz, zakręt po zakręcie."
-      ],
-      "rc_ten_laps": [
-        "Jeszcze dziesięć okrążeń. Trzymaj swój rytm.",
-        "Dziesięć okrążeń do końca. Czasu jest dużo, nic na siłę."
-      ],
-      "rc_five_laps": [
-        "Jeszcze pięć okrążeń. Trzymaj skupienie, każdy zakręt się liczy.",
-        "Pięć okrążeń do końca. Bądź czujny i trafiaj w punkty."
-      ],
-      "rc_two_laps": [
-        "Jeszcze dwa okrążenia. Trzymaj skupienie.",
-        "Dwa okrążenia do końca. Bez szaleństw, jedź tak jak do tej pory."
-      ],
-      "rc_finish_win": [
-        "Jest flaga i wygrywasz! Znakomita jazda. Zjeżdżaj do boksu.",
-        "Wygrywasz wyścig! Pierwsze miejsce na mecie. Ciesz się tym okrążeniem i zjeżdżaj do boksu."
-      ],
-      "rc_finish_podium": [
-        "Jest flaga. {0}, podium! Świetna jazda, zjeżdżaj do boksu.",
-        "{0} na mecie, i to jest podium! Dobra robota. Spokojnie wracaj do boksu."
-      ],
-      "rc_finish_gained": [
-        "Jest flaga. {0}, {1} miejsc wyżej niż na starcie. Świetna jazda, zjeżdżaj do boksu.",
-        "Koniec wyścigu. {1} miejsc do przodu i meta na {0}. Dobra jazda, zjeżdżaj do boksu."
-      ],
-      "rc_finish_lost": [
-        "Jest flaga. {0}. Nie po to tu przyjechaliśmy, ale auto jest na mecie. Zjeżdżaj do boksu.",
-        "Koniec wyścigu, {0}. Ciężki wyścig. Odetchnij, zjeżdżaj do boksu, potem to obejrzymy."
-      ],
-      "rc_finish_place": [
-        "Jest flaga. {0}. Dobra robota, zjeżdżaj do boksu.",
-        "Koniec wyścigu, meta na {0}. Dojechane do końca, dobra robota. Zjeżdżaj do boksu."
-      ],
-      "rc_finish_plain": [
-        "Jest flaga, koniec wyścigu. Dobra robota, zjeżdżaj do boksu.",
-        "Koniec wyścigu. Dobra robota. Spokojnie wracaj do boksu."
-      ],
-      "rc_finish_next": [
-        "Następnym razem zaczynamy od tego miejsca: {0}. Tam jest jeszcze czas.",
-        "Na następny raz: {0}. Tam zostało najwięcej."
       ]
     },
     "Carlo": {
@@ -35408,14 +34400,10 @@
         "랩마다 같은 페이스예요. 완벽한 레이스 주행이에요."
       ],
       "rc_final_laps": [
-        "{0}랩 남았어요. 기준점을 맞추고, 위험 없이, 끝까지 가져오세요.",
-        "이제 {0}랩이에요. 지금 집중을 유지하세요.",
-        "좋아요, {0}랩 남았어요. 차분하게, 코너 하나씩 달리세요."
+        "{0}랩 남았어요. 기준점을 맞추고, 위험 없이, 끝까지 가져오세요."
       ],
       "rc_last_lap": [
-        "마지막 랩이에요. 모든 코너에 집중하고 끝까지 가져오세요.",
-        "마지막 랩! 깨끗하게 한 바퀴 더요.",
-        "마지막 한 바퀴예요. 부드러운 손, 위험 없이, 결승선까지요."
+        "마지막 랩이에요. 집중하세요, 한 코너씩."
       ],
       "rc_mistake": [
         "털어 버리세요. 리셋하고 다음 코너에 집중하세요.",
@@ -36325,141 +35313,6 @@
       "cc_straight_cost": [
         "그중 {0}는 다음 직선에서 잃고 있어요.",
         "탈출이 느려서 이어지는 직선에서만 {0}를 손해 보고 있어요."
-      ],
-      "cc_ct_best": [
-        "{0}에서 지금까지 가장 빨랐어요, {1} 단축이에요.",
-        "{0}, 지금까지 최고예요, {1} 차이로요. 다시 한번 그렇게 해요."
-      ],
-      "cc_ct_lifted": [
-        "{0}에서 발을 뗐어요. 여기는 풀 스로틀이에요, 계속 밟으세요.",
-        "{0}, 여기는 풀 스로틀이에요. 차를 믿고 계속 가속하세요."
-      ],
-      "cc_ct_exit_best": [
-        "{0}에서 멋진 탈출이에요! 최고 주행보다 직선에서 {1} 빨라요.",
-        "{0}, 바로 그렇게 나오는 거예요. {1} 더 빠르고, 직선 끝까지 이어져요.",
-        "{0}에서 훌륭한 탈출이에요, 최고보다 {1} 빨라요."
-      ],
-      "cc_ct_exit_good": [
-        "{0}에서 좋은 탈출이에요. 가속이 깔끔해요.",
-        "{0}에서 잘 나왔어요.",
-        "{0}, 강한 탈출이에요. 직선에 꼭 필요한 거예요."
-      ],
-      "cc_ct_exit_lifted": [
-        "{0} 출구에서 가속이 너무 일러서 다시 발을 뗐어요. 기다렸다가 확실하게 밟으세요.",
-        "{0} 출구에서 가속을 풀어야 했어요. 조금 늦게, 그다음엔 끝까지요."
-      ],
-      "cc_ct_exit_late": [
-        "{0} 출구에서 더 일찍 가속해도 돼요. 최고 주행보다 {1} 늦었어요.",
-        "{0} 출구에서 가속이 {1} 늦었어요. 직선에서 그만큼 손해예요."
-      ],
-      "cc_ct_exit_slow": [
-        "{0} 출구에서 최고 주행보다 {1} 느렸어요. 입구에서 조금 양보하고 더 빠르게 나오세요.",
-        "{0} 출구에서 {1} 모자랐어요. 거기서는 출구를 먼저 생각하세요."
-      ],
-      "cc_ct_apex_good": [
-        "{0}에서 {1} 더 빠르게 지나갔고, 끝까지 지켰어요. 잘했어요!",
-        "{0}에서 속도가 더 좋아요, {1} 빨라요. 차가 버텨 줘요."
-      ],
-      "cc_ct_apex_slow": [
-        "{0}에는 속도가 더 있어요. 가운데에서 최고 주행보다 {1} 느렸어요.",
-        "{0} 가운데에서 {1} 느려요. 차를 굴러가게 두세요."
-      ],
-      "cc_ct_line_in": [
-        "{0} 진입 라인이 {1} 안쪽이었어요. 더 넓게 시작하면 코너가 열려요.",
-        "{0} 앞에서 폭을 다 쓰세요. 최고 라인보다 {1} 안쪽이었어요."
-      ],
-      "cc_ct_line_apex": [
-        "{0}에서 에이펙스를 {1} 차이로 놓쳤어요. 차를 안쪽으로 더 붙이세요.",
-        "{0}, 에이펙스에서 {1} 떨어졌어요. 안쪽 연석을 더 일찍 보세요."
-      ],
-      "cc_ct_line_out": [
-        "{0} 출구에서 도로가 {1} 남았어요. 차가 넓게 흘러가게 두세요.",
-        "{0} 출구에서 핸들을 풀고 도로를 다 쓰세요. {1} 남아 있었어요."
-      ],
-      "cc_ct_turnin_early": [
-        "{0}에서 {1} 일찍 턴인했어요. 기다렸다가 더 늦은 에이펙스를 노리세요.",
-        "{0}에서는 인내심이에요. {1} 일찍 턴인했어요."
-      ],
-      "cc_ct_turnin_late": [
-        "{0}에서 {1} 늦게 턴인했어요. 조금 더 일찍 돌리기 시작하세요.",
-        "{0} 턴인이 {1} 늦었어요. 그러면 코너가 실제보다 더 좁아져요."
-      ],
-      "cc_ct_line_good": [
-        "{0}에서 최고 라인 그대로예요. 입구, 에이펙스, 출구까지요.",
-        "{0}에서 위치가 좋았어요. 그게 라인이에요.",
-        "{0}, 그게 라인이에요. 그대로 유지하세요."
-      ],
-      "cc_ct_line_better": [
-        "{0}에서 라인이 더 좋아졌어요. 그대로 유지하세요.",
-        "{0}, 이번엔 위치가 훨씬 좋았어요."
-      ],
-      "cc_ct_shift_slow": [
-        "{0} 앞에서 다운시프트가 너무 느렸어요. 강한 제동 구간이에요. 브레이크를 세게, 기어는 빠르게 이어서요.",
-        "{0} 앞에서 기어를 더 빨리 내리세요. 세게 제동하고, 회전수가 허락하면 바로 다음 기어예요."
-      ],
-      "cc_ct_shift_late": [
-        "{0}에서 턴인할 때 아직 기어를 내리고 있었어요. 차가 똑바를 때 끝내세요.",
-        "{0}에서 턴인하기 전에 다운시프트를 끝내세요. 그래야 차가 안정돼요."
-      ],
-      "cc_ct_shift_rushed": [
-        "{0}, 여기는 빠른 코너예요, 기어는 서두르지 마세요. 먼저 브레이크로 차를 안정시키고 그다음에 변속하세요.",
-        "{0} 앞에서 기어를 너무 빨리 내렸어요. 제동하고, 회전수가 떨어지면 변속하세요."
-      ],
-      "cc_ct_shift_good": [
-        "{0} 앞에서 다운시프트가 좋았어요, 빠르고 제때였어요.",
-        "{0} 앞에서는 바로 그렇게 기어를 내리는 거예요. 잘했어요!"
-      ],
-      "cc_ct_ahead_heavy": [
-        "다음은 {0}, 강한 제동 구간이에요, {1}까지요. 바로 세게 브레이크, 기어는 빠르게 이어서요.",
-        "{0} 강한 제동이 다가와요, {1}까지요. 페달을 확실하게 밟고, 회전수가 허락하는 만큼 빨리 변속하세요."
-      ],
-      "cc_ct_ahead_fast": [
-        "다음은 {0}, 빠른 코너예요, 가운데에서 {1}예요. 짧게 제동하고, 기어는 차분하게, 차를 안정시키세요.",
-        "다음은 {0}예요. 에이펙스에서 {1}, 그러니 손은 차분하게, 기어는 서두르지 마세요."
-      ],
-      "rc_halfway": [
-        "레이스 절반이 지났어요. 같은 리듬, 같은 집중이에요.",
-        "절반 왔어요. 지금처럼 계속해요, 코너 하나씩요."
-      ],
-      "rc_ten_laps": [
-        "열 랩 남았어요. 리듬을 유지하세요.",
-        "아직 열 랩이에요. 시간은 충분해요, 무리할 필요 없어요."
-      ],
-      "rc_five_laps": [
-        "다섯 랩 남았어요. 집중하세요, 모든 코너가 중요해요.",
-        "이제 다섯 랩이에요. 긴장을 유지하고 기준점을 맞추세요."
-      ],
-      "rc_two_laps": [
-        "두 랩 남았어요. 집중을 유지하세요.",
-        "이제 두 랩이에요. 무리하지 말고, 지금까지처럼 달리세요."
-      ],
-      "rc_finish_win": [
-        "체커기예요, 우승이에요! 정말 훌륭한 주행이었어요. 피트로 들어오세요.",
-        "레이스 우승이에요! 1위로 들어왔어요. 이 랩을 즐기고 피트로 들어오세요."
-      ],
-      "rc_finish_podium": [
-        "체커기예요. {0}, 포디움이에요! 멋진 주행이었어요, 피트로 들어오세요.",
-        "{0}로 피니시, 포디움이에요! 잘했어요. 천천히 들어오세요."
-      ],
-      "rc_finish_gained": [
-        "체커기예요. {0}, 출발보다 {1}계단 올라왔어요. 멋진 주행이었어요, 피트로 들어오세요.",
-        "레이스가 끝났어요. {1}계단 올라서 {0}로 마쳤어요. 잘 달렸어요, 피트로 들어오세요."
-      ],
-      "rc_finish_lost": [
-        "체커기예요. {0}. 바라던 결과는 아니지만 끝까지 가져왔어요. 피트로 들어오세요.",
-        "레이스가 끝났어요, {0}. 힘든 레이스였어요. 숨을 고르고 피트로 들어오세요, 같이 살펴봐요."
-      ],
-      "rc_finish_place": [
-        "체커기예요. {0}. 수고했어요, 피트로 들어오세요.",
-        "레이스가 끝났어요, {0}로 마쳤어요. 끝까지 해냈어요, 잘했어요. 피트로 들어오세요."
-      ],
-      "rc_finish_plain": [
-        "체커기예요, 레이스가 끝났어요. 수고했어요, 피트로 들어오세요.",
-        "레이스가 끝났어요. 잘했어요. 천천히 들어오세요."
-      ],
-      "rc_finish_next": [
-        "다음엔 {0}부터 시작해요, 아직 시간이 남아 있어요.",
-        "다음을 위해서는 {0}, 거기에 가장 많이 남았어요."
       ]
     },
     "Carlo": {
@@ -40155,14 +39008,10 @@
         "Круг за кругом в одном темпе. Идеальное гоночное вождение."
       ],
       "rc_final_laps": [
-        "Осталось кругов: {0}. Попадай в отметки, без риска, довези до финиша.",
-        "Кругов до конца: {0}. Сейчас держи концентрацию.",
-        "Так, осталось кругов: {0}. Спокойно, поворот за поворотом."
+        "Осталось кругов: {0}. Попадай в отметки, без риска, довези это до финиша."
       ],
       "rc_last_lap": [
-        "Это последний круг. Сосредоточься на каждом повороте и довези до финиша.",
-        "Последний круг! Ещё один чистый.",
-        "Последний круг. Мягкие руки, без риска, до самой линии."
+        "Последний круг. Не теряй концентрацию, поворот за поворотом."
       ],
       "rc_mistake": [
         "Стряхни это. Сброс и концентрация на следующем повороте.",
@@ -41073,141 +39922,6 @@
       "cc_straight_cost": [
         "Из них {0} уходит на следующей прямой.",
         "Выход стоит тебе {0} на прямой после поворота."
-      ],
-      "cc_ct_best": [
-        "{0}: твой самый быстрый проезд, лучше на {1}.",
-        "{0}: лучший проезд пока что, на {1}. Повтори так же."
-      ],
-      "cc_ct_lifted": [
-        "{0}: ты отпускаешь газ. Здесь полный газ, держи ногу.",
-        "{0}: здесь полный газ. Доверься машине и оставайся на газе."
-      ],
-      "cc_ct_exit_best": [
-        "{0}: отличный выход! На прямой быстрее на {1}, чем в лучшем проезде.",
-        "{0}: вот так отсюда и выходят. Быстрее на {1}, и это остаётся на всю прямую.",
-        "{0}: великолепный выход, быстрее лучшего на {1}."
-      ],
-      "cc_ct_exit_good": [
-        "{0}: хороший выход. Чисто на газе.",
-        "{0}: красивый выход.",
-        "{0}: сильный выход, именно это и нужно прямой."
-      ],
-      "cc_ct_exit_lifted": [
-        "{0}: на выходе газ слишком рано, пришлось отпускать. Подожди, а потом уверенно.",
-        "{0}: на выходе пришлось сбросить газ. Чуть позже, и тогда до конца."
-      ],
-      "cc_ct_exit_late": [
-        "{0}: на выходе можно раньше на газ. Вышло на {1} позже, чем в лучшем проезде.",
-        "{0}: газ опоздал на {1}, и за это платит прямая."
-      ],
-      "cc_ct_exit_slow": [
-        "{0}: выход медленнее на {1}, чем в лучшем проезде. Уступи немного на входе ради быстрого выхода.",
-        "{0}: на выходе медленнее на {1}. Здесь сначала думай о выходе."
-      ],
-      "cc_ct_apex_good": [
-        "{0}: быстрее на {1}, и скорость осталась до конца. Отлично!",
-        "{0}: больше скорости, плюс {1}. Машина это держит."
-      ],
-      "cc_ct_apex_slow": [
-        "{0}: здесь есть ещё скорость. В середине медленнее на {1}, чем в лучшем проезде.",
-        "{0}: в середине поворота медленнее на {1}. Дай машине катиться."
-      ],
-      "cc_ct_line_in": [
-        "{0}: вход на {1} ближе к внутренней, чем нужно. Начинай шире, и поворот откроется.",
-        "{0}: используй всю ширину перед поворотом. Вышло на {1} внутрь от твоей лучшей траектории."
-      ],
-      "cc_ct_line_apex": [
-        "{0}: мимо апекса на {1}. Веди машину ближе к внутренней.",
-        "{0}: до апекса {1}. Раньше смотри на внутренний поребрик."
-      ],
-      "cc_ct_line_out": [
-        "{0}: на выходе осталось {1} свободной трассы. Дай машине уйти шире.",
-        "{0}: на выходе распускай руль и используй трассу. Оставалось ещё {1}."
-      ],
-      "cc_ct_turnin_early": [
-        "{0}: поворот руля на {1} раньше, чем нужно. Подожди и целься в более поздний апекс.",
-        "{0}: терпение. Руль повернут на {1} рано."
-      ],
-      "cc_ct_turnin_late": [
-        "{0}: поворот руля на {1} поздно. Начинай поворачивать чуть раньше.",
-        "{0}: вход опоздал на {1}. Так поворот становится круче, чем он есть."
-      ],
-      "cc_ct_line_good": [
-        "{0}: точно по твоей лучшей траектории, вход, апекс и выход.",
-        "{0}: машина стоит как надо. Вот она, траектория.",
-        "{0}: вот она, траектория. Так и держи."
-      ],
-      "cc_ct_line_better": [
-        "{0}: траектория лучше. Так и держи.",
-        "{0}: в этот раз машина стоит гораздо лучше."
-      ],
-      "cc_ct_shift_slow": [
-        "{0}: передачи вниз слишком медленно. Здесь сильное торможение: резко на тормоз, а передачи быстро одна за другой.",
-        "{0}: быстрее вниз по передачам. Тормози сильно и включай следующую, как только позволят обороты."
-      ],
-      "cc_ct_shift_late": [
-        "{0}: передачи ещё щёлкали, когда руль уже повёрнут. Заканчивай с ними, пока машина едет прямо.",
-        "{0}: закончи с передачами до поворота руля. Тогда машина спокойна в повороте."
-      ],
-      "cc_ct_shift_rushed": [
-        "{0}: это быстрый поворот, с передачами не спеши. Сначала успокой машину тормозом, потом переключайся.",
-        "{0}: слишком быстро вниз по передачам. Тормози, дай оборотам упасть, потом переключайся."
-      ],
-      "cc_ct_shift_good": [
-        "{0}: хорошие переключения вниз, быстро и вовремя.",
-        "{0}: вот так и идут вниз по передачам. Отлично!"
-      ],
-      "cc_ct_ahead_heavy": [
-        "Дальше {0}: сильное торможение, в середине {1}. Сразу резко на тормоз, а передачи быстро одна за другой.",
-        "Впереди сильное торможение, {0}, в середине {1}. Смело на педаль и переключайся так быстро, как позволяют обороты."
-      ],
-      "cc_ct_ahead_fast": [
-        "Дальше {0}: быстрый поворот, в середине {1}. Тормози коротко, спокойно с передачами и держи машину ровно.",
-        "Следующий поворот: {0}. На апексе {1}, так что спокойные руки и без спешки с передачами."
-      ],
-      "rc_halfway": [
-        "Половина гонки позади. Тот же ритм, та же концентрация.",
-        "Середина гонки. Продолжай так же, поворот за поворотом."
-      ],
-      "rc_ten_laps": [
-        "Осталось десять кругов. Держи свой ритм.",
-        "Ещё десять кругов. Времени много, ничего не форсируй."
-      ],
-      "rc_five_laps": [
-        "Осталось пять кругов. Держи концентрацию, важен каждый поворот.",
-        "Ещё пять кругов. Не расслабляйся и попадай в отметки."
-      ],
-      "rc_two_laps": [
-        "Осталось два круга. Держи концентрацию.",
-        "Ещё два круга. Без глупостей, едь так же, как до сих пор."
-      ],
-      "rc_finish_win": [
-        "Вот и флаг, и это победа! Блестящая гонка. Возвращайся в боксы.",
-        "Победа в гонке! Первое место на финише. Наслаждайся этим кругом и возвращайся в боксы."
-      ],
-      "rc_finish_podium": [
-        "Вот и флаг. {0}, это подиум! Отличная езда, возвращайся в боксы.",
-        "{0} на финише, и это подиум! Молодец. Спокойно возвращайся в боксы."
-      ],
-      "rc_finish_gained": [
-        "Вот и флаг. {0}, {1} мест вверх со старта. Отличная езда, возвращайся в боксы.",
-        "Гонка окончена. {1} мест вверх и финиш на {0}. Хорошая езда, возвращайся в боксы."
-      ],
-      "rc_finish_lost": [
-        "Вот и флаг. {0}. Не за этим мы приехали, но машина на финише. Возвращайся в боксы.",
-        "Гонка окончена, {0}. Тяжёлая гонка. Выдохни, возвращайся в боксы, потом посмотрим."
-      ],
-      "rc_finish_place": [
-        "Вот и флаг. {0}. Хорошая работа, возвращайся в боксы.",
-        "Гонка окончена, финиш на {0}. До самого конца, молодец. Возвращайся в боксы."
-      ],
-      "rc_finish_plain": [
-        "Вот и флаг, гонка окончена. Хорошая работа, возвращайся в боксы.",
-        "Гонка окончена. Молодец. Спокойно возвращайся в боксы."
-      ],
-      "rc_finish_next": [
-        "В следующий раз начнём отсюда: {0}. Там ещё есть время.",
-        "На следующий раз: {0}. Там осталось больше всего."
       ]
     },
     "Carlo": {
@@ -44904,14 +43618,10 @@
         "Volta após volta no mesmo ritmo. Pilotagem de corrida perfeita."
       ],
       "rc_final_laps": [
-        "Faltam {0} voltas. Acerte suas marcas, sem riscos, leve para casa.",
-        "Mais {0} voltas. Mantenha o foco agora.",
-        "OK, faltam {0} voltas. Calma, curva a curva."
+        "Faltam {0} voltas. Acerte suas marcas, sem riscos, traga para casa."
       ],
       "rc_last_lap": [
-        "Esta é a última volta. Concentre-se em cada curva e leve para casa.",
-        "Última volta! Mais uma limpa.",
-        "A última volta. Mãos suaves, sem riscos, até a linha."
+        "Última volta. Mantenha o foco, uma curva de cada vez."
       ],
       "rc_mistake": [
         "Esqueça. Recomece e foque na próxima curva.",
@@ -45822,141 +44532,6 @@
       "cc_straight_cost": [
         "Disso, {0} vão embora na reta seguinte.",
         "A saída te custa {0} na reta depois da curva."
-      ],
-      "cc_ct_best": [
-        "{0}: sua passagem mais rápida até agora, {1} melhor.",
-        "{0}: a melhor até agora, por {1}. Faça de novo."
-      ],
-      "cc_ct_lifted": [
-        "{0}: você tirou o pé. É de pé embaixo, mantenha.",
-        "{0} é de pé embaixo. Confie no carro e fique no acelerador."
-      ],
-      "cc_ct_exit_best": [
-        "{0}: grande saída! {1} a mais na reta do que na sua melhor.",
-        "{0}: é assim que se sai. {1} a mais, e você leva isso pela reta toda.",
-        "{0}: saída magnífica, {1} acima da sua melhor."
-      ],
-      "cc_ct_exit_good": [
-        "{0}: boa saída. Limpo no acelerador.",
-        "{0}: bela saída.",
-        "{0}: uma saída forte, é disso que a reta precisa."
-      ],
-      "cc_ct_exit_lifted": [
-        "{0}: cedo demais no acelerador na saída, você teve que tirar. Espere, e depois vá com tudo.",
-        "{0}: na saída você teve que aliviar o acelerador. Um instante depois, e aí tudo."
-      ],
-      "cc_ct_exit_late": [
-        "{0}: dá para acelerar mais cedo na saída. Foi {1} mais tarde do que na sua melhor.",
-        "{0}: o acelerador veio {1} atrasado, e a reta paga por isso."
-      ],
-      "cc_ct_exit_slow": [
-        "{0}: você saiu com {1} a menos do que na sua melhor. Ceda um pouco na entrada para sair mais rápido.",
-        "{0}: na saída faltaram {1}. Ali, pense primeiro na saída."
-      ],
-      "cc_ct_apex_good": [
-        "{0}: você levou {1} a mais, e manteve. Muito bem!",
-        "{0}: mais velocidade, {1} a mais. O carro aguenta."
-      ],
-      "cc_ct_apex_slow": [
-        "{0}: há mais velocidade ali. No meio você estava {1} mais lento do que na sua melhor.",
-        "{0}: faltaram {1} no meio da curva. Deixe o carro rolar."
-      ],
-      "cc_ct_line_in": [
-        "{0}: sua linha de entrada ficou {1} por dentro demais. Comece mais aberto e a curva se abre.",
-        "{0}: use toda a largura antes da curva. Você estava {1} por dentro da sua melhor linha."
-      ],
-      "cc_ct_line_apex": [
-        "{0}: você errou o ápice por {1}. Traga o carro mais para dentro.",
-        "{0}: a {1} do ápice. Olhe mais cedo para a zebra interna."
-      ],
-      "cc_ct_line_out": [
-        "{0}: na saída sobraram {1} de pista. Deixe o carro abrir.",
-        "{0}: na saída, abra o volante e use a pista. Ainda havia {1}."
-      ],
-      "cc_ct_turnin_early": [
-        "{0}: você virou {1} cedo demais. Espere e busque um ápice mais tardio.",
-        "{0}: paciência. Você virou {1} cedo demais."
-      ],
-      "cc_ct_turnin_late": [
-        "{0}: você virou {1} tarde. Comece a virar um pouco antes.",
-        "{0}: o volante veio {1} atrasado. Assim a curva fica mais fechada do que é."
-      ],
-      "cc_ct_line_good": [
-        "{0}: bem na sua melhor linha, entrada, ápice e saída.",
-        "{0}: bem posicionado. Essa é a linha.",
-        "{0}: essa é a linha. Mantenha assim."
-      ],
-      "cc_ct_line_better": [
-        "{0}: linha melhor. Continue assim.",
-        "{0}: muito melhor posicionado desta vez."
-      ],
-      "cc_ct_shift_slow": [
-        "{0}: as reduções foram lentas demais. É uma freada forte: firme no freio, e as marchas rápidas, uma atrás da outra.",
-        "{0}: reduza mais rápido. Freie forte e engate a próxima marcha assim que o giro permitir."
-      ],
-      "cc_ct_shift_late": [
-        "{0}: você ainda estava reduzindo quando virou. Termine as marchas com o carro reto.",
-        "{0}: termine de reduzir antes de virar. Assim o carro chega assentado na curva."
-      ],
-      "cc_ct_shift_rushed": [
-        "{0} é uma curva rápida, sem pressa com as marchas. Primeiro assente o carro no freio, depois reduza.",
-        "{0}: você reduziu rápido demais. Freie, deixe o giro cair, depois troque."
-      ],
-      "cc_ct_shift_good": [
-        "{0}: boas reduções, rápidas e na hora certa.",
-        "{0}: é assim que se reduz. Muito bem!"
-      ],
-      "cc_ct_ahead_heavy": [
-        "Agora vem {0}, uma freada forte, até {1}. Firme no freio de uma vez, e as marchas rápidas, uma atrás da outra.",
-        "Freada forte chegando, {0}, até {1}. Vá com vontade no pedal e reduza tão rápido quanto o giro permitir."
-      ],
-      "cc_ct_ahead_fast": [
-        "Agora vem {0}, uma rápida, {1} no meio. Freada curta, calma com as marchas e carro assentado.",
-        "A próxima é {0}. {1} no ápice, então mãos calmas e sem pressa com as marchas."
-      ],
-      "rc_halfway": [
-        "Metade da corrida já foi. Mesmo ritmo, mesmo foco.",
-        "Metade da corrida. Continue assim, uma curva de cada vez."
-      ],
-      "rc_ten_laps": [
-        "Faltam dez voltas. Fique no seu ritmo.",
-        "Mais dez voltas. Tem tempo, não precisa forçar nada."
-      ],
-      "rc_five_laps": [
-        "Faltam cinco voltas. Mantenha o foco, cada curva conta.",
-        "Mais cinco voltas. Fique atento e acerte suas marcas."
-      ],
-      "rc_two_laps": [
-        "Faltam duas voltas. Mantenha o foco.",
-        "Mais duas voltas. Nada de loucura, pilote como vem pilotando."
-      ],
-      "rc_finish_win": [
-        "É a bandeira, e você venceu! Pilotagem brilhante. Traga para os boxes.",
-        "Você venceu a corrida! Em primeiro na linha. Aproveite esta volta e traga para os boxes."
-      ],
-      "rc_finish_podium": [
-        "É a bandeira. {0}, no pódio! Grande pilotagem, traga para os boxes.",
-        "{0} na bandeira, e é pódio! Muito bem. Volte com calma."
-      ],
-      "rc_finish_gained": [
-        "É a bandeira. {0}, {1} posições melhor do que na largada. Grande pilotagem, traga para os boxes.",
-        "A corrida acabou. Você ganhou {1} posições e termina {0}. Bem pilotado, traga para os boxes."
-      ],
-      "rc_finish_lost": [
-        "É a bandeira. {0}. Não era o que queríamos, mas você trouxe o carro para casa. Venha para os boxes.",
-        "A corrida acabou, {0}. Foi difícil. Respire, venha para os boxes e a gente analisa."
-      ],
-      "rc_finish_place": [
-        "É a bandeira. {0}. Bom trabalho, traga para os boxes.",
-        "A corrida acabou, você termina {0}. Foi até o fim, muito bem. Traga para os boxes."
-      ],
-      "rc_finish_plain": [
-        "É a bandeira, a corrida acabou. Bom trabalho, traga para os boxes.",
-        "A corrida acabou. Muito bem. Volte com calma."
-      ],
-      "rc_finish_next": [
-        "Na próxima começamos por {0}, ainda há tempo ali.",
-        "Para a próxima: {0}. É onde mais resta."
       ]
     },
     "Carlo": {
@@ -49712,14 +48287,10 @@
         "毎周同じペースで走れています。素晴らしい安定感です。"
       ],
       "rc_final_laps": [
-        "残り{0}周です。目印を守り、危険を冒さず、最後まで運びましょう。",
-        "あと{0}周です。ここで集中を保ちましょう。",
-        "では、残り{0}周です。落ち着いて、コーナーを一つずつ走りましょう。"
+        "残り{0}周。目印を守り、リスクを避けて走り切りましょう。"
       ],
       "rc_last_lap": [
-        "最終ラップです。すべてのコーナーに集中して、最後まで運びましょう。",
-        "最終ラップ！ もう一周、きれいに走りましょう。",
-        "最後の一周です。手は滑らかに、危険を冒さず、フィニッシュラインまで。"
+        "最終周です。一つずつのコーナーに集中しましょう。"
       ],
       "rc_mistake": [
         "気持ちを切り替え、次のコーナーに集中しましょう。",
@@ -50635,141 +49206,6 @@
       "cc_straight_cost": [
         "そのうち{0}は直後のストレートでのロスです。",
         "立ち上がりで続くストレートだけで{0}失っています。"
-      ],
-      "cc_ct_best": [
-        "{0}はこれまでで一番速い通過です、{1}短縮しました。",
-        "{0}、ここまでのベストです、{1}の差です。もう一度同じように走りましょう。"
-      ],
-      "cc_ct_lifted": [
-        "{0}でアクセルを戻しました。ここは全開です、踏み続けましょう。",
-        "{0}は全開です。車を信じて、アクセルを踏み続けましょう。"
-      ],
-      "cc_ct_exit_best": [
-        "{0}の立ち上がりは素晴らしいです！ ベストより{1}速くストレートに入りました。",
-        "{0}はその立ち上がりです。{1}速く、その差はストレートの最後まで続きます。",
-        "{0}からの見事な立ち上がりです、ベストより{1}上です。"
-      ],
-      "cc_ct_exit_good": [
-        "{0}の立ち上がりは良かったです。アクセルもきれいでした。",
-        "{0}からうまく立ち上がりました。",
-        "{0}、力強い立ち上がりです。ストレートに必要なのはそれです。"
-      ],
-      "cc_ct_exit_lifted": [
-        "{0}の出口でアクセルが早すぎて、戻すことになりました。待ってから、しっかり踏みましょう。",
-        "{0}の出口でアクセルを戻しました。ほんの少し遅く、そして一気に踏みましょう。"
-      ],
-      "cc_ct_exit_late": [
-        "{0}の出口ではもっと早く踏めます。ベストより{1}遅れました。",
-        "{0}の出口でアクセルが{1}遅れました。その分ストレートで損をします。"
-      ],
-      "cc_ct_exit_slow": [
-        "{0}の出口でベストより{1}遅かったです。進入で少し譲って、出口を速くしましょう。",
-        "{0}の出口で{1}足りませんでした。そこではまず出口を考えましょう。"
-      ],
-      "cc_ct_apex_good": [
-        "{0}を{1}速く通過し、最後まで保てました。よくできました！",
-        "{0}の速度が上がりました、{1}プラスです。車は耐えられます。"
-      ],
-      "cc_ct_apex_slow": [
-        "{0}にはまだ速度があります。中間でベストより{1}遅かったです。",
-        "{0}の中間で{1}遅いです。車を転がしましょう。"
-      ],
-      "cc_ct_line_in": [
-        "{0}への進入ラインが{1}内側すぎました。もっと外から入れば、コーナーが開きます。",
-        "{0}の手前では幅をすべて使いましょう。ベストラインより{1}内側でした。"
-      ],
-      "cc_ct_line_apex": [
-        "{0}でエイペックスを{1}外しました。車をもっと内側に寄せましょう。",
-        "{0}、エイペックスから{1}離れています。内側の縁石をもっと早く見ましょう。"
-      ],
-      "cc_ct_line_out": [
-        "{0}の出口でコースが{1}余っていました。車を外へ膨らませましょう。",
-        "{0}の出口ではハンドルを戻して、コースを使いましょう。まだ{1}残っていました。"
-      ],
-      "cc_ct_turnin_early": [
-        "{0}でターンインが{1}早すぎました。待って、奥のエイペックスを狙いましょう。",
-        "{0}では我慢です。ターンインが{1}早かったです。"
-      ],
-      "cc_ct_turnin_late": [
-        "{0}でターンインが{1}遅れました。もう少し早く切り始めましょう。",
-        "{0}のターンインが{1}遅かったです。それではコーナーが実際よりきつくなります。"
-      ],
-      "cc_ct_line_good": [
-        "{0}はベストラインの上です、進入、エイペックス、出口まで。",
-        "{0}での位置取りが良かったです。それが正しいラインです。",
-        "{0}はそのラインです。そのまま保ちましょう。"
-      ],
-      "cc_ct_line_better": [
-        "{0}のラインが良くなりました。その調子です。",
-        "{0}、今回は位置取りがずっと良かったです。"
-      ],
-      "cc_ct_shift_slow": [
-        "{0}へのシフトダウンが遅すぎました。ここは強いブレーキングです。強く踏んで、ギアは素早く続けて落としましょう。",
-        "{0}ではもっと素早くシフトダウンしましょう。強くブレーキをかけて、回転数が許したらすぐ次のギアです。"
-      ],
-      "cc_ct_shift_late": [
-        "{0}でターンインする時、まだシフトダウンしていました。車がまっすぐなうちに終えましょう。",
-        "{0}に切り込む前にシフトダウンを終えましょう。そうすれば車が落ち着きます。"
-      ],
-      "cc_ct_shift_rushed": [
-        "{0}は高速コーナーです、ギアは急がなくて大丈夫です。まずブレーキで車を落ち着かせて、それからシフトしましょう。",
-        "{0}でのシフトダウンが早すぎました。ブレーキをかけて、回転数が落ちてからシフトしましょう。"
-      ],
-      "cc_ct_shift_good": [
-        "{0}へのシフトダウンは良かったです、素早くて間に合っています。",
-        "{0}ではそうやってギアを落とします。よくできました！"
-      ],
-      "cc_ct_ahead_heavy": [
-        "次は{0}、強いブレーキングで{1}まで落とします。すぐに強く踏んで、ギアは素早く続けて落としましょう。",
-        "{0}の強いブレーキングが近づいています、{1}までです。思い切って踏んで、回転数が許す限り素早くシフトしましょう。"
-      ],
-      "cc_ct_ahead_fast": [
-        "次は{0}、高速コーナーです、中間で{1}です。短くブレーキをかけ、ギアは落ち着いて、車を安定させましょう。",
-        "次は{0}です。エイペックスで{1}なので、手は落ち着いて、ギアは急がずにいきましょう。"
-      ],
-      "rc_halfway": [
-        "レースの半分が終わりました。同じリズム、同じ集中でいきましょう。",
-        "折り返しです。今の走りを続けましょう、コーナーを一つずつ。"
-      ],
-      "rc_ten_laps": [
-        "残り10周です。自分のリズムを保ちましょう。",
-        "あと10周です。時間は十分あります、無理は必要ありません。"
-      ],
-      "rc_five_laps": [
-        "残り5周です。集中を保ちましょう、どのコーナーも大切です。",
-        "あと5周です。気を抜かず、目印を守りましょう。"
-      ],
-      "rc_two_laps": [
-        "残り2周です。集中を保ちましょう。",
-        "あと2周です。無茶はせず、これまで通りに走りましょう。"
-      ],
-      "rc_finish_win": [
-        "チェッカーです、優勝です！ 見事な走りでした。ピットに戻りましょう。",
-        "レースに勝ちました！ トップでフィニッシュです。この一周を楽しんで、ピットに戻りましょう。"
-      ],
-      "rc_finish_podium": [
-        "チェッカーです。{0}、表彰台です！ 素晴らしい走りでした、ピットに戻りましょう。",
-        "{0}でフィニッシュ、表彰台です！ よくできました。ゆっくり戻りましょう。"
-      ],
-      "rc_finish_gained": [
-        "チェッカーです。{0}、スタートより{1}つ上です。素晴らしい走りでした、ピットに戻りましょう。",
-        "レースが終わりました。{1}つ順位を上げて、{0}でフィニッシュです。良い走りでした、ピットに戻りましょう。"
-      ],
-      "rc_finish_lost": [
-        "チェッカーです。{0}。望んだ結果ではありませんが、最後まで運びました。ピットに戻りましょう。",
-        "レースが終わりました、{0}です。厳しいレースでした。一息ついて、ピットに戻って、一緒に見直しましょう。"
-      ],
-      "rc_finish_place": [
-        "チェッカーです。{0}。お疲れさまでした、ピットに戻りましょう。",
-        "レースが終わりました、{0}でフィニッシュです。最後まで走り切りました、よくできました。ピットに戻りましょう。"
-      ],
-      "rc_finish_plain": [
-        "チェッカーです、レースが終わりました。お疲れさまでした、ピットに戻りましょう。",
-        "レースが終わりました。よくできました。ゆっくり戻りましょう。"
-      ],
-      "rc_finish_next": [
-        "次回は{0}から始めましょう、まだタイムが残っています。",
-        "次のために、{0}です。一番多く残っているのはそこです。"
       ]
     },
     "Carlo": {

@@ -18,8 +18,6 @@
 //                  [--brake-beeps <wav>] [--beep-laps a-b]   with --brake-trainer: its beeps (BrakeBeeper, BrakeBeepVoice) as
 //                                          the driver would hear them, laps a to b of the trace (default all, at most 15
 //                                          minutes), and how far the third count-down beep was from the brake point
-//                  [--race-place P] [--finish-lap N]   with --engine, a race: the place in a field of P cars (the rest is
-//                                          not recorded), and the lap after which the game says "finished"
 //                  [--session-minutes M]   a timed session of M minutes from the first row (wall clock of the rows,
 //                                          the clock runs on in the garage like AMS2's practice clock); the end of the
 //                                          rows is the game going to the menu
@@ -211,28 +209,6 @@ if (args.Contains("--control"))
     return 0;
 }
 
-// --passes (with --saved-map): every pass of every corner against the quickest one: speed, shifts down, line and exit. What
-// the limits of Jack's corner remarks (CornerCoach.CornerTalk) are set on.
-if (args.Contains("--passes"))
-{
-    if (map == null) { Console.WriteLine("--passes needs --saved-map and a saved map"); return 1; }
-    var passes = CoachReplay.MeasureAll(CoachReplay.Replay(Samples(sessionId), info.Length), map, "passes");
-    foreach (var turn in map.Turns)
-    {
-        var runs = passes.Where(r => r.TurnNumber == turn.Number && r.Valid && r.Lap > 0).OrderBy(r => r.Lap).ToList();
-        if (runs.Count < 2) continue;
-        var b = runs.MinBy(r => r.TechTime)!;
-        Console.WriteLine($"T{turn.Number} {turn.Name}: straight in {map.Forward(map.Previous(turn).End, turn.Start):F0} m, out {map.Forward(turn.End, map.Next(turn).Start):F0} m, best lap {b.Lap} {b.EntrySpeed * 3.6f:F0}>{b.MinSpeedKph:F0}>{b.ExitSpeed * 3.6f:F0} km/h, gear {b.ApexGear}");
-        foreach (var r in runs)
-        {
-            string ds = r.Downshifts is { } s ? $"{s.Count} gears, first {s.Delay,5:F2} s, span {s.Span,5:F2} s, per gear {s.PerGear,5:F2}, past turn-in {s.PastTurnIn,5:F2}" : "-";
-            string At(float at) => CornerDiagnosis.LineOffset(r, b, at, turn, map) is float o ? $"{o,5:F1}" : "    -";
-            Console.WriteLine($"   lap {r.Lap,2} {r.CornerTime - b.CornerTime,6:F2} s apex {(r.MinSpeed - b.MinSpeed) * 3.6f,5:F1} exit {(r.ExitSpeed - b.ExitSpeed) * 3.6f,5:F1} km/h | line {At(b.TurnIn ?? turn.Start)} {At(b.ApexPoint)} {At(turn.End)} | {ds}{(r.ThrottleLifted ? " | lifted" : "")}");
-        }
-    }
-    return 0;
-}
-
 // De kaart uit de snelste schone ronde van de geschiedenis, zoals de app dat ook doet.
 var fastest = historyTraces
     .Select(t => CoachReplay.FastestCleanLap(t))
@@ -290,8 +266,6 @@ if (args.Contains("--engine"))
     float best = 0;
     var engineMinutes = Arg("--session-minutes") is { } esm ? float.Parse(esm, CultureInfo.InvariantCulture) : 0f;
     DateTime? engineFirst = null;
-    int racePlace = Arg("--race-place") is { } rp ? int.Parse(rp) : 1;
-    int finishLap = Arg("--finish-lap") is { } fl ? int.Parse(fl) : int.MaxValue;
     foreach (var (sample, lap, at, terrain, rpm) in Rows(sessionId))
     {
         engineFirst ??= at;
@@ -308,10 +282,7 @@ if (args.Contains("--engine"))
             // As the AC reader gives them: the names in ui_car.json / ui_track.json of the Assetto Corsa on this PC
             CarDisplayName = ac ? AcContentNames.Car(info.Car) ?? "" : "", TranslatedTrackName = ac ? AcContentNames.Track(info.Track, info.Variation) ?? "" : "",
             TranslatedTrackVariation = ac ? AcContentNames.Track(info.Track, info.Variation) ?? "" : "",
-            TrackLength = info.Length, PlayerName = "Player", Position = racePlace, NumParticipants = racePlace,
-            RaceState = lap >= finishLap ? PitCrewSharp.Core.SharedMemory.RaceState.Finished : PitCrewSharp.Core.SharedMemory.RaceState.Racing,
-            LastLapTime = laps.TryGetValue(lap, out var lastDone) ? lastDone.Time : 0f, BestLapTime = best,
-            SessionDuration = engineMinutes * 60f,
+            TrackLength = info.Length, PlayerName = "Player", Position = 1,
             LapDistance = sample.LapDistance, CurrentLapTime = sample.LapTime,
             Speed = sample.Speed, Throttle = sample.Throttle, Brake = sample.Brake,
             Steering = sample.Steering, Gear = sample.Gear, RPM = rpm,
@@ -407,9 +378,6 @@ var coach = new CornerCoach(output) { TrackName = info.Track, TrackVariation = i
 output.Coach = coach;
 // --cue-shift <ms>: the player's count-down slider (positive is earlier), to see the words move
 if (Arg("--cue-shift") is { } cueShiftArg) coach.Options.CueShift = float.Parse(cueShiftArg, CultureInfo.InvariantCulture) / 1000f;
-// --how-often <percent>: the player's slider for Jack, the same draws every run
-var howOften = new Random(1);
-if (Arg("--how-often") is { } often && int.Parse(often, CultureInfo.InvariantCulture) is var share) coach.LeaveOut = () => howOften.Next(100) >= share;
 
 var mode = modeArg switch
 {
@@ -486,7 +454,7 @@ if (Arg("--reference") is { } referenceFolder)
 // Racetactiek. De database kent de andere auto's niet; met --rival gap,perLap rijdt er
 // een nep-tegenstander voor je die elke ronde perLap seconden dichterbij komt.
 var tactics = new RaceTactics(coach);
-tactics.StartSession();
+tactics.StartSession(null);
 tactics.SetPlayer("Player");
 var rivalArg = Arg("--rival");
 float rivalGap = 0, rivalClose = 0;

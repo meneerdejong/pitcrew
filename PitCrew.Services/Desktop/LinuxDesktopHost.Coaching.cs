@@ -276,10 +276,6 @@ public sealed partial class LinuxDesktopHost
         Settings.AutoSync = Flag("auto_sync", Settings.AutoSync);
         Settings.JackEnabled = Flag("jack_enabled", Settings.JackEnabled);
         Settings.JackCountdownEnabled = Flag("jack_countdown", Settings.JackCountdownEnabled);
-        // The same keys as Windows (MainWindow.BrakeTrainer): one choice for the count-down, and the meter apart from it
-        if (Get("countdown") is { } countdown) (Settings.JackCountdownEnabled, Settings.BrakeBeeps) = (countdown == "jack", countdown == "beeps");
-        Settings.BrakeMeter = Flag("brake_trainer", Settings.BrakeMeter);
-        if (int.TryParse(Get("beep_volume"), NumberStyles.Integer, CultureInfo.InvariantCulture, out var beeps)) Settings.BeepVolume = Math.Clamp(beeps, 10, 200);
         Settings.JackBrief = Flag("jack_brief", Settings.JackBrief);
         if (int.TryParse(Get("jack_cue_shift"), NumberStyles.Integer, CultureInfo.InvariantCulture, out var cueShift)) Settings.JackCueShiftMs = Math.Clamp(cueShift, -300, 300);
         foreach (var coach in new[] { "Jack", "Carlo", "Fred" })
@@ -307,8 +303,6 @@ public sealed partial class LinuxDesktopHost
         Set("voicenote_use_ptt", Settings.VoiceNoteUsePtt.ToString().ToLowerInvariant()); Set("voicenote_key", Settings.VoiceNoteKey);
         Set("game_chat_key", Settings.GameChatKey);
         Set("auto_sync", Settings.AutoSync); Set("jack_enabled", Settings.JackEnabled); Set("carlo_enabled", Settings.CarloEnabled);
-        Set("countdown", Settings.BrakeBeeps ? "beeps" : Settings.JackCountdownEnabled ? "jack" : "off");
-        Set("brake_trainer", Settings.BrakeMeter); Set("beep_volume", Math.Clamp(Settings.BeepVolume, 10, 200));
         Set("jack_countdown", Settings.JackCountdownEnabled); Set("jack_brief", Settings.JackBrief);
         Set("jack_cue_shift", Math.Clamp(Settings.JackCueShiftMs, -300, 300));
         foreach (var coach in new[] { "Jack", "Carlo", "Fred" })

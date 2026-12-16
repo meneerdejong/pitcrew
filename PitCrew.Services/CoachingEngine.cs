@@ -307,16 +307,6 @@ public partial class CoachingEngine
         return GetSessionFrequency(coach, key);
     }
 
-    /// <summary>
-    /// The "how often" slider of this coach for this session: at 100% everything he has, at 30% seven of ten things are left
-    /// out, at 0% all of them. Not asked for what cannot be missed (a flag, the call to box).
-    /// </summary>
-    private bool LeftOutBySlider(string coach)
-    {
-        int freq = GetCurrentFrequency(coach);
-        return freq < 100 && _random.Next(100) >= freq;
-    }
-
     public event EventHandler<(string Message, string Persona)>? OnCoachMessage;
 
     /// <summary>
@@ -580,8 +570,6 @@ public partial class CoachingEngine
         if (!isValid || lapTime <= 0 || DriftMode) return;
 
         _lapCount = lapNumber;
-        // The lap that took the flag: Jack's word is the one about the race, not about the spread of the laps
-        if (_sessionType == SessionState.Race && _raceCountdown.LapsToGo(lapNumber) is (0, _)) return;
 
         // Track lap times for consistency. A lap with an off or a big moment says nothing about how consistent you are:
         // after 250 metres on the grass at the Bus Stop Jack said "Too much variation. Over a second between your laps" (Spa,
@@ -615,7 +603,7 @@ public partial class CoachingEngine
 
         // Not in a race: there Jack's own race lines cover it ("best lap of your race", RaceTactics), and a verdict on the
         // spread of the laps is a lesson (SessionPolicy).
-        if (!isPB && _recentLapTimes.Count >= 3 && lapNumber % 3 == 0 && lapNumber != _pbPraisedLap) // Every 3 laps instead of 5
+        if (!RacingNow && !isPB && _recentLapTimes.Count >= 3 && lapNumber % 3 == 0 && lapNumber != _pbPraisedLap) // Every 3 laps instead of 5
         {
             // Analyze consistency — research-tuned thresholds. A lap with a mistake (2%+ off the best of the window) is not a
             // consistency question, the mistake lines cover it: in the replay of the Donington practice (8 October) one 92.5
@@ -817,7 +805,6 @@ public partial class CoachingEngine
 
         // Fred en Ed kijken altijd mee, ook op de opstelronde (en Ed antwoordt op de intro).
         if (!DriftMode) _commentary.Observe(t);
-        UpdateRaceEnd(t);   // the laps to go and the flag, with Jack's word at the finish (CoachingEngine.RaceEnd)
         CheckRaceFinished(t);
 
         // De opstelronde telt niet als "racing", maar Jack heeft daar wel iets te zeggen.
@@ -837,18 +824,10 @@ public partial class CoachingEngine
         // (het aftellen moet op de tel komen, niet pas als niemand anders praat).
         UpdateCornerCoach(t);
         UpdateBrakeTrainer(t);   // the brake meter on the HUD, from Jack's measures (CoachingEngine.BrakeTrainer)
-        if (!_raceCountdown.Over) CalmTick(t);   // Jack's AI line, only in a calm moment (CoachingEngine.CalmMoments)
+        CalmTick(t);   // Jack's AI line, only in a calm moment (CoachingEngine.CalmMoments)
 
         // Vlaggen, wedstrijdleiding en je eigen uitstapjes: meteen, los van de voorrangsketen (RaceAwareness).
         UpdateAwareness(t);
-        // After the flag nobody coaches the cool-down lap: flags and the player's own incidents are all that is left
-        // (and Fred's finish)
-        if (_raceCountdown.Over)
-        {
-            _latestTelemetry = t;
-            _commentary.SpeakNext();
-            return;
-        }
         UpdateCarHealth(t);
         UpdateSessionWatches(t);
         UpdateTrafficPraise(t);
@@ -1018,7 +997,7 @@ public partial class CoachingEngine
         }
         if (laps.Count < 2) return false;
         if (_balanceSaidLap.TryGetValue(key, out var said) && lap - said < 5) return false;
-        if (CornerCoachTeaching) return false;
+        if (CornerCoachTeaching || RacingNow) return false;   // no lessons in a race (CoachingEngine.SessionPolicy)
 
         string category = over
             ? (exit ? "oversteer_exit_jack" : "oversteer_entry_jack")
@@ -1817,7 +1796,8 @@ public partial class CoachingEngine
     {
         if (!JackEnabled) return false;
         // Jack works corner by corner: no tip that names no corner (and in a chicane, rolling from one part into the next is the line).
-        if (CornerCoachTeaching) return false;
+        // And no lessons in a race (SessionPolicy).
+        if (CornerCoachTeaching || RacingNow) return false;
         if (t.SpeedKph < 30) return false; // Ignore at low speed
         _coastingMeasuredThisLap = true;
 
@@ -2006,8 +1986,8 @@ public partial class CoachingEngine
             _consecutiveLockups++;
             if (_consecutiveLockups > 20) _lastLockupSeenLap = _lapCount;
 
-            // Not while Jack works corner by corner (SessionPolicy; the count goes on for the praise later)
-            if (_consecutiveLockups > 20 && !CornerCoachTeaching && (DateTime.Now - _lastLockupWarning).TotalSeconds > 30)
+            // Not in a race, and not while Jack works corner by corner (SessionPolicy; the count goes on for the praise later)
+            if (_consecutiveLockups > 20 && !RacingNow && !CornerCoachTeaching && (DateTime.Now - _lastLockupWarning).TotalSeconds > 30)
             {
                 var message = _responseManager.GetRandomResponse("Jack", "wheel_lockup");
                 if (!string.IsNullOrEmpty(message) && CanSpeak("wheel_lockup"))

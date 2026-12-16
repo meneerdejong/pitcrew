@@ -1,0 +1,7 @@
+{"layouts": [
+  {"game": "Automobilista 2", "track": "Testring", "variation": "GP", "file": "ams2/testring-gp.json"},
+  {"game": "Automobilista 2", "track": "Testring", "variation": "Outside", "file": "../outside.json"},
+  {"game": "Automobilista 2", "track": "Eenbaan", "variation": "Enige", "file": "ams2/testring-gp.json"},
+  {"game": "Automobilista 2", "track": "Weg", "variation": "", "file": "ams2/gone.json"},
+  "geen layout"
+]}

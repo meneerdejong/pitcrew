@@ -1,0 +1,9 @@
+{"laps": [
+  {"game": "Automobilista 2", "track": "Testring", "variation": "GP", "car": "Formula Test", "laps": 40, "fast_laps": 4, "drivers": 3,
+   "lap_time": 29.85, "best_lap": 29.45, "file": "ams2/testring-gp-formula-test.json", "points": 98},
+  {"game": "Automobilista 2", "track": "Testring", "variation": "Clock", "car": "Formula Test", "lap_time": 29.85, "file": "ams2/clock.json"},
+  {"game": "Automobilista 2", "track": "Testring", "variation": "Backwards", "car": "Formula Test", "lap_time": 29.85, "file": "ams2/backwards.json"},
+  {"game": "Automobilista 2", "track": "Testring", "variation": "Gone", "car": "Formula Test", "lap_time": 30, "file": "ams2/gone.json"},
+  {"game": "Automobilista 2", "track": "Testring", "variation": "Broken", "car": "Formula Test", "lap_time": 30, "file": "ams2/broken.json"},
+  {"game": "Automobilista 2", "track": "Testring", "variation": "Pointless", "car": "Formula Test", "lap_time": 30, "file": "ams2/pointless.json"}
+]}

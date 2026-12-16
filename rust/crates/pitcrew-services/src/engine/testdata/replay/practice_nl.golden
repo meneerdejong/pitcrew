@@ -1,0 +1,144 @@
+@2 0.0625 spot
+spot Spotter: watching, 0 other cars in the game's field, 0 by position only, voices on
+@3 0.0625 start
+aware Engine: none for Automobilista 2 / Parity GT3
+aware Car limit: Automobilista 2 / class GT3 (class): 14 drivers, 73 sessions, High; slow 17.1 medium 18.9 fast 18.2 braking 17.7 m/s²; downforce no (+6% cornering at 200 km/h)
+aware Carlo tyre window from 339 measured laps of this car (front 61-84, rear 61-89): cold under 60, axle hot from 102, overheating over 125
+say Fred: Hallo en welkom bij Parity Ring, de GP-variant! We zijn live in Automobilista 2. Het is een trainingssessie. Player rijdt vandaag in de Parity GT3. In de training laat niemand zijn volledige hand zien. De lange runs vertellen ons meer.
+log Carlo: Carlo: sessie Practice - Automobilista 2 / Parity Ring / Parity GT3 (GT3). Plan: nog niet ingevuld
+@8 0.1250 spot
+spot Spotter: watching, 0 other cars in the game's field, 0 by position only, voices on
+@43 0.6250 analyze
+aware Fred player spin: player spin at 2213 m
+@292 4.5625 view
+say Jack: Tijd om te verkennen. In de training bouwen we het spiergeheugen dat races wint. Neem de tijd.
+@375 5.8125 analyze
+strategy 00000000 00000000 0 None | Race plan: not set / Fuel use: not measured yet
+@383 5.9375 analyze
+log Jack: ronde 0 niet voor de kaart: niet heel in het spoor
+@484 7.5625 view
+say Carlo: Carlo op de radio. Ik volg je telemetrie. Rij een paar ronden en ik analyseer de setup.
+@4192 65.4375 analyze
+measure 401f6000 3f800000 426e8000 426e8000 3c500000 3f800000 
+strategy 401f6000 00000000 0 Measured | Race plan: not set / Fuel use: 2.49 L/lap (measured this session) / Average lap: 0:59.6
+@4196 65.5000 analyze
+log Jack: officiele nummers: 0 van 7 bochten
+log Jack: kaart gebouwd uit ronde 1 (59,62s): 7 bochten (voorlopig)
+@4824 75.3125 analyze
+say Jack: De banden glijden. De onderste helft van de remdruk is waar de auto draait. Laat meer los voordat je stuurt.
+@8001 124.9375 analyze
+measure 40202800 3f800000 426e8000 426e0000 3c480000 3f800000 
+strategy 40202800 00000000 0 Measured | Race plan: not set / Fuel use: 2.50 L/lap (measured this session) / Average lap: 0:59.6
+say Jack: Nog één schone ronde. Dan weet ik waar je tijd verliest.
+@8097 126.4375 analyze
+say Fred: Player verbetert zich met een 59,5! Een tiende gevonden in die ronde. Player krijgt hier de slag van te pakken.
+@9453 147.6250 analyze
+say Fred: Player gaat wijd bij bocht 3! Een uitstapje door de uitloopstrook!
+@9653 150.7500 analyze
+setupadvice laps=3 enough=true wet=false car=AMS2-klasse GT3 changes=2 checks=2 notadjustable=1
+  change Camber Front Up CamberTooLittle 00000000 1 ~ false []
+  change Camber Rear Up CamberTooLittle 00000000 1 ~ false []
+  check Brakes 441caaab 43faaaab 00000000
+  check Balance 00000000 00000000 00000000
+  notadjustable OnLimiter
+pitadvice 4
+  ce_change: De banden op de vooras gebruiken hun binnenrand niet. Voeg wat negatieve camber toe op de vooras.
+  ce_change: De banden op de achteras gebruiken hun binnenrand niet. Voeg wat negatieve camber toe op de achteras.
+  ce_ok: ✓ De remmen zitten in het venster: pieken rond 630 graden voor, 500 achter.
+  ce_ok: ✓ De balans is goed: geen overstuur of onderstuur om met veren, stabilisatorstangen of vleugels op te lossen.
+aware Carlo setup test: Camber Rear Up, now not seen, 8 passes before
+log Carlo: Carlo: stint 3 ronden, 150 s, top 6/6 (99%), vol gas 55% -> 2 wijzigingen, niet verstelbaar: OnLimiter
+log Carlo: Carlo: setup 2 wijzigingen, 2 nieuw te zeggen, al gezegd 2
+@9905 154.6875 analyze
+log Jack: T3 lap 3: limits, niet meegeteld
+@10221 159.6250 analyze
+say Carlo: Als je binnenkomt, wil ik twee aanpassingen. Luister. De banden op de vooras gebruiken hun binnenrand niet. Voeg wat negatieve camber toe op de vooras.
+@10989 171.6250 analyze
+say Carlo: De banden op de achteras gebruiken hun binnenrand niet. Voeg wat negatieve camber toe op de achteras.
+@11757 183.6250 analyze
+say Carlo: Remtemperaturen zijn goed, pieken van 630 voor en 500 achter. Geen balansprobleem in de data, dus veren en stabilisatorstangen blijven zoals ze zijn.
+@11798 184.2500 analyze
+measure 401f6000 3f800000 426e0000 426d4000 3c455555 3f800000 
+strategy 401f6000 00000000 0 Measured | Race plan: not set / Fuel use: 2.49 L/lap (measured this session) / Average lap: 0:59.5 / Tyre wear: 1.17% per lap (worst tyre)
+@11802 184.3125 analyze
+map 7 provisional=false 45139000
+  turn 1 45088000 00000000 40800000 false Medium ~
+  turn 2 44138000 44170000 44268000 false Slow ~
+  turn 3 447a8000 447c8000 44940000 false Medium ~
+  turn 4 44b14000 44b30000 44b54000 true Slow ~
+  turn 5 44b5c000 44b90000 44bb8000 false Slow ~
+  turn 6 44bc0000 44bd8000 44c00000 true Slow ~
+  turn 7 44ddc000 44df8000 44e74000 false Slow ~
+say Jack: Ik heb de baan in kaart gebracht: 7 bochten.
+log Jack: ronde 3 voor de kaart, al is hij ongeldig (invalid from 1008 m)
+@12526 195.6250 analyze
+say Carlo: Het verbruik is 2,5 liter per ronde. Zeg me in het raceplan hoe lang de race is, dan doe ik de berekening.
+@15561 243.0625 lap 426b4000 426b4000 5 1
+say Jack: Goed gedaan met de remcontrole! Dat is de constantheid die ik wil zien.
+@15563 243.0625 analyze
+measure 401f6000 3f800000 426e0000 426b4000 3c440000 3f800000 
+strategy 401f6000 00000000 0 Measured | Race plan: not set / Fuel use: 2.49 L/lap (measured this session) / Average lap: 0:59.5 / Tyre wear: 1.17% per lap (worst tyre)
+focus 4 ExitSlow Line
+aware Jack focus T4 (said as 4) ExitSlow: 0.14 s at stake against own best, 3/3 clean passes
+log Jack: overzicht: 7 bochten; reeksen T4-T6; sleutel T1 (586 m), opzet T-; uitgangen 
+log Jack: beste bochten samen: 59,330 tegen een beste ronde van 59,527 (0,197 s, aansluiten 0,004 s), 5 stukken uit 2 van 3 ronden
+log Jack: focus: rung Line (was -), T4-T6 (chicane) verlies 0,138s; 
+@15571 243.1875 analyze
+say Jack: De ronde in één keer: 7 bochten. De belangrijkste bocht hier is bocht 1, de rechtsbocht na de start-finishlijn: de uitgang leidt naar het langste rechte stuk, 585 meter. De snelheid die je eruit meeneemt, houd je het hele stuk.
+@16328 255.0625 view
+say Jack: Uitstekend! Dat is wat er gebeurt als je de auto bestuurt in plaats van de lijn.
+@16551 258.5000 analyze
+say Jack: Volgende: de lijn. Stuur in vanaf de rand, raak de apex en laat de auto bij het uitkomen zelf naar de rand lopen. De grootste winst zit in bocht 4, de chicane. Je verliest daar een tiende ten opzichte van je beste run. Dit is het plan. 85 procent op de rem, en ik tel je af naar het rempunt, het insturen en het gas.
+@17107 267.1875 analyze
+say Jack: Bocht 4 komt eraan. Rem 85 procent.
+@18179 283.9375 analyze
+log Jack: feedback T4-T6: verlies 0,048s, raak 3, mis 0, reeks 1
+@18455 288.2500 analyze
+say Fred: Daar gaat Player eraf bij bocht 7! Een momentje daar!
+@18687 291.8750 analyze
+say Jack: Alles op de markeringen door bocht 4! Daar valt nog een halve tiende te vinden.
+@19091 298.1875 analyze
+log Jack: T7 lap 5: limits, niet meegeteld
+@19504 304.6250 analyze
+measure 401f6000 3f800000 426e0000 426b4000 3c466666 3f800000 
+strategy 401f6000 00000000 0 Measured | Race plan: not set / Fuel use: 2.49 L/lap (measured this session) / Average lap: 0:59.5 / Tyre wear: 1.17% per lap (worst tyre)
+log Jack: grens van de auto (klasse GT3, 14 rijders): None [Slow 82% (2), Medium 75% (2), Braking 85% (5)] T2:80km/h=82% T3:142km/h=75% T7:80km/h=82% T1:141km/h=75%
+@19508 304.6875 analyze
+say Jack: De grootste stap was bocht 2, de langzame rechtsbocht: een tiende beter dan in je vorige beste ronde.
+@21032 328.5000 analyze
+say Jack: Bocht 4 komt eraan. Rem 85 procent.
+@22096 345.1250 analyze
+say Jack: Top gedaan! Je hebt bocht 4, de chicane opgelost, en dat is een halve tiende elke ronde waard. Volgende bocht. Er is niets groots meer over. Elke bocht zit binnen een tiende van je beste. Blijf ze aan elkaar rijgen.
+log Jack: feedback T4-T6: verlies -0,087s, raak 3, mis 0, reeks 2
+@23253 363.1875 analyze
+measure 401f6000 3f800000 426d4000 426a4000 3c433333 3f800000 
+strategy 401f6000 00000000 0 Measured | Race plan: not set / Fuel use: 2.49 L/lap (measured this session) / Average lap: 0:59.3 / Tyre wear: 1.17% per lap (worst tyre)
+log Jack: grens van de auto (klasse GT3, 14 rijders): None [Slow 82% (2), Medium 75% (2), Braking 86% (5)] T2:80km/h=82% T3:142km/h=76% T7:80km/h=82% T1:141km/h=75%
+@23349 364.6875 analyze
+say Fred: Player blijft tijd vinden! Een 58,6, de beste tot nu toe! Twee tienden sneller. Dat is de richting die Player wil.
+@26990 421.5625 analyze
+measure 401f6000 3f800000 426b4000 42698000 3c433333 3f800000 
+strategy 401f6000 00000000 0 Measured | Race plan: not set / Fuel use: 2.49 L/lap (measured this session) / Average lap: 0:58.8 / Tyre wear: 1.17% per lap (worst tyre)
+log Jack: grens van de auto (klasse GT3, 14 rijders): None [Slow 82% (2), Medium 76% (2), Braking 87% (5)] T2:80km/h=82% T3:143km/h=76% T7:80km/h=82% T1:142km/h=75%
+@26994 421.6250 analyze
+say Jack: Het meeste daarvan kwam van bocht 2, de langzame rechtsbocht, een halve tiende sneller dan je vorige beste ronde.
+@27086 423.0625 analyze
+say Fred: Weer sneller van Player: een 58,4! Twee tienden gevonden in die ronde. Player krijgt hier de slag van te pakken.
+@30721 479.8750 lap 42694000 42694000 9 1
+say Jack: De tijden dalen! Goede ontwikkeling in deze stint.
+@30723 479.8750 analyze
+measure 401f6000 3f800000 426a4000 42694000 3c466666 3f800000 
+strategy 401f6000 00000000 0 Measured | Race plan: not set / Fuel use: 2.49 L/lap (measured this session) / Average lap: 0:58.5 / Tyre wear: 1.17% per lap (worst tyre)
+log Jack: grens van de auto (klasse GT3, 14 rijders): None [Slow 83% (2), Medium 76% (2), Braking 90% (5)] T2:80km/h=82% T3:143km/h=77% T7:81km/h=83% T1:142km/h=76%
+@30727 479.9375 analyze
+say Jack: De grootste stap was bocht 1, de rechtsbocht na de start-finishlijn: een tiende beter dan in je vorige beste ronde.
+@31491 491.8750 analyze
+say Fred: Een 58,3 voor Player, de beste tot nu toe!
+@34452 538.1250 analyze
+measure 401f6000 3f800000 42698000 42690000 3c466666 3f800000 
+strategy 401f6000 00000000 0 Measured | Race plan: not set / Fuel use: 2.49 L/lap (measured this session) / Average lap: 0:58.3 / Tyre wear: 1.17% per lap (worst tyre)
+log Jack: grens van de auto (klasse GT3, 14 rijders): None [Slow 83% (2), Medium 76% (2), Braking 91% (5)] T2:81km/h=83% T3:143km/h=77% T7:81km/h=83% T1:143km/h=76%
+@34548 539.6250 analyze
+say Fred: Player blijft tijd vinden! Een 58,3, de beste tot nu toe! Een halve tiende gevonden in die ronde. Player krijgt hier de slag van te pakken.
+@34968 546.1875 analyze
+say Carlo: Dit is het moment. De aanpassingen: Voeg wat negatieve camber toe op de vooras. Voeg wat negatieve camber toe op de achteras.

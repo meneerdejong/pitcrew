@@ -1,0 +1,138 @@
+@2 0.0625 spot
+spot Spotter: watching, 5 other cars in the game's field, 0 by position only, voices on
+@3 0.0625 start
+aware Engine: none for Automobilista 2 / Parity GT3
+aware Car limit: Automobilista 2 / class GT3 (class): 14 drivers, 73 sessions, High; slow 17.1 medium 18.9 fast 18.2 braking 17.7 m/s²; downforce no (+6% cornering at 200 km/h)
+aware Carlo tyre window from 339 measured laps of this car (front 61-84, rear 61-89): cold under 60, axle hot from 102, overheating over 125
+say Fred: Hallo en welkom bij Parity Ring, de GP-variant! We zijn live in Automobilista 2. Het is racedag: 5 ronden, 6 auto's. Rossi start vanaf pole position, Novak ernaast op de eerste rij. Alles klaar. De stopwatch liegt nooit, dus laten we hem goed in de gaten houden.
+log Carlo: Carlo: sessie Race - Automobilista 2 / Parity Ring / Parity GT3 (GT3). Plan: nog niet ingevuld
+@8 0.1250 spot
+spot Spotter: watching, 5 other cars in the game's field, 0 by position only, voices on
+@10 0.1250 analyze
+say Jack: Overleef de eerste bocht, vind je ritme, en dan gaan we jagen.
+@291 4.5625 view
+say Jack: Race. Onthoud: om als eerste te finishen, moet je eerst finishen. Constante ronden winnen races.
+@363 5.6250 analyze
+say Jack: Spin! Wacht, laat ze erlangs en kom veilig terug.
+aware Jack aw_spin (urgent): spin
+aware Fred player spin: player spin at 2323 m
+@511 7.9375 analyze
+log Jack: ronde 0 niet voor de kaart: niet heel in het spoor
+@1089 17.0000 spot
+spot Spotter spot_car_right (not spoken, 0 ms after the moment): Clear -> Right: Dirk Kowalski 3,2 m right, 4,6 m behind
+@1281 20.0000 spot
+spot Spotter spot_still_there (not spoken, 3000 ms after the moment): Right for 3,0 s
+@1473 23.0000 spot
+spot Spotter spot_still_there (not spoken, 6000 ms after the moment): Right for 6,0 s
+@1603 25.0000 analyze
+say Carlo: Nog geen brandstofdata voor deze combinatie. Twee schone ronden en ik geef je het plan.
+@1665 26.0000 spot
+spot Spotter spot_still_there (not spoken, 9000 ms after the moment): Right for 9,0 s
+@1857 29.0000 spot
+spot Spotter spot_still_there (not spoken, 12000 ms after the moment): Right for 12,0 s
+@2205 34.4375 spot
+spot Spotter spot_clear_right (not spoken, 500 ms after the moment): Right -> Clear
+@2371 37.0000 analyze
+say Fred: Kowalski en Player vechten om P3! Vier tienden ertussen!
+@3331 52.0000 analyze
+say Fred: Rossi leidt de race met vier tienden voorsprong op Novak; Kowalski maakt de top drie compleet.
+@4099 64.0000 analyze
+say Fred: Geweldig gevecht om P1: Kowalski zit vlak achter Rossi, slechts drie tienden ertussen!
+@4312 67.3125 analyze
+strategy 00000000 00000000 0 None | Race plan: not set / Fuel use: not measured yet
+@4320 67.4375 analyze
+log Jack: officiele nummers: 0 van 7 bochten
+log Jack: kaart gebouwd uit ronde 1 (59,52s): 7 bochten (voorlopig)
+@4868 76.0000 analyze
+say Fred: Einde van ronde één: Rossi leidt voor Kowalski en Novak. Grote stijger: Kowalski, 3 plaatsen omhoog naar P2!
+@5896 92.0625 analyze
+say Fred: Kowalski neemt de leiding bij bocht 3! Rossi had er gewoon geen antwoord op! Nu moet Rossi volgen, en hopen dat Kowalski een fout maakt.
+@6664 104.0625 analyze
+say Fred: Rossi haalt Kowalski binnen! P1 ligt voor het grijpen, twee tienden ertussen!
+@7688 120.0625 analyze
+say Fred: Pitstop voor Novak, rijdend op P3.
+@7702 120.3125 spot
+spot Spotter spot_pit_in: not said, already said by another coach (Ben Novak P3 in, you P4)
+@8105 126.5625 analyze
+measure 401f6000 3f800000 426d0000 426d0000 3c400000 3f800000 
+strategy 401f6000 40a00000 3 Measured | Race plan: not set / Fuel use: 2.49 L/lap (measured this session) / Average lap: 0:59.2 / Now: 4.0 L in the tank, lap 3 of 5 / Stop at the end of lap 3: 5 L fuel
+say Jack: Nog 3 ronden te gaan. Raak je markeringen, geen risico's, breng het thuis.
+@8113 126.6875 analyze
+log Jack: officiele nummers: 0 van 7 bochten
+log Jack: kaart herbouwd uit ronde 2 (59,29s): 7 bochten (voorlopig)
+log Jack: T1 lap 1: traffic, not in the way, counted
+log Jack: T2 lap 1: traffic, not in the way, counted
+log Jack: T3 lap 1: traffic, not in the way, counted
+log Jack: T4 lap 1: traffic, not in the way, counted
+log Jack: T5 lap 1: traffic, not in the way, counted
+log Jack: T6 lap 1: traffic, not in the way, counted
+@8457 132.0625 analyze
+say Carlo: Dit is het plan. 4 liter in de tank. Eén stop. We pitten in ronde 3 voor een scheutje brandstof, de banden blijven zitten.
+@8473 132.3125 analyze
+say Jack: Novak gaat de pits in, dus die plaats is voorlopig van jou. Blijf pushen, Novak komt terug op verse banden.
+@9017 140.8125 analyze
+say Jack: Goed, de openingsronden door. Nu draait het om constantheid.
+@9225 144.0625 analyze
+say Fred: Snelste ronde van de race voor Kowalski: een 57,9! Zes tienden sneller dan de oude referentie van Rossi. Indrukwekkend.
+@9353 146.0625 analyze
+say Carlo: Box deze ronde, box deze ronde. Een scheutje brandstof, de banden blijven zitten. Je zou rond P5 weer moeten aansluiten.
+@9911 154.8125 spot
+say Carlo: Novak komt uit de pits, achter je.
+spot Spotter spot_pit_out_behind (not spoken, 1000 ms after the moment): Ben Novak P6 out, -949 m on the track, you P3
+@11521 179.9375 analyze
+say Fred: Pitstop voor Player, die binnenkomt vanaf P3.
+@12289 191.9375 analyze
+say Fred: Ik zet mijn geld op Kowalski. Het tempo is er, en Rossi heeft nog niet genoeg laten zien om daar iets aan te veranderen.
+@12362 193.0625 analyze
+measure 401f6000 3f800000 426d0000 426d0000 3c400000 3f800000 
+strategy 401f6000 40a00000 4 Measured | Race plan: not set / Fuel use: 2.49 L/lap (measured this session) / Average lap: 0:59.2 / Now: 7.5 L in the tank, lap 4 of 5 / Stop at the end of lap 3: 5 L fuel
+say Jack: Kop op. Blijf bij Jansen en wees klaar. De race is nog niet voorbij.
+@12798 199.8750 analyze
+log Jack: ronde 3 niet voor de kaart: in the pits at 2116 m
+@13186 205.9375 analyze
+say Fred: Grootste stijger van de race tot nu toe: Kowalski, 4 plaatsen omhoog naar P1. Vanaf P5 op de grid. Kowalski heeft een goede dag.
+@13690 213.8125 analyze
+say Jack: Je bent rondgegaan. Koppeling in, kijk naar het verkeer, terug als het vrij is.
+aware Jack aw_spin (urgent): spin
+aware Fred player spin: player spin at 301 m
+@13882 216.8125 analyze
+log Carlo: stop done: ronde 4 van 5,0, tank 7,5 l, 2,49 l/ronde, gemiddelde ronde 59,2 s, tempo voor de lengte 56,5 s, P6, leider op 3,63, tijd over 383 s, plan nog niet ingevuld, volgende stop geen
+@14302 223.3750 analyze
+say Jack: Maak je geen zorgen. Blijf dicht bij Novak. Er komt vanzelf een kans. Geen domme uitvallen.
+@14458 225.8125 analyze
+say Carlo: Goede stop. Geen stops meer. Dit is genoeg tot het einde.
+@15226 237.8125 analyze
+say Fred: Bumper aan bumper om P5: Player achter Novak, slechts zeven tienden! Novak plaatst de auto goed. Player heeft een fout nodig.
+@15994 249.8125 analyze
+say Fred: Laatste ronde! Slechts 1,7 seconden scheidt Kowalski en Rossi! Kowalski hoeft het alleen maar schoon te houden. Met 1,7 seconden voorsprong is het genoeg als er niets misgaat.
+@16890 263.8125 analyze
+say Fred: Kowalski is de snelste van allemaal met een 57,9!
+@17183 268.3750 analyze
+measure 401f6000 3f800000 426d0000 426d0000 3c400000 3f800000 
+strategy 401f6000 40a00000 5 Measured | Race plan: not set / Fuel use: 2.49 L/lap (measured this session) / Average lap: 0:59.2 / Now: 5.0 L in the tank, lap 5 of 5 / No stop needed, 2.5 L left at the flag / Pit stop time loss: 22 s
+say Jack: Je zit vlak achter Novak. Wees geduldig. Laat je neus zien, houd de druk erop en wacht op de fout.
+@17191 268.5000 analyze
+log Jack: ronde 4 niet voor de kaart: in the pits at 0 m
+@19083 298.0625 analyze
+say Fred: Kowalski pakt de overwinning! Wat een rit! Rossi tweede, 2,2 seconden terug. Kowalski startte op P5. Vanaf daar winnen vraagt geduld en tempo.
+@19851 310.0625 analyze
+say Fred: Rossi pakt de tweede plaats, en Jansen brengt het thuis als derde.
+@20619 322.0625 analyze
+say Fred: De snelste ronde van de race was voor Kowalski: 57,9. En dat was de race: winst voor Kowalski.
+@20980 327.6875 analyze
+measure 40202800 3f800000 426d4000 426d0000 3c480000 3f800000 
+strategy 40202800 40a00000 5 Measured | Race plan: not set / Fuel use: 2.50 L/lap (measured this session) / Average lap: 0:59.3 / Now: 2.5 L in the tank, lap 5 of 5 / No stop needed, 2.5 L left at the flag / Pit stop time loss: 22 s
+say Jack: Je komt dichter bij Novak. 1,3 seconden achter, 10,8 seconden per ronde. Blijf je markeringen raken.
+@20984 327.7500 analyze
+map 7 provisional=false 45139000
+  turn 1 44138000 44168000 44268000 false Slow ~
+  turn 2 447a0000 447c8000 4493c000 false Medium ~
+  turn 3 44b14000 44b2c000 44b54000 true Slow ~
+  turn 4 44b5c000 44b88000 44bb4000 false Slow ~
+  turn 5 44bbc000 44bd4000 44c00000 true Slow ~
+  turn 6 44ddc000 44df8000 44e70000 false Slow ~
+  turn 7 45088000 45092000 40800000 false Medium ~
+@21388 334.0625 analyze
+say Fred: En daar is Player over de streep, P6. 2 plaatsen lager dan waar Player startte. Niet het resultaat waar ze op hoopten.
+@22264 347.7500 analyze
+say Jack: Bekijk ronde 1 even in de replay. Wat had je daar anders kunnen doen?

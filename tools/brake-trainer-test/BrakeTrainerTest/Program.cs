@@ -253,38 +253,6 @@ var held2 = Zone((d, x) => x >= 35f && x <= 82f ? 0.8f : Ideal(x));
 Check("80% held to the release: released too late", held2 is { Verdict: BrakeZoneVerdict.ReleaseLate }, $"{held2}");
 Check("a corner taken without the brake: no result", Zone((d, x) => 0f) == null);
 
-// ── The line to the sound card repairs itself: dropped by another program it kept saying "playing" and stayed silent (16 December 2026)
-{
-    Environment.SetEnvironmentVariable("PITCREW_LOG_DIR", Path.Combine(Path.GetTempPath(), "pitcrew-brake-trainer-test"));
-    var made = new List<FakeOutput>();
-    bool refuse = false;
-    using var cues = new PitCrewSharp.Services.CuePlayer(device =>
-    {
-        if (refuse) throw new InvalidOperationException("AlreadyAllocated calling waveOutOpen");
-        var output = new FakeOutput(device);
-        lock (made) made.Add(output);
-        return output;
-    });
-    int Made() { lock (made) return made.Count; }
-    bool Wait(Func<bool> until) { for (int i = 0; i < 80 && !until(); i++) Thread.Sleep(100); return until(); }
-    int forgotten = 0;
-    cues.Attach(new PitCrewSharp.Services.BrakeBeepVoice(), () => forgotten++);
-    cues.EnsureStarted(0);
-    for (int i = 0; i < 25; i++) { cues.EnsureStarted(0); Thread.Sleep(100); }
-    Check("a line the sound card reads stays as it is", Made() == 1 && cues.Ready, $"{Made()} opened");
-    refuse = true;
-    made[0].Dead = true;
-    Check("a line the sound card dropped is let go", Wait(() => !cues.Ready) && made[0].Disposed);
-    cues.EnsureStarted(0);
-    Check("while the card is taken there is no line", !cues.Ready && Made() == 1);
-    int before = forgotten;
-    refuse = false;
-    Check("the line comes back by itself when the card is free", Wait(() => cues.Ready && Made() == 2), $"{Made()} opened");
-    Check("beeps asked while it was dead are forgotten", forgotten == before + 1, $"{forgotten - before}");
-    cues.EnsureStarted(3);
-    Check("another device opens at once", cues.Ready && Made() == 3 && made[2].Device == 3);
-}
-
 Console.WriteLine($"\n{passed} passed, {failed} failed.");
 
 if (Option("render") is { } renderDir)
@@ -383,25 +351,4 @@ static void Save(string path, List<(string Caption, BrakeMeterState? State)> sta
     using var f = File.Create(path);
     enc.Save(f);
     Console.WriteLine($"Picture: {path}");
-}
-
-/// <summary>A sound card that reads 40 ms at a time until it is <see cref="Dead"/>, and then still says "playing", as WaveOut does.</summary>
-sealed class FakeOutput(int device) : NAudio.Wave.IWavePlayer
-{
-    private Timer? _timer;
-    public int Device => device;
-    public volatile bool Dead, Disposed;
-    public float Volume { get; set; } = 1f;
-    public NAudio.Wave.PlaybackState PlaybackState => NAudio.Wave.PlaybackState.Playing;
-    public NAudio.Wave.WaveFormat OutputWaveFormat => new();
-    public event EventHandler<NAudio.Wave.StoppedEventArgs>? PlaybackStopped { add { } remove { } }
-    public void Init(NAudio.Wave.IWaveProvider source)
-    {
-        var buffer = new byte[3528];
-        _timer = new Timer(_ => { if (!Dead && !Disposed) source.Read(buffer, 0, buffer.Length); }, null, 0, 40);
-    }
-    public void Play() { }
-    public void Pause() { }
-    public void Stop() { }
-    public void Dispose() { Disposed = true; _timer?.Dispose(); }
 }

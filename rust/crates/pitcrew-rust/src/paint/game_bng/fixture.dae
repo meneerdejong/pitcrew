@@ -1,0 +1,10 @@
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema"><asset><up_axis>Z_UP</up_axis></asset>
+<library_materials><material id="paint" name="body"/></library_materials>
+<library_geometries><geometry id="g"><mesh>
+<source id="xyz"><float_array>0 0 0 1 0 0 0 1 0</float_array><technique_common><accessor stride="3"/></technique_common></source>
+<source id="uv"><float_array>0 0 1 0 0 1</float_array><technique_common><accessor stride="2"/></technique_common></source>
+<vertices id="v"><input semantic="POSITION" source="#xyz"/></vertices>
+<triangles material="panel" count="8"><input semantic="VERTEX" offset="0" source="#v"/><input semantic="TEXCOORD" offset="1" source="#uv" set="0"/>
+<p>0 0 1 1 2 2 0 0 1 1 2 2 0 0 1 1 2 2 0 0 1 1 2 2 0 0 1 1 2 2 0 0 1 1 2 2 0 0 1 1 2 2 0 0 1 1 2 2</p></triangles>
+</mesh></geometry></library_geometries><library_visual_scenes><visual_scene><node name="body"><matrix>1 0 0 10 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+<instance_geometry url="#g"><bind_material><technique_common><instance_material symbol="panel" target="#paint"/></technique_common></bind_material></instance_geometry></node></visual_scene></library_visual_scenes></COLLADA>

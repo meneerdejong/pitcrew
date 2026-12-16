@@ -84,10 +84,6 @@ public sealed class CornerRun
     public float ExitSpeed { get; init; }      // m/s, 40 m na de bocht
     public int ApexGear { get; init; }
 
-    /// <summary>The shifts down on the way in (from just before the brake or lift point to the slowest point); null without a
-    /// shift down or without a trace. Measured, never loaded: a pass of an earlier session has none.</summary>
-    public DownshiftRun? Downshifts { get; init; }
-
     /// <summary>Het stuk spoor van de aanloop tot het eind van het vak, voor de lijn.</summary>
     public TraceWindow? Window { get; set; }
 
@@ -127,20 +123,6 @@ public sealed class CornerRun
 
     public bool Braked => BrakePoint.HasValue;
     public float MinSpeedKph => MinSpeed * 3.6f;
-}
-
-/// <summary>
-/// How the driver came down the gears into a corner (16 December 2026, the owner: "advise about the tempo of down shifting:
-/// after a straight we might have a sharp corner, the braking and shifting would be much more aggressive then").
-/// </summary>
-/// <param name="Count">Gears down, from the gear at the brake point to the lowest one before the slowest point.</param>
-/// <param name="Delay">Seconds from the brake (or lift) point to the first shift; negative: the shift came first.</param>
-/// <param name="Span">Seconds from the first to the last shift (0 for one).</param>
-/// <param name="PastTurnIn">Seconds from the turn-in to the last shift, negative when the gears were done before it; NaN without a turn-in.</param>
-public readonly record struct DownshiftRun(int Count, float Delay, float Span, float PastTurnIn)
-{
-    /// <summary>Seconds per gear between the shifts; NaN for a single one.</summary>
-    public float PerGear => Count >= 2 ? Span / (Count - 1) : float.NaN;
 }
 
 /// <summary>
@@ -419,7 +401,6 @@ public static class CornerMeasure
             EntrySpeed = w.Speed[entryIdx],
             ExitSpeed = w.Speed[exitIdx],
             ApexGear = w.Gear[apex],
-            Downshifts = MeasureDownshifts(w, brake ?? lift, apex, turnIn, iApproach),
             Window = w,
             PeakDecel = grip.PeakDecel,
             TransitionGrip = grip.Transition,
@@ -431,31 +412,6 @@ public static class CornerMeasure
             PeakLatVert = grip.PeakLatVert,
             PeakDecelSpeed = grip.PeakDecelSpeed,
         };
-    }
-
-    /// <summary>The shifts down count from this long (grid points of 2 m) before the brake point.</summary>
-    private const int ShiftBefore = 25;
-
-    private static DownshiftRun? MeasureDownshifts(TraceWindow w, int? work, int apex, int? turnIn, int from)
-    {
-        if (work is not int start || start >= apex) return null;
-        int gear = 0, count = 0, first = -1, last = -1;
-        for (int i = Math.Max(from, start - ShiftBefore); i <= apex; i++)
-        {
-            int g = w.Gear[i];
-            if (g <= 0) continue;   // neutral between two gears (an H-pattern), reverse, or not known
-            if (gear > 0 && g < gear)
-            {
-                count += gear - g;
-                if (first < 0) first = i;
-                last = i;
-            }
-            else if (gear > 0 && g > gear && first >= 0) break;   // up again before the slowest point (out of first in a hairpin)
-            gear = g;
-        }
-        if (count == 0) return null;
-        return new DownshiftRun(count, w.Time[first] - w.Time[start], w.Time[last] - w.Time[first],
-            turnIn is int t ? w.Time[last] - w.Time[t] : float.NaN);
     }
 
     /// <summary>More than this (m/s², 6 g) is a crash or a broken frame, not grip.</summary>

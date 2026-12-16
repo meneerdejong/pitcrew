@@ -24,55 +24,23 @@ public sealed partial class MainWindow
         BindCheck("JackEnabledCheck", () => _host.Settings.JackEnabled, value => UpdatePreferences(s => s.JackEnabled = value));
         BindCheck("CarloEnabledCheck", () => _host.Settings.CarloEnabled, value => UpdatePreferences(s => s.CarloEnabled = value));
         BindCheck("FredEnabledCheck", () => _host.Settings.FredEnabled, value => UpdatePreferences(s => s.FredEnabled = value));
-        // What counts down to the corner, and the brake meter: as on Windows (MainWindow.BrakeTrainer)
+        // Jack's words or nothing: the brake trainer (its beeps, their volume and its meter) is not in the Linux app
         var countdown = (ComboBox)layout.Named["CountdownCombo"];
-        void ShowCountdownRows()
+        if (countdown.Items.OfType<WindowsSourceChoice>().FirstOrDefault(c => (string?)c.Tag == "beeps") is { } beeps) countdown.Items.Remove(beeps);
+        layout.Named["BeepVolumeRow"].IsVisible = false;
+        layout.Named["BrakeTrainerCheck"].IsVisible = false;
+        void ShowCountdown()
         {
-            layout.Named["BeepVolumeRow"].IsVisible = _host.Settings.BrakeBeeps;
-            layout.Named["JackCueShiftRow"].IsVisible = _host.Settings.BrakeBeeps || _host.Settings.JackCountdownEnabled;
+            countdown.SelectedItem = countdown.Items.OfType<WindowsSourceChoice>().First(c => (string?)c.Tag == (_host.Settings.JackCountdownEnabled ? "jack" : "off"));
+            layout.Named["JackCueShiftRow"].IsVisible = _host.Settings.JackCountdownEnabled;
         }
-        _profileRefresh.Add(() =>
-        {
-            string choice = _host.Settings.BrakeBeeps ? "beeps" : _host.Settings.JackCountdownEnabled ? "jack" : "off";
-            countdown.SelectedItem = countdown.Items.OfType<WindowsSourceChoice>().First(c => (string?)c.Tag == choice);
-            ShowCountdownRows();
-        });
+        _profileRefresh.Add(ShowCountdown);
         countdown.SelectionChanged += (_, _) =>
         {
             if (!CanEdit || countdown.SelectedItem is not WindowsSourceChoice choice) return;
-            TryAction(() => UpdatePreferences(s => (s.JackCountdownEnabled, s.BrakeBeeps) = ((string?)choice.Tag == "jack", (string?)choice.Tag == "beeps")));
-            ShowCountdownRows();
+            TryAction(() => UpdatePreferences(s => s.JackCountdownEnabled = (string?)choice.Tag == "jack"));
+            layout.Named["JackCueShiftRow"].IsVisible = _host.Settings.JackCountdownEnabled;
         };
-        BindCheck("BrakeTrainerCheck", () => _host.Settings.BrakeMeter, value => { UpdatePreferences(s => s.BrakeMeter = value); ApplyBrakeMeter(); });
-        {
-            // The beeps' volume: a beep at every step, saved a quarter of a second after the last move
-            var slider = (Slider)layout.Named["BeepVolume"];
-            var label = (TextBlock)layout.Named["BeepVolumeLabel"];
-            slider.TickFrequency = 10; slider.IsSnapToTickEnabled = true;
-            var timer = new DispatcherTimer { Interval = TimeSpan.FromMilliseconds(250) };
-            var profile = _profile; var draft = 100; var dirty = false;
-            void Save()
-            {
-                timer.Stop();
-                if (dirty && _host.UpdateSettings(profile, s => s.BeepVolume = draft)) dirty = false;
-            }
-            timer.Tick += (_, _) => TryAction(Save);
-            _editFlushers.Add(token => { if (token == profile) Save(); return Task.CompletedTask; });
-            _profileRefresh.Add(() =>
-            {
-                timer.Stop(); dirty = false; profile = _profile;
-                slider.Value = _host.Settings.BeepVolume;
-                label.Text = _host.Settings.BeepVolume + "%";
-            });
-            slider.PropertyChanged += (_, e) =>
-            {
-                if (!CanEdit || e.Property != Slider.ValueProperty) return;
-                profile = _profile; draft = (int)slider.Value; dirty = true;
-                label.Text = draft + "%";
-                TryAction(() => _host.UseProfile(profile, h => { h.Engine.BrakeBeepVolume = draft / 100f; h.Engine.PreviewBrakeBeep(); }));
-                timer.Stop(); timer.Start();
-            };
-        }
         BindCheck("JackBriefCheck", () => _host.Settings.JackBrief, value => UpdatePreferences(s => s.JackBrief = value));
         BindCheck("SpotterCheck", () => _host.Settings.SpotterEnabled, value => UpdatePreferences(s => s.SpotterEnabled = value));
         BindCheck("SpotterGlowCheck", () => _host.Settings.SpotterGlow, value => UpdatePreferences(s => s.SpotterGlow = value));

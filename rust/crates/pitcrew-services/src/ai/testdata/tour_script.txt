@@ -1,0 +1,690 @@
+# The tour both the C# generator and the Rust test run: one command a line, its fields separated by tabs.
+# In a field: \n, \r, \t and \\; "-" is no value, SELF the address of the recording server.
+## number guard
+sources	{"best_lap":"1:29.558","best_lap_s":89.558,"delta_s":-0.304,"min_speed_kmh":128,"laps":12,"length_m":3985}	What about lap 7?
+guard	Your best was 1:29.558. A 1:29.6 on lap 7, about 1:29 then.
+guard	You lost 0.3 s, or 0,30. Roughly 130 km/h at the apex, 89.6 seconds over 12 laps.
+guard	The track is 3,985 m, or 3.985 km long. P7 after 12 laps.
+guard	Aim for 1.23 bar and 1:28.9, at 140 km/h in T5.
+guard	On 05.10.2026 you did 13 laps, 13 again. 1:31 flat, or 1:30.
+guard	12:345 and 1:29.5589 and 1.234,5 or 1,234.5 and 1.234.567
+guard	1. Brake 50 m later.\r\n2. Keep 128 km/h.\n3) 99\n  4. Lap 7 was fine!  Really? Yes… 12 laps.
+guard	Point\n 3.
+guard	7周目は良かった。140キロです！ 12周？ はい。
+guard	GT3 car, 0.304 off; -0.3; 89,558; 3985.0; 0130; 7.
+guard	No numbers at all.
+guard	
+guard	Lap 7: 1:29,558 (12 laps). Next: 1:29:55 and 01:29.5 and 1:60.
+sources	driving lap 5; fuel now 30.0 l; 2.50 l per lap	
+guard	Box at the end of lap 5, 30 l, 2.5 a lap, about 12 laps.
+## spoken line check
+inlang	Brake earlier into corner five and keep the speed up.	en
+inlang	Brake earlier into corner five and keep the speed up.	nl
+inlang	Rem iets eerder voor bocht vijf en houd je snelheid vast.	nl
+inlang	Rem eerder, focus op de exit van bocht vijf en de apex.	nl-BE
+inlang	Rem eerder, de exit en de throttle van bocht vijf zijn goed zo, heel goed zelfs, ga zo door.	nl
+inlang	Brake earlier.	ko
+inlang	5번 코너에서 더 일찍 브레이크를 밟으세요, Porsche.	ko
+inlang	Тормози раньше в пятом повороте.	ru
+inlang	第5コーナーで早めにブレーキ。	ja
+inlang	12 34	de
+inlang	Freine plus tôt, car the exit est lent.	FR
+inlang	THE corner AND the exit	de
+wrong	Corner 1 and corner  5, then T3 and t2.	5,2	Corner {0}
+wrong	Bocht 7, bocht 5 en Bocht 12.	5,2	Bocht {0}
+wrong	5번 코너와 9번 코너	5,2	{0}번 코너
+wrong	第5コーナーと第8コーナー、T4	5,2	第{0}コーナー
+wrong	GT3 at 1.5 s, corner 1.5, T123, AT4, corner 1,2	5	Corner {0}
+wrong	corner 14. Kurve 3 (eng). Kurve 30, 5		Kurve {0} (eng)
+wrong	corner\t7, CORNER\n8, T9.5, T9. T10		Virage {0}
+wrong	zakręt 4, Zakręt 6; zakręt 77x	4	zakręt {0}
+refuse	Rem later, brake_early in bocht 5.	nl	Bocht {0}	LAP
+refuse	Brake later into the corner.	nl	Bocht {0}	LAP
+refuse	Rem later voor bocht 1 en bocht 4.	nl	Bocht {0}	LAP
+refuse	Rem later voor bocht 5, bocht 2 en bocht 3.	nl	Bocht {0}	LAP
+refuse	Rem later voor bocht 1.	nl	Bocht {0}	-
+refuse	Brake later for corner 9.	en	Corner {0}	LAP
+## usage
+usageread	{"usage":{"prompt_tokens":12,"completion_tokens":5}}
+usageread	{"usage":{"input_tokens":7,"output_tokens":3}}
+usageread	{"usage":{"prompt_tokens":1,"input_tokens":2,"completion_tokens":3,"output_tokens":4}}
+usageread	{"usageMetadata":{"promptTokenCount":9,"candidatesTokenCount":4,"thoughtsTokenCount":6}}
+usageread	{"prompt_eval_count":20,"eval_count":8}
+usageread	{"usage":{"prompt_tokens":12.0,"completion_tokens":"5"}}
+usageread	{"usage":null,"prompt_eval_count":3}
+usageread	{"usage":[1],"usageMetadata":{"promptTokenCount":2}}
+usageread	{"usage":{"prompt_tokens":3000000000,"completion_tokens":1e2}}
+usageread	[1]
+usageread	not json
+usageread	  
+usageread	-
+## model catalog
+catalog
+parse	openai	{"data":[{"id":"gpt-6-luna","created":300},{"id":"gpt-6-sol","created":300},{"id":"o4-mini","created":250},{"id":"gpt-6-audio","created":400},{"id":"text-embedding-4","created":500},{"id":"chatgpt-6","created":1.5},{"id":"gpt-old"},{"id":7},{"id":"ox"},{"id":"gpt-search-1","created":9},{"id":"gpt-6-é","created":300}]}
+parse	openai	{}
+parse	anthropic	{"data":[{"id":"claude-sonnet-5"},{"id":"claude-opus-5"},{"x":1}],"has_more":true,"last_id":"claude-opus-5"}
+parse	anthropic	{"has_more":"yes"}
+parse	gemini	{"models":[{"name":"models/gemini-3.5-flash-lite","supportedGenerationMethods":["generateContent"]},{"name":"models/gemini-3.8-flash","supportedGenerationMethods":["countTokens","generateContent"]},{"name":"models/gemini-3.8-flash-image","supportedGenerationMethods":["generateContent"]},{"name":"models/gemini-embedder","supportedGenerationMethods":["embedContent"]},{"name":"models/gemini-3.7-flash"},{"name":"models/text-bison"},{"name":"Models/gemini-9"}]}
+parse	openrouter	{"data":[{"id":"a/text","created":5,"architecture":{"output_modalities":["text"]}},{"id":"b/image","created":9,"architecture":{"output_modalities":["text","image"]}},{"id":"c/plain","created":7},{"id":"d/x:batch","created":99},{"id":"e/audio","created":8,"architecture":{"output_modalities":["audio"]}},{"id":"f/odd","created":7,"architecture":{"output_modalities":"text"}}]}
+parse	ollama	{"models":[{"name":"qwen2.5:3b"},{"name":"llama3"},{"nom":"x"}]}
+## texts
+toml	plain
+toml	C:\\Users\\me\\file.db
+toml	it's
+toml	tab\there
+toml	quote"and\\slash\nline
+native	codexargs
+native	statusnames
+native	planned
+native	tooldefs
+native	calm
+langinst	nl
+langinst	de
+langinst	fr
+langinst	es
+langinst	it
+langinst	pl
+langinst	ko
+langinst	ja
+langinst	ru
+langinst	pt
+langinst	en
+langinst	xx
+langinst	
+ownvoice	You are Jack.  \n
+ownvoice	
+replay	JACK	lap 3, 182 km/h\nP4
+replay	Carlo	lap 3, 182 km/h\nP4
+replay	Ed	lap 3, 182 km/h\nP4
+speak	Brake later into five.
+speak	
+speak	 two  words 
+default	Jack	NONE
+default	Jack	en
+default	Jack	de
+default	Jack	fr
+default	Jack	es
+default	Jack	xx
+default	Carlo	NONE
+default	Carlo	en
+default	Carlo	de
+default	Carlo	fr
+default	Carlo	es
+default	Carlo	xx
+default	Fred	NONE
+default	Fred	en
+default	Fred	de
+default	Fred	fr
+default	Fred	es
+default	Fred	xx
+default	Max	NONE
+default	Max	en
+default	Max	de
+default	Max	fr
+default	Max	es
+default	Max	xx
+## chat: not configured, unknown persona, unknown provider
+new
+chat	Jack	Hello?	-	-
+configure	OpenAI	sk-made-up-openai	-	-	-
+chat	Max	Hello?	-	-
+configure	custom	key-made-up	-	-	-
+chat	Jack	Hello?	-	en
+state
+history
+## chat: openai
+new
+configure	openai	sk-made-up-openai	-	-	-
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Brake at the 100 board, then trail it in."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Jack	How do I brake later into "Redgate"? <1> & é	Lap 3, P4\nFuel 12.5 l	en
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Später bremsen."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Jack	Und in Kurve 2?	-	de
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":""},"finish_reason":"length"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Box this lap."},"finish_reason":"stop"}],"usage":{"prompt_tokens":300,"completion_tokens":40}}
+chat	Carlo	When do I pit?		fr
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"   "},"finish_reason":"length"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Carlo	And tyres?	-	es
+push	500	{"error":{"message":"boom xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}}
+chat	Fred	What a race!	-	xx
+push	200	{ "error" : { "message" : "upstream  down" , "code": 502 } }
+chat	Fred	Again?	-	de
+push	200	{"choices":[]}
+chat	Fred	Once more?	-	fr
+push	200	{"choices":[{"message":{"content":null},"finish_reason":"stop"}]}
+chat	Fred	Null content?	-	es
+push	200	{"choices":[{"message":{"content":[{"type":"text","text":"parts"}]}}]}
+chat	Fred	Array content?	-	en
+push	200	[1]
+chat	Fred	An array answer?	-	xx-yy
+configure	openai	-	-	-	 gpt-6-sol 
+custom	Jack	You are Jack. PERSONALITY: terse.
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Yes."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Jack	Short?	-	pl
+custom	Jack	  
+custom	Fred	Tu es Fred.
+prompt	Fred	-
+prompt	Jack	fr
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Custom, in ja."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Fred	In your language?	-	ja
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Custom, in ko."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Fred	In your language?	-	ko
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Custom, in nl."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Fred	In your language?	-	nl
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Custom, in ru."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Fred	In your language?	-	ru
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Analysed."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+analyze	Carlo	tyres FL 92 C\nfuel 2.4 l/lap	Race, lap 9
+usage
+history
+state
+## chat: history is kept to twenty turns
+new
+configure	openai	sk-made-up-openai	-	-	gpt-6-astra
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Answer 0."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Jack	Question 0?	-	en
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Answer 1."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Jack	Question 1?	-	en
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Answer 2."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Jack	Question 2?	-	en
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Answer 3."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Jack	Question 3?	-	en
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Answer 4."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Jack	Question 4?	-	en
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Answer 5."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Jack	Question 5?	-	en
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Answer 6."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Jack	Question 6?	-	en
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Answer 7."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Jack	Question 7?	-	en
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Answer 8."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Jack	Question 8?	-	en
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Answer 9."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Jack	Question 9?	-	en
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Answer 10."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Jack	Question 10?	-	en
+history
+## chat: openrouter
+new
+configure	openrouter	or-made-up	-	-	-
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"From the router."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Jack	Hello?	-	en
+configure	openrouter	-	-	-	anthropic/claude-sonnet-5
+push	200	{"error":{"message":"No endpoints","code":404}}
+chat	Jack	Hello again?	-	en
+push	404	not found
+chat	Jack	And now?	-	en
+usage
+## chat: anthropic
+new
+configure	anthropic	sk-ant-made-up	-	-	-
+push	200	{"id":"msg_1","type":"message","role":"assistant","content":[{"type":"thinking","thinking":"hm","signature":"sig=="},{"type":"text","text":"Trail the brake "},{"type":"text","text":"to the apex."}],"stop_reason":"end_turn","usage":{"input_tokens":50,"output_tokens":7}}
+chat	Jack	Trail braking?	Lap 2	en
+push	200	{"id":"msg_1","type":"message","role":"assistant","content":[{"type":"thinking","thinking":"long","signature":"s"}],"stop_reason":"max_tokens","usage":{"input_tokens":50,"output_tokens":7}}
+push	200	{"id":"msg_1","type":"message","role":"assistant","content":[{"type":"text","text":"After thinking."}],"stop_reason":"end_turn","usage":{"input_tokens":50,"output_tokens":7}}
+chat	Jack	Think hard.	-	en
+push	200	{"id":"msg_1","type":"message","role":"assistant","content":[{"type":"text","text":"Roomy now."}],"stop_reason":"end_turn","usage":{"input_tokens":50,"output_tokens":7}}
+chat	Jack	Again.	-	en
+push	401	{"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"}}
+chat	Carlo	Key?	-	en
+push	200	{"content":"text","stop_reason":null}
+chat	Carlo	Odd?	-	en
+usage
+history
+## chat: gemini
+new
+configure	gemini	goog-made-up	-	-	-
+push	200	{"candidates":[{"finishReason":"STOP","content":{"role":"model","parts":[{"text":"thinking...","thought":true},{"text":"Smooth "},{"text":"hands."}]}}],"usageMetadata":{"promptTokenCount":40,"candidatesTokenCount":6,"thoughtsTokenCount":3}}
+chat	Jack	Steering?	Lap 5	en
+push	200	{"candidates":[{"finishReason":"MAX_TOKENS"}],"usageMetadata":{"promptTokenCount":40,"candidatesTokenCount":6,"thoughtsTokenCount":3}}
+push	200	{"candidates":[{"finishReason":"STOP","content":{"role":"model","parts":[{"text":"With room."}]}}],"usageMetadata":{"promptTokenCount":40,"candidatesTokenCount":6,"thoughtsTokenCount":3}}
+chat	Jack	More?	-	en
+configure	gemini	-	-	-	models/gemini 3/pro+x
+push	400	{"error":{"code":400,"message":"bad model"}}
+chat	Jack	Bad model?	-	en
+push	200	{"candidates":[]}
+chat	Jack	None?	-	en
+push	200	{"candidates":[{"finishReason":"STOP","content":{"role":"model","parts":[{"text":"I see the kerb."}]}}],"usageMetadata":{"promptTokenCount":40,"candidatesTokenCount":6,"thoughtsTokenCount":3}}
+image	Jack	What do you see?	ffd8ffe000104a46	Lap 3
+push	503	overloaded
+image	Jack	And now?	00	-
+push	429	slow down
+image	Jack	Too many?	00	-
+push	200	{"candidates":[{"finishReason":"STOP","content":{"role":"model","parts":[]}}],"usageMetadata":{"promptTokenCount":40,"candidatesTokenCount":6,"thoughtsTokenCount":3}}
+image	Jack	Empty?	00	-
+push	200	{"candidates":[{"finishReason":"STOP","content":{"role":"model","parts":[{"text":"Booth view."}]}}],"usageMetadata":{"promptTokenCount":40,"candidatesTokenCount":6,"thoughtsTokenCount":3}}
+image	Ed	Not a coach?	00	
+usage
+history
+new
+configure	openai	sk-made-up-openai	-	-	-
+image	Jack	x	00	-
+configure	gemini		-	-	-
+image	Jack	x	00	-
+## chat: ollama
+new
+configure	ollama	-	SELF	qwen2.5:3b	-
+state
+warmup
+push	200	{"model":"qwen2.5:3b","message":{"role":"assistant","content":"Brake "},"done":false}\n{"model":"qwen2.5:3b","message":{"role":"assistant","content":"in a "},"done":false}\n{"model":"qwen2.5:3b","message":{"role":"assistant","content":"straight line."},"done":false}\n{"model":"qwen2.5:3b","message":{"role":"assistant","content":""},"done":true,"done_reason":"stop","prompt_eval_count":33,"eval_count":4}\n
+chat	Jack	Braking?	Lap 1	en
+push	200	garbage\r\n\r\n{"message":{"content":"Only this."}}\r\n{"message":{"content":null}}\n{"done":true,"eval_count":2}
+chat	Jack	Broken lines?	-	en
+push	200	{"message":{"content":"Before "}}\n[1]\n{"message":{"content":"after."}}
+chat	Jack	A line that is no object?	-	en
+push	404	{"error":"model 'qwen2.5:3b' not found"}
+chat	Jack	No model?	-	en
+push	429	busy
+chat	Jack	Too many?	-	en
+usage
+history
+new
+configure	openai	k	-	-	-
+warmup
+## models
+new
+configure	openai	sk-made-up-openai	-	-	-
+push	200	{"data":[{"id":"gpt-6-luna","created":2},{"id":"gpt-6-sol","created":3}]}
+models	-	-	-
+models	anthropic	-	-
+push	200	{"data":[{"id":"claude-a"}],"has_more":true,"last_id":"claude a/1"}
+push	200	{"data":[{"id":"claude-b"}],"has_more":false,"last_id":"claude-b"}
+models	Anthropic	sk-ant-typed	-
+push	200	{"models":[{"name":"models/gemini-3.8-flash"}]}
+models	gemini	goog-typed	-
+push	200	{"data":[{"id":"x/y","created":1}]}
+models	openrouter	-	-
+push	200	{"models":[{"name":"llama3"}]}
+models	ollama	-	SELF
+push	401	{"error":"bad key yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"}
+models	openai	sk-typed	-
+models	codex	-	-
+## settings
+new
+load	{"provider":"Gemini","apiKey":"goog-made-up","model":"models/gemini-3.7-flash","ollamaUrl":"http://10.0.0.5:11434","ollamaModel":"qwen2.5:7b","coachVoices":{"Jack":{"modelFile":"en_US-lessac-medium.onnx","speed":0.9,"pitch":1.25},"Carlo":{"ModelFile":"it.onnx"}},"ttsProvider":"elevenlabs","calmLines":true,"talkBackAi":false,"elevenLabsApiKey":"el-made-up","elevenLabsVoices":{"Jack":"v1","Fred":"v2"},"customTtsApiUrl":"http://127.0.0.1:9/tts","customTtsApiKey":"tts-made-up","customTtsModel":"m","customTtsPreset":"openai","customTtsVoices":{"Carlo":"alloy"}}
+save	Jack:a.onnx:0.9:1.25,Fred:b.onnx:1:1.5
+load	{"Provider":"ollama","OLLAMAMODEL":"llama3.3","coachVoices":null}
+save	-
+load	{"provider":"openai","apiKey":"sk-made-up","CoachVoices":null}
+load	{"provider":"openai","apiKey":"sk-made-up-2"}
+load	{"provider":"anthropic","coachVoices":{"Jack":"en_US-lessac-medium.onnx"}}
+load	{"provider":5}
+load	{"provider":"openai","calmLines":"yes"}
+load	null
+load	[]
+load	not json
+load	{}
+set	tts	customapi
+set	calm	1
+set	talk	0
+set	eleven	el-made-up-2
+set	customtts	http://127.0.0.1:9/v1/audio
+configure	codex	-	-	-	gpt-6-sol
+save	-
+reset
+state
+save	-
+## tools: every tool on the sessions of the database
+native	tooldefs
+for	Jack	0
+for	carlo	1
+for	FRED	3
+for	Max	0
+for	Jack	99
+latest	Testring
+latest	Cloudring
+latest	Nowhere
+run	session_overview	{}	0
+run	lap_list	{}	0
+run	corner_stats	{}	0
+run	track_guide	{}	0
+run	fuel_plan	{}	0
+run	tyres_brakes	{}	0
+run	setup_advice	{}	0
+run	race_state	{}	0
+run	coach_log	{}	0
+run	coach_memory	{}	0
+run	driver_profile	{}	0
+run	race_state	{}	1
+session	1
+run	session_overview	{}	0
+run	lap_list	{}	0
+run	corner_stats	{}	0
+run	track_guide	{}	0
+run	fuel_plan	{}	0
+run	tyres_brakes	{}	0
+run	setup_advice	{}	0
+run	race_state	{}	0
+run	coach_log	{}	0
+run	coach_memory	{}	0
+run	driver_profile	{}	0
+run	race_state	{}	1
+session	2
+run	session_overview	{}	0
+run	lap_list	{}	0
+run	corner_stats	{}	0
+run	track_guide	{}	0
+run	fuel_plan	{}	0
+run	tyres_brakes	{}	0
+run	setup_advice	{}	0
+run	race_state	{}	0
+run	coach_log	{}	0
+run	coach_memory	{}	0
+run	driver_profile	{}	0
+run	race_state	{}	1
+session	3
+run	session_overview	{}	0
+run	lap_list	{}	0
+run	corner_stats	{}	0
+run	track_guide	{}	0
+run	fuel_plan	{}	0
+run	tyres_brakes	{}	0
+run	setup_advice	{}	0
+run	race_state	{}	0
+run	coach_log	{}	0
+run	coach_memory	{}	0
+run	driver_profile	{}	0
+run	race_state	{}	1
+session	5
+run	session_overview	{}	0
+run	lap_list	{}	0
+run	corner_stats	{}	0
+run	track_guide	{}	0
+run	fuel_plan	{}	0
+run	tyres_brakes	{}	0
+run	setup_advice	{}	0
+run	race_state	{}	0
+run	coach_log	{}	0
+run	coach_memory	{}	0
+run	driver_profile	{}	0
+run	race_state	{}	1
+session	6
+run	session_overview	{}	0
+run	lap_list	{}	0
+run	corner_stats	{}	0
+run	track_guide	{}	0
+run	fuel_plan	{}	0
+run	tyres_brakes	{}	0
+run	setup_advice	{}	0
+run	race_state	{}	0
+run	coach_log	{}	0
+run	coach_memory	{}	0
+run	driver_profile	{}	0
+run	race_state	{}	1
+session	7
+run	session_overview	{}	0
+run	lap_list	{}	0
+run	corner_stats	{}	0
+run	track_guide	{}	0
+run	fuel_plan	{}	0
+run	tyres_brakes	{}	0
+run	setup_advice	{}	0
+run	race_state	{}	0
+run	coach_log	{}	0
+run	coach_memory	{}	0
+run	driver_profile	{}	0
+run	race_state	{}	1
+session	99
+run	session_overview	{}	0
+run	lap_list	{}	0
+run	corner_stats	{}	0
+run	track_guide	{}	0
+run	fuel_plan	{}	0
+run	tyres_brakes	{}	0
+run	setup_advice	{}	0
+run	race_state	{}	0
+run	coach_log	{}	0
+run	coach_memory	{}	0
+run	driver_profile	{}	0
+run	race_state	{}	1
+session	1
+run	lap_compare	{"lap":2}	0
+run	lap_compare	{"lap":"3","against":"previous"}	0
+run	lap_compare	{"lap":1,"against":"previous"}	0
+run	lap_compare	{"lap":5,"against":4}	0
+run	lap_compare	{"lap":5,"against":" 2 "}	0
+run	lap_compare	{"lap":2.6,"against":"BEST"}	0
+run	lap_compare	{"lap":4,"against":"best","run":7}	0
+run	lap_compare	{"lap":9}	0
+run	lap_compare	{"lap":2,"against":"worst"}	0
+run	lap_compare	{"lap":2,"against":"12"}	0
+run	lap_compare	{}	0
+run	lap_compare	{"lap":null}	0
+run	lap_compare		0
+run	lap_compare	[]	0
+run	lap_compare	{"lap":3,"against":3}	0
+run	corner_stats	{"corner":1}	0
+run	track_guide	{"corner":1}	0
+run	corner_stats	{"corner":"2"}	0
+run	track_guide	{"corner":"2"}	0
+run	corner_stats	{"corner":3.4}	0
+run	track_guide	{"corner":3.4}	0
+run	corner_stats	{"corner":9}	0
+run	track_guide	{"corner":9}	0
+run	corner_stats	{"corner":null}	0
+run	track_guide	{"corner":null}	0
+run	corner_stats	{"corner":true}	0
+run	track_guide	{"corner":true}	0
+run	plan_next_session	{"corner":2,"aspect":"Line","why":"  You lose most there.  "}	0
+run	plan_next_session	{"corner":1,"aspect":"minimum_speed"}	0
+run	plan_next_session	{"corner":3,"aspect":"brake_point","why":""}	0
+run	plan_next_session	{"corner":2,"aspect":"speed"}	0
+run	plan_next_session	{"corner":8,"aspect":"line"}	0
+run	plan_next_session	{"aspect":"line"}	0
+run	plan_next_session	{"corner":2}	0
+run	plan_next_session	{"corner":2,"aspect":5}	0
+run	plan_next_session	{"corner":1,"aspect":"consistency","why":"wwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwww"}	0
+run	plan_next_session	{"corner":2,"aspect":"trail_braking","why":7}	0
+run	coach_log	{"count":2}	0
+run	no_such_tool	{}	0
+session	2
+run	lap_compare	{"lap":2,"against":"previous"}	0
+run	plan_next_session	{"corner":1,"aspect":"line"}	0
+session	5
+run	lap_compare	{"lap":1}	0
+run	lap_compare	{"lap":2}	0
+## tools: with a live session
+live	1
+session	0
+run	session_overview	{}	0
+run	lap_list	{}	0
+run	corner_stats	{}	0
+run	track_guide	{}	0
+run	fuel_plan	{}	0
+run	tyres_brakes	{}	0
+run	setup_advice	{}	0
+run	race_state	{}	0
+run	coach_log	{}	0
+run	coach_memory	{}	0
+run	driver_profile	{}	0
+run	race_state	{}	1
+run	coach_log	{"count":2}	0
+run	coach_log	{"count":"1"}	0
+run	coach_log	{"count":0}	0
+run	coach_log	{"count":99}	0
+run	plan_next_session	{"corner":1,"aspect":"line"}	0
+for	Jack	0
+for	Fred	0
+session	1
+run	fuel_plan	{}	0
+run	race_state	{}	0
+run	coach_log	{}	0
+live	0
+## tool chat: not configured, unknown persona, cancelled
+new
+tools	Jack	1	How was lap 2 of 5?	600	en	-	1	1	Jack	0
+configure	openai	sk-made-up-openai	-	-	-
+tools	Max	1	How was lap 2 of 5?	600	en	-	1	1	Jack	0
+tools	Jack	1	How was lap 2 of 5?	600	en	-	1	1	Jack	1
+## tool chat: openai
+push	200	{"choices":[{"message":{"role":"assistant","content":"Let me look that up.","tool_calls":[{"id":"call_0","type":"function","function":{"name":"session_overview","arguments":"{}"}},{"id":"call_1","type":"function","function":{"name":"lap_list","arguments":""}},{"id":"call_2","type":"function","function":{"name":"lap_compare","arguments":"{\\"lap\\":2,\\"against\\":\\"best\\"}"}},{"id":"call_3","type":"function","function":{"name":"corner_stats","arguments":"{ \\"corner\\" : 2 }"}},{"id":"call_4","type":"function","function":{"name":"bogus_tool","arguments":"{}"}},{"id":"call_5","type":"function","function":{"name":"plan_next_session","arguments":"{\\"corner\\":2,\\"aspect\\":\\"minimum_speed\\",\\"why\\":\\"Most time lost there.\\"}"}},{"id":"call_6","type":"function","function":{"name":"plan_next_session","arguments":"{\\"corner\\":3,\\"aspect\\":\\"line\\"}"}},{"id":"call_7","type":"function","function":{"name":"lap_compare","arguments":"{\\"lap\\":77}"}}]},"finish_reason":"tool_calls"}],"usage":{"prompt_tokens":500,"completion_tokens":30}}
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Lap 2 of 5 was tidy. Next time we start at turn 2."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+tools	Jack	1	How was lap 2 of 5?	600	en	Driver profile: brakes early. é	1	1	Jack	0
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Aim for 1.23 bar on lap 2."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Lap 2 was fine."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+tools	Jack	1	And lap 2?	300	fr	-	1	1	Jack	0
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":""},"finish_reason":"length"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Thought it through: lap 2."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+tools	Jack	1	Think about lap 2.	600	en	-	1	0	Jack	0
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"With room: lap 2."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+tools	Jack	1	Lap 2 again?	600	en	-	0	0	Jack	0
+push	500	server down
+tools	Jack	1	Lap 2?	600	en	-	1	1	Jack	0
+push	200	{"error":{"message":"upstream","code":502}}
+tools	Jack	1	Lap 2?	600	en	-	1	1	Jack	0
+push	200	{}
+tools	Jack	1	Lap 2?	600	en	-	1	1	Jack	0
+push	200	{"choices":[{"message":{"role":"assistant","content":null,"tool_calls":[{"id":"call_0","type":"function","function":{"name":"lap_list","arguments":"{}"}}]},"finish_reason":"tool_calls"}],"usage":{"prompt_tokens":500,"completion_tokens":30}}
+push	200	null
+tools	Jack	1	Lap 2?	600	en	-	1	1	Jack	0
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Guard off: 9876 everywhere."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+tools	Jack	1	Any number?	600	en	-	0	1	Jack	0
+usage
+history
+## tool chat: openrouter, without tools
+new
+configure	openrouter	or-made-up	-	-	-
+push	200	{"choices":[{"message":{"role":"assistant","content":"I would look it up, but: lap 2.","tool_calls":[{"id":"call_0","type":"function","function":{"name":"lap_list","arguments":"{}"}}]},"finish_reason":"tool_calls"}],"usage":{"prompt_tokens":500,"completion_tokens":30}}
+tools	Fred	1	What about lap 2?	600	en	-	1	1	NONE	0
+push	200	{"choices":[{"message":{"role":"assistant","content":null,"tool_calls":[{"id":"call_0","type":"function","function":{"name":"race_state","arguments":"{}"}},{"id":"call_1","type":"function","function":{"name":"coach_memory","arguments":"{}"}}]},"finish_reason":"tool_calls"}],"usage":{"prompt_tokens":500,"completion_tokens":30}}
+push	200	{"choices":[{"message":{"role":"assistant","content":"P4 it is.","reasoning_details":[{"type":"reasoning.text","text":"é","n":1.5}]},"finish_reason":"stop"}]}
+tools	Fred	3	Where did the driver finish in session 3?	600	en	-	0	1	Fred	0
+history
+## tool chat: anthropic
+new
+configure	anthropic	sk-ant-made-up	-	-	-
+push	200	{"id":"msg_1","type":"message","role":"assistant","content":[{"type":"thinking","thinking":"Which corner? é","signature":"c2ln+/=="},{"type":"text","text":"Let me look."},{"type":"tool_use","id":"toolu_1","name":"track_guide","input":{"corner":2}},{"type":"tool_use","id":"toolu_2","name":"corner_stats","input":{"corner":"2"}},{"type":"tool_use","id":"toolu_3","name":"coach_memory","input":{}},{"type":"tool_use","id":"toolu_4","name":"lap_compare","input":{"lap":99}}],"stop_reason":"tool_use","usage":{"input_tokens":50,"output_tokens":7}}
+push	200	{"id":"msg_1","type":"message","role":"assistant","content":[{"type":"text","text":"Lap 2 was good. Try 777 km/h."}],"stop_reason":"end_turn","usage":{"input_tokens":50,"output_tokens":7}}
+push	200	{"id":"msg_1","type":"message","role":"assistant","content":[{"type":"text","text":"Lap 2 was good. Try 778 km/h.\\n1. One thing.\\nThen 779!"}],"stop_reason":"end_turn","usage":{"input_tokens":50,"output_tokens":7}}
+tools	Jack	1	How was lap 2?	600	en	-	1	1	Jack	0
+push	200	{"id":"msg_1","type":"message","role":"assistant","content":[{"type":"text","text":"Go 9991."}],"stop_reason":"end_turn","usage":{"input_tokens":50,"output_tokens":7}}
+push	200	{"id":"msg_1","type":"message","role":"assistant","content":[{"type":"text","text":"Go 9992."}],"stop_reason":"end_turn","usage":{"input_tokens":50,"output_tokens":7}}
+tools	Jack	1	And lap 2 now?	600	en	-	1	1	Jack	0
+push	200	{"id":"msg_1","type":"message","role":"assistant","content":[],"stop_reason":"max_tokens","usage":{"input_tokens":50,"output_tokens":7}}
+push	200	{"id":"msg_1","type":"message","role":"assistant","content":[{"type":"text","text":"  Lap 2, after thinking.  "}],"stop_reason":"end_turn","usage":{"input_tokens":50,"output_tokens":7}}
+tools	Jack	1	Think about lap 2.	600	en	-	1	1	Jack	0
+push	529	{"type":"error","error":{"type":"overloaded_error"}}
+tools	Jack	1	Lap 2?	600	en	-	1	1	Jack	0
+push	200	{"id":"msg_1","type":"message","role":"assistant","content":[{"type":"text","text":"No tools needed for lap 2."}],"stop_reason":"end_turn","usage":{"input_tokens":50,"output_tokens":7}}
+tools	Jack	1	Lap 2 without tools?	600	en	-	1	1	NONE	0
+usage
+history
+## tool chat: gemini
+new
+configure	gemini	goog-made-up	-	-	-
+push	200	{"candidates":[{"content":{"parts":[{"text":"Looking.","thought":true},{"functionCall":{"name":"fuel_plan","args":{}},"thoughtSignature":"sig-1"},{"functionCall":{"name":"tyres_brakes"}},{"functionCall":{"id":"fc-3","name":"setup_advice","args":{"note":"é","n":1.0}}},{"functionCall":{"name":"plan_next_session","args":{"corner":2,"aspect":"Line","why":"Wide exit"}}},{"functionCall":{"name":"session_overview","args":{}}},{"functionCall":{"name":"bogus_tool","args":{}}}]},"finishReason":"STOP"}],"usageMetadata":{"promptTokenCount":700,"candidatesTokenCount":20,"thoughtsTokenCount":11}}
+push	200	{"candidates":[{"finishReason":"STOP","content":{"role":"model","parts":[{"text":"thinking","thought":true},{"text":"Lap 2 "},{"text":"is planned."}]}}],"usageMetadata":{"promptTokenCount":40,"candidatesTokenCount":6,"thoughtsTokenCount":3}}
+tools	Jack	1	Plan after lap 2?	600	en	-	1	1	ALL	0
+push	200	{"candidates":[{"finishReason":"STOP","content":{"role":"model","parts":[{"text":"It is 4321 degrees on lap 2."}]}}],"usageMetadata":{"promptTokenCount":40,"candidatesTokenCount":6,"thoughtsTokenCount":3}}
+push	200	{"candidates":[{"finishReason":"STOP","content":{"role":"model","parts":[{"text":"Warm on lap 2."}]}}],"usageMetadata":{"promptTokenCount":40,"candidatesTokenCount":6,"thoughtsTokenCount":3}}
+tools	Carlo	1	Tyres on lap 2?	600	de	-	1	1	Carlo	0
+push	200	{"candidates":[{"finishReason":"MAX_TOKENS"}],"usageMetadata":{"promptTokenCount":40,"candidatesTokenCount":6,"thoughtsTokenCount":3}}
+push	200	{"candidates":[{"finishReason":"MAX_TOKENS"}],"usageMetadata":{"promptTokenCount":40,"candidatesTokenCount":6,"thoughtsTokenCount":3}}
+tools	Carlo	1	Lap 2?	600	en	-	1	1	Carlo	0
+push	200	{"candidates":[]}
+tools	Carlo	1	Lap 2?	600	en	-	1	1	Carlo	0
+push	403	{"error":{"status":"PERMISSION_DENIED"}}
+tools	Carlo	1	Lap 2?	600	en	-	1	1	Carlo	0
+push	200	{"candidates":[{"finishReason":"STOP","content":{"role":"model","parts":[{"text":"No tools for lap 2."}]}}],"usageMetadata":{"promptTokenCount":40,"candidatesTokenCount":6,"thoughtsTokenCount":3}}
+tools	Carlo	1	Lap 2 without tools?	600	en	-	1	1	NONE	0
+usage
+history
+## tool chat: ollama
+new
+configure	ollama	-	SELF	qwen2.5:3b	-
+push	200	{"model":"qwen2.5:3b","message":{"role":"assistant","content":"","tool_calls":[{"function":{"name":"race_state","arguments":{}}},{"function":{"name":"coach_log","arguments":{"count":2}}},{"function":{"name":"driver_profile","arguments":{}}},{"function":{"name":"lap_compare","arguments":{"lap":2,"against":"previous"}}}]},"done":true,"done_reason":"stop","prompt_eval_count":900,"eval_count":12}
+push	200	{"model":"qwen2.5:3b","message":{"role":"assistant","content":"Lap 2 beat lap 1."},"done":true,"done_reason":"stop","prompt_eval_count":900,"eval_count":12}
+tools	Fred	1	Lap 2 against lap 1?	600	en	-	1	1	ALL	0
+push	200	{"model":"qwen2.5:3b","message":{"role":"assistant","content":"","tool_calls":[{"function":{"name":"coach_log","arguments":{"count":1}}}]},"done":true,"done_reason":"stop","prompt_eval_count":900,"eval_count":12}
+push	200	{"model":"qwen2.5:3b","message":{"role":"assistant","content":"","tool_calls":[{"function":{"name":"coach_log","arguments":{"count":2}}}]},"done":true,"done_reason":"stop","prompt_eval_count":900,"eval_count":12}
+push	200	{"model":"qwen2.5:3b","message":{"role":"assistant","content":"","tool_calls":[{"function":{"name":"coach_log","arguments":{"count":3}}}]},"done":true,"done_reason":"stop","prompt_eval_count":900,"eval_count":12}
+push	200	{"model":"qwen2.5:3b","message":{"role":"assistant","content":"","tool_calls":[{"function":{"name":"coach_log","arguments":{"count":4}}}]},"done":true,"done_reason":"stop","prompt_eval_count":900,"eval_count":12}
+push	200	{"model":"qwen2.5:3b","message":{"role":"assistant","content":"","tool_calls":[{"function":{"name":"coach_log","arguments":{"count":5}}}]},"done":true,"done_reason":"stop","prompt_eval_count":900,"eval_count":12}
+push	200	{"model":"qwen2.5:3b","message":{"role":"assistant","content":"","tool_calls":[{"function":{"name":"coach_log","arguments":{"count":6}}}]},"done":true,"done_reason":"stop","prompt_eval_count":900,"eval_count":12}
+push	200	{"model":"qwen2.5:3b","message":{"role":"assistant","content":"","tool_calls":[{"function":{"name":"coach_log","arguments":{"count":7}}}]},"done":true,"done_reason":"stop","prompt_eval_count":900,"eval_count":12}
+tools	Jack	1	Keep looking at lap 2.	600	en	-	1	0	Jack	0
+push	200	{"error":"model requires more system memory"}
+tools	Jack	1	Lap 2?	600	en	-	1	1	Jack	0
+push	200	{"model":"qwen2.5:3b","message":{"role":"assistant","content":""},"done":true,"done_reason":"length","prompt_eval_count":900,"eval_count":12}
+push	200	{"model":"qwen2.5:3b","message":{"role":"assistant","content":"Lap 2 with room."},"done":true,"done_reason":"stop","prompt_eval_count":900,"eval_count":12}
+tools	Jack	1	Lap 2?	600	en	-	1	1	Jack	0
+push	429	busy
+tools	Jack	1	Lap 2?	600	en	-	1	1	Jack	0
+push	404	{"error":"model not found"}
+tools	Jack	1	Lap 2?	600	en	-	1	1	Jack	0
+usage
+history
+## tool chat: a live session
+live	1
+new
+configure	openai	sk-made-up-openai	-	-	-
+push	200	{"choices":[{"message":{"role":"assistant","content":null,"tool_calls":[{"id":"call_0","type":"function","function":{"name":"fuel_plan","arguments":"{}"}},{"id":"call_1","type":"function","function":{"name":"race_state","arguments":"{}"}},{"id":"call_2","type":"function","function":{"name":"coach_log","arguments":"{\\"count\\":3}"}},{"id":"call_3","type":"function","function":{"name":"plan_next_session","arguments":"{\\"corner\\":1,\\"aspect\\":\\"line\\"}"}}]},"finish_reason":"tool_calls"}],"usage":{"prompt_tokens":500,"completion_tokens":30}}
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Box at the end of lap 14."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+tools	Carlo	0	When do I stop?	600	en	-	1	1	Carlo	0
+push	200	{"choices":[{"message":{"role":"assistant","content":null,"tool_calls":[{"id":"call_0","type":"function","function":{"name":"race_state","arguments":"{}"}}]},"finish_reason":"tool_calls"}],"usage":{"prompt_tokens":500,"completion_tokens":30}}
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Cy is 1.3 s up the road."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+tools	Fred	0	Who is ahead?	600	en	-	1	1	Fred	0
+live	0
+## codex
+new
+configure	codex	-	-	-	-
+state
+codexpath	MISSING-codex.exe
+chat	Jack	Hello?	-	en
+tools	Jack	1	Lap 2?	600	en	-	1	1	Jack	0
+codexpath	FAKE
+codexplay	0	Brake later.\n			-
+chat	Jack	How do I brake?	Lap 3	en
+codexplay	0	-	  From stdout.  \n		-
+chat	Jack	And then?	-	en
+codexplay	3	-	out	one\r\n\r\ntwo\nthree\nfour\n	-
+chat	Jack	Fails?	-	en
+codexplay	0	   			-
+chat	Carlo	Empty answer?	-	en
+configure	codex	-	-	-	gpt-6-sol
+mcppath	MISSING-mcp.exe
+tools	Jack	1	How was lap 2 of 5?	600	en	-	1	1	Jack	0
+mcppath	FAKE
+codexplay	0	Your best was 30.0 on lap 2 of 5.			{"name":"lap_list","arguments":"{}","result":"{\\"best_lap_s\\":30.0,\\"laps\\":5}","ms":12,"failed":false}\nnot json\n{"name":"x"}\n{"name":"corner_stats","arguments":"{\\"corner\\":2}","result":"{\\"error\\":\\"no corner 2\\"}","ms":3,"failed":true}\n{"name":"plan_next_session","arguments":"{}","result":"{\\"planned\\":{\\"session_id\\":1,\\"corner\\":2,\\"aspect\\":\\"line\\"}}","ms":1,"failed":false}\n
+tools	Jack	1	How was lap 2 of 5?	600	en	Profile: 7 sessions	1	1	Jack	0
+codexplay	0	Lap 2 at 55.5 bar.			{"name":"lap_list","arguments":"{}","result":"{\\"best_lap_s\\":30.0,\\"laps\\":5}","ms":12,"failed":false}\nnot json\n{"name":"x"}\n{"name":"corner_stats","arguments":"{\\"corner\\":2}","result":"{\\"error\\":\\"no corner 2\\"}","ms":3,"failed":true}\n{"name":"plan_next_session","arguments":"{}","result":"{\\"planned\\":{\\"session_id\\":1,\\"corner\\":2,\\"aspect\\":\\"line\\"}}","ms":1,"failed":false}\n
+codexplay	0	Lap 2 at 30.0. Or 66.6!			-
+tools	Jack	1	And lap 2?	600	en	-	1	1	Jack	0
+codexplay	0	Go 9991.			-
+codexplay	1	-		second run broke	-
+tools	Jack	1	Lap 2 once more?	600	en	-	1	1	Jack	0
+codexplay	0	Go 9993, lap 2.			-
+codexplay	0	Lap 2 is fine.			-
+tools	Jack	1	Lap 2 backed the second time?	600	en	-	1	0	Jack	0
+codexplay	2	-		not logged in	-
+tools	Jack	1	Lap 2?	600	en	-	1	1	Jack	0
+codexplay	0	No tools, lap 2, 4242.			-
+tools	Jack	1	Lap 2 without tools?	600	en	-	0	1	NONE	0
+codexlimit	2
+codexplay	TIMEOUT	-			-
+tools	Jack	1	Lap 2 too slow?	600	en	-	1	1	NONE	0
+usage
+history
+## server prompts
+new
+configure	openai	sk-made-up-openai	-	-	-
+apibase	SELF
+push	500	down
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Without the server."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Jack	Hello?	-	xx
+push	200	{"success":true,"prompts":{"jack":"You are Jack from the server.\\nPERSONALITY: patient.","carlo":"","fred":"You are Fred from the server."}}
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"With the server."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Jack	Hello again?	-	xx
+push	200	{"id":"x","choices":[{"index":0,"message":{"role":"assistant","content":"Loaded once."},"finish_reason":"stop"}],"usage":{"prompt_tokens":120,"completion_tokens":9}}
+chat	Fred	And Fred?	-	
+default	Jack	NONE
+default	Jack	en
+default	Carlo	NONE
+default	Carlo	en
+default	Fred	NONE
+default	Fred	en
+new
+configure	anthropic	sk-ant-made-up	-	-	-
+apibase	SELF
+push	200	{"success":false,"prompts":{"jack":"never"}}
+push	200	{"id":"msg_1","type":"message","role":"assistant","content":[{"type":"text","text":"Lap 2."}],"stop_reason":"end_turn","usage":{"input_tokens":50,"output_tokens":7}}
+tools	Jack	1	Lap 2?	600	en	-	1	1	NONE	0

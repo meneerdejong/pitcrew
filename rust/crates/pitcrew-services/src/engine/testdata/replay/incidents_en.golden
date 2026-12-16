@@ -1,0 +1,151 @@
+@2 0.0625 spot
+spot Spotter: watching, 3 other cars in the game's field, 0 by position only, voices on
+@3 0.0625 start
+aware Engine: none for Automobilista 2 / Parity GT3
+aware Car limit: Automobilista 2 / class GT3 (class): 14 drivers, 73 sessions, High; slow 17.1 medium 18.9 fast 18.2 braking 17.7 m/s²; downforce no (+6% cornering at 200 km/h)
+aware Carlo tyre window from 339 measured laps of this car (front 61-84, rear 61-89): cold under 60, axle hot from 102, overheating over 125
+say Fred: Hello and welcome to Parity Ring, the GP layout! We're live in Automobilista 2. It's race day: 3 laps, 4 cars. Rossi starts from pole position, Novak alongside on the front row. Keep an eye on Player, P3 on the grid in the Parity GT3. From there Player needs a good start. 2 cars ahead is a lot of work over 3 laps.
+log Carlo: Carlo: sessie Race - Automobilista 2 / Parity Ring / Parity GT3 (GT3). Plan: nog niet ingevuld
+@8 0.1250 spot
+spot Spotter: watching, 3 other cars in the game's field, 0 by position only, voices on
+@10 0.1250 analyze
+say Jack: Clean getaway, brake a bit early into turn one, and stay out of trouble. The race is long.
+@291 4.5625 view
+say Jack: Green flag coming. Race pace is not qualifying pace. Smooth, consistent, and let the fast ones make mistakes.
+@363 5.6250 analyze
+say Jack: You've spun. Clutch in, check the traffic, rejoin when it's clear.
+aware Jack aw_spin (urgent): spin
+aware Fred player spin: player spin at 2333 m
+@491 7.6250 analyze
+log Jack: ronde 0 niet voor de kaart: niet heel in het spoor
+@921 14.3750 spot
+spot Spotter spot_car_right (not spoken, 0 ms after the moment): Clear -> Right: Dirk Kowalski 3.2 m right, 4.6 m behind
+@1113 17.3750 spot
+spot Spotter spot_still_there (not spoken, 3000 ms after the moment): Right for 3.0 s
+@1305 20.3750 spot
+spot Spotter spot_still_there (not spoken, 6000 ms after the moment): Right for 6.0 s
+@1435 22.3750 analyze
+say Carlo: No fuel data yet for this combination. Two clean laps and I will give you the plan.
+@1501 23.4375 spot
+spot Spotter spot_clear_right (not spoken, 500 ms after the moment): Right -> Clear
+@1997 31.1875 spot
+spot Spotter spot_car_right (not spoken, 0 ms after the moment): Clear -> Right: Ben Novak 3.3 m right, 4.6 m ahead
+@2189 34.1875 spot
+spot Spotter spot_still_there (not spoken, 3000 ms after the moment): Right for 3.0 s
+@2381 37.1875 spot
+spot Spotter spot_still_there (not spoken, 6000 ms after the moment): Right for 6.0 s
+@2511 39.1875 analyze
+say Fred: Nose to tail for P3: Player behind Novak, just half a tenth!
+@2573 40.1875 spot
+spot Spotter spot_still_there (not spoken, 9000 ms after the moment): Right for 9.0 s
+@2765 43.1875 spot
+spot Spotter spot_still_there (not spoken, 12000 ms after the moment): Right for 12.0 s
+@3279 51.1875 analyze
+say Fred: Kowalski into the lead! Rossi simply had no answer! Now Rossi has to follow, and hope Kowalski makes a mistake.
+@3772 58.8750 ask how are my tyres
+heard Tyres coach=~ everyone=false
+say Carlo: Tyres at 92 degrees front, 88 rear. On this car they do their best work from 61 to 89 degrees. Wear is at 51 percent.
+answer Tyres at 92 degrees front, 88 rear. On this car they do their best work from 61 to 89 degrees. Wear is at 51 percent.
+log TalkBack: Tyres -> talk_tyres+talk_tyres_working+talk_tyres_wear
+@4266 66.6250 spot
+spot Spotter spot_clear_right (not spoken, 500 ms after the moment): Right -> Clear
+@4301 67.1250 analyze
+strategy 00000000 00000000 0 None | Race plan: not set / Fuel use: not measured yet
+@4305 67.1875 analyze
+log Jack: officiele nummers: 0 van 7 bochten
+log Jack: kaart gebouwd uit ronde 1 (59.69s): 7 bochten (voorlopig)
+@4617 72.0625 analyze
+say Fred: End of lap one: Kowalski leads from Rossi and Player. And look at Kowalski: 3 places gained on the opening lap!
+@5023 78.4375 spot
+spot Spotter spot_car_right (not spoken, 0 ms after the moment): Clear -> Right: Ben Novak 3.2 m right, 4.6 m behind
+@5215 81.4375 spot
+spot Spotter spot_still_there (not spoken, 3000 ms after the moment): Right for 3.0 s
+@5267 82.2500 spot
+spot Spotter spot_clear_right (not spoken, 500 ms after the moment): Right -> Clear
+@5385 84.0625 analyze
+say Fred: And here comes the rain at Parity Ring! This changes everything! The question now, is who blinks first and pits for wets.
+@5625 87.8125 analyze
+log Jack: T2 lap 2: traffic, not in the way, counted
+@6093 95.1250 analyze
+say Carlo: Blue flag. Faster car behind, let it through cleanly.
+aware Carlo aw_flag_blue (urgent): blue
+@6209 96.9375 analyze
+log Jack: T3 lap 2: traffic, not in the way, counted
+@6581 102.7500 analyze
+log Jack: T4 lap 2: traffic, not in the way, counted
+@6709 104.7500 analyze
+log Jack: T5 lap 2: traffic, not in the way, counted
+@6929 108.1875 analyze
+log Jack: T6 lap 2: traffic, not in the way, counted
+@7161 111.8125 analyze
+say Fred: Huge moment at Turn 7! Player and Player collide! Player will be hoping the car is still in one piece.
+@7257 113.3125 analyze
+say Carlo: Some bodywork damage. Small aero loss, you'll feel it a bit in the fast corners.
+aware Carlo ch_damage_aero_light: aero 0.25 (+0.25)
+@7570 118.1875 ask is the car damaged
+heard Damage coach=~ everyone=false
+say Carlo: Some aero damage, about 25 percent. Suspension damage, around 10 percent.
+answer Some aero damage, about 25 percent. Suspension damage, around 10 percent.
+log TalkBack: Damage -> talk_damage_aero+talk_damage_suspension
+@7686 120.0000 analyze
+log Jack: T7 lap 2: traffic, not in the way, counted
+@7699 120.1875 ask what is the weather doing
+heard Weather coach=~ everyone=false
+say Carlo: Proper rain now. And it's getting heavier. Track 30 degrees, air 22.
+answer Proper rain now. And it's getting heavier. Track 30 degrees, air 22.
+log TalkBack: Weather -> talk_weather_rain+talk_weather_rising+talk_weather_temps
+@8096 126.3750 analyze
+measure 401f6000 3f800000 426d0000 426d0000 3c400000 3f800000 
+strategy 401f6000 40400000 3 Measured | Race plan: not set / Fuel use: 2.49 L/lap (measured this session) / Average lap: 0:59.2 / Now: 42.5 L in the tank, lap 3 of 3 / No stop needed, 40.0 L left at the flag
+say Jack: Novak is five tenths behind. Clean exits, hit your marks, and don't spend too much time in the mirrors.
+@8100 126.4375 analyze
+log Jack: officiele nummers: 0 van 7 bochten
+log Jack: kaart herbouwd uit ronde 2 (59.29s): 7 bochten (voorlopig)
+log Jack: T1 lap 1: traffic, not in the way, counted
+log Jack: T2 lap 1: traffic, not in the way, counted
+log Jack: T3 lap 1: traffic, not in the way, counted
+log Jack: T4 lap 1: traffic, not in the way, counted
+log Jack: T5 lap 1: traffic, not in the way, counted
+log Jack: T6 lap 1: traffic, not in the way, counted
+log Jack: T7 lap 1: traffic, not in the way, counted
+log Jack: T1 lap 2: traffic, not in the way, counted
+log Jack: T2 lap 2: traffic, not in the way, counted
+log Jack: T3 lap 2: traffic, not in the way, counted
+log Jack: T4 lap 2: traffic, not in the way, counted
+log Jack: T5 lap 2: traffic, not in the way, counted
+log Jack: T6 lap 2: traffic, not in the way, counted
+@8468 132.1875 analyze
+say Carlo: Race plan. We have 43 litres on board. That gets us to the flag with 40 litres to spare. No stop needed.
+@8596 134.1875 analyze
+say Jack: The first laps are done. Settle into your rhythm and hit your marks.
+@9236 144.1875 analyze
+say Fred: White flag! Kowalski leads by 2.4 seconds, one more lap to bring it home!
+@10132 158.1875 analyze
+say Fred: The order up top: Kowalski, then Rossi at 2.7 seconds, then Player. Kowalski has led 2 laps now.
+@11365 177.4375 ask Carlo, how are my brakes?
+heard Brakes coach=Carlo everyone=false
+say Carlo: Front brakes 720, rears 630. All in the window.
+answer Front brakes 720, rears 630. All in the window.
+log TalkBack: Brakes -> talk_brakes
+@11890 185.6250 analyze
+measure 40202800 3f800000 426d0000 426d0000 3c400000 3f800000 
+strategy 40202800 40400000 3 Measured | Race plan: not set / Fuel use: 2.50 L/lap (measured this session) / Average lap: 0:59.2 / Now: 40.0 L in the tank, lap 3 of 3 / No stop needed, 40.0 L left at the flag
+@11898 185.7500 analyze
+map 7 provisional=false 45139000
+  turn 1 44138000 44170000 44268000 false Slow ~
+  turn 2 447a0000 447c8000 4493c000 false Medium ~
+  turn 3 44b14000 44b30000 44b54000 true Slow ~
+  turn 4 44b5c000 44b84000 44bb4000 false Slow ~
+  turn 5 44bbc000 44bd4000 44c00000 true Slow ~
+  turn 6 44ddc000 44df4000 44e70000 false Slow ~
+  turn 7 45088000 45092000 40800000 false Medium ~
+@12134 189.4375 analyze
+say Fred: Kowalski wins it! What a race! Rossi crosses the line 3.5 seconds behind! From P4 on the grid! That's a proper drive from Kowalski.
+@12426 194.0000 analyze
+say Jack: Head up. Stay with Novak and be ready. The race isn't over.
+@12870 200.9375 analyze
+log Jack: T7 lap 3: traffic, not in the way, counted
+@12902 201.4375 analyze
+say Fred: On the podium with the winner: Rossi in second and Player in third. A good haul of points for Rossi and Player.
+@13174 205.6875 analyze
+say Jack: One to review: lap 1. Watch it back and ask yourself what you could do differently next time.

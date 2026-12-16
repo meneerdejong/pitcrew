@@ -1,0 +1,77 @@
+@2 0.0625 spot
+spot Spotter: watching, 3 other cars in the game's field, 0 by position only, voices on
+@3 0.0625 start
+aware Engine: none for Automobilista 2 / Parity GT3
+aware Car limit: Automobilista 2 / class GT3 (class): 14 drivers, 73 sessions, High; slow 17.1 medium 18.9 fast 18.2 braking 17.7 m/s²; downforce no (+6% cornering at 200 km/h)
+aware Carlo tyre window from 339 measured laps of this car (front 61-84, rear 61-89): cold under 60, axle hot from 102, overheating over 125
+say Fred: Hello and welcome to Parity Ring, the GP layout! We're live in Automobilista 2. It's qualifying: 4 cars, and pole position up for grabs. Player is driving the Parity GT3 today. One clean lap is all it takes. Finding the space for it is the trick.
+log Carlo: Carlo: sessie Qualify - Automobilista 2 / Parity Ring / Parity GT3 (GT3). Plan: nog niet ingevuld
+@8 0.1250 spot
+spot Spotter: watching, 3 other cars in the game's field, 0 by position only, voices on
+@43 0.6250 analyze
+aware Fred player spin: player spin at 2213 m
+@292 4.5625 view
+say Jack: This is it. Qualifying. I want you to visualize the perfect lap before you go for it.
+@375 5.8125 analyze
+strategy 00000000 00000000 0 None | Race plan: not set / Fuel use: not measured yet
+@383 5.9375 analyze
+log Jack: ronde 0 niet voor de kaart: niet heel in het spoor
+@484 7.5625 view
+say Carlo: Carlo on the radio. I will be watching your telemetry. Drive a few laps and I will analyze the setup.
+@4148 64.7500 analyze
+measure 401f6000 3f800000 426bc000 426bc000 3c500000 3f800000 
+strategy 401f6000 00000000 0 Measured | Race plan: not set / Fuel use: 2.49 L/lap (measured this session) / Average lap: 0:58.9
+@4156 64.8750 analyze
+log Jack: officiele nummers: 0 van 7 bochten
+log Jack: kaart gebouwd uit ronde 1 (58.94s): 7 bochten (voorlopig)
+@4456 69.5625 analyze
+say Jack: Push lap. Everything on the line. Trust your muscle memory.
+@5448 85.0625 analyze
+say Fred: Sensational from Jansen! A 58.6, and that's provisional pole! Three tenths quicker than the old benchmark from Player. Impressive.
+@7907 123.5000 lap 426b0000 426b0000 3 1
+say Jack: There it is! All those consistent laps building up to this moment. Beautiful.
+@7909 123.5000 analyze
+measure 40202800 3f800000 426bc000 426b0000 3c480000 3f800000 
+strategy 40202800 00000000 0 Measured | Race plan: not set / Fuel use: 2.50 L/lap (measured this session) / Average lap: 0:58.9
+say Jack: One more clean lap. Then I know where you're losing time.
+@7913 123.5625 analyze
+log Jack: officiele nummers: 0 van 7 bochten
+log Jack: kaart herbouwd uit ronde 2 (58.76s): 7 bochten (voorlopig)
+@8677 135.5000 analyze
+say Fred: A 58.8 for Player, their best so far! That's P3 on the timesheets.
+@11529 180.0625 analyze
+say Fred: Jansen leads the way with a 58.6; Player is a tenth behind.
+@11674 182.3125 analyze
+measure 401f6000 3f800000 426b4000 426b0000 3c455555 3f800000 
+strategy 401f6000 00000000 0 Measured | Race plan: not set / Fuel use: 2.49 L/lap (measured this session) / Average lap: 0:58.8 / Tyre wear: 1.17% per lap (worst tyre)
+@11678 182.3750 analyze
+map 7 provisional=false 45139000
+  turn 1 45088000 00000000 40800000 false Medium ~
+  turn 2 44138000 44168000 44268000 false Slow ~
+  turn 3 447a0000 447c8000 4493c000 false Medium ~
+  turn 4 44b14000 44b30000 44b54000 true Slow ~
+  turn 5 44b5c000 44b8c000 44bb4000 false Slow ~
+  turn 6 44bbc000 44bd4000 44c00000 true Slow ~
+  turn 7 44ddc000 44df8000 44e70000 false Slow ~
+@11698 182.6875 analyze
+say Jack: Track mapped: 7 corners.
+@12190 190.3750 analyze
+setupadvice laps=4 enough=true wet=false car=AMS2-klasse GT3 changes=2 checks=2 notadjustable=1
+  change Camber Front Up CamberTooLittle 00000000 1 ~ false []
+  change Camber Rear Up CamberTooLittle 00000000 1 ~ false []
+  check Brakes 4425a000 44048000 00000000
+  check Balance 00000000 00000000 00000000
+  notadjustable OnLimiter
+pitadvice 4
+  ce_change: The front tyres are not using their inside edge. Add a bit of negative camber on the front.
+  ce_change: The rear tyres are not using their inside edge. Add a bit of negative camber on the rear.
+  ce_ok: ✓ Brakes are in the window: peaking around 660 degrees at the front, 530 at the rear.
+  ce_ok: ✓ No balance problem in the data, so springs and anti-roll bars stay as they are.
+aware Carlo setup test: Camber Rear Up, now not seen, 12 passes before
+say Carlo: Right, I have been through the data from that stint. I want two changes. The front tyres are not using their inside edge. Add a bit of negative camber on the front.
+log Carlo: Carlo: stint 4 ronden, 182 s, top 6/6 (99%), vol gas 54% -> 2 wijzigingen, niet verstelbaar: OnLimiter
+log Carlo: Carlo: setup 2 wijzigingen, 2 nieuw te zeggen, al gezegd 2
+@12574 196.3750 analyze
+say Carlo: The rear tyres are not using their inside edge. Add a bit of negative camber on the rear.
+@12958 202.3750 analyze
+say Carlo: Brake temperatures are fine, peaks of 660 front and 530 rear. The balance is good: no oversteer or understeer to chase with springs, bars or wings.

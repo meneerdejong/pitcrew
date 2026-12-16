@@ -4499,7 +4499,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="P" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="JackFreqP" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Jack_Practice" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
+                                <Slider Grid.Column="1" x:Name="JackFreqP" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Jack_Practice" ValueChanged="SessionFreqSlider_Changed"/>
                                 <TextBlock Grid.Column="2" x:Name="JackFreqPLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Grid Margin="20,0,0,2">
@@ -4507,7 +4507,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="Q" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="JackFreqQ" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Jack_Qualify" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
+                                <Slider Grid.Column="1" x:Name="JackFreqQ" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Jack_Qualify" ValueChanged="SessionFreqSlider_Changed"/>
                                 <TextBlock Grid.Column="2" x:Name="JackFreqQLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Grid Margin="20,0,0,2">
@@ -4515,7 +4515,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="R" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="JackFreqR" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Jack_Race" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
+                                <Slider Grid.Column="1" x:Name="JackFreqR" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Jack_Race" ValueChanged="SessionFreqSlider_Changed"/>
                                 <TextBlock Grid.Column="2" x:Name="JackFreqRLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Grid Margin="20,0,0,2">
@@ -4523,7 +4523,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="TT" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="JackFreqTT" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Jack_TimeAttack" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
+                                <Slider Grid.Column="1" x:Name="JackFreqTT" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Jack_TimeAttack" ValueChanged="SessionFreqSlider_Changed"/>
                                 <TextBlock Grid.Column="2" x:Name="JackFreqTTLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Rectangle Height="1" Fill="#18FFFFFF" Margin="20,7,0,7"/>
@@ -4585,7 +4585,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="P" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="CarloFreqP" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Carlo_Practice" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
+                                <Slider Grid.Column="1" x:Name="CarloFreqP" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Carlo_Practice" ValueChanged="SessionFreqSlider_Changed"/>
                                 <TextBlock Grid.Column="2" x:Name="CarloFreqPLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Grid Margin="20,0,0,2">
@@ -4593,7 +4593,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="Q" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="CarloFreqQ" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Carlo_Qualify" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
+                                <Slider Grid.Column="1" x:Name="CarloFreqQ" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Carlo_Qualify" ValueChanged="SessionFreqSlider_Changed"/>
                                 <TextBlock Grid.Column="2" x:Name="CarloFreqQLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Grid Margin="20,0,0,2">
@@ -4601,7 +4601,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="R" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="CarloFreqR" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Carlo_Race" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
+                                <Slider Grid.Column="1" x:Name="CarloFreqR" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Carlo_Race" ValueChanged="SessionFreqSlider_Changed"/>
                                 <TextBlock Grid.Column="2" x:Name="CarloFreqRLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Grid Margin="20,0,0,0">
@@ -4609,7 +4609,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="TT" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="CarloFreqTT" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Carlo_TimeAttack" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
+                                <Slider Grid.Column="1" x:Name="CarloFreqTT" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Carlo_TimeAttack" ValueChanged="SessionFreqSlider_Changed"/>
                                 <TextBlock Grid.Column="2" x:Name="CarloFreqTTLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Rectangle Height="1" Fill="#18FFFFFF" Margin="20,7,0,7"/>
@@ -4641,7 +4641,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="P" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="FredFreqP" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Fred_Practice" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
+                                <Slider Grid.Column="1" x:Name="FredFreqP" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Fred_Practice" ValueChanged="SessionFreqSlider_Changed"/>
                                 <TextBlock Grid.Column="2" x:Name="FredFreqPLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Grid Margin="20,0,0,2">
@@ -4649,7 +4649,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="Q" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="FredFreqQ" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Fred_Qualify" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
+                                <Slider Grid.Column="1" x:Name="FredFreqQ" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Fred_Qualify" ValueChanged="SessionFreqSlider_Changed"/>
                                 <TextBlock Grid.Column="2" x:Name="FredFreqQLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Grid Margin="20,0,0,2">
@@ -4657,7 +4657,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="R" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="FredFreqR" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Fred_Race" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
+                                <Slider Grid.Column="1" x:Name="FredFreqR" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Fred_Race" ValueChanged="SessionFreqSlider_Changed"/>
                                 <TextBlock Grid.Column="2" x:Name="FredFreqRLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <Grid Margin="20,0,0,0">
@@ -4665,7 +4665,7 @@
                                     <ColumnDefinition Width="22"/><ColumnDefinition Width="*"/><ColumnDefinition Width="30"/>
                                 </Grid.ColumnDefinitions>
                                 <TextBlock Text="TT" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center"/>
-                                <Slider Grid.Column="1" x:Name="FredFreqTT" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Fred_TimeAttack" ValueChanged="SessionFreqSlider_Changed" ToolTip="{loc:Loc ui.coach.how_often_hint}"/>
+                                <Slider Grid.Column="1" x:Name="FredFreqTT" Minimum="0" Maximum="100" Value="100" TickFrequency="10" IsSnapToTickEnabled="True" Tag="Fred_TimeAttack" ValueChanged="SessionFreqSlider_Changed"/>
                                 <TextBlock Grid.Column="2" x:Name="FredFreqTTLabel" Text="100%" Foreground="#80FFFFFF" FontSize="9" VerticalAlignment="Center" Margin="4,0,0,0"/>
                             </Grid>
                             <!-- Commentary mode has no switch of its own since 30 October 2026 (CoachingEngine.BroadcastMode) -->

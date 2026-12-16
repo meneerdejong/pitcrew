@@ -1,0 +1,62 @@
+/* Keep the WebGL renderer in charge of the exact 3D/UV split, sidebar
+   width and status bar height. Only the tool stack is rearranged here. */
+:root {
+  --panel: #151a25;
+  --panel2: #20293a;
+  --line: #333d50;
+  --text: #f0f3f8;
+  --dim: #acb7ca;
+  color-scheme: dark;
+}
+html, body {font: 12px/1.35 system-ui, "Segoe UI", sans-serif; accent-color: var(--accent)}
+#sideHead {padding: 7px 10px 0}
+#sidebar h1 {margin-bottom: 4px; font-size: 15px}
+#sideHead #build, #paintboothLanguage, #openGallery {display: none}
+#toggleSide, body:not(.side-collapsed) #toggleSide {top: 4px; height: 23px}
+#sideHead #tabs {margin: 0 -7px; padding: 0; gap: 1px}
+#tabs button {font-size: 11px; padding: 6px 3px; flex-basis: auto; white-space: normal; overflow-wrap: anywhere}
+#sideBody {padding: 8px; scrollbar-width: thin; scrollbar-color: #53617a var(--panel)}
+#sideFoot {padding: 0; border-top: 0; max-height: none; overflow: visible}
+#sideFoot details[open] {max-height: none; overflow: visible}
+#sideBody .row {gap: 5px; margin-bottom: 5px}
+#sideBody .row > * {min-width: 0}
+#sideBody :is(button, label, .hint, summary) {overflow-wrap: anywhere}
+#sideBody :is(input[type=text],input[type=password],input[type=number],select,textarea) {max-width: 100%}
+#sideBody :is(input[type=text],input[type=password],input[type=number],select) {padding: 4px}
+#sideBody .hint {font-size: 11px; margin-bottom: 6px}
+#sideBody .hint:empty, #sideBody .row:has(> #openGallery) {display: none}
+#sidebar details {margin: 6px 0}
+#sidebar details > summary {padding: 6px; letter-spacing: .06em}
+#sidebar details > :not(summary) {margin-inline: 7px}
+#sideBody #colorBox {gap: 6px; margin-bottom: 6px; align-items: center}
+#hueWheel {width: clamp(70px, calc(var(--sidebar) * .31), 128px); height: auto}
+#chips, #wheelSide .row {margin-bottom: 3px}
+#chips button {padding: 2px 4px; font-size: 11px; gap: 3px}
+#chips button i {flex-shrink: 0}
+#pipette {flex: none; padding: 2px 4px; margin-left: 0}
+#swatchBig {width: 20px; height: 20px}
+#sideBody #hexIn {padding: 3px}
+#paintShortcuts {
+  display: flex;
+  gap: 4px;
+  padding: 6px 8px;
+  border-top: 1px solid var(--line);
+  background: var(--panel);
+}
+#paintShortcuts button {padding: 3px 6px; min-width: 26px; overflow-wrap: anywhere}
+#paintShortcuts button:first-child, #paintShortcuts button:last-child:not(#redo) {flex: auto}
+#paintShortcuts button:last-child:not(#redo) {background: var(--accent); color: white}
+#layersBox .boxhead, #layersBox .mini {flex-wrap: wrap}
+#sideFoot #layerList {max-height: min(160px,35vh)}
+#layersBox .layer input[type=range] {width: 42px}
+#loading {padding: 12px; overflow-wrap: anywhere}
+#sidebar button:disabled {background: var(--line); color: var(--dim); cursor: default}
+.demo #carSection, .preview #carNote, .preview .row:has(> #loadBase) {display: none}
+#VRButton {bottom: auto !important; top: 40px; left: auto !important; right: 8px; padding: 5px !important}
+#VRButton[style*="cursor: auto"], body > a[href="https://immersiveweb.dev/"] {display: none !important}
+#statusbar {padding: 5px 8px}
+@media (max-height: 340px) {
+  #sidebar h1 {display: none}
+  #sideHead {padding: 2px 45px 0 10px}
+  #paintShortcuts {padding-block: 3px}
+}

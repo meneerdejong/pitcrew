@@ -1,0 +1,6 @@
+*.frames binary
+*.gz binary
+*.golden -text
+*.json -text
+*.jsonl -text
+*.txt -text

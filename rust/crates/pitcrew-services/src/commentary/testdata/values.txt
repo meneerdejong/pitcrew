@@ -1,0 +1,5480 @@
+sec	00000000	half a tenth
+sec	3d4ccccd	half a tenth
+sec	3d978d50	half a tenth
+sec	3d99999a	a tenth
+sec	3dcccccd	a tenth
+sec	3e19999a	two tenths
+sec	3e800000	two tenths
+sec	3eb33333	four tenths
+sec	3ee66666	four tenths
+sec	3f72f1aa	nine tenths
+sec	3f733333	1.0 seconds
+sec	3f800000	1.0 seconds
+sec	3f866666	1.1 seconds
+sec	3fc66666	1.6 seconds
+sec	401ccccd	2.5 seconds
+sec	411f3333	10.0 seconds
+sec	411f5c29	10.0 seconds
+sec	be99999a	three tenths
+sec	c0100000	2.3 seconds
+sec	3e4d0bed	two tenths
+sec	3e5787af	two tenths
+sec	4014c142	2.3 seconds
+sec	3fc44709	1.5 seconds
+sec	40191e42	2.4 seconds
+sec	401ed7db	2.5 seconds
+sec	3efee9a7	five tenths
+sec	400d564b	2.2 seconds
+sec	3f47d89e	eight tenths
+sec	3fc24e4d	1.5 seconds
+sec	3f30d9a8	seven tenths
+sec	3f94a974	1.2 seconds
+sec	3f25df84	six tenths
+sec	3d7fb962	half a tenth
+sec	3ecf1abb	four tenths
+sec	400e3d5d	2.2 seconds
+sec	3f15d477	six tenths
+sec	402a4fc5	2.7 seconds
+sec	402554d1	2.6 seconds
+sec	3f89cddf	1.1 seconds
+sec	3e9f4963	three tenths
+sec	3fcb5c22	1.6 seconds
+sec	3f89c30e	1.1 seconds
+sec	4007d74f	2.1 seconds
+sec	3fdee6ff	1.7 seconds
+sec	3fee4a62	1.9 seconds
+sec	400ca3ad	2.2 seconds
+sec	400f97ef	2.2 seconds
+sec	3f982910	1.2 seconds
+sec	3f3c5b89	seven tenths
+sec	4003c73c	2.1 seconds
+sec	3f21b311	six tenths
+sec	3fc6bc04	1.6 seconds
+sec	3fba63e0	1.5 seconds
+sec	3f422793	eight tenths
+sec	4013fd52	2.3 seconds
+sec	3bfd8522	half a tenth
+sec	3fb9d27f	1.5 seconds
+sec	3fac040e	1.3 seconds
+sec	3fbacd01	1.5 seconds
+sec	40089f74	2.1 seconds
+sec	3fad4775	1.4 seconds
+sec	3f4f52cb	eight tenths
+sec	3f596008	eight tenths
+sec	3ff3eec5	1.9 seconds
+sec	3f6263d7	nine tenths
+sec	3f8de6a1	1.1 seconds
+sec	4023b6f6	2.6 seconds
+sec	3f06e941	five tenths
+sec	40239f5d	2.6 seconds
+sec	3ff76ea2	1.9 seconds
+sec	3fec7ae3	1.8 seconds
+sec	3fa98b44	1.3 seconds
+sec	3fbebb49	1.5 seconds
+sec	3db8f4c4	a tenth
+sec	3fce455c	1.6 seconds
+sec	400896f4	2.1 seconds
+sec	3e4e9f25	two tenths
+sec	4032b005	2.8 seconds
+sec	3f07e442	five tenths
+sec	3e91a176	three tenths
+sec	3fa08a8c	1.3 seconds
+sec	3f828385	1.0 seconds
+sec	3d37d157	half a tenth
+sec	401d5feb	2.5 seconds
+sec	3d726970	half a tenth
+sec	4026f6b8	2.6 seconds
+sec	400c45f1	2.2 seconds
+sec	40137501	2.3 seconds
+sec	3f8bcc0a	1.1 seconds
+sec	400dbe9a	2.2 seconds
+sec	40088bde	2.1 seconds
+sec	3fa89b7c	1.3 seconds
+sec	3f8fdca1	1.1 seconds
+sec	3ff88ef8	1.9 seconds
+sec	3ffa8ae4	2.0 seconds
+sec	3f476579	eight tenths
+sec	3e68984f	two tenths
+sec	3e5dfecc	two tenths
+sec	3f5b6a28	nine tenths
+sec	3f40c781	eight tenths
+sec	4028ecb7	2.6 seconds
+sec	3fdbbb3d	1.7 seconds
+sec	3fd0ea57	1.6 seconds
+sec	3fe6bf23	1.8 seconds
+sec	3e589ca0	two tenths
+sec	4013a722	2.3 seconds
+sec	3d800ba8	half a tenth
+sec	3faed493	1.4 seconds
+sec	40096737	2.1 seconds
+sec	3e3665e5	two tenths
+sec	403394d0	2.8 seconds
+sec	3fd47276	1.7 seconds
+sec	3f5023d9	eight tenths
+sec	3f9664a4	1.2 seconds
+sec	3f6168b6	nine tenths
+sec	3eab0fbe	three tenths
+sec	3f43d5b6	eight tenths
+sec	3fb1f02e	1.4 seconds
+sec	3fec5b79	1.8 seconds
+sec	3fa3447b	1.3 seconds
+sec	3ff55abf	1.9 seconds
+sec	3e820fa9	three tenths
+sec	401bd44b	2.4 seconds
+sec	3eaf0615	three tenths
+sec	40332b73	2.8 seconds
+sec	3f07becf	five tenths
+sec	3e4d7515	two tenths
+sec	40231629	2.5 seconds
+sec	3f910468	1.1 seconds
+sec	3f55253f	eight tenths
+sec	3ff41ade	1.9 seconds
+sec	403f0a06	3.0 seconds
+sec	3ff7aaf5	1.9 seconds
+sec	4031c730	2.8 seconds
+sec	3f251de0	six tenths
+sec	402267a8	2.5 seconds
+sec	4018cc97	2.4 seconds
+sec	3f9eff68	1.2 seconds
+sec	400fd621	2.2 seconds
+sec	3f408a0d	eight tenths
+sec	4022f65b	2.5 seconds
+sec	3f536e9e	eight tenths
+sec	3e20dc9e	two tenths
+sec	3f69fe9a	nine tenths
+sec	401a29ca	2.4 seconds
+sec	3ef2951b	five tenths
+sec	3f01131f	five tenths
+sec	403cbbff	2.9 seconds
+sec	3f87da9d	1.1 seconds
+sec	3fcfc6f4	1.6 seconds
+sec	3c63f0c9	half a tenth
+sec	3feb22dc	1.8 seconds
+sec	3faf6460	1.4 seconds
+sec	4025384c	2.6 seconds
+sec	3feb0902	1.8 seconds
+sec	4018aac2	2.4 seconds
+sec	40120953	2.3 seconds
+sec	3fa528d2	1.3 seconds
+sec	4000341f	2.0 seconds
+sec	402b9a16	2.7 seconds
+sec	4006cfd1	2.1 seconds
+sec	3f03a8d2	five tenths
+sec	3e6e8158	two tenths
+sec	3fa83bce	1.3 seconds
+sec	3fa2b1de	1.3 seconds
+sec	40348acb	2.8 seconds
+sec	402e63c0	2.7 seconds
+sec	3f84838c	1.0 seconds
+sec	3f07ab68	five tenths
+sec	3fabe50b	1.3 seconds
+sec	3f725583	nine tenths
+sec	402175b9	2.5 seconds
+sec	400921f6	2.1 seconds
+sec	3f8c1673	1.1 seconds
+sec	3fdd57c5	1.7 seconds
+sec	3f8ba370	1.1 seconds
+sec	3dc68569	a tenth
+sec	3fc2a94a	1.5 seconds
+sec	3f6edbe4	nine tenths
+sec	4014d8cf	2.3 seconds
+sec	3cd5760f	half a tenth
+sec	3e80da96	three tenths
+sec	3fbe51b5	1.5 seconds
+sec	40209eba	2.5 seconds
+sec	3f51957c	eight tenths
+sec	3d8f8029	half a tenth
+sec	3fceafab	1.6 seconds
+sec	40169d2e	2.4 seconds
+sec	3f710abe	nine tenths
+sec	3fa1396d	1.3 seconds
+sec	3e82f2a7	three tenths
+sec	3f8c705c	1.1 seconds
+sec	400f4b95	2.2 seconds
+sec	40243c0b	2.6 seconds
+sec	3fd2a565	1.6 seconds
+sec	40020c27	2.0 seconds
+sec	3f17ce48	six tenths
+sec	3febdfc5	1.8 seconds
+sec	402926b7	2.6 seconds
+sec	40259eff	2.6 seconds
+sec	3f3fbb8d	seven tenths
+sec	401e0302	2.5 seconds
+sec	401ad125	2.4 seconds
+sec	402dfac9	2.7 seconds
+sec	3f2d3866	seven tenths
+sec	3efb71bb	five tenths
+sec	402c6f78	2.7 seconds
+sec	3e8d37b5	three tenths
+sec	3f5a31a7	nine tenths
+sec	3f3ecb24	seven tenths
+sec	40127696	2.3 seconds
+sec	3f42d2b9	eight tenths
+sec	3eb6eb7f	four tenths
+sec	402b5b4f	2.7 seconds
+sec	4029ef2a	2.7 seconds
+sec	3fed68fd	1.9 seconds
+sec	4001c15a	2.0 seconds
+sec	3f39256e	seven tenths
+sec	3efdc442	five tenths
+sec	3f99b9dc	1.2 seconds
+sec	3f9a65ea	1.2 seconds
+sec	3ebe348e	four tenths
+sec	3dbfe2ca	a tenth
+sec	40114e24	2.3 seconds
+sec	3f8b2861	1.1 seconds
+sec	40365d33	2.8 seconds
+sec	3e915120	three tenths
+sec	4024e5eb	2.6 seconds
+sec	401cb887	2.4 seconds
+sec	402c9fbc	2.7 seconds
+sec	3efef12e	five tenths
+sec	3fa08891	1.3 seconds
+sec	3ff05bdb	1.9 seconds
+sec	3fac2ff4	1.3 seconds
+sec	3fc9d3d8	1.6 seconds
+sec	3f0e9faa	six tenths
+sec	3f5528b9	eight tenths
+sec	3fe25c24	1.8 seconds
+sec	3feaa141	1.8 seconds
+sec	3ea7b93c	three tenths
+sec	3ec0644c	four tenths
+sec	3fab61be	1.3 seconds
+sec	3fc02189	1.5 seconds
+sec	3e48fe6b	two tenths
+sec	3ffc4c40	2.0 seconds
+sec	401fa9a7	2.5 seconds
+sec	3f3d6af9	seven tenths
+sec	4023f046	2.6 seconds
+sec	403a4ce1	2.9 seconds
+sec	40329e34	2.8 seconds
+sec	3b95994c	half a tenth
+sec	4037aa36	2.9 seconds
+sec	3fac6eb5	1.3 seconds
+sec	3fb89393	1.4 seconds
+sec	3fb0d814	1.4 seconds
+sec	3ec1428c	four tenths
+sec	401803eb	2.4 seconds
+sec	3e183011	a tenth
+sec	3fd0cd30	1.6 seconds
+sec	3f53c39b	eight tenths
+sec	3e544136	two tenths
+sec	3df13189	a tenth
+sec	3f53b9be	eight tenths
+sec	3f93d95c	1.2 seconds
+sec	3e7d4a32	two tenths
+sec	3f84649b	1.0 seconds
+sec	3ff10d82	1.9 seconds
+sec	4000c576	2.0 seconds
+sec	3f8ce2c6	1.1 seconds
+sec	40064740	2.1 seconds
+sec	3f82d4a0	1.0 seconds
+sec	3e849a41	three tenths
+sec	3ff1f176	1.9 seconds
+sec	3e2c160d	two tenths
+sec	3f534191	eight tenths
+sec	40378216	2.9 seconds
+sec	3fef6b9b	1.9 seconds
+sec	40396f30	2.9 seconds
+sec	3e99401b	three tenths
+sec	3fcbd514	1.6 seconds
+sec	40070274	2.1 seconds
+sec	3f38e777	seven tenths
+sec	402a990b	2.7 seconds
+sec	402a1a53	2.7 seconds
+sec	402c54ef	2.7 seconds
+sec	3f20cfbd	six tenths
+sec	403a0cee	2.9 seconds
+sec	3edf211d	four tenths
+sec	403dabf0	3.0 seconds
+sec	3f998335	1.2 seconds
+sec	3f9747fe	1.2 seconds
+sec	3f2f1cb4	seven tenths
+sec	3e0c779d	a tenth
+sec	3f80bf74	1.0 seconds
+sec	3df66284	a tenth
+sec	3e8417ea	three tenths
+sec	3f0309be	five tenths
+sec	3eb120b5	three tenths
+sec	403cbb44	2.9 seconds
+sec	3f6fcf4a	nine tenths
+sec	3f1c8b97	six tenths
+sec	3fdd2a91	1.7 seconds
+sec	3fbafdc6	1.5 seconds
+sec	3f501683	eight tenths
+sec	3fe267c8	1.8 seconds
+sec	402fb784	2.7 seconds
+sec	3f7ac5ee	1.0 seconds
+sec	3f96ebf3	1.2 seconds
+sec	3f1de595	six tenths
+sec	3fc1d3e7	1.5 seconds
+sec	3fc0e508	1.5 seconds
+sec	401e94bc	2.5 seconds
+sec	40365afe	2.8 seconds
+sec	3d1f037d	half a tenth
+sec	3fdbdce5	1.7 seconds
+sec	401f0a36	2.5 seconds
+sec	3ee7840a	five tenths
+sec	3f95a839	1.2 seconds
+sec	3fbb2f7d	1.5 seconds
+sec	4027a0b4	2.6 seconds
+sec	3f904abf	1.1 seconds
+sec	3fb9453a	1.4 seconds
+sec	40031986	2.0 seconds
+sec	4039afc8	2.9 seconds
+sec	3f6a8d03	nine tenths
+sec	3ead1918	three tenths
+sec	3df979cc	a tenth
+sec	3f626405	nine tenths
+sec	3d43932a	half a tenth
+sec	3f11359d	six tenths
+sec	4016bfa7	2.4 seconds
+sec	3fc3236d	1.5 seconds
+sec	403cb3ec	2.9 seconds
+sec	40173431	2.4 seconds
+sec	3f7b1e91	1.0 seconds
+sec	3ec36962	four tenths
+sec	4010bafb	2.3 seconds
+sec	3fed26d4	1.9 seconds
+sec	3f6399bd	nine tenths
+sec	403c9d6b	2.9 seconds
+sec	40298274	2.6 seconds
+sec	3fdd2de9	1.7 seconds
+sec	40346abe	2.8 seconds
+sec	3fb983f9	1.4 seconds
+sec	402c4f16	2.7 seconds
+sec	3fda1e87	1.7 seconds
+sec	3f55b0be	eight tenths
+sec	3dc96d7b	a tenth
+sec	40127147	2.3 seconds
+sec	3f22a37a	six tenths
+sec	4033927c	2.8 seconds
+sec	4015ee53	2.3 seconds
+sec	3ff118b0	1.9 seconds
+sec	3ea8d47d	three tenths
+sec	4033ce73	2.8 seconds
+sec	400a8049	2.2 seconds
+sec	402b7bc2	2.7 seconds
+sec	3fc79e35	1.6 seconds
+sec	40396260	2.9 seconds
+sec	3fb72182	1.4 seconds
+sec	4027ebb6	2.6 seconds
+sec	3dc30f44	a tenth
+sec	3f90cf5a	1.1 seconds
+sec	3d4aff89	half a tenth
+sec	400a2a4d	2.2 seconds
+sec	403ee0cd	3.0 seconds
+sec	4021e0d0	2.5 seconds
+sec	3ef93666	five tenths
+sec	4003b46a	2.1 seconds
+sec	3fab028c	1.3 seconds
+sec	3e64f3ac	two tenths
+sec	3fccba2e	1.6 seconds
+sec	3e8f6d68	three tenths
+sec	3fc1f4a7	1.5 seconds
+sec	403e1e40	3.0 seconds
+sec	40198e6b	2.4 seconds
+sec	3fd06fbe	1.6 seconds
+sec	3f195e25	six tenths
+sec	3e560b20	two tenths
+sec	400d93fd	2.2 seconds
+sec	402036f4	2.5 seconds
+sec	3cc03147	half a tenth
+sec	3fcc4f74	1.6 seconds
+sec	401a656e	2.4 seconds
+sec	3f42ebad	eight tenths
+sec	3c5153ce	half a tenth
+sec	4029055f	2.6 seconds
+sec	4027995c	2.6 seconds
+sec	402365be	2.6 seconds
+sec	3fe88eb7	1.8 seconds
+sec	3f33c5a7	seven tenths
+sec	3f33af81	seven tenths
+sec	3ffa6214	2.0 seconds
+sec	401d55af	2.5 seconds
+sec	3ea58da6	three tenths
+sec	402369fa	2.6 seconds
+sec	3f18bd1f	six tenths
+sec	40313ec0	2.8 seconds
+sec	401297b0	2.3 seconds
+sec	402d6e49	2.7 seconds
+sec	400b2e74	2.2 seconds
+sec	3eb22b15	three tenths
+sec	3f852e04	1.0 seconds
+sec	3f73c005	1.0 seconds
+sec	3ed2cd1f	four tenths
+sec	3f9a6aca	1.2 seconds
+sec	400400a6	2.1 seconds
+sec	3ebc9024	four tenths
+sec	3eb7e27d	four tenths
+sec	3ed20042	four tenths
+sec	3f0921a7	five tenths
+sec	40052439	2.1 seconds
+sec	3facdcd1	1.4 seconds
+sec	3f2f398b	seven tenths
+sec	3ff6b39b	1.9 seconds
+sec	40266b54	2.6 seconds
+sec	3fbfe181	1.5 seconds
+sec	3fdc047e	1.7 seconds
+sec	40127113	2.3 seconds
+sec	42b9fdd1	93.0 seconds
+sec	416cc931	14.8 seconds
+sec	42fc40c1	126.1 seconds
+sec	4221d588	40.5 seconds
+sec	41271d71	10.4 seconds
+sec	41dbb5ea	27.5 seconds
+sec	42da8be0	109.3 seconds
+sec	42e51652	114.5 seconds
+sec	420e70fc	35.6 seconds
+sec	424e9a04	51.7 seconds
+sec	4190a5d2	18.1 seconds
+sec	429c3b7f	78.1 seconds
+sec	42a11c04	80.6 seconds
+sec	4262d243	56.7 seconds
+sec	41ad0bb9	21.6 seconds
+sec	3fcfb552	1.6 seconds
+sec	42bacc74	93.4 seconds
+sec	42abdc08	85.9 seconds
+sec	41df4327	27.9 seconds
+sec	42ad654d	86.7 seconds
+sec	42dd6f7b	110.7 seconds
+sec	4224b52c	41.2 seconds
+sec	42c4f6df	98.5 seconds
+sec	42c3d4ac	97.9 seconds
+sec	42b9b866	92.9 seconds
+sec	425e1279	55.5 seconds
+sec	428c9087	70.3 seconds
+sec	42cbc9e7	101.9 seconds
+sec	425c6b30	55.1 seconds
+sec	41b81459	23.0 seconds
+sec	41faa7e4	31.3 seconds
+sec	4236bda6	45.7 seconds
+sec	42a2bcfc	81.4 seconds
+sec	41a6da16	20.9 seconds
+sec	40c84ecb	6.3 seconds
+sec	42cd4187	102.6 seconds
+sec	42c438d1	98.1 seconds
+sec	42d13ddc	104.6 seconds
+sec	420a919f	34.6 seconds
+sec	415cbc3b	13.8 seconds
+sec	421a45b1	38.6 seconds
+sec	42877751	67.7 seconds
+sec	425710c6	53.8 seconds
+sec	42bc9e0f	94.3 seconds
+sec	42fef6e2	127.5 seconds
+sec	428b508c	69.7 seconds
+sec	429150b6	72.7 seconds
+sec	4205c52e	33.4 seconds
+sec	42138fd4	36.9 seconds
+sec	41e04d41	28.0 seconds
+sec	42f03d27	120.1 seconds
+sec	41d5ffe4	26.7 seconds
+sec	42143520	37.1 seconds
+sec	42eb9313	117.8 seconds
+sec	42ecdef9	118.4 seconds
+sec	424f4676	51.8 seconds
+sec	4239448e	46.3 seconds
+sec	41e1b055	28.2 seconds
+sec	429b325e	77.6 seconds
+sec	42a9da72	84.9 seconds
+sec	42ae5cf3	87.2 seconds
+sec	40ec1f8a	7.4 seconds
+sec	426dc173	59.4 seconds
+sec	41499b3d	12.6 seconds
+sec	41a28c23	20.3 seconds
+sec	42cccaa1	102.4 seconds
+sec	42fd7e83	126.7 seconds
+sec	426ecafd	59.7 seconds
+sec	4249c869	50.4 seconds
+sec	424402ce	49.0 seconds
+sec	42060c0a	33.5 seconds
+sec	42ed8e98	118.8 seconds
+sec	424d2671	51.3 seconds
+sec	4161ca14	14.1 seconds
+sec	424084e8	48.1 seconds
+sec	422bf054	43.0 seconds
+sec	42ead233	117.4 seconds
+sec	40858d09	4.2 seconds
+sec	42c8ddca	100.4 seconds
+sec	41b99f6a	23.2 seconds
+sec	42e1b887	112.9 seconds
+sec	42135be1	36.8 seconds
+sec	428201fd	65.0 seconds
+sec	41d8891f	27.1 seconds
+sec	42038fde	32.9 seconds
+sec	40929ffe	4.6 seconds
+sec	410a221b	8.6 seconds
+sec	42bb29e9	93.6 seconds
+sec	4201af19	32.4 seconds
+sec	42a8e1b2	84.4 seconds
+sec	42613e81	56.3 seconds
+sec	428bccbb	69.9 seconds
+sec	41d82df9	27.0 seconds
+sec	429f6e5e	79.7 seconds
+sec	42627528	56.6 seconds
+sec	41f98380	31.2 seconds
+sec	4104b4bf	8.3 seconds
+sec	4224a9f6	41.2 seconds
+sec	4293fb06	74.0 seconds
+sec	41c8b102	25.1 seconds
+sec	4291d208	72.9 seconds
+sec	414f59ba	13.0 seconds
+sec	42e1fe62	113.0 seconds
+sec	42ebc683	117.9 seconds
+sec	42f90d4c	124.5 seconds
+sec	3faba3cb	1.3 seconds
+sec	42d2ecc0	105.5 seconds
+sec	41b78535	22.9 seconds
+sec	428b509f	69.7 seconds
+sec	4296e6cf	75.5 seconds
+sec	4280d108	64.4 seconds
+sec	422892ec	42.1 seconds
+sec	42671c96	57.8 seconds
+sec	42599507	54.4 seconds
+sec	42cc21eb	102.1 seconds
+sec	42495e06	50.3 seconds
+sec	4290bffb	72.4 seconds
+sec	42017ce4	32.4 seconds
+sec	42db6b78	109.7 seconds
+sec	417bc847	15.7 seconds
+sec	42bb865e	93.8 seconds
+sec	4204a935	33.2 seconds
+sec	41da37c8	27.3 seconds
+sec	42c00283	96.0 seconds
+sec	42f56227	122.7 seconds
+sec	42bb394a	93.6 seconds
+sec	42b7831a	91.8 seconds
+sec	42cb24db	101.6 seconds
+sec	42aefeae	87.5 seconds
+sec	41878650	16.9 seconds
+sec	420ac324	34.7 seconds
+sec	42987d38	76.2 seconds
+sec	4270bb95	60.2 seconds
+sec	4296b18a	75.3 seconds
+sec	42a095d2	80.3 seconds
+sec	42c7cd4f	99.9 seconds
+sec	42575f1c	53.8 seconds
+sec	429a3b7a	77.1 seconds
+sec	420229f8	32.5 seconds
+sec	41fc6580	31.5 seconds
+sec	41e8f4fe	29.1 seconds
+sec	42e762f6	115.7 seconds
+sec	41bf6527	23.9 seconds
+sec	42adf0be	87.0 seconds
+sec	41a042a6	20.0 seconds
+sec	4162ae53	14.2 seconds
+sec	4141f380	12.1 seconds
+sec	42cd40fb	102.6 seconds
+sec	42d74c73	107.6 seconds
+sec	40c8b90f	6.3 seconds
+sec	42b1a0e5	88.8 seconds
+sec	42d3d826	105.9 seconds
+sec	4275d305	61.5 seconds
+sec	426903fa	58.3 seconds
+sec	42754bc5	61.3 seconds
+sec	421efadb	39.7 seconds
+sec	42e75d45	115.7 seconds
+sec	4187ef7c	17.0 seconds
+sec	42fa645c	125.2 seconds
+sec	41f75008	30.9 seconds
+sec	421e56eb	39.6 seconds
+sec	4078fcb0	3.9 seconds
+sec	4282e29f	65.4 seconds
+sec	4252de16	52.7 seconds
+sec	42230a79	40.8 seconds
+sec	42ec53d0	118.2 seconds
+sec	42dfebac	112.0 seconds
+sec	42e0dcc1	112.4 seconds
+sec	42d034b1	104.1 seconds
+sec	400a9372	2.2 seconds
+sec	42fcff75	126.5 seconds
+sec	42fa8481	125.3 seconds
+sec	4301d4bb	129.8 seconds
+sec	429c5218	78.2 seconds
+sec	42e93bc9	116.6 seconds
+sec	42d82368	108.1 seconds
+sec	4113da87	9.2 seconds
+sec	428c9d34	70.3 seconds
+sec	4297f1da	76.0 seconds
+sec	42d90c5c	108.5 seconds
+sec	42a2fada	81.5 seconds
+sec	42ee421f	119.1 seconds
+sec	42f7d868	123.9 seconds
+sec	42a2731e	81.2 seconds
+sec	4268815f	58.1 seconds
+sec	426b12d9	58.8 seconds
+sec	416c9daa	14.8 seconds
+sec	3ff6f35f	1.9 seconds
+sec	41605d3b	14.0 seconds
+sec	422230c9	40.5 seconds
+sec	42e4700a	114.2 seconds
+sec	4213675e	36.9 seconds
+sec	42a3d71e	81.9 seconds
+sec	3fd03e80	1.6 seconds
+sec	42f3edea	122.0 seconds
+sec	41c9d568	25.2 seconds
+sec	424900ae	50.3 seconds
+sec	42ca6a3f	101.2 seconds
+sec	4238d702	46.2 seconds
+sec	41fef366	31.9 seconds
+sec	00000000	half a tenth
+sec	3d4ccccd	half a tenth
+sec	3dcccccd	a tenth
+sec	3e19999a	two tenths
+sec	3e4ccccd	two tenths
+sec	3e800000	two tenths
+sec	3e99999a	three tenths
+sec	3eb33333	four tenths
+sec	3ecccccd	four tenths
+sec	3ee66667	four tenths
+sec	3f000000	five tenths
+sec	3f0ccccd	six tenths
+sec	3f19999a	six tenths
+sec	3f266667	seven tenths
+sec	3f333333	seven tenths
+sec	3f400000	eight tenths
+sec	3f4ccccd	eight tenths
+sec	3f59999a	eight tenths
+sec	3f666667	nine tenths
+sec	3f733333	1.0 seconds
+sec	3f800000	1.0 seconds
+sec	3f866667	1.1 seconds
+sec	3f8ccccd	1.1 seconds
+sec	3f933333	1.2 seconds
+sec	3f99999a	1.2 seconds
+sec	3fa00000	1.3 seconds
+sec	3fa66667	1.3 seconds
+sec	3faccccd	1.4 seconds
+sec	3fb33333	1.4 seconds
+sec	3fb9999a	1.5 seconds
+sec	3fc00000	1.5 seconds
+sec	3fc66667	1.6 seconds
+sec	3fcccccd	1.6 seconds
+sec	3fd33333	1.7 seconds
+sec	3fd9999a	1.7 seconds
+sec	3fe00000	1.8 seconds
+sec	3fe66667	1.8 seconds
+sec	3feccccd	1.9 seconds
+sec	3ff33333	1.9 seconds
+sec	3ff9999a	2.0 seconds
+sec	40000000	2.0 seconds
+sec	40033333	2.1 seconds
+sec	40066667	2.1 seconds
+sec	4009999a	2.2 seconds
+sec	400ccccd	2.2 seconds
+sec	40100000	2.3 seconds
+sec	40133333	2.3 seconds
+sec	40166667	2.4 seconds
+sec	4019999a	2.4 seconds
+sec	401ccccd	2.5 seconds
+sec	40200000	2.5 seconds
+sec	40233333	2.6 seconds
+sec	40266667	2.6 seconds
+sec	4029999a	2.7 seconds
+sec	402ccccd	2.7 seconds
+sec	40300000	2.8 seconds
+sec	40333333	2.8 seconds
+sec	40366667	2.9 seconds
+sec	4039999a	2.9 seconds
+sec	403ccccd	3.0 seconds
+sec	40400000	3.0 seconds
+sec	40433333	3.1 seconds
+sec	40466667	3.1 seconds
+sec	4049999a	3.2 seconds
+sec	404ccccd	3.2 seconds
+sec	40500000	3.3 seconds
+sec	40533333	3.3 seconds
+sec	40566667	3.4 seconds
+sec	4059999a	3.4 seconds
+sec	405ccccd	3.5 seconds
+sec	40600000	3.5 seconds
+sec	40633333	3.6 seconds
+sec	40666667	3.6 seconds
+sec	4069999a	3.7 seconds
+sec	406ccccd	3.7 seconds
+sec	40700000	3.8 seconds
+sec	40733333	3.8 seconds
+sec	40766667	3.9 seconds
+sec	4079999a	3.9 seconds
+sec	407ccccd	4.0 seconds
+sec	40800000	4.0 seconds
+sec	4081999a	4.1 seconds
+sec	40833333	4.1 seconds
+sec	4084cccd	4.2 seconds
+sec	40866667	4.2 seconds
+sec	40880000	4.3 seconds
+sec	4089999a	4.3 seconds
+sec	408b3333	4.4 seconds
+sec	408ccccd	4.4 seconds
+sec	408e6667	4.5 seconds
+sec	40900000	4.5 seconds
+sec	4091999a	4.6 seconds
+sec	40933333	4.6 seconds
+sec	4094cccd	4.7 seconds
+sec	40966667	4.7 seconds
+sec	40980000	4.8 seconds
+sec	4099999a	4.8 seconds
+sec	409b3333	4.9 seconds
+sec	409ccccd	4.9 seconds
+sec	409e6667	5.0 seconds
+sec	40a00000	5.0 seconds
+sec	40a1999a	5.1 seconds
+sec	40a33333	5.1 seconds
+sec	40a4cccd	5.2 seconds
+sec	40a66667	5.2 seconds
+sec	40a80000	5.3 seconds
+sec	40a9999a	5.3 seconds
+sec	40ab3333	5.4 seconds
+sec	40accccd	5.4 seconds
+sec	40ae6667	5.5 seconds
+sec	40b00000	5.5 seconds
+sec	40b1999a	5.6 seconds
+sec	40b33333	5.6 seconds
+sec	40b4cccd	5.7 seconds
+sec	40b66667	5.7 seconds
+sec	40b80000	5.8 seconds
+sec	40b9999a	5.8 seconds
+sec	40bb3333	5.9 seconds
+sec	40bccccd	5.9 seconds
+sec	40be6667	6.0 seconds
+sec	40c00000	6.0 seconds
+sec	40c1999a	6.1 seconds
+sec	40c33333	6.1 seconds
+sec	40c4cccd	6.2 seconds
+sec	40c66667	6.2 seconds
+sec	40c80000	6.3 seconds
+sec	40c9999a	6.3 seconds
+sec	40cb3333	6.4 seconds
+sec	40cccccd	6.4 seconds
+sec	40ce6667	6.5 seconds
+sec	40d00000	6.5 seconds
+sec	40d1999a	6.6 seconds
+sec	40d33333	6.6 seconds
+sec	40d4cccd	6.7 seconds
+sec	40d66667	6.7 seconds
+sec	40d80000	6.8 seconds
+sec	40d9999a	6.8 seconds
+sec	40db3333	6.9 seconds
+sec	40dccccd	6.9 seconds
+sec	40de6667	7.0 seconds
+sec	40e00000	7.0 seconds
+sec	40e1999a	7.1 seconds
+sec	40e33333	7.1 seconds
+sec	40e4cccd	7.2 seconds
+sec	40e66667	7.2 seconds
+sec	40e80000	7.3 seconds
+sec	40e9999a	7.3 seconds
+sec	40eb3333	7.4 seconds
+sec	40eccccd	7.4 seconds
+sec	40ee6667	7.5 seconds
+sec	40f00000	7.5 seconds
+sec	40f1999a	7.6 seconds
+sec	40f33333	7.6 seconds
+sec	40f4cccd	7.7 seconds
+sec	40f66667	7.7 seconds
+sec	40f80000	7.8 seconds
+sec	40f9999a	7.8 seconds
+sec	40fb3333	7.9 seconds
+sec	40fccccd	7.9 seconds
+sec	40fe6667	8.0 seconds
+sec	41000000	8.0 seconds
+sec	4100cccd	8.1 seconds
+sec	4101999a	8.1 seconds
+sec	41026667	8.2 seconds
+sec	41033333	8.2 seconds
+sec	41040000	8.3 seconds
+sec	4104cccd	8.3 seconds
+sec	4105999a	8.4 seconds
+sec	41066667	8.4 seconds
+sec	41073333	8.5 seconds
+sec	41080000	8.5 seconds
+sec	4108cccd	8.6 seconds
+sec	4109999a	8.6 seconds
+sec	410a6667	8.7 seconds
+sec	410b3333	8.7 seconds
+sec	410c0000	8.8 seconds
+sec	410ccccd	8.8 seconds
+sec	410d999a	8.9 seconds
+sec	410e6667	8.9 seconds
+sec	410f3333	9.0 seconds
+sec	41100000	9.0 seconds
+sec	4110cccd	9.1 seconds
+sec	4111999a	9.1 seconds
+sec	41126667	9.2 seconds
+sec	41133333	9.2 seconds
+sec	41140000	9.3 seconds
+sec	4114cccd	9.3 seconds
+sec	4115999a	9.4 seconds
+sec	41166667	9.4 seconds
+sec	41173333	9.5 seconds
+sec	41180000	9.5 seconds
+sec	4118cccd	9.6 seconds
+sec	4119999a	9.6 seconds
+sec	411a6667	9.7 seconds
+sec	411b3333	9.7 seconds
+sec	411c0000	9.8 seconds
+sec	411ccccd	9.8 seconds
+sec	411d999a	9.9 seconds
+sec	411e6667	9.9 seconds
+sec	411f3333	10.0 seconds
+sec	41200000	10.0 seconds
+sec	4120cccd	10.1 seconds
+sec	4121999a	10.1 seconds
+sec	41226667	10.2 seconds
+sec	41233333	10.2 seconds
+sec	41240000	10.3 seconds
+sec	4124cccd	10.3 seconds
+sec	4125999a	10.4 seconds
+sec	41266667	10.4 seconds
+sec	41273333	10.5 seconds
+sec	41280000	10.5 seconds
+sec	4128cccd	10.6 seconds
+sec	4129999a	10.6 seconds
+sec	412a6667	10.7 seconds
+sec	412b3333	10.7 seconds
+sec	412c0000	10.8 seconds
+sec	412ccccd	10.8 seconds
+sec	412d999a	10.9 seconds
+sec	412e6667	10.9 seconds
+sec	412f3333	11.0 seconds
+sec	41300000	11.0 seconds
+sec	4130cccd	11.1 seconds
+sec	4131999a	11.1 seconds
+sec	41326667	11.2 seconds
+sec	41333333	11.2 seconds
+sec	41340000	11.3 seconds
+sec	4134cccd	11.3 seconds
+sec	4135999a	11.4 seconds
+sec	41366667	11.4 seconds
+sec	41373333	11.5 seconds
+sec	41380000	11.5 seconds
+sec	4138cccd	11.6 seconds
+sec	4139999a	11.6 seconds
+sec	413a6667	11.7 seconds
+sec	413b3333	11.7 seconds
+sec	413c0000	11.8 seconds
+sec	413ccccd	11.8 seconds
+sec	413d999a	11.9 seconds
+sec	413e6667	11.9 seconds
+sec	413f3333	12.0 seconds
+lap	00000000	
+lap	bf800000	
+lap	426fcccd	60.0
+lap	426fd70a	60.0
+lap	42700000	1:00.0
+lap	427028f6	1:00.0
+lap	428be666	1:09.9
+lap	42efeb85	1:60.0
+lap	42b0d2f2	1:28.4
+lap	42be428f	1:35.1
+lap	426dd699	59.5
+lap	425b4149	54.8
+lap	436d466b	3:57.3
+lap	4342bd64	3:14.7
+lap	4190596c	18.0
+lap	432cb7bf	2:52.7
+lap	4343dc54	3:15.9
+lap	4351294e	3:29.2
+lap	430440cd	2:12.3
+lap	4319b384	2:33.7
+lap	426142e0	56.3
+lap	42a789f8	1:23.8
+lap	43031cf1	2:11.1
+lap	41f63b15	30.8
+lap	4312a112	2:26.6
+lap	42ba4c52	1:33.1
+lap	4193374f	18.4
+lap	4352dd15	3:30.9
+lap	43660368	3:50.0
+lap	434ec10f	3:26.8
+lap	433ed8b6	3:10.8
+lap	434b2257	3:23.1
+lap	4335ad53	3:01.7
+lap	42eaaa66	1:57.3
+lap	42048705	33.1
+lap	43258105	2:45.5
+lap	42a00505	1:20.0
+lap	436caf37	3:56.7
+lap	431f2165	2:39.1
+lap	4328b72c	2:48.7
+lap	42d57bd1	1:46.7
+lap	428c6e49	1:10.2
+lap	4231f295	44.5
+lap	42a2d801	1:21.4
+lap	430ce488	2:20.9
+lap	42bf4228	1:35.6
+lap	435ea7d8	3:42.7
+lap	42082979	34.0
+lap	4303e8ee	2:11.9
+lap	432e97a8	2:54.6
+lap	4318a287	2:32.6
+lap	42688fd9	58.1
+lap	42de9e08	1:51.3
+lap	42e05fb6	1:52.2
+lap	419455c3	18.5
+lap	42fe312f	2:07.1
+lap	4330eb62	2:56.9
+lap	42f0eaad	2:00.5
+lap	42c0bfaa	1:36.4
+lap	43040439	2:12.0
+lap	41e1665d	28.2
+lap	42f3d050	2:01.9
+lap	4344d4d1	3:16.8
+lap	42ed1cf8	1:58.6
+lap	42d7f9fd	1:48.0
+lap	42c0a69f	1:36.3
+lap	42e245fe	1:53.1
+lap	42efe271	1:59.9
+lap	43219ba3	2:41.6
+lap	42b91451	1:32.5
+lap	42b96a79	1:32.7
+lap	43472d1c	3:19.2
+lap	42481fa4	50.0
+lap	434b89a1	3:23.5
+lap	423bd671	47.0
+lap	43621994	3:46.1
+lap	421d215a	39.3
+lap	4246c3c4	49.7
+lap	4301e2db	2:09.9
+lap	424bfff7	51.0
+lap	42dcfca1	1:50.5
+lap	43605c8c	3:44.4
+lap	429de84e	1:19.0
+lap	425daf01	55.4
+lap	42587a22	54.1
+lap	4304b4c0	2:12.7
+lap	42b7a6a6	1:31.8
+lap	428afaf1	1:09.5
+lap	42c594f5	1:38.8
+lap	4312092a	2:26.0
+lap	436495a3	3:48.6
+lap	43478d2c	3:19.6
+lap	430c4f62	2:20.3
+lap	41d8e961	27.1
+lap	430c8a60	2:20.5
+lap	4360d5c1	3:44.8
+lap	42e2c4a6	1:53.4
+lap	4325ee2a	2:45.9
+lap	43556f02	3:33.4
+lap	423244e1	44.6
+lap	435e7e15	3:42.5
+lap	42cd6d40	1:42.7
+lap	42e0dd77	1:52.4
+lap	421d7b16	39.4
+lap	42a3c4d7	1:21.9
+lap	4341756a	3:13.5
+lap	4101c0d6	8.1
+lap	4313c563	2:27.8
+lap	4282747d	1:05.2
+lap	4201c494	32.4
+lap	42afa082	1:27.8
+lap	42fe74e2	2:07.2
+lap	4366927b	3:50.6
+lap	42357f5d	45.4
+lap	41ac2f47	21.5
+lap	422f4100	43.8
+lap	422bd002	43.0
+lap	430d6911	2:21.4
+lap	4280dfe6	1:04.4
+lap	4357483f	3:35.3
+lap	408fff92	4.5
+lap	422e961b	43.6
+lap	41a935ee	21.2
+lap	41792792	15.6
+lap	42cfe90a	1:44.0
+lap	43052811	2:13.2
+lap	426b76e8	58.9
+lap	41b755e7	22.9
+lap	427bfd05	1:03.0
+lap	42787f6e	1:02.1
+lap	42e16e81	1:52.7
+lap	42e2b45a	1:53.4
+lap	429883df	1:16.3
+lap	42aaa346	1:25.3
+lap	428903d2	1:08.5
+lap	40f8f618	7.8
+lap	42dfdba1	1:51.9
+lap	421e5587	39.6
+lap	43558955	3:33.5
+lap	42c9523d	1:40.7
+lap	42f93165	2:04.6
+lap	43380df0	3:04.1
+lap	40886734	4.3
+lap	4284b2ab	1:06.3
+lap	4268e3a4	58.2
+lap	42cab665	1:41.4
+lap	4350fab0	3:29.0
+lap	42bddf16	1:34.9
+lap	40b2e868	5.6
+lap	42c17440	1:36.7
+lap	4335e1c0	3:01.9
+lap	4353f942	3:32.0
+lap	42cafc6d	1:41.5
+lap	436e26c3	3:58.2
+lap	422044ef	40.1
+lap	4332d88e	2:58.8
+lap	42a31fc4	1:21.6
+lap	42c1b884	1:36.9
+lap	432f6a41	2:55.4
+lap	433cba5b	3:08.7
+lap	430697b0	2:14.6
+lap	43613150	3:45.2
+lap	42a98c43	1:24.8
+lap	404698cd	3.1
+lap	431fb9e4	2:39.7
+lap	43567614	3:34.5
+lap	424be206	51.0
+lap	431140d9	2:25.3
+lap	4358ddef	3:36.9
+lap	415be381	13.7
+lap	432be270	2:51.9
+lap	4057a7b6	3.4
+lap	4327dfbc	2:47.9
+lap	434bc6d5	3:23.8
+lap	42b55f18	1:30.7
+lap	4271c832	1:00.4
+lap	421d8934	39.4
+lap	4342cd68	3:14.8
+lap	43455990	3:17.3
+lap	40265490	2.6
+lap	43242d60	2:44.2
+lap	434bee2f	3:23.9
+lap	418a9bcd	17.3
+lap	434e4521	3:26.3
+lap	42f07c37	2:00.2
+lap	430cbdff	2:20.7
+lap	413dbf6d	11.9
+lap	429c3659	1:18.1
+lap	4235019d	45.3
+lap	4301a95b	2:09.7
+lap	432637cf	2:46.2
+lap	417118e3	15.1
+lap	42d05642	1:44.2
+lap	41c677ce	24.8
+lap	434e116e	3:26.1
+lap	430b6762	2:19.4
+lap	42c68f9d	1:39.3
+lap	3f946b35	1.2
+lap	43129f71	2:26.6
+lap	42a785ab	1:23.8
+lap	42498ac4	50.4
+lap	427ee75f	1:03.7
+lap	42ec2339	1:58.1
+lap	4367d90b	3:51.8
+lap	4324d7b1	2:44.8
+lap	43328321	2:58.5
+lap	42306616	44.1
+lap	4309b761	2:17.7
+lap	43137737	2:27.5
+lap	435b9f2f	3:39.6
+lap	430b7641	2:19.5
+lap	42fd84f4	2:06.8
+lap	430b82b2	2:19.5
+lap	432cd0ee	2:52.8
+lap	41c467d5	24.6
+lap	432aa981	2:50.7
+lap	434fddd7	3:27.9
+lap	42ed0200	1:58.5
+lap	42f5b88f	2:02.9
+lap	4197df30	19.0
+lap	434a9a1d	3:22.6
+lap	4354dd55	3:32.9
+lap	42c800e2	1:40.0
+lap	42ae6928	1:27.2
+lap	42af0cd3	1:27.5
+lap	431cd0e1	2:36.8
+lap	430b337e	2:19.2
+lap	430f10c3	2:23.1
+lap	436db567	3:57.7
+lap	433f482a	3:11.3
+lap	43492a3e	3:21.2
+lap	4218e5db	38.2
+lap	4240b7db	48.2
+lap	42e32d75	1:53.6
+lap	434036a1	3:12.2
+lap	42c8e711	1:40.5
+lap	42abb926	1:25.9
+lap	41cbd374	25.5
+lap	4225b5c2	41.4
+lap	4335bafa	3:01.7
+lap	42c148f2	1:36.6
+lap	42e4492b	1:54.1
+lap	432aa3f5	2:50.6
+lap	42834270	1:05.6
+lap	4366331a	3:50.2
+lap	421dd552	39.5
+lap	42e71db8	1:55.6
+lap	432b5a33	2:51.4
+lap	3e83fe3a	0.3
+lap	420d9fb3	35.4
+lap	432b898b	2:51.5
+lap	435cc6cf	3:40.8
+lap	42ec991d	1:58.3
+lap	42ff4717	2:07.6
+lap	42f25171	2:01.2
+lap	429b0ab7	1:17.5
+lap	434bb967	3:23.7
+lap	41f6e843	30.9
+lap	431052a2	2:24.3
+lap	41006cf4	8.0
+lap	421d3e8e	39.3
+lap	430d08c3	2:21.0
+lap	430c01fa	2:20.0
+lap	43442f0d	3:16.2
+lap	4193a78c	18.5
+lap	42ca7995	1:41.2
+lap	429d2907	1:18.6
+lap	41cf5fbc	25.9
+lap	435c9a4d	3:40.6
+lap	43241972	2:44.1
+lap	42a999dd	1:24.8
+lap	43366368	3:02.4
+lap	429a271f	1:17.1
+lap	4335214d	3:01.1
+lap	4322576d	2:42.3
+lap	42b0eb0f	1:28.5
+lap	4228e580	42.2
+lap	42097ce4	34.4
+lap	42c202f5	1:37.0
+lap	42404453	48.1
+lap	42250815	41.3
+lap	434fd94b	3:27.8
+lap	430ecec4	2:22.8
+lap	434a4d7a	3:22.3
+lap	419df4f6	19.7
+lap	435c636f	3:40.4
+lap	431fece8	2:39.9
+lap	43208a6c	2:40.5
+lap	43686e02	3:52.4
+lap	42e5628b	1:54.7
+lap	4308ba22	2:16.7
+lap	425bfe2a	55.0
+lap	42f24f99	2:01.2
+lap	42059a85	33.4
+lap	430e6b57	2:22.4
+lap	43439bb6	3:15.6
+lap	4356229b	3:34.1
+lap	435674e8	3:34.5
+lap	423cb11b	47.2
+lap	4300f64f	2:09.0
+lap	4348e0d1	3:20.9
+lap	42b345c9	1:29.6
+lap	433ebfe6	3:10.7
+lap	4298511a	1:16.2
+lap	433e9afe	3:10.6
+lap	43652623	3:49.1
+lap	430fb33f	2:23.7
+lap	43312b41	2:57.2
+lap	434d4c1e	3:25.3
+lap	4202ccc5	32.7
+f0	00000000	0
+f0	3f000000	1
+f0	3fc00000	2
+f0	40200000	3
+f0	41dc0000	28
+f0	41e00000	28
+f0	41fbeb85	31
+f0	42c70000	100
+f0	411b4fe4	10
+f0	4283207b	66
+f0	4286e1a1	67
+f0	420c6d40	35
+f0	42a24ea8	81
+f0	41c63527	25
+f0	42bc85aa	94
+f0	428a166b	69
+f0	4289085c	69
+f0	412dca0f	11
+f0	428d17e7	71
+f0	42736628	61
+f0	410f47ba	9
+f0	421c8462	39
+f0	40ccf6d4	6
+f0	40ed5d35	7
+f0	41a41c07	21
+f0	41532b8a	13
+f0	4132126b	11
+f0	42a24718	81
+f0	422a8a34	43
+f0	41b9e439	23
+f0	42b3551f	90
+f0	42a35ea4	82
+f0	41faa0e1	31
+f0	4295af46	75
+f0	4007fa8a	2
+f0	41b62a0b	23
+f0	be0131bc	-0
+f0	40f7f11d	8
+f0	41d7a0a1	27
+f0	42afa160	88
+f0	4298b3eb	76
+f0	429c7103	78
+f0	41e0a6f6	28
+f0	42a2cff7	81
+f0	4235e6a5	45
+f0	40abfdfd	5
+f0	41b61b79	23
+f0	41c485fa	25
+f0	429a7c19	77
+f0	4122de0a	10
+f0	412d732f	11
+f0	bf9a6c6b	-1
+f0	42926005	73
+f0	414d977f	13
+f0	419325c7	18
+f0	41f2cc3a	30
+f0	41753d99	15
+f0	42780157	62
+f0	4281ee1b	65
+f0	4212b531	37
+f0	4252c37d	53
+f0	42bccdac	94
+f0	4273f5c8	61
+f0	42a2f0ee	81
+f0	428dcb5c	71
+f0	42a182fd	81
+f0	bf9c660f	-1
+f0	3fa7d892	1
+f0	418d35d6	18
+f0	4284fb27	66
+f0	42805704	64
+f0	425f1294	56
+f0	429dd11a	79
+f0	429b7687	78
+f0	429eff29	79
+f0	41cddfcf	26
+f0	40c18739	6
+f0	419ffddb	20
+f0	4263c502	57
+f0	4122390f	10
+f0	42aade93	85
+f0	42a320cf	82
+f0	bf8d4039	-1
+f0	41dba564	27
+f0	40ecaa84	7
+f0	42abbed1	86
+f0	405fd3d6	3
+f0	4157aa43	13
+f0	424dcba8	51
+f0	42858cc6	67
+f0	401c59f6	2
+f0	42037d77	33
+f0	421721ed	38
+f0	42aa8d90	85
+f0	41f0fe87	30
+f0	4299e63f	77
+f0	4143b0fa	12
+f0	4226719e	42
+f0	40b049a9	6
+f0	426ee0ab	60
+f0	3fcc5e05	2
+f0	41839def	16
+f0	3ff50242	2
+f0	40b80f1e	6
+f0	4224097b	41
+f0	42484a38	50
+f0	416e29a6	15
+f0	42b4e97e	90
+f0	41e2cf1c	28
+f0	42af517e	88
+f0	419a6a6b	19
+f0	42b4a83c	90
+f0	3d715435	0
+f0	42474df3	50
+f0	4238f80a	46
+f0	428440f0	66
+f0	42b502ad	91
+f0	41e4462d	29
+f0	428a2646	69
+f0	42a00c8b	80
+f0	4290845e	72
+f0	42a0991f	80
+f0	4233731c	45
+f0	4237815f	46
+f0	426c30af	59
+f0	41d26120	26
+f0	414fc29e	13
+f0	42b1438a	89
+f0	422a6dcb	43
+f0	c01ce2c1	-2
+f0	41080ea4	9
+f0	426dbf49	59
+f0	4117d6e1	9
+f0	42b8722b	92
+f0	4062b539	4
+f0	427fee2f	64
+f0	42954cc6	75
+f0	42b04a0d	88
+f0	42a2e49b	81
+f0	42514b19	52
+f0	4283f99c	66
+f0	4100a904	8
+f0	42a04181	80
+f0	426b28ac	59
+f0	4229e456	42
+f0	40e3a935	7
+f0	41de8245	28
+f0	42a5e9fd	83
+f0	42082315	34
+f0	426bfd64	59
+f0	42a2e392	81
+f0	429d6494	79
+f0	42871289	68
+f0	41a3e03f	20
+f0	42a4ebf7	82
+f0	41826163	16
+f0	42852dee	67
+f0	424c26b3	51
+f0	4226d135	42
+f0	411b63ad	10
+f0	42005990	32
+f0	41aa06ac	21
+f0	422b6531	43
+f0	41ce6b74	26
+f0	42944fa9	74
+f0	425b75ed	55
+f0	4297ad60	76
+f0	40357fe4	3
+f0	422522a0	41
+f0	429a84ee	77
+f0	42acf42a	86
+f0	c028ec0c	-3
+f0	422859e0	42
+f0	413c05cd	12
+f0	41109775	9
+f0	426cde7b	59
+f0	c09a8622	-5
+f0	42a22538	81
+f0	bfcc5ed6	-2
+f0	423bbb88	47
+f0	42baf7b7	93
+f0	41c8395c	25
+f0	424663fe	50
+f0	429d3834	79
+f0	4131aabf	11
+f0	41c67502	25
+f0	42adcd1c	87
+f0	42a802cc	84
+f0	40986343	5
+f0	42a47d51	82
+f0	42b8c92a	92
+f0	4194e5b2	19
+f0	4225c2e5	41
+f0	42857826	67
+f0	4173c623	15
+f0	421eefe3	40
+f0	4270c510	60
+f0	42454d49	49
+f0	429f44ad	80
+f0	42a53735	83
+f0	41d234cc	26
+f0	419fd248	20
+f0	4212b15a	37
+f0	424f1939	52
+f0	42870a88	68
+f0	429e2af2	79
+f0	41fcde91	32
+f0	424b239f	51
+d1	0000000000000000	0.0
+d1	3fa47ae147ae147b	0.0
+d1	3fa999999999999a	0.1
+d1	3fd0000000000000	0.3
+d1	3fd6666666666666	0.4
+d1	4027e66666666666	12.0
+d1	4027eb851eb851ec	12.0
+d1	0000000000000000	0.0
+d1	3fa999999999999a	0.1
+d1	3fb999999999999a	0.1
+d1	3fc3333333333334	0.2
+d1	3fc999999999999a	0.2
+d1	3fd0000000000000	0.3
+d1	3fd3333333333334	0.3
+d1	3fd6666666666667	0.4
+d1	3fd999999999999a	0.4
+d1	3fdccccccccccccd	0.5
+d1	3fe0000000000000	0.5
+d1	3fe199999999999a	0.6
+d1	3fe3333333333334	0.6
+d1	3fe4cccccccccccd	0.7
+d1	3fe6666666666667	0.7
+d1	3fe8000000000000	0.8
+d1	3fe999999999999a	0.8
+d1	3feb333333333334	0.9
+d1	3feccccccccccccd	0.9
+d1	3fee666666666667	1.0
+d1	3ff0000000000000	1.0
+d1	3ff0cccccccccccd	1.1
+d1	3ff199999999999a	1.1
+d1	3ff2666666666667	1.2
+d1	3ff3333333333334	1.2
+d1	3ff4000000000000	1.3
+d1	3ff4cccccccccccd	1.3
+d1	3ff599999999999a	1.4
+d1	3ff6666666666667	1.4
+d1	3ff7333333333334	1.5
+d1	3ff8000000000000	1.5
+d1	3ff8cccccccccccd	1.6
+d1	3ff999999999999a	1.6
+d1	3ffa666666666667	1.7
+d1	3ffb333333333334	1.7
+d1	3ffc000000000000	1.8
+d1	3ffccccccccccccd	1.8
+d1	3ffd99999999999a	1.9
+d1	3ffe666666666667	1.9
+d1	3fff333333333334	2.0
+d1	4000000000000000	2.0
+d1	4000666666666667	2.1
+d1	4000cccccccccccd	2.1
+d1	4001333333333333	2.2
+d1	400199999999999a	2.2
+d1	4002000000000000	2.3
+d1	4002666666666667	2.3
+d1	4002cccccccccccd	2.4
+d1	4003333333333334	2.4
+d1	400399999999999a	2.5
+d1	4004000000000000	2.5
+d1	4004666666666667	2.6
+d1	4004cccccccccccd	2.6
+d1	4005333333333334	2.7
+d1	400599999999999a	2.7
+d1	4006000000000000	2.8
+d1	4006666666666667	2.8
+d1	4006cccccccccccd	2.9
+d1	4007333333333334	2.9
+d1	400799999999999a	3.0
+d1	4008000000000000	3.0
+d1	4008666666666667	3.1
+d1	4008cccccccccccd	3.1
+d1	4009333333333334	3.2
+d1	400999999999999a	3.2
+d1	400a000000000000	3.3
+d1	400a666666666667	3.3
+d1	400acccccccccccd	3.4
+d1	400b333333333334	3.4
+d1	400b99999999999a	3.5
+d1	400c000000000000	3.5
+d1	400c666666666667	3.6
+d1	400ccccccccccccd	3.6
+d1	400d333333333334	3.7
+d1	400d99999999999a	3.7
+d1	400e000000000000	3.8
+d1	400e666666666667	3.8
+d1	400ecccccccccccd	3.9
+d1	400f333333333334	3.9
+d1	400f99999999999a	4.0
+d1	4010000000000000	4.0
+d1	4010333333333333	4.1
+d1	4010666666666667	4.1
+d1	401099999999999a	4.2
+d1	4010cccccccccccd	4.2
+d1	4011000000000000	4.3
+d1	4011333333333333	4.3
+d1	4011666666666667	4.4
+d1	401199999999999a	4.4
+d1	4011cccccccccccd	4.5
+d1	4012000000000000	4.5
+d1	4012333333333333	4.6
+d1	4012666666666667	4.6
+d1	401299999999999a	4.7
+d1	4012cccccccccccd	4.7
+d1	4013000000000000	4.8
+d1	4013333333333334	4.8
+d1	4013666666666667	4.9
+d1	401399999999999a	4.9
+d1	4013cccccccccccd	5.0
+d1	4014000000000000	5.0
+d1	4014333333333334	5.1
+d1	4014666666666667	5.1
+d1	401499999999999a	5.2
+d1	4014cccccccccccd	5.2
+d1	4015000000000000	5.3
+d1	4015333333333334	5.3
+d1	4015666666666667	5.4
+d1	401599999999999a	5.4
+d1	4015cccccccccccd	5.5
+d1	4016000000000000	5.5
+d1	4016333333333334	5.6
+d1	4016666666666667	5.6
+d1	401699999999999a	5.7
+d1	4016cccccccccccd	5.7
+d1	4017000000000000	5.8
+d1	4017333333333334	5.8
+d1	4017666666666667	5.9
+d1	401799999999999a	5.9
+d1	4017cccccccccccd	6.0
+d1	4018000000000000	6.0
+d1	4018333333333334	6.1
+d1	4018666666666667	6.1
+d1	401899999999999a	6.2
+d1	4018cccccccccccd	6.2
+d1	4019000000000000	6.3
+d1	4019333333333334	6.3
+d1	4019666666666667	6.4
+d1	401999999999999a	6.4
+d1	4019cccccccccccd	6.5
+d1	401a000000000000	6.5
+d1	401a333333333334	6.6
+d1	401a666666666667	6.6
+d1	401a99999999999a	6.7
+d1	401acccccccccccd	6.7
+d1	401b000000000000	6.8
+d1	401b333333333334	6.8
+d1	401b666666666667	6.9
+d1	401b99999999999a	6.9
+d1	401bcccccccccccd	7.0
+d1	401c000000000000	7.0
+d1	401c333333333334	7.1
+d1	401c666666666667	7.1
+d1	401c99999999999a	7.2
+d1	401ccccccccccccd	7.2
+d1	401d000000000000	7.3
+d1	401d333333333334	7.3
+d1	401d666666666667	7.4
+d1	401d99999999999a	7.4
+d1	401dcccccccccccd	7.5
+d1	401e000000000000	7.5
+d1	401e333333333334	7.6
+d1	401e666666666667	7.6
+d1	401e99999999999a	7.7
+d1	401ecccccccccccd	7.7
+d1	401f000000000000	7.8
+d1	401f333333333334	7.8
+d1	401f666666666667	7.9
+d1	401f99999999999a	7.9
+d1	401fcccccccccccd	8.0
+d1	4020000000000000	8.0
+d1	402019999999999a	8.1
+d1	4020333333333333	8.1
+d1	40204ccccccccccd	8.2
+d1	4020666666666667	8.2
+d1	4020800000000000	8.3
+d1	402099999999999a	8.3
+d1	4020b33333333333	8.4
+d1	4020cccccccccccd	8.4
+d1	4020e66666666667	8.5
+d1	4021000000000000	8.5
+d1	402119999999999a	8.6
+d1	4021333333333333	8.6
+d1	40214ccccccccccd	8.7
+d1	4021666666666667	8.7
+d1	4021800000000000	8.8
+d1	402199999999999a	8.8
+d1	4021b33333333333	8.9
+d1	4021cccccccccccd	8.9
+d1	4021e66666666667	9.0
+d1	4022000000000000	9.0
+d1	402219999999999a	9.1
+d1	4022333333333333	9.1
+d1	40224ccccccccccd	9.2
+d1	4022666666666667	9.2
+d1	4022800000000000	9.3
+d1	402299999999999a	9.3
+d1	4022b33333333333	9.4
+d1	4022cccccccccccd	9.4
+d1	4022e66666666667	9.5
+d1	4023000000000000	9.5
+d1	402319999999999a	9.6
+d1	4023333333333334	9.6
+d1	40234ccccccccccd	9.7
+d1	4023666666666667	9.7
+d1	4023800000000000	9.8
+d1	402399999999999a	9.8
+d1	4023b33333333334	9.9
+d1	4023cccccccccccd	9.9
+d1	4023e66666666667	10.0
+d1	4024000000000000	10.0
+d1	402419999999999a	10.1
+d1	4024333333333334	10.1
+d1	40244ccccccccccd	10.2
+d1	4024666666666667	10.2
+d1	4024800000000000	10.3
+d1	402499999999999a	10.3
+d1	4024b33333333334	10.4
+d1	4024cccccccccccd	10.4
+d1	4024e66666666667	10.5
+d1	4025000000000000	10.5
+d1	402519999999999a	10.6
+d1	4025333333333334	10.6
+d1	40254ccccccccccd	10.7
+d1	4025666666666667	10.7
+d1	4025800000000000	10.8
+d1	402599999999999a	10.8
+d1	4025b33333333334	10.9
+d1	4025cccccccccccd	10.9
+d1	4025e66666666667	11.0
+d1	4026000000000000	11.0
+d1	402619999999999a	11.1
+d1	4026333333333334	11.1
+d1	40264ccccccccccd	11.2
+d1	4026666666666667	11.2
+d1	4026800000000000	11.3
+d1	402699999999999a	11.3
+d1	4026b33333333334	11.4
+d1	4026cccccccccccd	11.4
+d1	4026e66666666667	11.5
+d1	4027000000000000	11.5
+d1	402719999999999a	11.6
+d1	4027333333333334	11.6
+d1	40274ccccccccccd	11.7
+d1	4027666666666667	11.7
+d1	4027800000000000	11.8
+d1	402799999999999a	11.8
+d1	4027b33333333334	11.9
+d1	4027cccccccccccd	11.9
+d1	4027e66666666667	12.0
+d1	3ffb795ac8f6f2b5	1.7
+d1	400be46f48f7c8de	3.5
+d1	40095a09b8a2b413	3.2
+d1	4029a7b4da974f69	12.8
+d1	401f94a63717294c	7.9
+d1	402c6e6cf9ecdcda	14.2
+d1	4003793f59a6f27f	2.4
+d1	3ff0f1549841e2a9	1.1
+d1	40257f268feefe4d	10.7
+d1	4023458f28528b1e	9.6
+d1	4001a34fe3b3469f	2.2
+d1	401d9bec4b3b37d9	7.4
+d1	402463ad9c84c75b	10.2
+d1	402b8cc95c871993	13.8
+d1	402d6c11a392d823	14.7
+d1	4021b63304336c66	8.9
+d1	402975c3d79eeb88	12.7
+d1	40245c02d4e0b806	10.2
+d1	4020c6ad23798d5a	8.4
+d1	40269b1e4e69363c	11.3
+d1	402cf464cc15e8c9	14.5
+d1	4024ca72cb7594e5	10.4
+d1	402db51b45176a36	14.9
+d1	401b81e46f3703c9	6.9
+d1	3fcb9ed3ae373da7	0.2
+d1	4002f4632fe5e8c7	2.4
+d1	4008c9f08dc193e1	3.1
+d1	40260d457e541a8b	11.0
+d1	402a81a64c3d034c	13.3
+d1	402d58cec512b19e	14.7
+d1	3ffa9d3437d53a69	1.7
+d1	40133651a0366ca3	4.8
+d1	402bf5a43d53eb49	14.0
+d1	4015ab63b00b56c7	5.4
+d1	40274473532a88e6	11.6
+d1	4029f49f355fe93f	13.0
+d1	4023d5e35307abc7	9.9
+d1	3ffc808b1d990117	1.8
+d1	40254b16c002962d	10.6
+d1	401f00620f2600c5	7.8
+d1	4020a6e9073d4dd2	8.3
+d1	3fff9f97025f3f2e	2.0
+d1	4025ec70d777d8e2	11.0
+d1	3fc24e1ba2249c38	0.1
+d1	4017c6bc95778d79	5.9
+d1	40152be118c257c2	5.3
+d1	40079269292f24d2	2.9
+d1	4017aa63019f54c6	5.9
+d1	4010246ef2a848de	4.0
+d1	4028ca4d53e9949b	12.4
+d1	40259286dd1f250e	10.8
+d1	3fe6591933acb233	0.7
+d1	4010e5ee7599cbdd	4.2
+d1	4022606d8780c0db	9.2
+d1	4021c7e0b26b8fc1	8.9
+d1	401949711b5292e2	6.3
+d1	400d1002349a2005	3.6
+d1	40269590368d2b20	11.3
+d1	402939398bde7273	12.6
+d1	40161a749f2434e9	5.5
+d1	40263bf0d67c77e2	11.1
+d1	4019a214b02b4429	6.4
+d1	400672111b2ce423	2.8
+d1	40262657cadc4caf	11.1
+d1	401fe3d142afc7a2	8.0
+d1	4028cdab28d19b57	12.4
+d1	4020d851e849b0a4	8.4
+d1	40131bf788fe37ef	4.8
+d1	40012158257242b1	2.1
+d1	3ffbbb9371977727	1.7
+d1	402be04fb12bc09f	13.9
+d1	4025e5b273ebcb65	10.9
+d1	402d10ec14de21d8	14.5
+d1	3fe467c1be68cf84	0.6
+d1	4007d0d51cafa1aa	3.0
+d1	40290071ebca00e4	12.5
+d1	402cde01f3fdbc03	14.4
+d1	402d6be2d68ed7c6	14.7
+d1	3fedd93ecdfbb27e	0.9
+d1	4023d88ac257b115	9.9
+d1	402cd87e81adb0fd	14.4
+d1	40285d4aa2a0ba95	12.2
+d1	401bf61c09ffec38	7.0
+d1	3feb758f8536eb1f	0.9
+d1	400f191f9fce323e	3.9
+d1	3feee14f3bfdc29f	1.0
+d1	3fe2831954e50633	0.6
+d1	40132a6d6ba654db	4.8
+d1	40270dd1259a1ba2	11.5
+d1	40153f758b027eeb	5.3
+d1	4022b09ea839613d	9.3
+d1	402b40531c7a80a6	13.6
+d1	4010adafafa95b5f	4.2
+d1	40147bb8e0e0f771	5.1
+d1	4027444031168880	11.6
+d1	3ffeaef5793d5dea	1.9
+d1	402c576e9980aedd	14.2
+d1	402dc6190c9b8c32	14.9
+d1	401cae9f9a615d3f	7.2
+d1	402115b321ea2b66	8.5
+d1	4027bd9ea4177b3e	11.9
+d1	402a569e85ccad3d	13.2
+d1	400e336dddcc66dc	3.8
+d1	40026b142c84d629	2.3
+d1	402ae9fda2bdd3fc	13.5
+d1	402dacd4693359a9	14.8
+d1	3ff2a52bf2e54a58	1.2
+d1	400cb1ec7b9963d9	3.6
+d1	4018d87080a9b0e1	6.2
+d1	4026c76ec6a18ede	11.4
+d1	401b8d6d33571ada	6.9
+d1	400f6076da5ec0ed	3.9
+d1	4024b7fc49ad6ff8	10.4
+d1	400582bb261b0576	2.7
+d1	401869779bc8d2ef	6.1
+d1	402bdea633dbbd4d	13.9
+d1	402cd5fc5315abf8	14.4
+d1	3fff295a73be52b4	1.9
+d1	401cc01fc5d1803f	7.2
+d1	401c07a75b300f4f	7.0
+d1	4027a57993834af3	11.8
+d1	400d0c6cc9da18da	3.6
+d1	4020802a9ee50055	8.3
+d1	4027a89b43db5137	11.8
+d1	401d8da78bf31b4f	7.4
+d1	3fd3ff929627ff25	0.3
+d1	401b1db5382e3b6a	6.8
+d1	4022d30fa46da61f	9.4
+d1	40100477d5a008ef	4.0
+d1	3ff0f2b4c021e56a	1.1
+d1	402aa90352495207	13.3
+d1	402d17e8e7622fd2	14.5
+d1	401e292612bc524c	7.5
+d1	401d8fc195eb1f83	7.4
+d1	402a1aec1e4035d9	13.1
+d1	3ff40effdf081dff	1.3
+d1	4020d06f2b2da0de	8.4
+d1	4012c091f3bd8124	4.7
+d1	4003356d56566adb	2.4
+d1	401032e6fd8065ce	4.0
+d1	402d996f756332df	14.8
+d1	4027fbb67667f76d	12.0
+d1	402b28fe757e51fd	13.6
+d1	3fc19897be23312f	0.1
+d1	402ad9042bd5b208	13.4
+d1	4015b101e3436203	5.4
+d1	400a215b4b3442b7	3.3
+d1	3ff7b148726f6291	1.5
+d1	402c0920a28c1242	14.0
+d1	40296599fd3acb34	12.7
+d1	4003ff897047ff13	2.5
+d1	402872434b08e487	12.2
+d1	401ecc1253659824	7.7
+d1	3fc4df07e629be10	0.2
+d1	402770398e66e073	11.7
+d1	40207a8371a0f507	8.2
+d1	4013ace7cdcf59d0	4.9
+d1	401bc880672f9101	6.9
+d1	4023d3f14527a7e2	9.9
+d1	402a4a010e0c9402	13.1
+d1	40201df9cd1c3bf4	8.1
+d1	401b032bb3de0657	6.8
+d1	402d2a3f3416547e	14.6
+d1	40149bc350a13787	5.2
+d1	402a1e6b74583cd7	13.1
+d1	401d5d9b6492bb37	7.3
+d1	4026c38aad398716	11.4
+d1	4007c06dfadf80dc	3.0
+d1	40128b85568d170a	4.6
+d1	401365b7a406cb70	4.8
+d1	40161c6e115c38dc	5.5
+d1	402375b35936eb67	9.7
+d1	402d17cff8e22fa0	14.5
+d1	40091a7190a234e3	3.1
+d1	401cd4c87069a991	7.2
+d1	402da9c31d1b5387	14.8
+d1	4014343979f06873	5.1
+d1	402039c83fec7391	8.1
+d1	402acf9718059f2e	13.4
+d1	3fff7296a2bee52d	2.0
+d1	402817a5c1e42f4c	12.0
+d1	401531631b9262c6	5.3
+d1	4024c9ef01e193de	10.4
+d1	40193943db2a7288	6.3
+d1	402b1e743bf23ce9	13.6
+d1	3ff1b6003a036c00	1.1
+d1	401b63bf7b5ec77f	6.8
+d1	401d822dd38b045c	7.4
+d1	402557a73c8eaf4e	10.7
+d1	401340d1593e81a3	4.8
+d1	4026ab6c14f956d8	11.3
+d1	3ff76177bcaec2ef	1.5
+d1	40238c57b4b718af	9.8
+d1	401106b48f120d69	4.3
+d1	4025fb79b1a3f6f4	11.0
+d1	402017d99b742fb3	8.0
+d1	4028d1774251a2ee	12.4
+d1	4020db1ccd2db63a	8.4
+d1	40009fdbaa813fb7	2.1
+d1	4018546cf318a8da	6.1
+d1	3fb999999999999a	0.1
+d1	3fc999999999999a	0.2
+d1	3fd3333333333334	0.3
+d1	3fd999999999999a	0.4
+d1	3fe0000000000000	0.5
+d1	3fe3333333333333	0.6
+d1	3fe6666666666666	0.7
+d1	3fe9999999999999	0.8
+d1	3feccccccccccccc	0.9
+d1	3fefffffffffffff	1.0
+d1	3ff1999999999999	1.1
+d1	3ff3333333333333	1.2
+d1	3ff4cccccccccccd	1.3
+d1	3ff6666666666667	1.4
+d1	3ff8000000000001	1.5
+d1	3ff999999999999b	1.6
+d1	3ffb333333333335	1.7
+d1	3ffccccccccccccf	1.8
+d1	3ffe666666666669	1.9
+d1	4000000000000001	2.0
+d1	4000ccccccccccce	2.1
+d1	400199999999999b	2.2
+d1	4002666666666668	2.3
+d1	4003333333333335	2.4
+d1	4004000000000002	2.5
+d1	4004cccccccccccf	2.6
+d1	400599999999999c	2.7
+d1	4006666666666669	2.8
+d1	4007333333333336	2.9
+d1	4008000000000003	3.0
+d1	4008ccccccccccd0	3.1
+d1	400999999999999d	3.2
+d1	400a66666666666a	3.3
+d1	400b333333333337	3.4
+d1	400c000000000004	3.5
+d1	400cccccccccccd1	3.6
+d1	400d99999999999e	3.7
+d1	400e66666666666b	3.8
+d1	400f333333333338	3.9
+d1	4010000000000002	4.0
+d1	4010666666666668	4.1
+d1	4010ccccccccccce	4.2
+d1	4011333333333334	4.3
+d1	401199999999999a	4.4
+d1	4012000000000000	4.5
+d1	4012666666666666	4.6
+d1	4012cccccccccccc	4.7
+d1	4013333333333332	4.8
+d1	4013999999999998	4.9
+d1	4013fffffffffffe	5.0
+d1	4014666666666664	5.1
+d1	4014ccccccccccca	5.2
+d1	4015333333333330	5.3
+d1	4015999999999996	5.4
+d1	4015fffffffffffc	5.5
+d1	4016666666666662	5.6
+d1	4016ccccccccccc8	5.7
+d1	401733333333332e	5.8
+d1	4017999999999994	5.9
+d1	4017fffffffffffa	6.0
+d1	4018666666666660	6.1
+d1	4018ccccccccccc6	6.2
+d1	401933333333332c	6.3
+d1	4019999999999992	6.4
+d1	4019fffffffffff8	6.5
+d1	401a66666666665e	6.6
+d1	401accccccccccc4	6.7
+d1	401b33333333332a	6.8
+d1	401b999999999990	6.9
+d1	401bfffffffffff6	7.0
+d1	401c66666666665c	7.1
+d1	401cccccccccccc2	7.2
+d1	401d333333333328	7.3
+d1	401d99999999998e	7.4
+d1	401dfffffffffff4	7.5
+d1	401e66666666665a	7.6
+d1	401eccccccccccc0	7.7
+d1	401f333333333326	7.8
+d1	401f99999999998c	7.9
+d1	401ffffffffffff2	8.0
+d1	402033333333332c	8.1
+d1	402066666666665f	8.2
+d1	4020999999999992	8.3
+d1	4020ccccccccccc5	8.4
+d1	4020fffffffffff8	8.5
+d1	402133333333332b	8.6
+d1	402166666666665e	8.7
+d1	4021999999999991	8.8
+d1	4021ccccccccccc4	8.9
+d1	4021fffffffffff7	9.0
+d1	402233333333332a	9.1
+d1	402266666666665d	9.2
+d1	4022999999999990	9.3
+d1	4022ccccccccccc3	9.4
+d1	4022fffffffffff6	9.5
+d1	4023333333333329	9.6
+d1	402366666666665c	9.7
+d1	402399999999998f	9.8
+d1	4023ccccccccccc2	9.9
+d1	4023fffffffffff5	10.0
+d1	4024333333333328	10.1
+d1	402466666666665b	10.2
+d1	402499999999998e	10.3
+d1	4024ccccccccccc1	10.4
+d1	4024fffffffffff4	10.5
+d1	4025333333333327	10.6
+d1	402566666666665a	10.7
+d1	402599999999998d	10.8
+d1	4025ccccccccccc0	10.9
+d1	4025fffffffffff3	11.0
+d1	4026333333333326	11.1
+d1	4026666666666659	11.2
+d1	402699999999998c	11.3
+d1	4026ccccccccccbf	11.4
+d1	4026fffffffffff2	11.5
+d1	4027333333333325	11.6
+d1	4027666666666658	11.7
+d1	402799999999998b	11.8
+d1	4027ccccccccccbe	11.9
+d1	4027fffffffffff1	12.0
+d1	4028333333333324	12.1
+d1	4028666666666657	12.2
+d1	402899999999998a	12.3
+d1	4028ccccccccccbd	12.4
+d1	4028fffffffffff0	12.5
+d1	4029333333333323	12.6
+d1	4029666666666656	12.7
+d1	4029999999999989	12.8
+d1	4029ccccccccccbc	12.9
+d1	4029ffffffffffef	13.0
+d1	402a333333333322	13.1
+d1	402a666666666655	13.2
+d1	402a999999999988	13.3
+d1	402accccccccccbb	13.4
+d1	402affffffffffee	13.5
+d1	402b333333333321	13.6
+d1	402b666666666654	13.7
+d1	402b999999999987	13.8
+d1	402bccccccccccba	13.9
+d1	402bffffffffffed	14.0
+d1	402c333333333320	14.1
+d1	402c666666666653	14.2
+d1	402c999999999986	14.3
+d1	402cccccccccccb9	14.4
+d1	402cffffffffffec	14.5
+d1	402d33333333331f	14.6
+d1	402d666666666652	14.7
+d1	402d999999999985	14.8
+d1	402dccccccccccb8	14.9
+d1	402dffffffffffeb	15.0
+add	0000000000000000	0
+add	3fb999999999999a	1000000
+add	3fc999999999999a	2000000
+add	3fd3333333333334	3000000
+add	3fd999999999999a	4000000
+add	3fe0000000000000	5000000
+add	3fe3333333333333	6000000
+add	3fe6666666666666	7000000
+add	3fe9999999999999	7999999
+add	3feccccccccccccc	9000000
+add	3fefffffffffffff	9999999
+add	3ff1999999999999	10999999
+add	3ff3333333333333	11999999
+add	3ff4cccccccccccd	13000000
+add	3ff6666666666667	14000000
+add	3ff8000000000001	15000000
+add	3ff999999999999b	16000000
+add	3ffb333333333335	17000000
+add	3ffccccccccccccf	18000000
+add	3ffe666666666669	19000000
+add	4000000000000001	20000000
+add	4000ccccccccccce	21000000
+add	400199999999999b	22000000
+add	4002666666666668	23000000
+add	4003333333333335	24000000
+add	4004000000000002	25000000
+add	4004cccccccccccf	26000000
+add	400599999999999c	27000000
+add	4006666666666669	28000000
+add	4007333333333336	29000000
+add	4008000000000003	30000000
+add	4008ccccccccccd0	31000000
+add	400999999999999d	32000000
+add	400a66666666666a	33000000
+add	400b333333333337	34000000
+add	400c000000000004	35000000
+add	400cccccccccccd1	36000000
+add	400d99999999999e	37000000
+add	400e66666666666b	38000000
+add	400f333333333338	39000000
+add	4010000000000002	40000000
+add	4010666666666668	41000000
+add	4010ccccccccccce	42000000
+add	4011333333333334	43000000
+add	401199999999999a	44000000
+add	4012000000000000	45000000
+add	4012666666666666	45999999
+add	4012cccccccccccc	46999999
+add	4013333333333332	47999999
+add	4013999999999998	48999999
+add	4013fffffffffffe	49999999
+add	4014666666666664	50999999
+add	4014ccccccccccca	51999999
+add	4015333333333330	52999999
+add	4015999999999996	53999999
+add	4015fffffffffffc	54999999
+add	4016666666666662	55999999
+add	4016ccccccccccc8	56999999
+add	401733333333332e	57999999
+add	4017999999999994	58999999
+add	4017fffffffffffa	59999999
+add	4018666666666660	60999999
+add	4018ccccccccccc6	61999999
+add	401933333333332c	62999999
+add	4019999999999992	63999999
+add	4019fffffffffff8	64999999
+add	401a66666666665e	65999999
+add	401accccccccccc4	66999999
+add	401b33333333332a	67999999
+add	401b999999999990	68999999
+add	401bfffffffffff6	69999999
+add	401c66666666665c	70999999
+add	401cccccccccccc2	71999999
+add	401d333333333328	72999999
+add	401d99999999998e	73999999
+add	401dfffffffffff4	74999999
+add	401e66666666665a	75999999
+add	401eccccccccccc0	76999999
+add	401f333333333326	77999999
+add	401f99999999998c	78999999
+add	401ffffffffffff2	79999999
+add	402033333333332c	80999999
+add	402066666666665f	81999999
+add	4020999999999992	82999999
+add	4020ccccccccccc5	83999999
+add	4020fffffffffff8	84999999
+add	402133333333332b	85999999
+add	402166666666665e	86999999
+add	4021999999999991	87999999
+add	4021ccccccccccc4	88999999
+add	4021fffffffffff7	89999999
+add	402233333333332a	90999999
+add	402266666666665d	91999999
+add	4022999999999990	92999999
+add	4022ccccccccccc3	93999999
+add	4022fffffffffff6	94999999
+add	4023333333333329	95999999
+add	402366666666665c	96999999
+add	402399999999998f	97999999
+add	4023ccccccccccc2	98999999
+add	4023fffffffffff5	99999999
+add	4024333333333328	100999999
+add	402466666666665b	101999999
+add	402499999999998e	102999999
+add	4024ccccccccccc1	103999999
+add	4024fffffffffff4	104999999
+add	4025333333333327	105999999
+add	402566666666665a	106999999
+add	402599999999998d	107999999
+add	4025ccccccccccc0	108999999
+add	4025fffffffffff3	109999999
+add	4026333333333326	110999999
+add	4026666666666659	111999999
+add	402699999999998c	112999999
+add	4026ccccccccccbf	113999999
+add	4026fffffffffff2	114999999
+add	4027333333333325	115999999
+add	4027666666666658	116999999
+add	402799999999998b	117999999
+add	4027ccccccccccbe	118999999
+add	4027fffffffffff1	119999999
+add	4028333333333324	120999999
+add	4028666666666657	121999999
+add	402899999999998a	122999999
+add	4028ccccccccccbd	123999999
+add	4028fffffffffff0	124999999
+add	4029333333333323	125999999
+add	4029666666666656	126999999
+add	4029999999999989	127999999
+add	4029ccccccccccbc	128999999
+add	4029ffffffffffef	129999999
+add	402a333333333322	130999999
+add	402a666666666655	131999999
+add	402a999999999988	132999999
+add	402accccccccccbb	133999999
+add	402affffffffffee	134999999
+add	402b333333333321	135999999
+add	402b666666666654	136999999
+add	402b999999999987	137999999
+add	402bccccccccccba	138999999
+add	402bffffffffffed	139999999
+add	402c333333333320	140999999
+add	402c666666666653	141999999
+add	402c999999999986	142999999
+add	402cccccccccccb9	143999999
+add	402cffffffffffec	144999999
+add	402d33333333331f	145999999
+add	402d666666666652	146999999
+add	402d999999999985	147999999
+add	402dccccccccccb8	148999999
+add	402dffffffffffeb	149999999
+add	402e33333333331e	150999999
+add	402e666666666651	151999999
+add	402e999999999984	152999999
+add	402eccccccccccb7	153999999
+add	402effffffffffea	154999999
+add	402f33333333331d	155999999
+add	402f666666666650	156999999
+add	402f999999999983	157999999
+add	402fccccccccccb6	158999999
+add	402fffffffffffe9	159999999
+add	403019999999998e	160999999
+add	4030333333333328	161999999
+add	40304cccccccccc2	162999999
+add	403066666666665c	163999999
+add	40307ffffffffff6	164999999
+add	4030999999999990	165999999
+add	4030b3333333332a	166999999
+add	4030ccccccccccc4	167999999
+add	4030e6666666665e	168999999
+add	4030fffffffffff8	169999999
+add	4031199999999992	170999999
+add	403133333333332c	171999999
+add	40314cccccccccc6	172999999
+add	4031666666666660	173999999
+add	40317ffffffffffa	174999999
+add	4031999999999994	175999999
+add	4031b3333333332e	176999999
+add	4031ccccccccccc8	177999999
+add	4031e66666666662	178999999
+add	4031fffffffffffc	179999999
+add	4032199999999996	180999999
+add	4032333333333330	181999999
+add	40324cccccccccca	182999999
+add	4032666666666664	183999999
+add	40327ffffffffffe	184999999
+add	4032999999999998	185999999
+add	4032b33333333332	186999999
+add	4032cccccccccccc	187999999
+add	4032e66666666666	188999999
+add	4033000000000000	190000000
+add	403319999999999a	191000000
+add	4033333333333334	192000000
+add	40334cccccccccce	193000000
+add	4033666666666668	194000000
+add	4033800000000002	195000000
+add	403399999999999c	196000000
+add	4033b33333333336	197000000
+add	4033ccccccccccd0	198000000
+add	4033e6666666666a	199000000
+add	4034000000000004	200000000
+add	403419999999999e	201000000
+add	4034333333333338	202000000
+add	40344cccccccccd2	203000000
+add	403466666666666c	204000000
+add	4034800000000006	205000000
+add	40349999999999a0	206000000
+add	4034b3333333333a	207000000
+add	4034ccccccccccd4	208000000
+add	4034e6666666666e	209000000
+add	4035000000000008	210000000
+add	40351999999999a2	211000000
+add	403533333333333c	212000000
+add	40354cccccccccd6	213000000
+add	4035666666666670	214000000
+add	403580000000000a	215000000
+add	40359999999999a4	216000000
+add	4035b3333333333e	217000000
+add	4035ccccccccccd8	218000000
+add	4035e66666666672	219000000
+add	403600000000000c	220000000
+add	40361999999999a6	221000000
+add	4036333333333340	222000000
+add	40364cccccccccda	223000000
+add	4036666666666674	224000000
+add	403680000000000e	225000000
+add	40369999999999a8	226000000
+add	4036b33333333342	227000000
+add	4036ccccccccccdc	228000000
+add	4036e66666666676	229000000
+add	4037000000000010	230000000
+add	40371999999999aa	231000000
+add	4037333333333344	232000000
+add	40374cccccccccde	233000000
+add	4037666666666678	234000000
+add	4037800000000012	235000000
+add	40379999999999ac	236000000
+add	4037b33333333346	237000000
+add	4037cccccccccce0	238000000
+add	4037e6666666667a	239000000
+add	4038000000000014	240000000
+add	40381999999999ae	241000000
+add	4038333333333348	242000000
+add	40384ccccccccce2	243000000
+add	403866666666667c	244000000
+add	4038800000000016	245000000
+add	40389999999999b0	246000000
+add	4038b3333333334a	247000000
+add	4038cccccccccce4	248000000
+add	4038e6666666667e	249000000
+add	4039000000000018	250000000
+add	40391999999999b2	251000000
+add	403933333333334c	252000000
+add	40394ccccccccce6	253000000
+add	4039666666666680	254000000
+add	403980000000001a	255000000
+add	40399999999999b4	256000000
+add	4039b3333333334e	257000000
+add	4039cccccccccce8	258000000
+add	4039e66666666682	259000000
+add	403a00000000001c	260000000
+add	403a1999999999b6	261000000
+add	403a333333333350	262000000
+add	403a4cccccccccea	263000000
+add	403a666666666684	264000000
+add	403a80000000001e	265000000
+add	403a9999999999b8	266000000
+add	403ab33333333352	267000000
+add	403accccccccccec	268000000
+add	403ae66666666686	269000000
+add	403b000000000020	270000000
+add	403b1999999999ba	271000000
+add	403b333333333354	272000000
+add	403b4cccccccccee	273000000
+add	403b666666666688	274000000
+add	403b800000000022	275000000
+add	403b9999999999bc	276000000
+add	403bb33333333356	277000000
+add	403bccccccccccf0	278000000
+add	403be6666666668a	279000000
+add	403c000000000024	280000000
+add	403c1999999999be	281000000
+add	403c333333333358	282000000
+add	403c4cccccccccf2	283000000
+add	403c66666666668c	284000000
+add	403c800000000026	285000000
+add	403c9999999999c0	286000000
+add	403cb3333333335a	287000000
+add	403cccccccccccf4	288000000
+add	403ce6666666668e	289000000
+add	403d000000000028	290000000
+add	403d1999999999c2	291000000
+add	403d33333333335c	292000000
+add	403d4cccccccccf6	293000000
+add	403d666666666690	294000000
+add	403d80000000002a	295000000
+add	403d9999999999c4	296000000
+add	403db3333333335e	297000000
+add	403dccccccccccf8	298000000
+add	403de66666666692	299000000
+add	403e00000000002c	300000000
+add	403e1999999999c6	301000000
+add	403e333333333360	302000000
+add	403e4cccccccccfa	303000000
+add	403e666666666694	304000000
+add	403e80000000002e	305000000
+add	403e9999999999c8	306000000
+add	403eb33333333362	307000000
+add	403eccccccccccfc	308000000
+add	403ee66666666696	309000000
+add	403f000000000030	310000000
+add	403f1999999999ca	311000000
+add	403f333333333364	312000000
+add	403f4cccccccccfe	313000000
+add	403f666666666698	314000000
+add	403f800000000032	315000000
+add	403f9999999999cc	316000000
+add	403fb33333333366	317000000
+add	403fcccccccccd00	318000000
+add	403fe6666666669a	319000000
+add	404000000000001a	320000000
+add	40400ccccccccce7	321000000
+add	40401999999999b4	322000000
+add	4040266666666681	323000000
+add	404033333333334e	324000000
+add	404040000000001b	325000000
+add	40404ccccccccce8	326000000
+add	40405999999999b5	327000000
+add	4040666666666682	328000000
+add	404073333333334f	329000000
+add	404080000000001c	330000000
+add	40408ccccccccce9	331000000
+add	40409999999999b6	332000000
+add	4040a66666666683	333000000
+add	4040b33333333350	334000000
+add	4040c0000000001d	335000000
+add	4040ccccccccccea	336000000
+add	4040d999999999b7	337000000
+add	4040e66666666684	338000000
+add	4040f33333333351	339000000
+add	404100000000001e	340000000
+add	40410ccccccccceb	341000000
+add	40411999999999b8	342000000
+add	4041266666666685	343000000
+add	4041333333333352	344000000
+add	404140000000001f	345000000
+add	40414cccccccccec	346000000
+add	40415999999999b9	347000000
+add	4041666666666686	348000000
+add	4041733333333353	349000000
+add	4041800000000020	350000000
+add	40418ccccccccced	351000000
+add	40419999999999ba	352000000
+add	4041a66666666687	353000000
+add	4041b33333333354	354000000
+add	4041c00000000021	355000000
+add	4041ccccccccccee	356000000
+add	4041d999999999bb	357000000
+add	4041e66666666688	358000000
+add	4041f33333333355	359000000
+add	4042000000000022	360000000
+add	40420cccccccccef	361000000
+add	40421999999999bc	362000000
+add	4042266666666689	363000000
+add	4042333333333356	364000000
+add	4042400000000023	365000000
+add	40424cccccccccf0	366000000
+add	40425999999999bd	367000000
+add	404266666666668a	368000000
+add	4042733333333357	369000000
+add	4042800000000024	370000000
+add	40428cccccccccf1	371000000
+add	40429999999999be	372000000
+add	4042a6666666668b	373000000
+add	4042b33333333358	374000000
+add	4042c00000000025	375000000
+add	4042ccccccccccf2	376000000
+add	4042d999999999bf	377000000
+add	4042e6666666668c	378000000
+add	4042f33333333359	379000000
+add	4043000000000026	380000000
+add	40430cccccccccf3	381000000
+add	40431999999999c0	382000000
+add	404326666666668d	383000000
+add	404333333333335a	384000000
+add	4043400000000027	385000000
+add	40434cccccccccf4	386000000
+add	40435999999999c1	387000000
+add	404366666666668e	388000000
+add	404373333333335b	389000000
+add	4043800000000028	390000000
+add	40438cccccccccf5	391000000
+add	40439999999999c2	392000000
+add	4043a6666666668f	393000000
+add	4043b3333333335c	394000000
+add	4043c00000000029	395000000
+add	4043ccccccccccf6	396000000
+add	4043d999999999c3	397000000
+add	4043e66666666690	398000000
+add	4043f3333333335d	399000000
+add	404400000000002a	400000000
+add	40440cccccccccf7	401000000
+add	40441999999999c4	402000000
+add	4044266666666691	403000000
+add	404433333333335e	404000000
+add	404440000000002b	405000000
+add	40444cccccccccf8	406000000
+add	40445999999999c5	407000000
+add	4044666666666692	408000000
+add	404473333333335f	409000000
+add	404480000000002c	410000000
+add	40448cccccccccf9	411000000
+add	40449999999999c6	412000000
+add	4044a66666666693	413000000
+add	4044b33333333360	414000000
+add	4044c0000000002d	415000000
+add	4044ccccccccccfa	416000000
+add	4044d999999999c7	417000000
+add	4044e66666666694	418000000
+add	4044f33333333361	419000000
+add	404500000000002e	420000000
+add	40450cccccccccfb	421000000
+add	40451999999999c8	422000000
+add	4045266666666695	423000000
+add	4045333333333362	424000000
+add	404540000000002f	425000000
+add	40454cccccccccfc	426000000
+add	40455999999999c9	427000000
+add	4045666666666696	428000000
+add	4045733333333363	429000000
+add	4045800000000030	430000000
+add	40458cccccccccfd	431000000
+add	40459999999999ca	432000000
+add	4045a66666666697	433000000
+add	4045b33333333364	434000000
+add	4045c00000000031	435000000
+add	4045ccccccccccfe	436000000
+add	4045d999999999cb	437000000
+add	4045e66666666698	438000000
+add	4045f33333333365	439000000
+add	4046000000000032	440000000
+add	40460cccccccccff	441000000
+add	40461999999999cc	442000000
+add	4046266666666699	443000000
+add	4046333333333366	444000000
+add	4046400000000033	445000000
+add	40464ccccccccd00	446000000
+add	40465999999999cd	447000000
+add	404666666666669a	448000000
+add	4046733333333367	449000000
+add	4046800000000034	450000000
+add	40468ccccccccd01	451000000
+add	40469999999999ce	452000000
+add	4046a6666666669b	453000000
+add	4046b33333333368	454000000
+add	4046c00000000035	455000000
+add	4046cccccccccd02	456000000
+add	4046d999999999cf	457000000
+add	4046e6666666669c	458000000
+add	4046f33333333369	459000000
+add	4047000000000036	460000000
+add	40470ccccccccd03	461000000
+add	40471999999999d0	462000000
+add	404726666666669d	463000000
+add	404733333333336a	464000000
+add	4047400000000037	465000000
+add	40474ccccccccd04	466000000
+add	40475999999999d1	467000000
+add	404766666666669e	468000000
+add	404773333333336b	469000000
+add	4047800000000038	470000000
+add	40478ccccccccd05	471000000
+add	40479999999999d2	472000000
+add	4047a6666666669f	473000000
+add	4047b3333333336c	474000000
+add	4047c00000000039	475000000
+add	4047cccccccccd06	476000000
+add	4047d999999999d3	477000000
+add	4047e666666666a0	478000000
+add	4047f3333333336d	479000000
+add	404800000000003a	480000000
+add	40480ccccccccd07	481000000
+add	40481999999999d4	482000000
+add	40482666666666a1	483000000
+add	404833333333336e	484000000
+add	404840000000003b	485000000
+add	40484ccccccccd08	486000000
+add	40485999999999d5	487000000
+add	40486666666666a2	488000000
+add	404873333333336f	489000000
+add	404880000000003c	490000000
+add	40488ccccccccd09	491000000
+add	40489999999999d6	492000000
+add	4048a666666666a3	493000000
+add	4048b33333333370	494000000
+add	4048c0000000003d	495000000
+add	4048cccccccccd0a	496000000
+add	4048d999999999d7	497000000
+add	4048e666666666a4	498000000
+add	4048f33333333371	499000000
+add	404900000000003e	500000000
+add	40490ccccccccd0b	501000000
+add	40491999999999d8	502000000
+add	40492666666666a5	503000000
+add	4049333333333372	504000000
+add	404940000000003f	505000000
+add	40494ccccccccd0c	506000000
+add	40495999999999d9	507000000
+add	40496666666666a6	508000000
+add	4049733333333373	509000000
+add	4049800000000040	510000000
+add	40498ccccccccd0d	511000000
+add	40499999999999da	512000000
+add	4049a666666666a7	513000000
+add	4049b33333333374	514000000
+add	4049c00000000041	515000000
+add	4049cccccccccd0e	516000000
+add	4049d999999999db	517000000
+add	4049e666666666a8	518000000
+add	4049f33333333375	519000000
+add	404a000000000042	520000000
+add	404a0ccccccccd0f	521000000
+add	404a1999999999dc	522000000
+add	404a2666666666a9	523000000
+add	404a333333333376	524000000
+add	404a400000000043	525000000
+add	404a4ccccccccd10	526000000
+add	404a5999999999dd	527000000
+add	404a6666666666aa	528000000
+add	404a733333333377	529000000
+add	404a800000000044	530000000
+add	404a8ccccccccd11	531000000
+add	404a9999999999de	532000000
+add	404aa666666666ab	533000000
+add	404ab33333333378	534000000
+add	404ac00000000045	535000000
+add	404acccccccccd12	536000000
+add	404ad999999999df	537000000
+add	404ae666666666ac	538000000
+add	404af33333333379	539000000
+add	404b000000000046	540000000
+add	404b0ccccccccd13	541000000
+add	404b1999999999e0	542000000
+add	404b2666666666ad	543000000
+add	404b33333333337a	544000000
+add	404b400000000047	545000000
+add	404b4ccccccccd14	546000000
+add	404b5999999999e1	547000000
+add	404b6666666666ae	548000000
+add	404b73333333337b	549000000
+add	404b800000000048	550000000
+add	404b8ccccccccd15	551000000
+add	404b9999999999e2	552000000
+add	404ba666666666af	553000000
+add	404bb3333333337c	554000000
+add	404bc00000000049	555000000
+add	404bcccccccccd16	556000000
+add	404bd999999999e3	557000000
+add	404be666666666b0	558000000
+add	404bf3333333337d	559000000
+add	404c00000000004a	560000000
+add	404c0ccccccccd17	561000000
+add	404c1999999999e4	562000000
+add	404c2666666666b1	563000000
+add	404c33333333337e	564000000
+add	404c40000000004b	565000000
+add	404c4ccccccccd18	566000000
+add	404c5999999999e5	567000000
+add	404c6666666666b2	568000000
+add	404c73333333337f	569000000
+add	404c80000000004c	570000000
+add	404c8ccccccccd19	571000000
+add	404c9999999999e6	572000000
+add	404ca666666666b3	573000000
+add	404cb33333333380	574000000
+add	404cc0000000004d	575000000
+add	404ccccccccccd1a	576000000
+add	404cd999999999e7	577000000
+add	404ce666666666b4	578000000
+add	404cf33333333381	579000000
+add	404d00000000004e	580000000
+add	404d0ccccccccd1b	581000000
+add	404d1999999999e8	582000000
+add	404d2666666666b5	583000000
+add	404d333333333382	584000000
+add	404d40000000004f	585000000
+add	404d4ccccccccd1c	586000000
+add	404d5999999999e9	587000000
+add	404d6666666666b6	588000000
+add	404d733333333383	589000000
+add	404d800000000050	590000000
+add	404d8ccccccccd1d	591000000
+add	404d9999999999ea	592000000
+add	404da666666666b7	593000000
+add	404db33333333384	594000000
+add	404dc00000000051	595000000
+add	404dcccccccccd1e	596000000
+add	404dd999999999eb	597000000
+add	404de666666666b8	598000000
+add	404df33333333385	599000000
+add	404e000000000052	600000000
+add	404e0ccccccccd1f	601000000
+add	404e1999999999ec	602000000
+add	404e2666666666b9	603000000
+add	404e333333333386	604000000
+add	404e400000000053	605000000
+add	404e4ccccccccd20	606000000
+add	404e5999999999ed	607000000
+add	404e6666666666ba	608000000
+add	404e733333333387	609000000
+add	404e800000000054	610000000
+add	404e8ccccccccd21	611000000
+add	404e9999999999ee	612000000
+add	404ea666666666bb	613000000
+add	404eb33333333388	614000000
+add	404ec00000000055	615000000
+add	404ecccccccccd22	616000000
+add	404ed999999999ef	617000000
+add	404ee666666666bc	618000000
+add	404ef33333333389	619000000
+add	404f000000000056	620000000
+add	404f0ccccccccd23	621000000
+add	404f1999999999f0	622000000
+add	404f2666666666bd	623000000
+add	404f33333333338a	624000000
+add	404f400000000057	625000000
+add	404f4ccccccccd24	626000000
+add	404f5999999999f1	627000000
+add	404f6666666666be	628000000
+add	404f73333333338b	629000000
+add	404f800000000058	630000000
+add	404f8ccccccccd25	631000000
+add	404f9999999999f2	632000000
+add	404fa666666666bf	633000000
+add	404fb3333333338c	634000000
+add	404fc00000000059	635000000
+add	404fcccccccccd26	636000000
+add	404fd999999999f3	637000000
+add	404fe666666666c0	638000000
+add	404ff3333333338d	639000000
+add	405000000000002d	640000000
+add	4050066666666693	641000000
+add	40500cccccccccf9	642000000
+add	405013333333335f	643000000
+add	40501999999999c5	644000000
+add	405020000000002b	645000000
+add	4050266666666691	646000000
+add	40502cccccccccf7	647000000
+add	405033333333335d	648000000
+add	40503999999999c3	649000000
+add	4050400000000029	650000000
+add	405046666666668f	651000000
+add	40504cccccccccf5	652000000
+add	405053333333335b	653000000
+add	40505999999999c1	654000000
+add	4050600000000027	655000000
+add	405066666666668d	656000000
+add	40506cccccccccf3	657000000
+add	4050733333333359	658000000
+add	40507999999999bf	659000000
+add	4050800000000025	660000000
+add	405086666666668b	661000000
+add	40508cccccccccf1	662000000
+add	4050933333333357	663000000
+add	40509999999999bd	664000000
+add	4050a00000000023	665000000
+add	4050a66666666689	666000000
+add	4050acccccccccef	667000000
+add	4050b33333333355	668000000
+add	4050b999999999bb	669000000
+add	4050c00000000021	670000000
+add	4050c66666666687	671000000
+add	4050cccccccccced	672000000
+add	4050d33333333353	673000000
+add	4050d999999999b9	674000000
+add	4050e0000000001f	675000000
+add	4050e66666666685	676000000
+add	4050eccccccccceb	677000000
+add	4050f33333333351	678000000
+add	4050f999999999b7	679000000
+add	405100000000001d	680000000
+add	4051066666666683	681000000
+add	40510ccccccccce9	682000000
+add	405113333333334f	683000000
+add	40511999999999b5	684000000
+add	405120000000001b	685000000
+add	4051266666666681	686000000
+add	40512ccccccccce7	687000000
+add	405133333333334d	688000000
+add	40513999999999b3	689000000
+add	4051400000000019	690000000
+add	405146666666667f	691000000
+add	40514ccccccccce5	692000000
+add	405153333333334b	693000000
+add	40515999999999b1	694000000
+add	4051600000000017	695000000
+add	405166666666667d	696000000
+add	40516ccccccccce3	697000000
+add	4051733333333349	698000000
+add	40517999999999af	699000000
+add	4051800000000015	700000000
+add	405186666666667b	701000000
+add	40518ccccccccce1	702000000
+add	4051933333333347	703000000
+add	40519999999999ad	704000000
+add	4051a00000000013	705000000
+add	4051a66666666679	706000000
+add	4051acccccccccdf	707000000
+add	4051b33333333345	708000000
+add	4051b999999999ab	709000000
+add	4051c00000000011	710000000
+add	4051c66666666677	711000000
+add	4051ccccccccccdd	712000000
+add	4051d33333333343	713000000
+add	4051d999999999a9	714000000
+add	4051e0000000000f	715000000
+add	4051e66666666675	716000000
+add	4051ecccccccccdb	717000000
+add	4051f33333333341	718000000
+add	4051f999999999a7	719000000
+add	405200000000000d	720000000
+add	4052066666666673	721000000
+add	40520cccccccccd9	722000000
+add	405213333333333f	723000000
+add	40521999999999a5	724000000
+add	405220000000000b	725000000
+add	4052266666666671	726000000
+add	40522cccccccccd7	727000000
+add	405233333333333d	728000000
+add	40523999999999a3	729000000
+add	4052400000000009	730000000
+add	405246666666666f	731000000
+add	40524cccccccccd5	732000000
+add	405253333333333b	733000000
+add	40525999999999a1	734000000
+add	4052600000000007	735000000
+add	405266666666666d	736000000
+add	40526cccccccccd3	737000000
+add	4052733333333339	738000000
+add	405279999999999f	739000000
+add	4052800000000005	740000000
+add	405286666666666b	741000000
+add	40528cccccccccd1	742000000
+add	4052933333333337	743000000
+add	405299999999999d	744000000
+add	4052a00000000003	745000000
+add	4052a66666666669	746000000
+add	4052accccccccccf	747000000
+add	4052b33333333335	748000000
+add	4052b9999999999b	749000000
+add	4052c00000000001	750000000
+add	4052c66666666667	751000000
+add	4052cccccccccccd	752000000
+add	4052d33333333333	752999999
+add	4052d99999999999	753999999
+add	4052dfffffffffff	754999999
+add	4052e66666666665	755999999
+add	4052eccccccccccb	756999999
+add	4052f33333333331	757999999
+add	4052f99999999997	758999999
+add	4052fffffffffffd	759999999
+add	4053066666666663	760999999
+add	40530cccccccccc9	761999999
+add	405313333333332f	762999999
+add	4053199999999995	763999999
+add	40531ffffffffffb	764999999
+add	4053266666666661	765999999
+add	40532cccccccccc7	766999999
+add	405333333333332d	767999999
+add	4053399999999993	768999999
+add	40533ffffffffff9	769999999
+add	405346666666665f	770999999
+add	40534cccccccccc5	771999999
+add	405353333333332b	772999999
+add	4053599999999991	773999999
+add	40535ffffffffff7	774999999
+add	405366666666665d	775999999
+add	40536cccccccccc3	776999999
+add	4053733333333329	777999999
+add	405379999999998f	778999999
+add	40537ffffffffff5	779999999
+add	405386666666665b	780999999
+add	40538cccccccccc1	781999999
+add	4053933333333327	782999999
+add	405399999999998d	783999999
+add	40539ffffffffff3	784999999
+add	4053a66666666659	785999999
+add	4053acccccccccbf	786999999
+add	4053b33333333325	787999999
+add	4053b9999999998b	788999999
+add	4053bffffffffff1	789999999
+add	4053c66666666657	790999999
+add	4053ccccccccccbd	791999999
+add	4053d33333333323	792999999
+add	4053d99999999989	793999999
+add	4053dfffffffffef	794999999
+add	4053e66666666655	795999999
+add	4053ecccccccccbb	796999999
+add	4053f33333333321	797999999
+add	4053f99999999987	798999999
+add	4053ffffffffffed	799999999
+add	4054066666666653	800999999
+add	40540cccccccccb9	801999999
+add	405413333333331f	802999999
+add	4054199999999985	803999999
+add	40541fffffffffeb	804999999
+add	4054266666666651	805999999
+add	40542cccccccccb7	806999999
+add	405433333333331d	807999999
+add	4054399999999983	808999999
+add	40543fffffffffe9	809999999
+add	405446666666664f	810999999
+add	40544cccccccccb5	811999999
+add	405453333333331b	812999999
+add	4054599999999981	813999999
+add	40545fffffffffe7	814999999
+add	405466666666664d	815999999
+add	40546cccccccccb3	816999999
+add	4054733333333319	817999999
+add	405479999999997f	818999999
+add	40547fffffffffe5	819999999
+add	405486666666664b	820999999
+add	40548cccccccccb1	821999999
+add	4054933333333317	822999999
+add	405499999999997d	823999999
+add	40549fffffffffe3	824999999
+add	4054a66666666649	825999999
+add	4054acccccccccaf	826999999
+add	4054b33333333315	827999999
+add	4054b9999999997b	828999999
+add	4054bfffffffffe1	829999999
+add	4054c66666666647	830999999
+add	4054ccccccccccad	831999999
+add	4054d33333333313	832999999
+add	4054d99999999979	833999999
+add	4054dfffffffffdf	834999999
+add	4054e66666666645	835999999
+add	4054ecccccccccab	836999999
+add	4054f33333333311	837999999
+add	4054f99999999977	838999999
+add	4054ffffffffffdd	839999999
+add	4055066666666643	840999999
+add	40550ccccccccca9	841999999
+add	405513333333330f	842999999
+add	4055199999999975	843999999
+add	40551fffffffffdb	844999999
+add	4055266666666641	845999999
+add	40552ccccccccca7	846999999
+add	405533333333330d	847999999
+add	4055399999999973	848999999
+add	40553fffffffffd9	849999999
+add	405546666666663f	850999999
+add	40554ccccccccca5	851999999
+add	405553333333330b	852999999
+add	4055599999999971	853999999
+add	40555fffffffffd7	854999999
+add	405566666666663d	855999999
+add	40556ccccccccca3	856999999
+add	4055733333333309	857999999
+add	405579999999996f	858999999
+add	40557fffffffffd5	859999999
+add	405586666666663b	860999999
+add	40558ccccccccca1	861999999
+add	4055933333333307	862999999
+add	405599999999996d	863999999
+add	40559fffffffffd3	864999999
+add	4055a66666666639	865999999
+add	4055accccccccc9f	866999999
+add	4055b33333333305	867999999
+add	4055b9999999996b	868999999
+add	4055bfffffffffd1	869999999
+add	4055c66666666637	870999999
+add	4055cccccccccc9d	871999999
+add	4055d33333333303	872999999
+add	4055d99999999969	873999999
+add	4055dfffffffffcf	874999999
+add	4055e66666666635	875999999
+add	4055eccccccccc9b	876999999
+add	4055f33333333301	877999999
+add	4055f99999999967	878999999
+add	4055ffffffffffcd	879999999
+add	4056066666666633	880999999
+add	40560ccccccccc99	881999999
+add	40561333333332ff	882999999
+add	4056199999999965	883999999
+add	40561fffffffffcb	884999999
+add	4056266666666631	885999999
+add	40562ccccccccc97	886999999
+add	40563333333332fd	887999999
+add	4056399999999963	888999999
+add	40563fffffffffc9	889999999
+add	405646666666662f	890999999
+add	40564ccccccccc95	891999999
+add	40565333333332fb	892999999
+add	4056599999999961	893999999
+add	40565fffffffffc7	894999999
+add	405666666666662d	895999999
+add	40566ccccccccc93	896999999
+add	40567333333332f9	897999999
+add	405679999999995f	898999999
+add	40567fffffffffc5	899999999
+add	405686666666662b	900999999
+add	40568ccccccccc91	901999999
+add	40569333333332f7	902999999
+add	405699999999995d	903999999
+add	40569fffffffffc3	904999999
+add	4056a66666666629	905999999
+add	4056accccccccc8f	906999999
+add	4056b333333332f5	907999999
+add	4056b9999999995b	908999999
+add	4056bfffffffffc1	909999999
+add	4056c66666666627	910999999
+add	4056cccccccccc8d	911999999
+add	4056d333333332f3	912999999
+add	4056d99999999959	913999999
+add	4056dfffffffffbf	914999999
+add	4056e66666666625	915999999
+add	4056eccccccccc8b	916999999
+add	4056f333333332f1	917999999
+add	4056f99999999957	918999999
+add	4056ffffffffffbd	919999999
+add	4057066666666623	920999999
+add	40570ccccccccc89	921999999
+add	40571333333332ef	922999999
+add	4057199999999955	923999999
+add	40571fffffffffbb	924999999
+add	4057266666666621	925999999
+add	40572ccccccccc87	926999999
+add	40573333333332ed	927999999
+add	4057399999999953	928999999
+add	40573fffffffffb9	929999999
+add	405746666666661f	930999999
+add	40574ccccccccc85	931999999
+add	40575333333332eb	932999999
+add	4057599999999951	933999999
+add	40575fffffffffb7	934999999
+add	405766666666661d	935999999
+add	40576ccccccccc83	936999999
+add	40577333333332e9	937999999
+add	405779999999994f	938999999
+add	40577fffffffffb5	939999999
+add	405786666666661b	940999999
+add	40578ccccccccc81	941999999
+add	40579333333332e7	942999999
+add	405799999999994d	943999999
+add	40579fffffffffb3	944999999
+add	4057a66666666619	945999999
+add	4057accccccccc7f	946999999
+add	4057b333333332e5	947999999
+add	4057b9999999994b	948999999
+add	4057bfffffffffb1	949999999
+add	4057c66666666617	950999999
+add	4057cccccccccc7d	951999999
+add	4057d333333332e3	952999999
+add	4057d99999999949	953999999
+add	4057dfffffffffaf	954999999
+add	4057e66666666615	955999999
+add	4057eccccccccc7b	956999999
+add	4057f333333332e1	957999999
+add	4057f99999999947	958999999
+add	4057ffffffffffad	959999999
+add	4058066666666613	960999999
+add	40580ccccccccc79	961999999
+add	40581333333332df	962999999
+add	4058199999999945	963999999
+add	40581fffffffffab	964999999
+add	4058266666666611	965999999
+add	40582ccccccccc77	966999999
+add	40583333333332dd	967999999
+add	4058399999999943	968999999
+add	40583fffffffffa9	969999999
+add	405846666666660f	970999999
+add	40584ccccccccc75	971999999
+add	40585333333332db	972999999
+add	4058599999999941	973999999
+add	40585fffffffffa7	974999999
+add	405866666666660d	975999999
+add	40586ccccccccc73	976999999
+add	40587333333332d9	977999999
+add	405879999999993f	978999999
+add	40587fffffffffa5	979999999
+add	405886666666660b	980999999
+add	40588ccccccccc71	981999999
+add	40589333333332d7	982999999
+add	405899999999993d	983999999
+add	40589fffffffffa3	984999999
+add	4058a66666666609	985999999
+add	4058accccccccc6f	986999999
+add	4058b333333332d5	987999999
+add	4058b9999999993b	988999999
+add	4058bfffffffffa1	989999999
+add	4058c66666666607	990999999
+add	4058cccccccccc6d	991999999
+add	4058d333333332d3	992999999
+add	4058d99999999939	993999999
+add	4058dfffffffff9f	994999999
+add	4058e66666666605	995999999
+add	4058eccccccccc6b	996999999
+add	4058f333333332d1	997999999
+add	4058f99999999937	998999999
+add	4058ffffffffff9d	999999999
+add	4059066666666603	1000999999
+add	40590ccccccccc69	1001999999
+add	40591333333332cf	1002999999
+add	4059199999999935	1003999999
+add	40591fffffffff9b	1004999999
+add	4059266666666601	1005999999
+add	40592ccccccccc67	1006999999
+add	40593333333332cd	1007999999
+add	4059399999999933	1008999999
+add	40593fffffffff99	1009999999
+add	40594666666665ff	1010999999
+add	40594ccccccccc65	1011999999
+add	40595333333332cb	1012999999
+add	4059599999999931	1013999999
+add	40595fffffffff97	1014999999
+add	40596666666665fd	1015999999
+add	40596ccccccccc63	1016999999
+add	40597333333332c9	1017999999
+add	405979999999992f	1018999999
+add	40597fffffffff95	1019999999
+add	40598666666665fb	1020999999
+add	40598ccccccccc61	1021999999
+add	40599333333332c7	1022999999
+add	405999999999992d	1023999999
+add	40599fffffffff93	1024999999
+add	4059a666666665f9	1025999999
+add	4059accccccccc5f	1026999999
+add	4059b333333332c5	1027999999
+add	4059b9999999992b	1028999999
+add	4059bfffffffff91	1029999999
+add	4059c666666665f7	1030999999
+add	4059cccccccccc5d	1031999999
+add	4059d333333332c3	1032999999
+add	4059d99999999929	1033999999
+add	4059dfffffffff8f	1034999999
+add	4059e666666665f5	1035999999
+add	4059eccccccccc5b	1036999999
+add	4059f333333332c1	1037999999
+add	4059f99999999927	1038999999
+add	4059ffffffffff8d	1039999999
+add	405a0666666665f3	1040999999
+add	405a0ccccccccc59	1041999999
+add	405a1333333332bf	1042999999
+add	405a199999999925	1043999999
+add	405a1fffffffff8b	1044999999
+add	405a2666666665f1	1045999999
+add	405a2ccccccccc57	1046999999
+add	405a3333333332bd	1047999999
+add	405a399999999923	1048999999
+add	405a3fffffffff89	1049999999
+add	405a4666666665ef	1050999999
+add	405a4ccccccccc55	1051999999
+add	405a5333333332bb	1052999999
+add	405a599999999921	1053999999
+add	405a5fffffffff87	1054999999
+add	405a6666666665ed	1055999999
+add	405a6ccccccccc53	1056999999
+add	405a7333333332b9	1057999999
+add	405a79999999991f	1058999999
+add	405a7fffffffff85	1059999999
+add	405a8666666665eb	1060999999
+add	405a8ccccccccc51	1061999999
+add	405a9333333332b7	1062999999
+add	405a99999999991d	1063999999
+add	405a9fffffffff83	1064999999
+add	405aa666666665e9	1065999999
+add	405aaccccccccc4f	1066999999
+add	405ab333333332b5	1067999999
+add	405ab9999999991b	1068999999
+add	405abfffffffff81	1069999999
+add	405ac666666665e7	1070999999
+add	405acccccccccc4d	1071999999
+add	405ad333333332b3	1072999999
+add	405ad99999999919	1073999999
+add	405adfffffffff7f	1074999999
+add	405ae666666665e5	1075999999
+add	405aeccccccccc4b	1076999999
+add	405af333333332b1	1077999999
+add	405af99999999917	1078999999
+add	405affffffffff7d	1079999999
+add	405b0666666665e3	1080999999
+add	405b0ccccccccc49	1081999999
+add	405b1333333332af	1082999999
+add	405b199999999915	1083999999
+add	405b1fffffffff7b	1084999999
+add	405b2666666665e1	1085999999
+add	405b2ccccccccc47	1086999999
+add	405b3333333332ad	1087999999
+add	405b399999999913	1088999999
+add	405b3fffffffff79	1089999999
+add	405b4666666665df	1090999999
+add	405b4ccccccccc45	1091999999
+add	405b5333333332ab	1092999999
+add	405b599999999911	1093999999
+add	405b5fffffffff77	1094999999
+add	405b6666666665dd	1095999999
+add	405b6ccccccccc43	1096999999
+add	405b7333333332a9	1097999999
+add	405b79999999990f	1098999999
+add	405b7fffffffff75	1099999999
+add	405b8666666665db	1100999999
+add	405b8ccccccccc41	1101999999
+add	405b9333333332a7	1102999999
+add	405b99999999990d	1103999999
+add	405b9fffffffff73	1104999999
+add	405ba666666665d9	1105999999
+add	405baccccccccc3f	1106999999
+add	405bb333333332a5	1107999999
+add	405bb9999999990b	1108999999
+add	405bbfffffffff71	1109999999
+add	405bc666666665d7	1110999999
+add	405bcccccccccc3d	1111999999
+add	405bd333333332a3	1112999999
+add	405bd99999999909	1113999999
+add	405bdfffffffff6f	1114999999
+add	405be666666665d5	1115999999
+add	405beccccccccc3b	1116999999
+add	405bf333333332a1	1117999999
+add	405bf99999999907	1118999999
+add	405bffffffffff6d	1119999999
+add	405c0666666665d3	1120999999
+add	405c0ccccccccc39	1121999999
+add	405c13333333329f	1122999999
+add	405c199999999905	1123999999
+add	405c1fffffffff6b	1124999999
+add	405c2666666665d1	1125999999
+add	405c2ccccccccc37	1126999999
+add	405c33333333329d	1127999999
+add	405c399999999903	1128999999
+add	405c3fffffffff69	1129999999
+add	405c4666666665cf	1130999999
+add	405c4ccccccccc35	1131999999
+add	405c53333333329b	1132999999
+add	405c599999999901	1133999999
+add	405c5fffffffff67	1134999999
+add	405c6666666665cd	1135999999
+add	405c6ccccccccc33	1136999999
+add	405c733333333299	1137999999
+add	405c7999999998ff	1138999999
+add	405c7fffffffff65	1139999999
+add	405c8666666665cb	1140999999
+add	405c8ccccccccc31	1141999999
+add	405c933333333297	1142999999
+add	405c9999999998fd	1143999999
+add	405c9fffffffff63	1144999999
+add	405ca666666665c9	1145999999
+add	405caccccccccc2f	1146999999
+add	405cb33333333295	1147999999
+add	405cb999999998fb	1148999999
+add	405cbfffffffff61	1149999999
+add	405cc666666665c7	1150999999
+add	405ccccccccccc2d	1151999999
+add	405cd33333333293	1152999999
+add	405cd999999998f9	1153999999
+add	405cdfffffffff5f	1154999999
+add	405ce666666665c5	1155999999
+add	405ceccccccccc2b	1156999999
+add	405cf33333333291	1157999999
+add	405cf999999998f7	1158999999
+add	405cffffffffff5d	1159999999
+add	405d0666666665c3	1160999999
+add	405d0ccccccccc29	1161999999
+add	405d13333333328f	1162999999
+add	405d1999999998f5	1163999999
+add	405d1fffffffff5b	1164999999
+add	405d2666666665c1	1165999999
+add	405d2ccccccccc27	1166999999
+add	405d33333333328d	1167999999
+add	405d3999999998f3	1168999999
+add	405d3fffffffff59	1169999999
+add	405d4666666665bf	1170999999
+add	405d4ccccccccc25	1171999999
+add	405d53333333328b	1172999999
+add	405d5999999998f1	1173999999
+add	405d5fffffffff57	1174999999
+add	405d6666666665bd	1175999999
+add	405d6ccccccccc23	1176999999
+add	405d733333333289	1177999999
+add	405d7999999998ef	1178999999
+add	405d7fffffffff55	1179999999
+add	405d8666666665bb	1180999999
+add	405d8ccccccccc21	1181999999
+add	405d933333333287	1182999999
+add	405d9999999998ed	1183999999
+add	405d9fffffffff53	1184999999
+add	405da666666665b9	1185999999
+add	405daccccccccc1f	1186999999
+add	405db33333333285	1187999999
+add	405db999999998eb	1188999999
+add	405dbfffffffff51	1189999999
+add	405dc666666665b7	1190999999
+add	405dcccccccccc1d	1191999999
+add	405dd33333333283	1192999999
+add	405dd999999998e9	1193999999
+add	405ddfffffffff4f	1194999999
+add	405de666666665b5	1195999999
+add	405deccccccccc1b	1196999999
+add	405df33333333281	1197999999
+add	405df999999998e7	1198999999
+add	405dffffffffff4d	1199999999
+add	405e0666666665b3	1200999999
+add	405e0ccccccccc19	1201999999
+add	405e13333333327f	1202999999
+add	405e1999999998e5	1203999999
+add	405e1fffffffff4b	1204999999
+add	405e2666666665b1	1205999999
+add	405e2ccccccccc17	1206999999
+add	405e33333333327d	1207999999
+add	405e3999999998e3	1208999999
+add	405e3fffffffff49	1209999999
+add	405e4666666665af	1210999999
+add	405e4ccccccccc15	1211999999
+add	405e53333333327b	1212999999
+add	405e5999999998e1	1213999999
+add	405e5fffffffff47	1214999999
+add	405e6666666665ad	1215999999
+add	405e6ccccccccc13	1216999999
+add	405e733333333279	1217999999
+add	405e7999999998df	1218999999
+add	405e7fffffffff45	1219999999
+add	405e8666666665ab	1220999999
+add	405e8ccccccccc11	1221999999
+add	405e933333333277	1222999999
+add	405e9999999998dd	1223999999
+add	405e9fffffffff43	1224999999
+add	405ea666666665a9	1225999999
+add	405eaccccccccc0f	1226999999
+add	405eb33333333275	1227999999
+add	405eb999999998db	1228999999
+add	405ebfffffffff41	1229999999
+add	405ec666666665a7	1230999999
+add	405ecccccccccc0d	1231999999
+add	405ed33333333273	1232999999
+add	405ed999999998d9	1233999999
+add	405edfffffffff3f	1234999999
+add	405ee666666665a5	1235999999
+add	405eeccccccccc0b	1236999999
+add	405ef33333333271	1237999999
+add	405ef999999998d7	1238999999
+add	405effffffffff3d	1239999999
+add	405f0666666665a3	1240999999
+add	405f0ccccccccc09	1241999999
+add	405f13333333326f	1242999999
+add	405f1999999998d5	1243999999
+add	405f1fffffffff3b	1244999999
+add	405f2666666665a1	1245999999
+add	405f2ccccccccc07	1246999999
+add	405f33333333326d	1247999999
+add	405f3999999998d3	1248999999
+add	405f3fffffffff39	1249999999
+add	405f46666666659f	1250999999
+add	405f4ccccccccc05	1251999999
+add	405f53333333326b	1252999999
+add	405f5999999998d1	1253999999
+add	405f5fffffffff37	1254999999
+add	405f66666666659d	1255999999
+add	405f6ccccccccc03	1256999999
+add	405f733333333269	1257999999
+add	405f7999999998cf	1258999999
+add	405f7fffffffff35	1259999999
+add	405f86666666659b	1260999999
+add	405f8ccccccccc01	1261999999
+add	405f933333333267	1262999999
+add	405f9999999998cd	1263999999
+add	405f9fffffffff33	1264999999
+add	405fa66666666599	1265999999
+add	405faccccccccbff	1266999999
+add	405fb33333333265	1267999999
+add	405fb999999998cb	1268999999
+add	405fbfffffffff31	1269999999
+add	405fc66666666597	1270999999
+add	405fcccccccccbfd	1271999999
+add	405fd33333333263	1272999999
+add	405fd999999998c9	1273999999
+add	405fdfffffffff2f	1274999999
+add	405fe66666666595	1275999999
+add	405feccccccccbfb	1276999999
+add	405ff33333333261	1277999999
+add	405ff999999998c7	1278999999
+add	405fffffffffff2d	1279999999
+add	40600333333332ca	1280999999
+add	40600666666665fd	1281999999
+add	4060099999999930	1282999999
+add	40600ccccccccc63	1283999999
+add	40600fffffffff96	1284999999
+add	40601333333332c9	1285999999
+add	40601666666665fc	1286999999
+add	406019999999992f	1287999999
+add	40601ccccccccc62	1288999999
+add	40601fffffffff95	1289999999
+add	40602333333332c8	1290999999
+add	40602666666665fb	1291999999
+add	406029999999992e	1292999999
+add	40602ccccccccc61	1293999999
+add	40602fffffffff94	1294999999
+add	40603333333332c7	1295999999
+add	40603666666665fa	1296999999
+add	406039999999992d	1297999999
+add	40603ccccccccc60	1298999999
+add	40603fffffffff93	1299999999
+add	40604333333332c6	1300999999
+add	40604666666665f9	1301999999
+add	406049999999992c	1302999999
+add	40604ccccccccc5f	1303999999
+add	40604fffffffff92	1304999999
+add	40605333333332c5	1305999999
+add	40605666666665f8	1306999999
+add	406059999999992b	1307999999
+add	40605ccccccccc5e	1308999999
+add	40605fffffffff91	1309999999
+add	40606333333332c4	1310999999
+add	40606666666665f7	1311999999
+add	406069999999992a	1312999999
+add	40606ccccccccc5d	1313999999
+add	40606fffffffff90	1314999999
+add	40607333333332c3	1315999999
+add	40607666666665f6	1316999999
+add	4060799999999929	1317999999
+add	40607ccccccccc5c	1318999999
+add	40607fffffffff8f	1319999999
+add	40608333333332c2	1320999999
+add	40608666666665f5	1321999999
+add	4060899999999928	1322999999
+add	40608ccccccccc5b	1323999999
+add	40608fffffffff8e	1324999999
+add	40609333333332c1	1325999999
+add	40609666666665f4	1326999999
+add	4060999999999927	1327999999
+add	40609ccccccccc5a	1328999999
+add	40609fffffffff8d	1329999999
+add	4060a333333332c0	1330999999
+add	4060a666666665f3	1331999999
+add	4060a99999999926	1332999999
+add	4060accccccccc59	1333999999
+add	4060afffffffff8c	1334999999
+add	4060b333333332bf	1335999999
+add	4060b666666665f2	1336999999
+add	4060b99999999925	1337999999
+add	4060bccccccccc58	1338999999
+add	4060bfffffffff8b	1339999999
+add	4060c333333332be	1340999999
+add	4060c666666665f1	1341999999
+add	4060c99999999924	1342999999
+add	4060cccccccccc57	1343999999
+add	4060cfffffffff8a	1344999999
+add	4060d333333332bd	1345999999
+add	4060d666666665f0	1346999999
+add	4060d99999999923	1347999999
+add	4060dccccccccc56	1348999999
+add	4060dfffffffff89	1349999999
+add	4060e333333332bc	1350999999
+add	4060e666666665ef	1351999999
+add	4060e99999999922	1352999999
+add	4060eccccccccc55	1353999999
+add	4060efffffffff88	1354999999
+add	4060f333333332bb	1355999999
+add	4060f666666665ee	1356999999
+add	4060f99999999921	1357999999
+add	4060fccccccccc54	1358999999
+add	4060ffffffffff87	1359999999
+add	40610333333332ba	1360999999
+add	40610666666665ed	1361999999
+add	4061099999999920	1362999999
+add	40610ccccccccc53	1363999999
+add	40610fffffffff86	1364999999
+add	40611333333332b9	1365999999
+add	40611666666665ec	1366999999
+add	406119999999991f	1367999999
+add	40611ccccccccc52	1368999999
+add	40611fffffffff85	1369999999
+add	40612333333332b8	1370999999
+add	40612666666665eb	1371999999
+add	406129999999991e	1372999999
+add	40612ccccccccc51	1373999999
+add	40612fffffffff84	1374999999
+add	40613333333332b7	1375999999
+add	40613666666665ea	1376999999
+add	406139999999991d	1377999999
+add	40613ccccccccc50	1378999999
+add	40613fffffffff83	1379999999
+add	40614333333332b6	1380999999
+add	40614666666665e9	1381999999
+add	406149999999991c	1382999999
+add	40614ccccccccc4f	1383999999
+add	40614fffffffff82	1384999999
+add	40615333333332b5	1385999999
+add	40615666666665e8	1386999999
+add	406159999999991b	1387999999
+add	40615ccccccccc4e	1388999999
+add	40615fffffffff81	1389999999
+add	40616333333332b4	1390999999
+add	40616666666665e7	1391999999
+add	406169999999991a	1392999999
+add	40616ccccccccc4d	1393999999
+add	40616fffffffff80	1394999999
+add	40617333333332b3	1395999999
+add	40617666666665e6	1396999999
+add	4061799999999919	1397999999
+add	40617ccccccccc4c	1398999999
+add	40617fffffffff7f	1399999999
+add	40618333333332b2	1400999999
+add	40618666666665e5	1401999999
+add	4061899999999918	1402999999
+add	40618ccccccccc4b	1403999999
+add	40618fffffffff7e	1404999999
+add	40619333333332b1	1405999999
+add	40619666666665e4	1406999999
+add	4061999999999917	1407999999
+add	40619ccccccccc4a	1408999999
+add	40619fffffffff7d	1409999999
+add	4061a333333332b0	1410999999
+add	4061a666666665e3	1411999999
+add	4061a99999999916	1412999999
+add	4061accccccccc49	1413999999
+add	4061afffffffff7c	1414999999
+add	4061b333333332af	1415999999
+add	4061b666666665e2	1416999999
+add	4061b99999999915	1417999999
+add	4061bccccccccc48	1418999999
+add	4061bfffffffff7b	1419999999
+add	4061c333333332ae	1420999999
+add	4061c666666665e1	1421999999
+add	4061c99999999914	1422999999
+add	4061cccccccccc47	1423999999
+add	4061cfffffffff7a	1424999999
+add	4061d333333332ad	1425999999
+add	4061d666666665e0	1426999999
+add	4061d99999999913	1427999999
+add	4061dccccccccc46	1428999999
+add	4061dfffffffff79	1429999999
+add	4061e333333332ac	1430999999
+add	4061e666666665df	1431999999
+add	4061e99999999912	1432999999
+add	4061eccccccccc45	1433999999
+add	4061efffffffff78	1434999999
+add	4061f333333332ab	1435999999
+add	4061f666666665de	1436999999
+add	4061f99999999911	1437999999
+add	4061fccccccccc44	1438999999
+add	4061ffffffffff77	1439999999
+add	40620333333332aa	1440999999
+add	40620666666665dd	1441999999
+add	4062099999999910	1442999999
+add	40620ccccccccc43	1443999999
+add	40620fffffffff76	1444999999
+add	40621333333332a9	1445999999
+add	40621666666665dc	1446999999
+add	406219999999990f	1447999999
+add	40621ccccccccc42	1448999999
+add	40621fffffffff75	1449999999
+add	40622333333332a8	1450999999
+add	40622666666665db	1451999999
+add	406229999999990e	1452999999
+add	40622ccccccccc41	1453999999
+add	40622fffffffff74	1454999999
+add	40623333333332a7	1455999999
+add	40623666666665da	1456999999
+add	406239999999990d	1457999999
+add	40623ccccccccc40	1458999999
+add	40623fffffffff73	1459999999
+add	40624333333332a6	1460999999
+add	40624666666665d9	1461999999
+add	406249999999990c	1462999999
+add	40624ccccccccc3f	1463999999
+add	40624fffffffff72	1464999999
+add	40625333333332a5	1465999999
+add	40625666666665d8	1466999999
+add	406259999999990b	1467999999
+add	40625ccccccccc3e	1468999999
+add	40625fffffffff71	1469999999
+add	40626333333332a4	1470999999
+add	40626666666665d7	1471999999
+add	406269999999990a	1472999999
+add	40626ccccccccc3d	1473999999
+add	40626fffffffff70	1474999999
+add	40627333333332a3	1475999999
+add	40627666666665d6	1476999999
+add	4062799999999909	1477999999
+add	40627ccccccccc3c	1478999999
+add	40627fffffffff6f	1479999999
+add	40628333333332a2	1480999999
+add	40628666666665d5	1481999999
+add	4062899999999908	1482999999
+add	40628ccccccccc3b	1483999999
+add	40628fffffffff6e	1484999999
+add	40629333333332a1	1485999999
+add	40629666666665d4	1486999999
+add	4062999999999907	1487999999
+add	40629ccccccccc3a	1488999999
+add	40629fffffffff6d	1489999999
+add	4062a333333332a0	1490999999
+add	4062a666666665d3	1491999999
+add	4062a99999999906	1492999999
+add	4062accccccccc39	1493999999
+add	4062afffffffff6c	1494999999
+add	4062b3333333329f	1495999999
+add	4062b666666665d2	1496999999
+add	4062b99999999905	1497999999
+add	4062bccccccccc38	1498999999
+add	4062bfffffffff6b	1499999999
+add	4062c3333333329e	1500999999
+add	4062c666666665d1	1501999999
+add	4062c99999999904	1502999999
+add	4062cccccccccc37	1503999999
+add	4062cfffffffff6a	1504999999
+add	4062d3333333329d	1505999999
+add	4062d666666665d0	1506999999
+add	4062d99999999903	1507999999
+add	4062dccccccccc36	1508999999
+add	4062dfffffffff69	1509999999
+add	4062e3333333329c	1510999999
+add	4062e666666665cf	1511999999
+add	4062e99999999902	1512999999
+add	4062eccccccccc35	1513999999
+add	4062efffffffff68	1514999999
+add	4062f3333333329b	1515999999
+add	4062f666666665ce	1516999999
+add	4062f99999999901	1517999999
+add	4062fccccccccc34	1518999999
+add	4062ffffffffff67	1519999999
+add	406303333333329a	1520999999
+add	40630666666665cd	1521999999
+add	4063099999999900	1522999999
+add	40630ccccccccc33	1523999999
+add	40630fffffffff66	1524999999
+add	4063133333333299	1525999999
+add	40631666666665cc	1526999999
+add	40631999999998ff	1527999999
+add	40631ccccccccc32	1528999999
+add	40631fffffffff65	1529999999
+add	4063233333333298	1530999999
+add	40632666666665cb	1531999999
+add	40632999999998fe	1532999999
+add	40632ccccccccc31	1533999999
+add	40632fffffffff64	1534999999
+add	4063333333333297	1535999999
+add	40633666666665ca	1536999999
+add	40633999999998fd	1537999999
+add	40633ccccccccc30	1538999999
+add	40633fffffffff63	1539999999
+add	4063433333333296	1540999999
+add	40634666666665c9	1541999999
+add	40634999999998fc	1542999999
+add	40634ccccccccc2f	1543999999
+add	40634fffffffff62	1544999999
+add	4063533333333295	1545999999
+add	40635666666665c8	1546999999
+add	40635999999998fb	1547999999
+add	40635ccccccccc2e	1548999999
+add	40635fffffffff61	1549999999
+add	4063633333333294	1550999999
+add	40636666666665c7	1551999999
+add	40636999999998fa	1552999999
+add	40636ccccccccc2d	1553999999
+add	40636fffffffff60	1554999999
+add	4063733333333293	1555999999
+add	40637666666665c6	1556999999
+add	40637999999998f9	1557999999
+add	40637ccccccccc2c	1558999999
+add	40637fffffffff5f	1559999999
+add	4063833333333292	1560999999
+add	40638666666665c5	1561999999
+add	40638999999998f8	1562999999
+add	40638ccccccccc2b	1563999999
+add	40638fffffffff5e	1564999999
+add	4063933333333291	1565999999
+add	40639666666665c4	1566999999
+add	40639999999998f7	1567999999
+add	40639ccccccccc2a	1568999999
+add	40639fffffffff5d	1569999999
+add	4063a33333333290	1570999999
+add	4063a666666665c3	1571999999
+add	4063a999999998f6	1572999999
+add	4063accccccccc29	1573999999
+add	4063afffffffff5c	1574999999
+add	4063b3333333328f	1575999999
+add	4063b666666665c2	1576999999
+add	4063b999999998f5	1577999999
+add	4063bccccccccc28	1578999999
+add	4063bfffffffff5b	1579999999
+add	4063c3333333328e	1580999999
+add	4063c666666665c1	1581999999
+add	4063c999999998f4	1582999999
+add	4063cccccccccc27	1583999999
+add	4063cfffffffff5a	1584999999
+add	4063d3333333328d	1585999999
+add	4063d666666665c0	1586999999
+add	4063d999999998f3	1587999999
+add	4063dccccccccc26	1588999999
+add	4063dfffffffff59	1589999999
+add	4063e3333333328c	1590999999
+add	4063e666666665bf	1591999999
+add	4063e999999998f2	1592999999
+add	4063eccccccccc25	1593999999
+add	4063efffffffff58	1594999999
+add	4063f3333333328b	1595999999
+add	4063f666666665be	1596999999
+add	4063f999999998f1	1597999999
+add	4063fccccccccc24	1598999999
+add	4063ffffffffff57	1599999999
+add	406403333333328a	1600999999
+add	40640666666665bd	1601999999
+add	40640999999998f0	1602999999
+add	40640ccccccccc23	1603999999
+add	40640fffffffff56	1604999999
+add	4064133333333289	1605999999
+add	40641666666665bc	1606999999
+add	40641999999998ef	1607999999
+add	40641ccccccccc22	1608999999
+add	40641fffffffff55	1609999999
+add	4064233333333288	1610999999
+add	40642666666665bb	1611999999
+add	40642999999998ee	1612999999
+add	40642ccccccccc21	1613999999
+add	40642fffffffff54	1614999999
+add	4064333333333287	1615999999
+add	40643666666665ba	1616999999
+add	40643999999998ed	1617999999
+add	40643ccccccccc20	1618999999
+add	40643fffffffff53	1619999999
+add	4064433333333286	1620999999
+add	40644666666665b9	1621999999
+add	40644999999998ec	1622999999
+add	40644ccccccccc1f	1623999999
+add	40644fffffffff52	1624999999
+add	4064533333333285	1625999999
+add	40645666666665b8	1626999999
+add	40645999999998eb	1627999999
+add	40645ccccccccc1e	1628999999
+add	40645fffffffff51	1629999999
+add	4064633333333284	1630999999
+add	40646666666665b7	1631999999
+add	40646999999998ea	1632999999
+add	40646ccccccccc1d	1633999999
+add	40646fffffffff50	1634999999
+add	4064733333333283	1635999999
+add	40647666666665b6	1636999999
+add	40647999999998e9	1637999999
+add	40647ccccccccc1c	1638999999
+add	40647fffffffff4f	1639999999
+add	4064833333333282	1640999999
+add	40648666666665b5	1641999999
+add	40648999999998e8	1642999999
+add	40648ccccccccc1b	1643999999
+add	40648fffffffff4e	1644999999
+add	4064933333333281	1645999999
+add	40649666666665b4	1646999999
+add	40649999999998e7	1647999999
+add	40649ccccccccc1a	1648999999
+add	40649fffffffff4d	1649999999
+add	4064a33333333280	1650999999
+add	4064a666666665b3	1651999999
+add	4064a999999998e6	1652999999
+add	4064accccccccc19	1653999999
+add	4064afffffffff4c	1654999999
+add	4064b3333333327f	1655999999
+add	4064b666666665b2	1656999999
+add	4064b999999998e5	1657999999
+add	4064bccccccccc18	1658999999
+add	4064bfffffffff4b	1659999999
+add	4064c3333333327e	1660999999
+add	4064c666666665b1	1661999999
+add	4064c999999998e4	1662999999
+add	4064cccccccccc17	1663999999
+add	4064cfffffffff4a	1664999999
+add	4064d3333333327d	1665999999
+add	4064d666666665b0	1666999999
+add	4064d999999998e3	1667999999
+add	4064dccccccccc16	1668999999
+add	4064dfffffffff49	1669999999
+add	4064e3333333327c	1670999999
+add	4064e666666665af	1671999999
+add	4064e999999998e2	1672999999
+add	4064eccccccccc15	1673999999
+add	4064efffffffff48	1674999999
+add	4064f3333333327b	1675999999
+add	4064f666666665ae	1676999999
+add	4064f999999998e1	1677999999
+add	4064fccccccccc14	1678999999
+add	4064ffffffffff47	1679999999
+add	406503333333327a	1680999999
+add	40650666666665ad	1681999999
+add	40650999999998e0	1682999999
+add	40650ccccccccc13	1683999999
+add	40650fffffffff46	1684999999
+add	4065133333333279	1685999999
+add	40651666666665ac	1686999999
+add	40651999999998df	1687999999
+add	40651ccccccccc12	1688999999
+add	40651fffffffff45	1689999999
+add	4065233333333278	1690999999
+add	40652666666665ab	1691999999
+add	40652999999998de	1692999999
+add	40652ccccccccc11	1693999999
+add	40652fffffffff44	1694999999
+add	4065333333333277	1695999999
+add	40653666666665aa	1696999999
+add	40653999999998dd	1697999999
+add	40653ccccccccc10	1698999999
+add	40653fffffffff43	1699999999
+add	4065433333333276	1700999999
+add	40654666666665a9	1701999999
+add	40654999999998dc	1702999999
+add	40654ccccccccc0f	1703999999
+add	40654fffffffff42	1704999999
+add	4065533333333275	1705999999
+add	40655666666665a8	1706999999
+add	40655999999998db	1707999999
+add	40655ccccccccc0e	1708999999
+add	40655fffffffff41	1709999999
+add	4065633333333274	1710999999
+add	40656666666665a7	1711999999
+add	40656999999998da	1712999999
+add	40656ccccccccc0d	1713999999
+add	40656fffffffff40	1714999999
+add	4065733333333273	1715999999
+add	40657666666665a6	1716999999
+add	40657999999998d9	1717999999
+add	40657ccccccccc0c	1718999999
+add	40657fffffffff3f	1719999999
+add	4065833333333272	1720999999
+add	40658666666665a5	1721999999
+add	40658999999998d8	1722999999
+add	40658ccccccccc0b	1723999999
+add	40658fffffffff3e	1724999999
+add	4065933333333271	1725999999
+add	40659666666665a4	1726999999
+add	40659999999998d7	1727999999
+add	40659ccccccccc0a	1728999999
+add	40659fffffffff3d	1729999999
+add	4065a33333333270	1730999999
+add	4065a666666665a3	1731999999
+add	4065a999999998d6	1732999999
+add	4065accccccccc09	1733999999
+add	4065afffffffff3c	1734999999
+add	4065b3333333326f	1735999999
+add	4065b666666665a2	1736999999
+add	4065b999999998d5	1737999999
+add	4065bccccccccc08	1738999999
+add	4065bfffffffff3b	1739999999
+add	4065c3333333326e	1740999999
+add	4065c666666665a1	1741999999
+add	4065c999999998d4	1742999999
+add	4065cccccccccc07	1743999999
+add	4065cfffffffff3a	1744999999
+add	4065d3333333326d	1745999999
+add	4065d666666665a0	1746999999
+add	4065d999999998d3	1747999999
+add	4065dccccccccc06	1748999999
+add	4065dfffffffff39	1749999999
+add	4065e3333333326c	1750999999
+add	4065e6666666659f	1751999999
+add	4065e999999998d2	1752999999
+add	4065eccccccccc05	1753999999
+add	4065efffffffff38	1754999999
+add	4065f3333333326b	1755999999
+add	4065f6666666659e	1756999999
+add	4065f999999998d1	1757999999
+add	4065fccccccccc04	1758999999
+add	4065ffffffffff37	1759999999
+add	406603333333326a	1760999999
+add	406606666666659d	1761999999
+add	40660999999998d0	1762999999
+add	40660ccccccccc03	1763999999
+add	40660fffffffff36	1764999999
+add	4066133333333269	1765999999
+add	406616666666659c	1766999999
+add	40661999999998cf	1767999999
+add	40661ccccccccc02	1768999999
+add	40661fffffffff35	1769999999
+add	4066233333333268	1770999999
+add	406626666666659b	1771999999
+add	40662999999998ce	1772999999
+add	40662ccccccccc01	1773999999
+add	40662fffffffff34	1774999999
+add	4066333333333267	1775999999
+add	406636666666659a	1776999999
+add	40663999999998cd	1777999999
+add	40663ccccccccc00	1778999999
+add	40663fffffffff33	1779999999
+add	4066433333333266	1780999999
+add	4066466666666599	1781999999
+add	40664999999998cc	1782999999
+add	40664ccccccccbff	1783999999
+add	40664fffffffff32	1784999999
+add	4066533333333265	1785999999
+add	4066566666666598	1786999999
+add	40665999999998cb	1787999999
+add	40665ccccccccbfe	1788999999
+add	40665fffffffff31	1789999999
+add	4066633333333264	1790999999
+add	4066666666666597	1791999999
+add	40666999999998ca	1792999999
+add	40666ccccccccbfd	1793999999
+add	40666fffffffff30	1794999999
+add	4066733333333263	1795999999
+add	4066766666666596	1796999999
+add	40667999999998c9	1797999999
+add	40667ccccccccbfc	1798999999
+add	40667fffffffff2f	1799999999
+add	4066833333333262	1800999999
+add	4066866666666595	1801999999
+add	40668999999998c8	1802999999
+add	40668ccccccccbfb	1803999999
+add	40668fffffffff2e	1804999999
+add	4066933333333261	1805999999
+add	4066966666666594	1806999999
+add	40669999999998c7	1807999999
+add	40669ccccccccbfa	1808999999
+add	40669fffffffff2d	1809999999
+add	4066a33333333260	1810999999
+add	4066a66666666593	1811999999
+add	4066a999999998c6	1812999999
+add	4066accccccccbf9	1813999999
+add	4066afffffffff2c	1814999999
+add	4066b3333333325f	1815999999
+add	4066b66666666592	1816999999
+add	4066b999999998c5	1817999999
+add	4066bccccccccbf8	1818999999
+add	4066bfffffffff2b	1819999999
+add	4066c3333333325e	1820999999
+add	4066c66666666591	1821999999
+add	4066c999999998c4	1822999999
+add	4066cccccccccbf7	1823999999
+add	4066cfffffffff2a	1824999999
+add	4066d3333333325d	1825999999
+add	4066d66666666590	1826999999
+add	4066d999999998c3	1827999999
+add	4066dccccccccbf6	1828999999
+add	4066dfffffffff29	1829999999
+add	4066e3333333325c	1830999999
+add	4066e6666666658f	1831999999
+add	4066e999999998c2	1832999999
+add	4066eccccccccbf5	1833999999
+add	4066efffffffff28	1834999999
+add	4066f3333333325b	1835999999
+add	4066f6666666658e	1836999999
+add	4066f999999998c1	1837999999
+add	4066fccccccccbf4	1838999999
+add	4066ffffffffff27	1839999999
+add	406703333333325a	1840999999
+add	406706666666658d	1841999999
+add	40670999999998c0	1842999999
+add	40670ccccccccbf3	1843999999
+add	40670fffffffff26	1844999999
+add	4067133333333259	1845999999
+add	406716666666658c	1846999999
+add	40671999999998bf	1847999999
+add	40671ccccccccbf2	1848999999
+add	40671fffffffff25	1849999999
+add	4067233333333258	1850999999
+add	406726666666658b	1851999999
+add	40672999999998be	1852999999
+add	40672ccccccccbf1	1853999999
+add	40672fffffffff24	1854999999
+add	4067333333333257	1855999999
+add	406736666666658a	1856999999
+add	40673999999998bd	1857999999
+add	40673ccccccccbf0	1858999999
+add	40673fffffffff23	1859999999
+add	4067433333333256	1860999999
+add	4067466666666589	1861999999
+add	40674999999998bc	1862999999
+add	40674ccccccccbef	1863999999
+add	40674fffffffff22	1864999999
+add	4067533333333255	1865999999
+add	4067566666666588	1866999999
+add	40675999999998bb	1867999999
+add	40675ccccccccbee	1868999999
+add	40675fffffffff21	1869999999
+add	4067633333333254	1870999999
+add	4067666666666587	1871999999
+add	40676999999998ba	1872999999
+add	40676ccccccccbed	1873999999
+add	40676fffffffff20	1874999999
+add	4067733333333253	1875999999
+add	4067766666666586	1876999999
+add	40677999999998b9	1877999999
+add	40677ccccccccbec	1878999999
+add	40677fffffffff1f	1879999999
+add	4067833333333252	1880999999
+add	4067866666666585	1881999999
+add	40678999999998b8	1882999999
+add	40678ccccccccbeb	1883999999
+add	40678fffffffff1e	1884999999
+add	4067933333333251	1885999999
+add	4067966666666584	1886999999
+add	40679999999998b7	1887999999
+add	40679ccccccccbea	1888999999
+add	40679fffffffff1d	1889999999
+add	4067a33333333250	1890999999
+add	4067a66666666583	1891999999
+add	4067a999999998b6	1892999999
+add	4067accccccccbe9	1893999999
+add	4067afffffffff1c	1894999999
+add	4067b3333333324f	1895999999
+add	4067b66666666582	1896999999
+add	4067b999999998b5	1897999999
+add	4067bccccccccbe8	1898999999
+add	4067bfffffffff1b	1899999999
+add	4067c3333333324e	1900999999
+add	4067c66666666581	1901999999
+add	4067c999999998b4	1902999999
+add	4067cccccccccbe7	1903999999
+add	4067cfffffffff1a	1904999999
+add	4067d3333333324d	1905999999
+add	4067d66666666580	1906999999
+add	4067d999999998b3	1907999999
+add	4067dccccccccbe6	1908999999
+add	4067dfffffffff19	1909999999
+add	4067e3333333324c	1910999999
+add	4067e6666666657f	1911999999
+add	4067e999999998b2	1912999999
+add	4067eccccccccbe5	1913999999
+add	4067efffffffff18	1914999999
+add	4067f3333333324b	1915999999
+add	4067f6666666657e	1916999999
+add	4067f999999998b1	1917999999
+add	4067fccccccccbe4	1918999999
+add	4067ffffffffff17	1919999999
+add	406803333333324a	1920999999
+add	406806666666657d	1921999999
+add	40680999999998b0	1922999999
+add	40680ccccccccbe3	1923999999
+add	40680fffffffff16	1924999999
+add	4068133333333249	1925999999
+add	406816666666657c	1926999999
+add	40681999999998af	1927999999
+add	40681ccccccccbe2	1928999999
+add	40681fffffffff15	1929999999
+add	4068233333333248	1930999999
+add	406826666666657b	1931999999
+add	40682999999998ae	1932999999
+add	40682ccccccccbe1	1933999999
+add	40682fffffffff14	1934999999
+add	4068333333333247	1935999999
+add	406836666666657a	1936999999
+add	40683999999998ad	1937999999
+add	40683ccccccccbe0	1938999999
+add	40683fffffffff13	1939999999
+add	4068433333333246	1940999999
+add	4068466666666579	1941999999
+add	40684999999998ac	1942999999
+add	40684ccccccccbdf	1943999999
+add	40684fffffffff12	1944999999
+add	4068533333333245	1945999999
+add	4068566666666578	1946999999
+add	40685999999998ab	1947999999
+add	40685ccccccccbde	1948999999
+add	40685fffffffff11	1949999999
+add	4068633333333244	1950999999
+add	4068666666666577	1951999999
+add	40686999999998aa	1952999999
+add	40686ccccccccbdd	1953999999
+add	40686fffffffff10	1954999999
+add	4068733333333243	1955999999
+add	4068766666666576	1956999999
+add	40687999999998a9	1957999999
+add	40687ccccccccbdc	1958999999
+add	40687fffffffff0f	1959999999
+add	4068833333333242	1960999999
+add	4068866666666575	1961999999
+add	40688999999998a8	1962999999
+add	40688ccccccccbdb	1963999999
+add	40688fffffffff0e	1964999999
+add	4068933333333241	1965999999
+add	4068966666666574	1966999999
+add	40689999999998a7	1967999999
+add	40689ccccccccbda	1968999999
+add	40689fffffffff0d	1969999999
+add	4068a33333333240	1970999999
+add	4068a66666666573	1971999999
+add	4068a999999998a6	1972999999
+add	4068accccccccbd9	1973999999
+add	4068afffffffff0c	1974999999
+add	4068b3333333323f	1975999999
+add	4068b66666666572	1976999999
+add	4068b999999998a5	1977999999
+add	4068bccccccccbd8	1978999999
+add	4068bfffffffff0b	1979999999
+add	4068c3333333323e	1980999999
+add	4068c66666666571	1981999999
+add	4068c999999998a4	1982999999
+add	4068cccccccccbd7	1983999999
+add	4068cfffffffff0a	1984999999
+add	4068d3333333323d	1985999999
+add	4068d66666666570	1986999999
+add	4068d999999998a3	1987999999
+add	4068dccccccccbd6	1988999999
+add	4068dfffffffff09	1989999999
+add	4068e3333333323c	1990999999
+add	4068e6666666656f	1991999999
+add	4068e999999998a2	1992999999
+add	4068eccccccccbd5	1993999999
+add	4068efffffffff08	1994999999
+add	4068f3333333323b	1995999999
+add	4068f6666666656e	1996999999
+add	4068f999999998a1	1997999999
+add	4068fccccccccbd4	1998999999
+add	4068ffffffffff07	1999999999
+add	406903333333323a	2000999999
+add	406906666666656d	2001999999
+add	40690999999998a0	2002999999
+add	40690ccccccccbd3	2003999999
+add	40690fffffffff06	2004999999
+add	4069133333333239	2005999999
+add	406916666666656c	2006999999
+add	406919999999989f	2007999999
+add	40691ccccccccbd2	2008999999
+add	40691fffffffff05	2009999999
+add	4069233333333238	2010999999
+add	406926666666656b	2011999999
+add	406929999999989e	2012999999
+add	40692ccccccccbd1	2013999999
+add	40692fffffffff04	2014999999
+add	4069333333333237	2015999999
+add	406936666666656a	2016999999
+add	406939999999989d	2017999999
+add	40693ccccccccbd0	2018999999
+add	40693fffffffff03	2019999999
+add	4069433333333236	2020999999
+add	4069466666666569	2021999999
+add	406949999999989c	2022999999
+add	40694ccccccccbcf	2023999999
+add	40694fffffffff02	2024999999
+add	4069533333333235	2025999999
+add	4069566666666568	2026999999
+add	406959999999989b	2027999999
+add	40695ccccccccbce	2028999999
+add	40695fffffffff01	2029999999
+add	4069633333333234	2030999999
+add	4069666666666567	2031999999
+add	406969999999989a	2032999999
+add	40696ccccccccbcd	2033999999
+add	40696fffffffff00	2034999999
+add	4069733333333233	2035999999
+add	4069766666666566	2036999999
+add	4069799999999899	2037999999
+add	40697ccccccccbcc	2038999999
+add	40697ffffffffeff	2039999999
+add	4069833333333232	2040999999
+add	4069866666666565	2041999999
+add	4069899999999898	2042999999
+add	40698ccccccccbcb	2043999999
+add	40698ffffffffefe	2044999999
+add	4069933333333231	2045999999
+add	4069966666666564	2046999999
+add	4069999999999897	2047999999
+add	40699ccccccccbca	2048999999
+add	40699ffffffffefd	2049999999
+add	4069a33333333230	2050999999
+add	4069a66666666563	2051999999
+add	4069a99999999896	2052999999
+add	4069accccccccbc9	2053999999
+add	4069affffffffefc	2054999999
+add	4069b3333333322f	2055999999
+add	4069b66666666562	2056999999
+add	4069b99999999895	2057999999
+add	4069bccccccccbc8	2058999999
+add	4069bffffffffefb	2059999999
+add	4069c3333333322e	2060999999
+add	4069c66666666561	2061999999
+add	4069c99999999894	2062999999
+add	4069cccccccccbc7	2063999999
+add	4069cffffffffefa	2064999999
+add	4069d3333333322d	2065999999
+add	4069d66666666560	2066999999
+add	4069d99999999893	2067999999
+add	4069dccccccccbc6	2068999999
+add	4069dffffffffef9	2069999999
+add	4069e3333333322c	2070999999
+add	4069e6666666655f	2071999999
+add	4069e99999999892	2072999999
+add	4069eccccccccbc5	2073999999
+add	4069effffffffef8	2074999999
+add	4069f3333333322b	2075999999
+add	4069f6666666655e	2076999999
+add	4069f99999999891	2077999999
+add	4069fccccccccbc4	2078999999
+add	4069fffffffffef7	2079999999
+add	406a03333333322a	2080999999
+add	406a06666666655d	2081999999
+add	406a099999999890	2082999999
+add	406a0ccccccccbc3	2083999999
+add	406a0ffffffffef6	2084999999
+add	406a133333333229	2085999999
+add	406a16666666655c	2086999999
+add	406a19999999988f	2087999999
+add	406a1ccccccccbc2	2088999999
+add	406a1ffffffffef5	2089999999
+add	406a233333333228	2090999999
+add	406a26666666655b	2091999999
+add	406a29999999988e	2092999999
+add	406a2ccccccccbc1	2093999999
+add	406a2ffffffffef4	2094999999
+add	406a333333333227	2095999999
+add	406a36666666655a	2096999999
+add	406a39999999988d	2097999999
+add	406a3ccccccccbc0	2098999999
+add	406a3ffffffffef3	2099999999
+add	406a433333333226	2100999999
+add	406a466666666559	2101999999
+add	406a49999999988c	2102999999
+add	406a4ccccccccbbf	2103999999
+add	406a4ffffffffef2	2104999999
+add	406a533333333225	2105999999
+add	406a566666666558	2106999999
+add	406a59999999988b	2107999999
+add	406a5ccccccccbbe	2108999999
+add	406a5ffffffffef1	2109999999
+add	406a633333333224	2110999999
+add	406a666666666557	2111999999
+add	406a69999999988a	2112999999
+add	406a6ccccccccbbd	2113999999
+add	406a6ffffffffef0	2114999999
+add	406a733333333223	2115999999
+add	406a766666666556	2116999999
+add	406a799999999889	2117999999
+add	406a7ccccccccbbc	2118999999
+add	406a7ffffffffeef	2119999999
+add	406a833333333222	2120999999
+add	406a866666666555	2121999999
+add	406a899999999888	2122999999
+add	406a8ccccccccbbb	2123999999
+add	406a8ffffffffeee	2124999999
+add	406a933333333221	2125999999
+add	406a966666666554	2126999999
+add	406a999999999887	2127999999
+add	406a9ccccccccbba	2128999999
+add	406a9ffffffffeed	2129999999
+add	406aa33333333220	2130999999
+add	406aa66666666553	2131999999
+add	406aa99999999886	2132999999
+add	406aaccccccccbb9	2133999999
+add	406aaffffffffeec	2134999999
+add	406ab3333333321f	2135999999
+add	406ab66666666552	2136999999
+add	406ab99999999885	2137999999
+add	406abccccccccbb8	2138999999
+add	406abffffffffeeb	2139999999
+add	406ac3333333321e	2140999999
+add	406ac66666666551	2141999999
+add	406ac99999999884	2142999999
+add	406acccccccccbb7	2143999999
+add	406acffffffffeea	2144999999
+add	406ad3333333321d	2145999999
+add	406ad66666666550	2146999999
+add	406ad99999999883	2147999999
+add	406adccccccccbb6	2148999999
+add	406adffffffffee9	2149999999
+add	406ae3333333321c	2150999999
+add	406ae6666666654f	2151999999
+add	406ae99999999882	2152999999
+add	406aeccccccccbb5	2153999999
+add	406aeffffffffee8	2154999999
+add	406af3333333321b	2155999999
+add	406af6666666654e	2156999999
+add	406af99999999881	2157999999
+add	406afccccccccbb4	2158999999
+add	406afffffffffee7	2159999999
+add	406b03333333321a	2160999999
+add	406b06666666654d	2161999999
+add	406b099999999880	2162999999
+add	406b0ccccccccbb3	2163999999
+add	406b0ffffffffee6	2164999999
+add	406b133333333219	2165999999
+add	406b16666666654c	2166999999
+add	406b19999999987f	2167999999
+add	406b1ccccccccbb2	2168999999
+add	406b1ffffffffee5	2169999999
+add	406b233333333218	2170999999
+add	406b26666666654b	2171999999
+add	406b29999999987e	2172999999
+add	406b2ccccccccbb1	2173999999
+add	406b2ffffffffee4	2174999999
+add	406b333333333217	2175999999
+add	406b36666666654a	2176999999
+add	406b39999999987d	2177999999
+add	406b3ccccccccbb0	2178999999
+add	406b3ffffffffee3	2179999999
+add	406b433333333216	2180999999
+add	406b466666666549	2181999999
+add	406b49999999987c	2182999999
+add	406b4ccccccccbaf	2183999999
+add	406b4ffffffffee2	2184999999
+add	406b533333333215	2185999999
+add	406b566666666548	2186999999
+add	406b59999999987b	2187999999
+add	406b5ccccccccbae	2188999999
+add	406b5ffffffffee1	2189999999
+add	406b633333333214	2190999999
+add	406b666666666547	2191999999
+add	406b69999999987a	2192999999
+add	406b6ccccccccbad	2193999999
+add	406b6ffffffffee0	2194999999
+add	406b733333333213	2195999999
+add	406b766666666546	2196999999
+add	406b799999999879	2197999999
+add	406b7ccccccccbac	2198999999
+add	406b7ffffffffedf	2199999999
+add	406b833333333212	2200999999
+add	406b866666666545	2201999999
+add	406b899999999878	2202999999
+add	406b8ccccccccbab	2203999999
+add	406b8ffffffffede	2204999999
+add	406b933333333211	2205999999
+add	406b966666666544	2206999999
+add	406b999999999877	2207999999
+add	406b9ccccccccbaa	2208999999
+add	406b9ffffffffedd	2209999999
+add	406ba33333333210	2210999999
+add	406ba66666666543	2211999999
+add	406ba99999999876	2212999999
+add	406baccccccccba9	2213999999
+add	406baffffffffedc	2214999999
+add	406bb3333333320f	2215999999
+add	406bb66666666542	2216999999
+add	406bb99999999875	2217999999
+add	406bbccccccccba8	2218999999
+add	406bbffffffffedb	2219999999
+add	406bc3333333320e	2220999999
+add	406bc66666666541	2221999999
+add	406bc99999999874	2222999999
+add	406bcccccccccba7	2223999999
+add	406bcffffffffeda	2224999999
+add	406bd3333333320d	2225999999
+add	406bd66666666540	2226999999
+add	406bd99999999873	2227999999
+add	406bdccccccccba6	2228999999
+add	406bdffffffffed9	2229999999
+add	406be3333333320c	2230999999
+add	406be6666666653f	2231999999
+add	406be99999999872	2232999999
+add	406beccccccccba5	2233999999
+add	406beffffffffed8	2234999999
+add	406bf3333333320b	2235999999
+add	406bf6666666653e	2236999999
+add	406bf99999999871	2237999999
+add	406bfccccccccba4	2238999999
+add	406bfffffffffed7	2239999999
+add	406c03333333320a	2240999999
+add	406c06666666653d	2241999999
+add	406c099999999870	2242999999
+add	406c0ccccccccba3	2243999999
+add	406c0ffffffffed6	2244999999
+add	406c133333333209	2245999999
+add	406c16666666653c	2246999999
+add	406c19999999986f	2247999999
+add	406c1ccccccccba2	2248999999
+add	406c1ffffffffed5	2249999999
+add	406c233333333208	2250999999
+add	406c26666666653b	2251999999
+add	406c29999999986e	2252999999
+add	406c2ccccccccba1	2253999999
+add	406c2ffffffffed4	2254999999
+add	406c333333333207	2255999999
+add	406c36666666653a	2256999999
+add	406c39999999986d	2257999999
+add	406c3ccccccccba0	2258999999
+add	406c3ffffffffed3	2259999999
+add	406c433333333206	2260999999
+add	406c466666666539	2261999999
+add	406c49999999986c	2262999999
+add	406c4ccccccccb9f	2263999999
+add	406c4ffffffffed2	2264999999
+add	406c533333333205	2265999999
+add	406c566666666538	2266999999
+add	406c59999999986b	2267999999
+add	406c5ccccccccb9e	2268999999
+add	406c5ffffffffed1	2269999999
+add	406c633333333204	2270999999
+add	406c666666666537	2271999999
+add	406c69999999986a	2272999999
+add	406c6ccccccccb9d	2273999999
+add	406c6ffffffffed0	2274999999
+add	406c733333333203	2275999999
+add	406c766666666536	2276999999
+add	406c799999999869	2277999999
+add	406c7ccccccccb9c	2278999999
+add	406c7ffffffffecf	2279999999
+add	406c833333333202	2280999999
+add	406c866666666535	2281999999
+add	406c899999999868	2282999999
+add	406c8ccccccccb9b	2283999999
+add	406c8ffffffffece	2284999999
+add	406c933333333201	2285999999
+add	406c966666666534	2286999999
+add	406c999999999867	2287999999
+add	406c9ccccccccb9a	2288999999
+add	406c9ffffffffecd	2289999999
+add	406ca33333333200	2290999999
+add	406ca66666666533	2291999999
+add	406ca99999999866	2292999999
+add	406caccccccccb99	2293999999
+add	406caffffffffecc	2294999999
+add	406cb333333331ff	2295999999
+add	406cb66666666532	2296999999
+add	406cb99999999865	2297999999
+add	406cbccccccccb98	2298999999
+add	406cbffffffffecb	2299999999
+add	406cc333333331fe	2300999999
+add	406cc66666666531	2301999999
+add	406cc99999999864	2302999999
+add	406ccccccccccb97	2303999999
+add	406ccffffffffeca	2304999999
+add	406cd333333331fd	2305999999
+add	406cd66666666530	2306999999
+add	406cd99999999863	2307999999
+add	406cdccccccccb96	2308999999
+add	406cdffffffffec9	2309999999
+add	406ce333333331fc	2310999999
+add	406ce6666666652f	2311999999
+add	406ce99999999862	2312999999
+add	406ceccccccccb95	2313999999
+add	406ceffffffffec8	2314999999
+add	406cf333333331fb	2315999999
+add	406cf6666666652e	2316999999
+add	406cf99999999861	2317999999
+add	406cfccccccccb94	2318999999
+add	406cfffffffffec7	2319999999
+add	406d0333333331fa	2320999999
+add	406d06666666652d	2321999999
+add	406d099999999860	2322999999
+add	406d0ccccccccb93	2323999999
+add	406d0ffffffffec6	2324999999
+add	406d1333333331f9	2325999999
+add	406d16666666652c	2326999999
+add	406d19999999985f	2327999999
+add	406d1ccccccccb92	2328999999
+add	406d1ffffffffec5	2329999999
+add	406d2333333331f8	2330999999
+add	406d26666666652b	2331999999
+add	406d29999999985e	2332999999
+add	406d2ccccccccb91	2333999999
+add	406d2ffffffffec4	2334999999
+add	406d3333333331f7	2335999999
+add	406d36666666652a	2336999999
+add	406d39999999985d	2337999999
+add	406d3ccccccccb90	2338999999
+add	406d3ffffffffec3	2339999999
+add	406d4333333331f6	2340999999
+add	406d466666666529	2341999999
+add	406d49999999985c	2342999999
+add	406d4ccccccccb8f	2343999999
+add	406d4ffffffffec2	2344999999
+add	406d5333333331f5	2345999999
+add	406d566666666528	2346999999
+add	406d59999999985b	2347999999
+add	406d5ccccccccb8e	2348999999
+add	406d5ffffffffec1	2349999999
+add	406d6333333331f4	2350999999
+add	406d666666666527	2351999999
+add	406d69999999985a	2352999999
+add	406d6ccccccccb8d	2353999999
+add	406d6ffffffffec0	2354999999
+add	406d7333333331f3	2355999999
+add	406d766666666526	2356999999
+add	406d799999999859	2357999999
+add	406d7ccccccccb8c	2358999999
+add	406d7ffffffffebf	2359999999
+add	406d8333333331f2	2360999999
+add	406d866666666525	2361999999
+add	406d899999999858	2362999999
+add	406d8ccccccccb8b	2363999999
+add	406d8ffffffffebe	2364999999
+add	406d9333333331f1	2365999999
+add	406d966666666524	2366999999
+add	406d999999999857	2367999999
+add	406d9ccccccccb8a	2368999999
+add	406d9ffffffffebd	2369999999
+add	406da333333331f0	2370999999
+add	406da66666666523	2371999999
+add	406da99999999856	2372999999
+add	406daccccccccb89	2373999999
+add	406daffffffffebc	2374999999
+add	406db333333331ef	2375999999
+add	406db66666666522	2376999999
+add	406db99999999855	2377999999
+add	406dbccccccccb88	2378999999
+add	406dbffffffffebb	2379999999
+add	406dc333333331ee	2380999999
+add	406dc66666666521	2381999999
+add	406dc99999999854	2382999999
+add	406dcccccccccb87	2383999999
+add	406dcffffffffeba	2384999999
+add	406dd333333331ed	2385999999
+add	406dd66666666520	2386999999
+add	406dd99999999853	2387999999
+add	406ddccccccccb86	2388999999
+add	406ddffffffffeb9	2389999999
+add	406de333333331ec	2390999999
+add	406de6666666651f	2391999999
+add	406de99999999852	2392999999
+add	406deccccccccb85	2393999999
+add	406deffffffffeb8	2394999999
+add	406df333333331eb	2395999999
+add	406df6666666651e	2396999999
+add	406df99999999851	2397999999
+add	406dfccccccccb84	2398999999
+add	406dfffffffffeb7	2399999999
+add	406e0333333331ea	2400999999
+add	406e06666666651d	2401999999
+add	406e099999999850	2402999999
+add	406e0ccccccccb83	2403999999
+add	406e0ffffffffeb6	2404999999
+add	406e1333333331e9	2405999999
+add	406e16666666651c	2406999999
+add	406e19999999984f	2407999999
+add	406e1ccccccccb82	2408999999
+add	406e1ffffffffeb5	2409999999
+add	406e2333333331e8	2410999999
+add	406e26666666651b	2411999999
+add	406e29999999984e	2412999999
+add	406e2ccccccccb81	2413999999
+add	406e2ffffffffeb4	2414999999
+add	406e3333333331e7	2415999999
+add	406e36666666651a	2416999999
+add	406e39999999984d	2417999999
+add	406e3ccccccccb80	2418999999
+add	406e3ffffffffeb3	2419999999
+add	406e4333333331e6	2420999999
+add	406e466666666519	2421999999
+add	406e49999999984c	2422999999
+add	406e4ccccccccb7f	2423999999
+add	406e4ffffffffeb2	2424999999
+add	406e5333333331e5	2425999999
+add	406e566666666518	2426999999
+add	406e59999999984b	2427999999
+add	406e5ccccccccb7e	2428999999
+add	406e5ffffffffeb1	2429999999
+add	406e6333333331e4	2430999999
+add	406e666666666517	2431999999
+add	406e69999999984a	2432999999
+add	406e6ccccccccb7d	2433999999
+add	406e6ffffffffeb0	2434999999
+add	406e7333333331e3	2435999999
+add	406e766666666516	2436999999
+add	406e799999999849	2437999999
+add	406e7ccccccccb7c	2438999999
+add	406e7ffffffffeaf	2439999999
+add	406e8333333331e2	2440999999
+add	406e866666666515	2441999999
+add	406e899999999848	2442999999
+add	406e8ccccccccb7b	2443999999
+add	406e8ffffffffeae	2444999999
+add	406e9333333331e1	2445999999
+add	406e966666666514	2446999999
+add	406e999999999847	2447999999
+add	406e9ccccccccb7a	2448999999
+add	406e9ffffffffead	2449999999
+add	406ea333333331e0	2450999999
+add	406ea66666666513	2451999999
+add	406ea99999999846	2452999999
+add	406eaccccccccb79	2453999999
+add	406eaffffffffeac	2454999999
+add	406eb333333331df	2455999999
+add	406eb66666666512	2456999999
+add	406eb99999999845	2457999999
+add	406ebccccccccb78	2458999999
+add	406ebffffffffeab	2459999999
+add	406ec333333331de	2460999999
+add	406ec66666666511	2461999999
+add	406ec99999999844	2462999999
+add	406ecccccccccb77	2463999999
+add	406ecffffffffeaa	2464999999
+add	406ed333333331dd	2465999999
+add	406ed66666666510	2466999999
+add	406ed99999999843	2467999999
+add	406edccccccccb76	2468999999
+add	406edffffffffea9	2469999999
+add	406ee333333331dc	2470999999
+add	406ee6666666650f	2471999999
+add	406ee99999999842	2472999999
+add	406eeccccccccb75	2473999999
+add	406eeffffffffea8	2474999999
+add	406ef333333331db	2475999999
+add	406ef6666666650e	2476999999
+add	406ef99999999841	2477999999
+add	406efccccccccb74	2478999999
+add	406efffffffffea7	2479999999
+add	406f0333333331da	2480999999
+add	406f06666666650d	2481999999
+add	406f099999999840	2482999999
+add	406f0ccccccccb73	2483999999
+add	406f0ffffffffea6	2484999999
+add	406f1333333331d9	2485999999
+add	406f16666666650c	2486999999
+add	406f19999999983f	2487999999
+add	406f1ccccccccb72	2488999999
+add	406f1ffffffffea5	2489999999
+add	406f2333333331d8	2490999999
+add	406f26666666650b	2491999999
+add	406f29999999983e	2492999999
+add	406f2ccccccccb71	2493999999
+add	406f2ffffffffea4	2494999999
+add	406f3333333331d7	2495999999
+add	406f36666666650a	2496999999
+add	406f39999999983d	2497999999
+add	406f3ccccccccb70	2498999999
+add	406f3ffffffffea3	2499999999
+add	406f4333333331d6	2500999999
+add	406f466666666509	2501999999
+add	406f49999999983c	2502999999
+add	406f4ccccccccb6f	2503999999
+add	406f4ffffffffea2	2504999999
+add	406f5333333331d5	2505999999
+add	406f566666666508	2506999999
+add	406f59999999983b	2507999999
+add	406f5ccccccccb6e	2508999999
+add	406f5ffffffffea1	2509999999
+add	406f6333333331d4	2510999999
+add	406f666666666507	2511999999
+add	406f69999999983a	2512999999
+add	406f6ccccccccb6d	2513999999
+add	406f6ffffffffea0	2514999999
+add	406f7333333331d3	2515999999
+add	406f766666666506	2516999999
+add	406f799999999839	2517999999
+add	406f7ccccccccb6c	2518999999
+add	406f7ffffffffe9f	2519999999
+add	406f8333333331d2	2520999999
+add	406f866666666505	2521999999
+add	406f899999999838	2522999999
+add	406f8ccccccccb6b	2523999999
+add	406f8ffffffffe9e	2524999999
+add	406f9333333331d1	2525999999
+add	406f966666666504	2526999999
+add	406f999999999837	2527999999
+add	406f9ccccccccb6a	2528999999
+add	406f9ffffffffe9d	2529999999
+add	406fa333333331d0	2530999999
+add	406fa66666666503	2531999999
+add	406fa99999999836	2532999999
+add	406faccccccccb69	2533999999
+add	406faffffffffe9c	2534999999
+add	406fb333333331cf	2535999999
+add	406fb66666666502	2536999999
+add	406fb99999999835	2537999999
+add	406fbccccccccb68	2538999999
+add	406fbffffffffe9b	2539999999
+add	406fc333333331ce	2540999999
+add	406fc66666666501	2541999999
+add	406fc99999999834	2542999999
+add	406fcccccccccb67	2543999999
+add	406fcffffffffe9a	2544999999
+add	406fd333333331cd	2545999999
+add	406fd66666666500	2546999999
+add	406fd99999999833	2547999999
+add	406fdccccccccb66	2548999999
+add	406fdffffffffe99	2549999999
+add	406fe333333331cc	2550999999
+add	406fe666666664ff	2551999999
+add	406fe99999999832	2552999999
+add	406feccccccccb65	2553999999
+add	406feffffffffe98	2554999999
+add	406ff333333331cb	2555999999
+add	406ff666666664fe	2556999999
+add	406ff99999999831	2557999999
+add	406ffccccccccb64	2558999999
+add	406ffffffffffe97	2559999999
+add	40700199999998e5	2560999999
+add	407003333333327f	2561999999
+add	407004cccccccc19	2562999999
+add	40700666666665b3	2563999999
+add	407007ffffffff4d	2564999999
+add	40700999999998e7	2565999999
+add	40700b3333333281	2566999999
+add	40700ccccccccc1b	2567999999
+add	40700e66666665b5	2568999999
+add	40700fffffffff4f	2569999999
+add	40701199999998e9	2570999999
+add	4070133333333283	2571999999
+add	407014cccccccc1d	2572999999
+add	40701666666665b7	2573999999
+add	407017ffffffff51	2574999999
+add	40701999999998eb	2575999999
+add	40701b3333333285	2576999999
+add	40701ccccccccc1f	2577999999
+add	40701e66666665b9	2578999999
+add	40701fffffffff53	2579999999
+add	40702199999998ed	2580999999
+add	4070233333333287	2581999999
+add	407024cccccccc21	2582999999
+add	40702666666665bb	2583999999
+add	407027ffffffff55	2584999999
+add	40702999999998ef	2585999999
+add	40702b3333333289	2586999999
+add	40702ccccccccc23	2587999999
+add	40702e66666665bd	2588999999
+add	40702fffffffff57	2589999999
+add	40703199999998f1	2590999999
+add	407033333333328b	2591999999
+add	407034cccccccc25	2592999999
+add	40703666666665bf	2593999999
+add	407037ffffffff59	2594999999
+add	40703999999998f3	2595999999
+add	40703b333333328d	2596999999
+add	40703ccccccccc27	2597999999
+add	40703e66666665c1	2598999999
+add	40703fffffffff5b	2599999999
+add	40704199999998f5	2600999999
+add	407043333333328f	2601999999
+add	407044cccccccc29	2602999999
+add	40704666666665c3	2603999999
+add	407047ffffffff5d	2604999999
+add	40704999999998f7	2605999999
+add	40704b3333333291	2606999999
+add	40704ccccccccc2b	2607999999
+add	40704e66666665c5	2608999999
+add	40704fffffffff5f	2609999999
+add	40705199999998f9	2610999999
+add	4070533333333293	2611999999
+add	407054cccccccc2d	2612999999
+add	40705666666665c7	2613999999
+add	407057ffffffff61	2614999999
+add	40705999999998fb	2615999999
+add	40705b3333333295	2616999999
+add	40705ccccccccc2f	2617999999
+add	40705e66666665c9	2618999999
+add	40705fffffffff63	2619999999
+add	40706199999998fd	2620999999
+add	4070633333333297	2621999999
+add	407064cccccccc31	2622999999
+add	40706666666665cb	2623999999
+add	407067ffffffff65	2624999999
+add	40706999999998ff	2625999999
+add	40706b3333333299	2626999999
+add	40706ccccccccc33	2627999999
+add	40706e66666665cd	2628999999
+add	40706fffffffff67	2629999999
+add	4070719999999901	2630999999
+add	407073333333329b	2631999999
+add	407074cccccccc35	2632999999
+add	40707666666665cf	2633999999
+add	407077ffffffff69	2634999999
+add	4070799999999903	2635999999
+add	40707b333333329d	2636999999
+add	40707ccccccccc37	2637999999
+add	40707e66666665d1	2638999999
+add	40707fffffffff6b	2639999999
+add	4070819999999905	2640999999
+add	407083333333329f	2641999999
+add	407084cccccccc39	2642999999
+add	40708666666665d3	2643999999
+add	407087ffffffff6d	2644999999
+add	4070899999999907	2645999999
+add	40708b33333332a1	2646999999
+add	40708ccccccccc3b	2647999999
+add	40708e66666665d5	2648999999
+add	40708fffffffff6f	2649999999
+add	4070919999999909	2650999999
+add	40709333333332a3	2651999999
+add	407094cccccccc3d	2652999999
+add	40709666666665d7	2653999999
+add	407097ffffffff71	2654999999
+add	407099999999990b	2655999999
+add	40709b33333332a5	2656999999
+add	40709ccccccccc3f	2657999999
+add	40709e66666665d9	2658999999
+add	40709fffffffff73	2659999999
+add	4070a1999999990d	2660999999
+add	4070a333333332a7	2661999999
+add	4070a4cccccccc41	2662999999
+add	4070a666666665db	2663999999
+add	4070a7ffffffff75	2664999999
+add	4070a9999999990f	2665999999
+add	4070ab33333332a9	2666999999
+add	4070accccccccc43	2667999999
+add	4070ae66666665dd	2668999999
+add	4070afffffffff77	2669999999
+add	4070b19999999911	2670999999
+add	4070b333333332ab	2671999999
+add	4070b4cccccccc45	2672999999
+add	4070b666666665df	2673999999
+add	4070b7ffffffff79	2674999999
+add	4070b99999999913	2675999999
+add	4070bb33333332ad	2676999999
+add	4070bccccccccc47	2677999999
+add	4070be66666665e1	2678999999
+add	4070bfffffffff7b	2679999999
+add	4070c19999999915	2680999999
+add	4070c333333332af	2681999999
+add	4070c4cccccccc49	2682999999
+add	4070c666666665e3	2683999999
+add	4070c7ffffffff7d	2684999999
+add	4070c99999999917	2685999999
+add	4070cb33333332b1	2686999999
+add	4070cccccccccc4b	2687999999
+add	4070ce66666665e5	2688999999
+add	4070cfffffffff7f	2689999999
+add	4070d19999999919	2690999999
+add	4070d333333332b3	2691999999
+add	4070d4cccccccc4d	2692999999
+add	4070d666666665e7	2693999999
+add	4070d7ffffffff81	2694999999
+add	4070d9999999991b	2695999999
+add	4070db33333332b5	2696999999
+add	4070dccccccccc4f	2697999999
+add	4070de66666665e9	2698999999
+add	4070dfffffffff83	2699999999
+add	4070e1999999991d	2700999999
+add	4070e333333332b7	2701999999
+add	4070e4cccccccc51	2702999999
+add	4070e666666665eb	2703999999
+add	4070e7ffffffff85	2704999999
+add	4070e9999999991f	2705999999
+add	4070eb33333332b9	2706999999
+add	4070eccccccccc53	2707999999
+add	4070ee66666665ed	2708999999
+add	4070efffffffff87	2709999999
+add	4070f19999999921	2710999999
+add	4070f333333332bb	2711999999
+add	4070f4cccccccc55	2712999999
+add	4070f666666665ef	2713999999
+add	4070f7ffffffff89	2714999999
+add	4070f99999999923	2715999999
+add	4070fb33333332bd	2716999999
+add	4070fccccccccc57	2717999999
+add	4070fe66666665f1	2718999999
+add	4070ffffffffff8b	2719999999
+add	4071019999999925	2720999999
+add	40710333333332bf	2721999999
+add	407104cccccccc59	2722999999
+add	40710666666665f3	2723999999
+add	407107ffffffff8d	2724999999
+add	4071099999999927	2725999999
+add	40710b33333332c1	2726999999
+add	40710ccccccccc5b	2727999999
+add	40710e66666665f5	2728999999
+add	40710fffffffff8f	2729999999
+add	4071119999999929	2730999999
+add	40711333333332c3	2731999999
+add	407114cccccccc5d	2732999999
+add	40711666666665f7	2733999999
+add	407117ffffffff91	2734999999
+add	407119999999992b	2735999999
+add	40711b33333332c5	2736999999
+add	40711ccccccccc5f	2737999999
+add	40711e66666665f9	2738999999
+add	40711fffffffff93	2739999999
+add	407121999999992d	2740999999
+add	40712333333332c7	2741999999
+add	407124cccccccc61	2742999999
+add	40712666666665fb	2743999999
+add	407127ffffffff95	2744999999
+add	407129999999992f	2745999999
+add	40712b33333332c9	2746999999
+add	40712ccccccccc63	2747999999
+add	40712e66666665fd	2748999999
+add	40712fffffffff97	2749999999
+add	4071319999999931	2750999999
+add	40713333333332cb	2751999999
+add	407134cccccccc65	2752999999
+add	40713666666665ff	2753999999
+add	407137ffffffff99	2754999999
+add	4071399999999933	2755999999
+add	40713b33333332cd	2756999999
+add	40713ccccccccc67	2757999999
+add	40713e6666666601	2758999999
+add	40713fffffffff9b	2759999999
+add	4071419999999935	2760999999
+add	40714333333332cf	2761999999
+add	407144cccccccc69	2762999999
+add	4071466666666603	2763999999
+add	407147ffffffff9d	2764999999
+add	4071499999999937	2765999999
+add	40714b33333332d1	2766999999
+add	40714ccccccccc6b	2767999999
+add	40714e6666666605	2768999999
+add	40714fffffffff9f	2769999999
+add	4071519999999939	2770999999
+add	40715333333332d3	2771999999
+add	407154cccccccc6d	2772999999
+add	4071566666666607	2773999999
+add	407157ffffffffa1	2774999999
+add	407159999999993b	2775999999
+add	40715b33333332d5	2776999999
+add	40715ccccccccc6f	2777999999
+add	40715e6666666609	2778999999
+add	40715fffffffffa3	2779999999
+add	407161999999993d	2780999999
+add	40716333333332d7	2781999999
+add	407164cccccccc71	2782999999
+add	407166666666660b	2783999999
+add	407167ffffffffa5	2784999999
+add	407169999999993f	2785999999
+add	40716b33333332d9	2786999999
+add	40716ccccccccc73	2787999999
+add	40716e666666660d	2788999999
+add	40716fffffffffa7	2789999999
+add	4071719999999941	2790999999
+add	40717333333332db	2791999999
+add	407174cccccccc75	2792999999
+add	407176666666660f	2793999999
+add	407177ffffffffa9	2794999999
+add	4071799999999943	2795999999
+add	40717b33333332dd	2796999999
+add	40717ccccccccc77	2797999999
+add	40717e6666666611	2798999999
+add	40717fffffffffab	2799999999
+add	4071819999999945	2800999999
+add	40718333333332df	2801999999
+add	407184cccccccc79	2802999999
+add	4071866666666613	2803999999
+add	407187ffffffffad	2804999999
+add	4071899999999947	2805999999
+add	40718b33333332e1	2806999999
+add	40718ccccccccc7b	2807999999
+add	40718e6666666615	2808999999
+add	40718fffffffffaf	2809999999
+add	4071919999999949	2810999999
+add	40719333333332e3	2811999999
+add	407194cccccccc7d	2812999999
+add	4071966666666617	2813999999
+add	407197ffffffffb1	2814999999
+add	407199999999994b	2815999999
+add	40719b33333332e5	2816999999
+add	40719ccccccccc7f	2817999999
+add	40719e6666666619	2818999999
+add	40719fffffffffb3	2819999999
+add	4071a1999999994d	2820999999
+add	4071a333333332e7	2821999999
+add	4071a4cccccccc81	2822999999
+add	4071a6666666661b	2823999999
+add	4071a7ffffffffb5	2824999999
+add	4071a9999999994f	2825999999
+add	4071ab33333332e9	2826999999
+add	4071accccccccc83	2827999999
+add	4071ae666666661d	2828999999
+add	4071afffffffffb7	2829999999
+add	4071b19999999951	2830999999
+add	4071b333333332eb	2831999999
+add	4071b4cccccccc85	2832999999
+add	4071b6666666661f	2833999999
+add	4071b7ffffffffb9	2834999999
+add	4071b99999999953	2835999999
+add	4071bb33333332ed	2836999999
+add	4071bccccccccc87	2837999999
+add	4071be6666666621	2838999999
+add	4071bfffffffffbb	2839999999
+add	4071c19999999955	2840999999
+add	4071c333333332ef	2841999999
+add	4071c4cccccccc89	2842999999
+add	4071c66666666623	2843999999
+add	4071c7ffffffffbd	2844999999
+add	4071c99999999957	2845999999
+add	4071cb33333332f1	2846999999
+add	4071cccccccccc8b	2847999999
+add	4071ce6666666625	2848999999
+add	4071cfffffffffbf	2849999999
+add	4071d19999999959	2850999999
+add	4071d333333332f3	2851999999
+add	4071d4cccccccc8d	2852999999
+add	4071d66666666627	2853999999
+add	4071d7ffffffffc1	2854999999
+add	4071d9999999995b	2855999999
+add	4071db33333332f5	2856999999
+add	4071dccccccccc8f	2857999999
+add	4071de6666666629	2858999999
+add	4071dfffffffffc3	2859999999
+add	4071e1999999995d	2860999999
+add	4071e333333332f7	2861999999
+add	4071e4cccccccc91	2862999999
+add	4071e6666666662b	2863999999
+add	4071e7ffffffffc5	2864999999
+add	4071e9999999995f	2865999999
+add	4071eb33333332f9	2866999999
+add	4071eccccccccc93	2867999999
+add	4071ee666666662d	2868999999
+add	4071efffffffffc7	2869999999
+add	4071f19999999961	2870999999
+add	4071f333333332fb	2871999999
+add	4071f4cccccccc95	2872999999
+add	4071f6666666662f	2873999999
+add	4071f7ffffffffc9	2874999999
+add	4071f99999999963	2875999999
+add	4071fb33333332fd	2876999999
+add	4071fccccccccc97	2877999999
+add	4071fe6666666631	2878999999
+add	4071ffffffffffcb	2879999999
+add	4072019999999965	2880999999
+add	40720333333332ff	2881999999
+add	407204cccccccc99	2882999999
+add	4072066666666633	2883999999
+add	407207ffffffffcd	2884999999
+add	4072099999999967	2885999999
+add	40720b3333333301	2886999999
+add	40720ccccccccc9b	2887999999
+add	40720e6666666635	2888999999
+add	40720fffffffffcf	2889999999
+add	4072119999999969	2890999999
+add	4072133333333303	2891999999
+add	407214cccccccc9d	2892999999
+add	4072166666666637	2893999999
+add	407217ffffffffd1	2894999999
+add	407219999999996b	2895999999
+add	40721b3333333305	2896999999
+add	40721ccccccccc9f	2897999999
+add	40721e6666666639	2898999999
+add	40721fffffffffd3	2899999999
+add	407221999999996d	2900999999
+add	4072233333333307	2901999999
+add	407224cccccccca1	2902999999
+add	407226666666663b	2903999999
+add	407227ffffffffd5	2904999999
+add	407229999999996f	2905999999
+add	40722b3333333309	2906999999
+add	40722ccccccccca3	2907999999
+add	40722e666666663d	2908999999
+add	40722fffffffffd7	2909999999
+add	4072319999999971	2910999999
+add	407233333333330b	2911999999
+add	407234cccccccca5	2912999999
+add	407236666666663f	2913999999
+add	407237ffffffffd9	2914999999
+add	4072399999999973	2915999999
+add	40723b333333330d	2916999999
+add	40723ccccccccca7	2917999999
+add	40723e6666666641	2918999999
+add	40723fffffffffdb	2919999999
+add	4072419999999975	2920999999
+add	407243333333330f	2921999999
+add	407244cccccccca9	2922999999
+add	4072466666666643	2923999999
+add	407247ffffffffdd	2924999999
+add	4072499999999977	2925999999
+add	40724b3333333311	2926999999
+add	40724cccccccccab	2927999999
+add	40724e6666666645	2928999999
+add	40724fffffffffdf	2929999999
+add	4072519999999979	2930999999
+add	4072533333333313	2931999999
+add	407254ccccccccad	2932999999
+add	4072566666666647	2933999999
+add	407257ffffffffe1	2934999999
+add	407259999999997b	2935999999
+add	40725b3333333315	2936999999
+add	40725cccccccccaf	2937999999
+add	40725e6666666649	2938999999
+add	40725fffffffffe3	2939999999
+add	407261999999997d	2940999999
+add	4072633333333317	2941999999
+add	407264ccccccccb1	2942999999
+add	407266666666664b	2943999999
+add	407267ffffffffe5	2944999999
+add	407269999999997f	2945999999
+add	40726b3333333319	2946999999
+add	40726cccccccccb3	2947999999
+add	40726e666666664d	2948999999
+add	40726fffffffffe7	2949999999
+add	4072719999999981	2950999999
+add	407273333333331b	2951999999
+add	407274ccccccccb5	2952999999
+add	407276666666664f	2953999999
+add	407277ffffffffe9	2954999999
+add	4072799999999983	2955999999
+add	40727b333333331d	2956999999
+add	40727cccccccccb7	2957999999
+add	40727e6666666651	2958999999
+add	40727fffffffffeb	2959999999
+add	4072819999999985	2960999999
+add	407283333333331f	2961999999
+add	407284ccccccccb9	2962999999
+add	4072866666666653	2963999999
+add	407287ffffffffed	2964999999
+add	4072899999999987	2965999999
+add	40728b3333333321	2966999999
+add	40728cccccccccbb	2967999999
+add	40728e6666666655	2968999999
+add	40728fffffffffef	2969999999
+add	4072919999999989	2970999999
+add	4072933333333323	2971999999
+add	407294ccccccccbd	2972999999
+add	4072966666666657	2973999999
+add	407297fffffffff1	2974999999
+add	407299999999998b	2975999999
+add	40729b3333333325	2976999999
+add	40729cccccccccbf	2977999999
+add	40729e6666666659	2978999999
+add	40729ffffffffff3	2979999999
+add	4072a1999999998d	2980999999
+add	4072a33333333327	2981999999
+add	4072a4ccccccccc1	2982999999
+add	4072a6666666665b	2983999999
+add	4072a7fffffffff5	2984999999
+add	4072a9999999998f	2985999999
+add	4072ab3333333329	2986999999
+add	4072acccccccccc3	2987999999
+add	4072ae666666665d	2988999999
+add	4072affffffffff7	2989999999
+add	4072b19999999991	2990999999
+add	4072b3333333332b	2991999999
+add	4072b4ccccccccc5	2992999999
+add	4072b6666666665f	2993999999
+add	4072b7fffffffff9	2994999999
+add	4072b99999999993	2995999999
+add	4072bb333333332d	2996999999
+add	4072bcccccccccc7	2997999999
+add	4072be6666666661	2998999999
+add	40a78b4b53bcf696	30136471232
+add	4058c6fd5a1d8dfb	991092133
+add	40aed85aa646f0b5	39481770498
+add	40a7e05444dca0a9	30561645878
+add	40a2ac7383c1d8e7	23902256146
+add	40a43bed366297db	25899633055
+add	40b0818dbed1331b	42255536928
+add	4097c1d5ed1803ac	15204589122
+add	40a4b781ca9f4f04	26517534990
+add	40aef514e3850a2a	39625407983
+add	40909b0b76777617	10627611941
+add	40aebeaa2c171d54	39353323676
+add	40a63d918690fb23	28467842297
+add	40a4b2fba2e3e5f8	26494914771
+add	4076e1e1aea4c3c4	3661175981
+add	408cc0d849d081b0	9201056095
+add	40ad947693fc28ed	37862315977
+add	40a58dba1e781b74	27588635137
+add	40a12b167a70362d	21975439028
+add	40af2051e0b700a4	39841599175
+add	4064955d67dd2abb	1646676520
+add	4094dbb822537771	13349298184
+add	40a3012cb625a259	24325873271
+add	40b34cfbec74e9f8	49409840767
+add	40a62c597e2518b4	28381747905
+add	40952df501d9dbea	13554892648
+add	40b37942546de284	49852591007
+add	40aacbf93eec17f2	34299868081
+add	40a29c7fd871f900	23822496982
+add	40b270679362c0cf	47204045926
+add	40893be068da77c1	8074845749
+add	40ae44b2958fa965	38743487973
+add	409f6e6678cb9ccd	20116000701
+add	40a3120079034401	24410009232
+add	40a4a305db6ac60b	26415114396
+add	40ae989294503125	39162862877
+add	40a603cc8a570799	28178994929
+add	40798a2cd75e1459	4086359475
+add	40b267bfaa218f7f	47117486897
+add	409e277444ac4ee9	19298635432
+add	4091ddb26cf2fb65	11434242437
+add	4087d016cc6c202e	7620111320
+add	40b2c74a058cee94	48072891471
+add	40b1f2866effb50d	45945251312
+add	4080ed5f9623dabf	5416716730
+add	40b2eaeff246c5e0	48429372905
+add	40a4a0a0f67a2142	26403143804
+add	4083045a41aa08b4	6085440705
+add	409072ed594ba5db	10527317859
+add	40a56f3b0cd95e76	27436153324
+add	40ae6fecc3c31fd9	38959624310
+add	40958607aa6f0c0f	13775074860
+add	40831e316d8d3c63	6117741347
+add	409ab219ec3e2434	17085253152
+add	409d1b422f8c7684	18628146345
+add	409a3ade852675bd	16787173048
+add	40a4d50b34ab4a17	26665218862
+add	40af4e62cd5d1cc5	40071929730
+add	406b3fac6b787f59	2179897973
+add	40902af205a9d5e4	10347363497
+add	40a459688d86d2d1	26047042047
+add	4088dc88fad93911	7955668847
+add	40b02a358f0d046b	41382092140
+add	40a6e6b2a3d9cd66	29313489063
+add	40a8a61cc94e6c3a	31550562233
+add	40a118d325ac11a6	21884123967
+add	409e0eeddf629ddb	19237322974
+add	40795c886c6db911	4057833065
+add	401feb8ef23fd71e	79800374
+add	4096a7534308cea6	14498313104
+add	40a83c69881d18d3	31022061165
+add	40aa6330f9106662	33775956502
+add	40a7ce3aca34fc75	30471148239
+add	4070bae2c0d075c6	2676803596
+add	40a63178aa3d82f2	28407356738
+add	40b132a811b16550	44026565199
+add	4097de900c1fbd20	15276406712
+add	40a62c1fd8263840	28380621959
+add	40b12f4ff9b06ea0	43993124037
+add	40a7667999978cf3	29952374999
+add	40ad06598a72ccb4	37151748844
+add	40b118b70c38a16e	43767150302
+add	40a2928292464505	23772550222
+add	40b21ea265cc4d45	46386343658
+add	4089c3898c098713	8244421616
+add	40b14dfa227f8bf4	44299770889
+add	40a97d263a2c5a4c	32625746625
+add	4072f1323235e264	3030747549
+add	4082117d84f422fb	5781862887
+add	408e165a635e2cb5	9627941348
+add	4093870ebf49ce1d	12497644015
+add	40adc569bcf9ead3	38107065198
+add	4067d4ad4343a95a	1906461502
+add	40acba06516e340d	36770123400
+add	40b0e528ca67aa52	43251593384
+add	4075bdb7be197b6f	3478573590
+add	40995f352a01fe6b	16238019180
+add	409d4fc2ce801f85	18759402408
+add	40967de02961fbc0	14394689078
+add	40aa3284bfdce50a	33532592762
+add	40a6ce68f4dc3cd2	29192049931
+add	40a1750fe8ec6a20	22345310739
+add	4082c48323c58906	6005640330
+add	40b1fae68590b5cd	46029004755
+add	40b22168c25e22d1	46414092158
+add	408032ef2acae5df	5183667808
+add	40aa04c90b028992	33303926621
+add	407581801a4a0300	3440937750
+add	40ae37944be18f28	38677896414
+add	40a33850f46370a2	24601581145
+add	4062e273c835c4e7	1510766335
+add	40b2dc75ae4288ec	48284596902
+add	40b1ffe16cfe1fc3	46078805693
+add	40a15d812d1ffb03	22227522974
+add	40a21f1f78621e3f	23195614653
+add	40a937fa75158ff5	32279891745
+add	40aab49fac700940	34183118624
+add	40b193932940b726	44995748482
+add	40a075d040d76ba1	21069067447
+add	40ad1a28844f5451	37250791344
+add	40aeabaceb7fb759	39258377342
+add	409952a152d52542	16206575425
+add	40b2db98d6285732	48275970177
+add	40af9a5f2ea194bf	40451859026
+add	406902241df80449	2000669088
+add	40b0c37fe5919700	42914995966
+add	40a8e5e624dc2bcc	31869494999
+add	40b1121a3c636435	43701024839
+add	408d742b0d2ae856	9425210212
+add	40a379c1b27a5384	24928783148
+add	40a5b5b58e61cb6b	27788546019
+add	40b22bb34f67e767	46517004303
+add	4095da5f86ea74bf	13985932881
+add	409058366707f06d	10460531274
+add	40530214976a0429	760325068
+add	40972293430cc526	14806438104
+add	40ad804d4f7fe09b	37761509971
+add	40a5acb58724d96b	27743545466
+add	40b38539a36e2a73	49972251499
+add	40732134c27d4269	3060753807
+add	40912e5673f91cad	10995844267
+add	40a6ccf636e319ec	29184808875
+add	40966d23f4ca5a48	14352851134
+add	40a85c0e6cd9981d	31180281742
+add	40895dbd7150bb7b	8117175012
+add	40963538063faa71	14213047113
+add	40b06ad3717ed5a7	42028259505
+add	40a72fc9a7143f94	29678938528
+add	409535cdb2182b9c	13574508746
+add	409124ae3f73895c	10971701639
+add	409e262e96a64c5d	19295454965
+add	40a09874427f90e9	21242270698
+add	40b2a10893345211	47690334961
+add	40a534c79061a98f	27143897734
+add	40b14b6bea2e96d8	44274215420
+add	40944a3096e35461	12985474505
+add	40a2cdde3c9bbbbc	24069340561
+add	40984d83349f9b06	15553781304
+add	40b132d564a0f5aa	44028335667
+add	4075de8dccc8bd1c	3499096191
+add	40a236d5a5d68dab	23314172808
+add	40aef094923bc129	39602901781
+add	40b131929fff4325	44015727538
+add	40957ba532ce774a	13749113266
+add	40b2494db300d29b	46813035126
+add	407f3604ed9c6c0a	4993762031
+add	40aacbbb990fd777	34298664021
+add	40abd3a7a678474f	35618274419
+add	40a0c5708864aae1	21467197905
+add	408a37575b6eeeaf	8389176548
+add	40b163d692cad7ad	44518381773
+add	40841fa8952cbf51	6439573157
+add	40b1965985d28cb3	45023496982
+add	409c2353510f86a7	18008313639
+add	40a482fd4a52c5fb	26254947076
+add	408f7adad27275b6	10073568467
+add	40672beaf05657d6	1853724290
+add	409ab6467eee2c8e	17095688435
+add	40a942efd24d65e0	32334684013
+add	40ad85863ebfab0c	37787621974
+add	40562b1d04b0563a	886736461
+add	406b61c7dc7ec390	2190556471
+add	40a7894d9fbab29b	30126516092
+add	40b2ed59d1c87ab4	48453508572
+add	40819aa99c9cb553	5633328182
+add	408475052f88ea0b	6546275320
+add	40b312aabc339556	48826669342
+add	40acc868331390d1	36842035146
+add	40994a86be4d950d	16186315853
+add	40ad82f85949a5f1	37774850562
+add	40afd36b64eaa6d6	40737097543
+add	40a1598bb5301318	22207728667
+add	40aa570abde2ee16	33715209799
+add	40b22750c6a19ea2	46473155308
+add	40a73d50f2791aa2	29746580999
+add	40a0b696a7c0cd2d	21392942486
+add	40ab79d0f6e493a1	35169081336
+add	404e2fd83f7c5fb0	603737868
+add	40aad97306d7f2e7	34367246615
+add	40738575f5050aec	3123412981
+add	40a75ee06a0ffdc0	29914383091
+add	408407fcf2158ffa	6409985086
+add	4089a9647abe52c9	8211740622
+add	4080344408c16888	5185332198
+add	4099b553f4482aa8	16453319865
+add	4094165a4c0fecb5	12855881807
+add	40a47bc136da7782	26218773716
+add	40a730677de0e0ce	29682021322
+add	40563948c1dc7292	888950657
+add	40aab8211fc09042	34200646953
+add	409164b338d88967	11131750215
+add	4085caebf49295d7	6973652125
+add	40a9f3d1c80267a4	33219097290
+add	408380922a090124	6240713692
+add	407053c68b9ca78d	2612359729
+add	40a080b9280ea172	21123616337
+add	408d9d1bca043a37	9476385689
+add	40b1cc38ce36c872	45562218965
+add	40895ca0c9003942	8115785083
+add	40af755a1a1f6ab5	40266759805
+add	408345ac95318b59	6167092689
+add	40b289a9b2fe2354	47456628874
+add	409e5cc88ea2f992	19431958566
+add	40aa52782f1b04f0	33692347343
+add	409b94d4e3e229a9	17652079005
+add	40a16e2170659c43	22310653106
+add	40a1c0df676841bf	22724363358
+add	40b2f708bf30ee12	48550341673
+add	40ade458b60ea8b2	38261732639
+add	407e6335148fc66a	4862004590
+add	40a374e5bdb809cc	24904487130
+add	405f3fe9c0ee7fd4	1249986421
+add	40a991b0389f2361	32728441819
+add	40a6d24113acc482	29211271032
+add	40889a9752beb52f	7873238882
+add	40b15facd5d00f59	44476751375
+add	40b12de1af8c2bc3	43978815848
+add	40a37c3c9d8a5879	24941183894
+add	40a90009a96ce013	32000188707
+add	40b0b5bea08f9b7d	42777446374
+add	40a7b1801507c300	30327501604
+add	409de9dbf50c93b8	19144648019
+add	40ac169ded04ad3b	35953084489
+add	40a8fd223f663a44	31985668899
+add	40a4d09ebcdd613d	26643100346
+add	40aa60b067c60161	33763445417
+add	40ae75b9ed2dab73	38988631376
+add	40a576e63360adcd	27474496107
+add	40b122145de7d429	43860795578
+add	408af25f29a9e4bf	8622964661
+add	40929e9f6a7f7d3f	11916556796
+add	40aef15f5a7702be	39606862370
+add	40b098cb975ef197	42487952784
+add	40b13a0c765c4419	44100486810
+add	40b257a1ccaa1f44	46956320291
+add	40a95b8d0413b71a	32457754217
+add	40ace39af533e736	36978026519
+add	40a327e0ef948fc2	24519393278
+add	40ad52a6903f454d	37533253192
+add	40b13e4444df3c88	44142666759
+add	40af5a4dbe9fb49c	40131518449
+add	40a59dafb8789b5f	27668432042
+add	40b02e0763e91c0f	41420288682
+add	40b1fab1d1be7564	46026946066
+add	408d0ced882219dc	9296159823
+add	408ee169399342d3	9881763793
+add	40a2f10ac4858215	24245210305
+add	40790c85a2ad190c	4007826258
+add	40b2e4bf5ae9497f	48367474809
+add	40896c7c974dd8f9	8135608354
+add	40a534f5c8f649ec	27144800488
+add	40aafb0a54f6b615	34535201794
+add	409530cfe60161a0	13562030258
+add	4097f755e241aeac	15338338709
+add	408f0f68145e9ed1	9939258201
+add	40acec7d2ac618fb	37022444669
+add	4091f96af1ef32d6	11503544385
+add	40ad414207eb4284	37446289666
+add	40860765c8f68ecc	7049246997
+add	40aa79ba0a2b1375	33888633588
+add	40aa08678337f0cf	33322021729
+add	40b1acfc9a03c9f9	45249867250
+add	407d4f4614919e8c	4689546094
+add	40a727c0eba42f82	29638767978
+add	40b0c68b76a91d17	42945447793
+add	40ab93866341070c	35297624759
+add	408b61a07d264341	8762033637
+add	40ae2d974be69b2f	38627955009
+add	40a932fd7a5885fa	32254950740
+add	40a3db18d09bf631	25415484665
+add	40876efad9b0ddf6	7498724855
+add	409e67c4df078f89	19459422570
+add	40ad39960d4b132d	37407930701
+add	40ad93811fae6702	37857521948
+add	4070897c13fc12f8	2645927924
+add	40709e82e4793d06	2659069561
+add	40a5a8df32b411bf	27724359337
+add	40af313a4987c274	39926138422
+add	40a1b9e6dd5db3ce	22689509076
+add	409a3088dcf12112	16761336553
+round	3f000000	00000000	3f000000	3f000000
+round	3fc00000	40000000	3fc00000	3fc00000
+round	40200000	40000000	40200000	40200000
+round	41440000	41400000	41433333	41440000
+round	4145999a	41400000	41466666	4145999a
+round	3e000000	00000000	3dcccccd	3df5c28f
+round	4136c007	41300000	41366666	4136b852
+round	4227e86a	42280000	42280000	4227eb85
+round	420bb6b5	420c0000	420b999a	420bb852
+round	422b7b1c	422c0000	422b999a	422b7ae1
+round	4217185e	42180000	42173333	4217147b
+round	42036e36	42040000	4203999a	420370a4
+round	41fa07c8	41f80000	41fa6666	41fa0000
+round	42025172	42040000	42026666	420251ec
+round	4223f951	42240000	42240000	4223f5c3
+round	413ebafc	41400000	413e6666	413eb852
+round	41c92911	41c80000	41c8cccd	41c93333
+round	426dc099	426c0000	426d999a	426dc28f
+round	41a7b6a2	41a80000	41a80000	41a7ae14
+round	408bf412	40800000	408ccccd	408bd70a
+round	414fc1a2	41500000	41500000	414fae14
+round	42576e93	42580000	4257999a	425770a4
+round	41dc98e9	41e00000	41dccccd	41dc8f5c
+round	41623488	41600000	4161999a	41623d71
+round	406ca8b9	40800000	406ccccd	406ccccd
+round	41e662cd	41e80000	41e66666	41e66666
+round	3fabfd95	3f800000	3fa66666	3fab851f
+round	422af67c	422c0000	422acccd	422af5c3
+round	41d0d3de	41d00000	41d0cccd	41d0cccd
+round	41dc56d0	41e00000	41dc0000	41dc51ec
+round	3f43a68e	3f800000	3f4ccccd	3f428f5c
+round	41138f2b	41100000	41133333	4113851f
+round	426235fe	42640000	42626666	42623333
+round	41f6c366	41f80000	41f66666	41f6cccd
+round	4173b1bd	41700000	41733333	4173ae14
+round	410bc795	41100000	410b3333	410bd70a
+round	413285f3	41300000	41333333	41328f5c
+round	41cf24a2	41d00000	41cf3333	41cf1eb8
+round	418daa44	41900000	418d999a	418dae14
+round	424161c9	42400000	42413333	42416666
+round	41e9f4b1	41e80000	41e9999a	41e9eb85
+round	426809b0	42680000	42680000	42680a3d
+round	419af8a9	41980000	419b3333	419af5c3
+round	41b60ecf	41b80000	41b66666	41b6147b
+round	42672bc0	42680000	42673333	426728f6
+round	41956a50	41980000	4195999a	419570a4
+round	4131a754	41300000	4131999a	4131999a
+round	4217bd57	42180000	4217999a	4217b852
+round	40ab85b5	40a00000	40accccd	40ab851f
+round	41d64846	41d80000	41d66666	41d651ec
+round	40ab501e	40a00000	40accccd	40ab3333
+round	4118f757	41200000	4119999a	4118f5c3
+round	4018c6c3	40000000	4019999a	4018f5c3
+round	4222105b	42240000	42220000	4222147b
+round	4201c6ea	42000000	4201999a	4201c28f
+round	411512f9	41100000	4114cccd	41151eb8
+round	420e7702	42100000	420e6666	420e7ae1
+round	41990d1f	41980000	4198cccd	41990a3d
+round	4230dab2	42300000	4230cccd	4230d70a
+round	4269b778	42680000	4269999a	4269b852
+round	419628d0	41980000	41966666	419628f6
+round	41e5730c	41e80000	41e5999a	41e570a4
+round	417df9eb	41800000	417e6666	417deb85
+round	40ec5a6b	40e00000	40eccccd	40ec7ae1
+round	42286c82	42280000	42286666	422870a4
+round	41e46927	41e80000	41e4cccd	41e46666
+round	42113838	42100000	42113333	42113333
+round	3ed1184e	00000000	3ecccccd	3ed1eb85
+round	418aca06	41880000	418a6666	418acccd
+round	4201076c	42000000	42013333	42010a3d
+round	3f435095	3f800000	3f4ccccd	3f428f5c
+round	426d0237	426c0000	426d3333	426d0000
+round	4226eb77	42280000	4226cccd	4226eb85
+round	42027988	42040000	42026666	42027ae1
+round	420c842a	420c0000	420c6666	420c851f
+round	416f9ae3	41700000	41700000	416fae14
+round	4209f23e	42080000	420a0000	4209f5c3
+round	409a2868	40a00000	4099999a	409a3d71
+round	4182c2c4	41800000	41826666	4182cccd
+round	42341563	42340000	42340000	4234147b
+round	418d8f23	41900000	418d999a	418d851f
+round	41bb452b	41b80000	41bb3333	41bb47ae
+round	421585c5	42140000	4215999a	4215851f
+round	426d45cc	426c0000	426d3333	426d47ae
+round	41b182c8	41b00000	41b1999a	41b1851f
+round	424cd0c5	424c0000	424ccccd	424ccccd
+round	40dabaf5	40e00000	40d9999a	40dae148
+round	41804b45	41800000	41800000	418051ec
+round	42699ac9	42680000	4269999a	4269999a
+round	40bd3d87	40c00000	40bccccd	40bd1eb8
+round	42047ae3	42040000	42046666	42047ae1
+round	42501aed	42500000	42500000	42501eb8
+round	4226b79f	42280000	4226cccd	4226b852
+round	419a3b54	41980000	419a6666	419a3d71
+round	41ec9ac2	41f00000	41eccccd	41eca3d7
+round	3f103496	3f800000	3f19999a	3f0f5c29
+round	42288b35	42280000	42286666	42288f5c
+round	413fc41b	41400000	41400000	413fd70a
+round	42229ae6	42240000	4222cccd	4222999a
+round	41e9ee59	41e80000	41e9999a	41e9eb85
+round	42297cf0	42280000	4229999a	42297ae1
+round	412b1e91	41300000	412b3333	412b0a3d
+round	41a4b0a9	41a80000	41a4cccd	41a4b852
+round	4204694b	42040000	42046666	42046666
+round	41d02dc2	41d00000	41d00000	41d028f6
+round	40c33e62	40c00000	40c33333	40c33333
+round	41dea4bd	41e00000	41de6666	41dea3d7
+round	41ee25c8	41f00000	41ee6666	41ee28f6
+round	40ac618d	40a00000	40accccd	40ac7ae1
+round	418bc063	41880000	418c0000	418bc28f
+round	420b5280	420c0000	420b3333	420b51ec
+round	41f663eb	41f80000	41f66666	41f66666
+round	403252d7	40400000	40333333	40328f5c
+round	426cc54e	426c0000	426ccccd	426cc28f
+round	4222efe7	42240000	4222cccd	4222eb85
+round	425d71d3	425c0000	425d999a	425d70a4
+round	424d33c1	424c0000	424d3333	424d3333
+round	4184715e	41880000	4184cccd	41847ae1
+round	4234c9e9	42340000	4234cccd	4234cccd
+round	424b9bbd	424c0000	424b999a	424b999a
+round	41adba6a	41b00000	41ad999a	41adc28f
+round	41a2252b	41a00000	41a26666	41a228f6
+round	40007679	40000000	40000000	4000a3d7
+round	4136f548	41300000	41366666	4136e148
+round	426c8c89	426c0000	426c6666	426c8f5c
+round	410bc954	41100000	410b3333	410bd70a
+round	418c9530	41900000	418ccccd	418c8f5c
+round	41b39b9b	41b00000	41b40000	41b3999a
+round	4042c273	40400000	40400000	40428f5c
+round	420a4357	420c0000	420a6666	420a47ae
+round	42035b84	42040000	42033333	42035c29
+round	41b4026f	41b80000	41b40000	41b40000
+round	41c1544f	41c00000	41c1999a	41c15c29
+round	423c6a35	423c0000	423c6666	423c6666
+round	4029872f	40400000	40266666	4029999a
+round	40dfff6a	40e00000	40e00000	40e00000
+round	4034a40e	40400000	40333333	40347ae1
+round	4088e3d4	40800000	4089999a	4088f5c3
+round	42052eeb	42040000	42053333	42053333
+round	4180b330	41800000	4180cccd	4180b852
+round	41bafccc	41b80000	41bb3333	41baf5c3
+round	4214447a	42140000	42146666	421447ae
+round	412a65c3	41300000	4129999a	412a6666
+round	4223ba98	42240000	4223999a	4223b852
+round	41f8aa62	41f80000	41f8cccd	41f8a3d7
+round	40148ed7	40000000	40133333	40147ae1
+round	4244f5c0	42440000	4244cccd	4244f5c3
+round	4229f251	42280000	422a0000	4229f5c3
+round	421a2dc3	421c0000	421a0000	421a28f6
+round	4208db8e	42080000	4208cccd	4208d70a
+round	41143445	41100000	4114cccd	411428f6
+round	41cca50c	41d00000	41cccccd	41cca3d7
+round	41d64e3b	41d80000	41d66666	41d651ec
+round	4246ff28	42480000	4246cccd	42470000
+round	40f0cfbf	41000000	40f00000	40f0f5c3
+round	41b0d4b6	41b00000	41b0cccd	41b0cccd
+round	410b00f3	41100000	410b3333	410b0a3d
+round	41126c0a	41100000	41133333	41126666
+round	4207dcc1	42080000	42080000	4207e148
+round	418a4918	41880000	418a6666	418a51ec
+round	42421d34	42440000	42420000	42421eb8
+round	40ac2486	40a00000	40accccd	40ac28f6
+round	41d5cd7a	41d80000	41d5999a	41d5d70a
+round	41f691b4	41f80000	41f66666	41f68f5c
+round	423284ae	42340000	42326666	4232851f
+round	41454521	41400000	4144cccd	414547ae
+round	40d43e6f	40e00000	40d33333	40d428f6
+round	417aebe0	41800000	417b3333	417ae148
+round	42622cdb	42640000	42620000	426228f6
+round	4206eff9	42080000	4206cccd	4206eb85
+round	42522792	42540000	42520000	425228f6
+round	423c1747	423c0000	423c0000	423c147b
+round	422d09c4	422c0000	422d3333	422d0a3d
+round	41e8e0a3	41e80000	41e8cccd	41e8e148
+round	41dc3aaf	41e00000	41dc0000	41dc3d71
+round	423298ba	42340000	42326666	4232999a
+round	4119e493	41200000	4119999a	4119eb85
+round	41a899a0	41a80000	41a8cccd	41a8a3d7
+round	42216821	42200000	4221999a	42216666
+round	4263439c	42640000	42633333	426347ae
+round	419bf92a	41980000	419c0000	419c0000
+round	420c5847	420c0000	420c6666	420c5c29
+round	422fa00a	42300000	422f999a	422fa3d7
+round	41e6a132	41e80000	41e66666	41e6a3d7
+round	41ca6c8c	41c80000	41ca6666	41ca6666
+round	40e847ee	40e00000	40e9999a	40e851ec
+round	425eda1a	42600000	425ecccd	425ed70a
+round	4209aaff	42080000	4209999a	4209ae14
+round	421e503e	42200000	421e6666	421e51ec
+round	42222e18	42240000	42220000	42223333
+round	42693fb0	42680000	42693333	42693d71
+round	4256af3e	42580000	4256cccd	4256ae14
+round	41f27f72	41f00000	41f26666	41f27ae1
+round	418014bf	41800000	41800000	4180147b
+round	41dc78c7	41e00000	41dccccd	41dc7ae1
+round	418ff3ab	41900000	41900000	418feb85
+round	412576f6	41200000	4124cccd	412570a4
+round	421f5096	42200000	421f3333	421f51ec
+round	426135ea	42600000	42613333	42613333
+round	419607d2	41980000	41966666	41960000
+round	425ec11f	42600000	425ecccd	425ec28f
+round	42063ac8	42080000	42066666	42063d71
+round	4237c576	42380000	4237999a	4237c28f
+round	4099ee4f	40a00000	4099999a	4099eb85
+round	4226b3fd	42280000	4226cccd	4226b852
+round	41b1eb95	41b00000	41b1999a	41b1eb85

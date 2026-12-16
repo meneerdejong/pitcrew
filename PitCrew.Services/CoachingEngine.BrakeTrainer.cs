@@ -54,7 +54,7 @@ public partial class CoachingEngine
     public void PreviewBrakeBeep()
     {
         if (_brakeBeeps == null || _brakeBeepCues == null) return;
-        _brakeBeepCues.EnsureStarted(_ttsService.DeviceNumber);
+        if (!_brakeBeepCues.Ready) _brakeBeepCues.EnsureStarted(_ttsService.DeviceNumber);
         _brakeBeeps.Volume = _ttsService.Volume;
         _brakeBeeps.Count(1, 0f);
     }
@@ -64,7 +64,7 @@ public partial class CoachingEngine
     {
         _brakeBeepCues = cues;
         _brakeBeeps = new BrakeBeepVoice { Ducked = () => _ttsService.IsSpeaking || CuePlayer.AnyAudible, Balance = _brakeBeepVolume };
-        cues.Attach(_brakeBeeps, _brakeBeeps.Stop);
+        cues.Attach(_brakeBeeps);
     }
 
     private void StopBrakeBeeps()
@@ -77,7 +77,7 @@ public partial class CoachingEngine
     private void UpdateBrakeBeeps(TelemetryData t, BrakeMeterState? meter, float now)
     {
         if (!_brakeTrainerSound || _brakeBeeps == null || _brakeBeepCues == null || _cornerCoach == null) return;
-        _brakeBeepCues.EnsureStarted(_ttsService.DeviceNumber);
+        if (!_brakeBeepCues.Ready) _brakeBeepCues.EnsureStarted(_ttsService.DeviceNumber);
         var options = _cornerCoach.Options;
         _brakeBeeper.Latency = options.AudioLatency
             + Math.Clamp(options.CueShift, -CornerCoachOptions.CueShiftMost, CornerCoachOptions.CueShiftMost);
@@ -100,10 +100,11 @@ public partial class CoachingEngine
         }
     }
 
-    /// <summary>A braking zone ended: how it went is one of the things Jack can say about the corner (CornerCoach.CornerTalk).</summary>
+    /// <summary>A braking zone ended: when Jack is not counting down, he says how it went (CornerCoach.BrakeZoneDone).</summary>
     private void OnBrakeZone(BrakeZoneResult zone)
     {
-        if (JackEnabled) _cornerCoach?.BrakeZoneDone(zone);
+        if (_cornerCoach is not { } coach || coach.Options.CountdownEnabled || !JackEnabled) return;
+        coach.BrakeZoneDone(zone);
     }
 
     /// <summary>For the HUD: what the brake meter shows now, or null to hide it. Safe to read from any thread.</summary>
@@ -113,9 +114,9 @@ public partial class CoachingEngine
     private void UpdateBrakeTrainer(TelemetryData t)
     {
         if (!_brakeTrainerEnabled || _cornerCoach == null || DriftMode || RallyMode || DestructionMode
-            || t.PitMode != PitMode.None || _raceCountdown.Over)
+            || t.PitMode != PitMode.None)
         {
-            if (_brakeMeter != null || _raceCountdown.Over) _brakeBeeps?.SetRate(null);
+            if (_brakeMeter != null) _brakeBeeps?.SetRate(null);
             _brakeMeter = null;
             return;
         }

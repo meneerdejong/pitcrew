@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Makes the golden files of the Rust port of Fred from the real C# (see Program.cs and ..\README.md).
+       Copy this folder outside the repository and build it there, with PitCrewRepo pointing at the App folder. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework Condition="$([MSBuild]::IsOSPlatform('Windows'))">net10.0-windows</TargetFramework>
+    <TargetFramework Condition="'$(TargetFramework)' == ''">net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="$(PitCrewRepo)\PitCrew.Core\PitCrew.Core.csproj" />
+    <ProjectReference Include="$(PitCrewRepo)\PitCrew.Services\PitCrew.Services.csproj" />
+  </ItemGroup>
+</Project>

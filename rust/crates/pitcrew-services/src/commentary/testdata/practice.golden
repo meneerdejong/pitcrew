@@ -1,0 +1,34 @@
+say	0	Fred	session_intro_full	Right then! We're at Hockenheim, the GP layout, live in Automobilista 2. It's practice, and 6 cars are getting their laps in. André de Jong is out there in the Panoz Esperante GTR-1. Nobody shows their full hand in practice. The long runs tell us more.
+say	500000000	Carlo	other	(Jack or Carlo talks)
+say	1000999999	Jack	other	(Jack or Carlo talks)
+say	1232999999	Fred	timesheet_top	New fastest time: de Jong, a 1:07.5. A tenth quicker than the old benchmark from Kuipers. Impressive.
+q	1282999999	fastest;3;1;1282999999;1282999999;1582999999;-
+say	1372999999	Fred	timesheet_top	Mulder goes quickest with a 1:06.7. Eight tenths quicker than the old benchmark from de Jong. Impressive.
+q	1372999999	
+say	1501999999	Carlo	other	(Jack or Carlo talks)
+ret	1668999999	PI	1
+ret	1668999999	PI	1
+ret	1668999999	PI	0
+say	1668999999	Fred	quali_incident	De Jong is off the pace suddenly. That lap won't count for much.
+q	1899999999	player-pb;3;1;1899999999;1914999999;2114999999;-
+say	1914999999	Fred	personal_best	De Jong improves with a 1:07.1! That's P2 on the timesheets. Four tenths found on that lap. De Jong is getting the hang of this.
+q	1914999999	
+q	1942999999	fastest;3;1;1942999999;1942999999;2242999999;-
+say	2035999999	Jack	other	(Jack or Carlo talks)
+q	2116999999	fastest;3;1;1942999999;1942999999;2242999999;-|player-off;3;1;2116999999;2116999999;2196999999;-
+say	2156999999	Fred	off_track	Wide at Turn 3! De Jong is off the circuit, and back on again.
+q	2156999999	fastest;3;1;1942999999;1942999999;2242999999;-
+q	2242999999	
+q	2436999999	flag;6;0;2436999999;2461999999;2541999999;-
+say	2461999999	Fred	flag_yellow	Yellow flags! There's trouble somewhere on the circuit.
+q	2461999999	
+say	2582999999	Jack	other	(Jack or Carlo talks)
+say	2736999999	Fred	flag_green	Green, green, green! Back to full speed!
+status	3000999999	It's Mulder out front, with de Jong in P3.
+status	3000999999	De Jong is running P4.
+status	3000999999	De Jong leads the race!
+status	3000999999	
+fastest	3000999999	Mulder holds the fastest lap of the race, a 1:06.4!
+fastest	3000999999	Fastest lap so far belongs to de Jong: 1:06.4.
+fastest	3000999999	No lap times on the board yet!
+intro	3000999999	0

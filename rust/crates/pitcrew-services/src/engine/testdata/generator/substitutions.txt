@@ -1,0 +1,1067 @@
+355 lines changed by rewrite_clock.py
+
+PitCrew.Core/Championship/AssettoCorsaGrid.cs:23
+  - Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+  + VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+PitCrew.Core/Championship/DriverFeed.cs:17
+  - public DateTime PostedAt { get; set; } = DateTime.Now;
+  + public DateTime PostedAt { get; set; } = VirtualClock.Now;
+PitCrew.Core/Experiments/ExperimentRunner.cs:94
+  - StartedUtc = startedUtc ?? DateTime.UtcNow;
+  + StartedUtc = startedUtc ?? VirtualClock.UtcNow;
+PitCrew.Core/Install/ProtonPaths.cs:50
+  - var defaultWine = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".wine");
+  + var defaultWine = Path.Combine(VirtualClock.GetFolderPath(Environment.SpecialFolder.UserProfile), ".wine");
+PitCrew.Core/Install/SteamLibrary.cs:77
+  - var home = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
+  + var home = VirtualClock.GetFolderPath(Environment.SpecialFolder.UserProfile);
+PitCrew.Core/Models/TelemetryData.cs:21
+  - public DateTime Timestamp { get; set; } = DateTime.UtcNow;
+  + public DateTime Timestamp { get; set; } = VirtualClock.UtcNow;
+PitCrew.Core/Setup/SetupFileReader.cs:40
+  - if (DateTime.Now - File.GetLastWriteTime(path) > TimeSpan.FromHours(12)) return null;
+  + if (VirtualClock.Now - File.GetLastWriteTime(path) > TimeSpan.FromHours(12)) return null;
+PitCrew.Core/Setup/SetupFileReader.cs:54
+  - var root = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments),
+  + var root = Path.Combine(VirtualClock.GetFolderPath(Environment.SpecialFolder.MyDocuments),
+PitCrew.Core/Setup/Files/SetupFiles.cs:158
+  - var docs = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments);
+  + var docs = VirtualClock.GetFolderPath(Environment.SpecialFolder.MyDocuments);
+PitCrew.Core/Setup/Files/SetupFiles.cs:159
+  - var local = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
+  + var local = VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
+PitCrew.Core/SharedMemory/ACSharedMemoryReader.cs:370
+  - Timestamp = DateTime.UtcNow,
+  + Timestamp = VirtualClock.UtcNow,
+PitCrew.Core/SharedMemory/AMS2SharedMemoryReader.cs:526
+  - Timestamp = DateTime.UtcNow,
+  + Timestamp = VirtualClock.UtcNow,
+PitCrew.Core/SharedMemory/AcCompetizioneSharedMemoryReader.cs:52
+  - var now = DateTime.UtcNow;
+  + var now = VirtualClock.UtcNow;
+PitCrew.Core/SharedMemory/AcEvoSharedMemoryReader.cs:91
+  - long now = Environment.TickCount64;
+  + long now = VirtualClock.TickCount64;
+PitCrew.Core/SharedMemory/AcEvoSharedMemoryReader.cs:459
+  - Timestamp = DateTime.UtcNow,
+  + Timestamp = VirtualClock.UtcNow,
+PitCrew.Core/SharedMemory/AcOnlineLobby.cs:19
+  - Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "Assetto Corsa", "cfg", "race.ini");
+  + VirtualClock.GetFolderPath(Environment.SpecialFolder.MyDocuments), "Assetto Corsa", "cfg", "race.ini");
+PitCrew.Core/SharedMemory/AcOnlineLobby.cs:28
+  - if ((now ?? DateTime.Now) - File.GetLastWriteTime(path) > MaxAge) return null;
+  + if ((now ?? VirtualClock.Now) - File.GetLastWriteTime(path) > MaxAge) return null;
+PitCrew.Core/SharedMemory/AcProximityServer.cs:70
+  - lock (_gate) return Environment.TickCount64 - _latestAt < StaleMs;
+  + lock (_gate) return VirtualClock.TickCount64 - _latestAt < StaleMs;
+PitCrew.Core/SharedMemory/AcProximityServer.cs:79
+  - return Environment.TickCount64 - _latestAt < StaleMs ? _latest : DriftProximity.None;
+  + return VirtualClock.TickCount64 - _latestAt < StaleMs ? _latest : DriftProximity.None;
+PitCrew.Core/SharedMemory/AcProximityServer.cs:110
+  - && Environment.TickCount64 - _trackLimitsAt is >= 0 and < StaleMs;
+  + && VirtualClock.TickCount64 - _trackLimitsAt is >= 0 and < StaleMs;
+PitCrew.Core/SharedMemory/AcProximityServer.cs:119
+  - return _replayField != null && Environment.TickCount64 - _replayFieldAt is >= 0 and < StaleMs
+  + return _replayField != null && VirtualClock.TickCount64 - _replayFieldAt is >= 0 and < StaleMs
+PitCrew.Core/SharedMemory/AcProximityServer.cs:130
+  - return _liveField != null && Environment.TickCount64 - _liveFieldAt is >= 0 and < StaleMs
+  + return _liveField != null && VirtualClock.TickCount64 - _liveFieldAt is >= 0 and < StaleMs
+PitCrew.Core/SharedMemory/AcProximityServer.cs:132
+  - (float)((System.Diagnostics.Stopwatch.GetTimestamp() - _liveFieldStamp) / (double)System.Diagnostics.Stopwatch.Frequency));
+  + (float)((VirtualStopwatch.GetTimestamp() - _liveFieldStamp) / (double)VirtualStopwatch.Frequency));
+PitCrew.Core/SharedMemory/AcProximityServer.cs:138
+  - get { lock (_gate) return _liveField != null && Environment.TickCount64 - _liveFieldAt is >= 0 and < StaleMs ? _liveField.Cars.Count : 0; }
+  + get { lock (_gate) return _liveField != null && VirtualClock.TickCount64 - _liveFieldAt is >= 0 and < StaleMs ? _liveField.Cars.Count : 0; }
+PitCrew.Core/SharedMemory/AcProximityServer.cs:163
+  - _trackLimitsAt = Environment.TickCount64;
+  + _trackLimitsAt = VirtualClock.TickCount64;
+PitCrew.Core/SharedMemory/AcProximityServer.cs:332
+  - _latestAt = Environment.TickCount64;
+  + _latestAt = VirtualClock.TickCount64;
+PitCrew.Core/SharedMemory/AcProximityServer.cs:335
+  - _replayFieldAt = replayField != null ? Environment.TickCount64 : 0;
+  + _replayFieldAt = replayField != null ? VirtualClock.TickCount64 : 0;
+PitCrew.Core/SharedMemory/AcProximityServer.cs:340
+  - _liveFieldAt = Environment.TickCount64;
+  + _liveFieldAt = VirtualClock.TickCount64;
+PitCrew.Core/SharedMemory/AcProximityServer.cs:341
+  - _liveFieldStamp = System.Diagnostics.Stopwatch.GetTimestamp();
+  + _liveFieldStamp = VirtualStopwatch.GetTimestamp();
+PitCrew.Core/SharedMemory/AcTrackLimitMessage.cs:29
+  - ObservedAtUtc = DateTime.UtcNow, SourceTimeSeconds = time,
+  + ObservedAtUtc = VirtualClock.UtcNow, SourceTimeSeconds = time,
+PitCrew.Core/SharedMemory/AccBroadcastClient.cs:39
+  - ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "Assetto Corsa Competizione", "Config", "broadcasting.json");
+  + ?? Path.Combine(VirtualClock.GetFolderPath(Environment.SpecialFolder.MyDocuments), "Assetto Corsa Competizione", "Config", "broadcasting.json");
+PitCrew.Core/SharedMemory/AcrSharedMemoryReader.cs:81
+  - long now = Environment.TickCount64;
+  + long now = VirtualClock.TickCount64;
+PitCrew.Core/SharedMemory/AcrSharedMemoryReader.cs:246
+  - Timestamp = DateTime.UtcNow,
+  + Timestamp = VirtualClock.UtcNow,
+PitCrew.Core/SharedMemory/BeamNGPacket.cs:390
+  - ObservedAtUtc = DateTime.UtcNow, SourceTimeSeconds = SimTime, SourceSequence = Sequence,
+  + ObservedAtUtc = VirtualClock.UtcNow, SourceTimeSeconds = SimTime, SourceSequence = Sequence,
+PitCrew.Core/SharedMemory/BeamNGUdpReader.cs:428
+  - Timestamp = DateTime.UtcNow,
+  + Timestamp = VirtualClock.UtcNow,
+PitCrew.Core/SharedMemory/DirtRally2UdpReader.cs:158
+  - Timestamp = DateTime.UtcNow,
+  + Timestamp = VirtualClock.UtcNow,
+PitCrew.Core/SharedMemory/ProcessCheck.cs:35
+  - long now = Environment.TickCount64;
+  + long now = VirtualClock.TickCount64;
+PitCrew.Core/SharedMemory/RbrUdpReader.cs:176
+  - Timestamp = DateTime.UtcNow,
+  + Timestamp = VirtualClock.UtcNow,
+PitCrew.Core/SharedMemory/SharedMemoryMap.cs:83
+  - && System.Diagnostics.Stopwatch.GetElapsedTime(state.LastAcceptedOwnedTick) < TimeSpan.FromSeconds(5))
+  + && VirtualStopwatch.GetElapsedTime(state.LastAcceptedOwnedTick) < TimeSpan.FromSeconds(5))
+PitCrew.Core/SharedMemory/SharedMemoryMap.cs:116
+  - if (!matches && !state.Owned && DateTime.UtcNow - File.GetLastWriteTimeUtc(heartbeat.SafeFileHandle) > TimeSpan.FromSeconds(5)
+  + if (!matches && !state.Owned && VirtualClock.UtcNow - File.GetLastWriteTimeUtc(heartbeat.SafeFileHandle) > TimeSpan.FromSeconds(5)
+PitCrew.Core/SharedMemory/SharedMemoryMap.cs:122
+  - if (DateTime.UtcNow - modified > TimeSpan.FromSeconds(5))
+  + if (VirtualClock.UtcNow - modified > TimeSpan.FromSeconds(5))
+PitCrew.Core/SharedMemory/SharedMemoryMap.cs:124
+  - state.LastAcceptedOwnedTick = System.Diagnostics.Stopwatch.GetTimestamp();
+  + state.LastAcceptedOwnedTick = VirtualStopwatch.GetTimestamp();
+PitCrew.Core/SharedMemory/UdpLatestReceiver.cs:69
+  - return (_latest, _latest == null ? long.MaxValue : Environment.TickCount64 - _latestAt);
+  + return (_latest, _latest == null ? long.MaxValue : VirtualClock.TickCount64 - _latestAt);
+PitCrew.Core/SharedMemory/UdpLatestReceiver.cs:90
+  - _latestAt = Environment.TickCount64;
+  + _latestAt = VirtualClock.TickCount64;
+PitCrew.Core/SharedMemory/Lmu/LmuFrameParser.cs:125
+  - Timestamp = DateTime.UtcNow,
+  + Timestamp = VirtualClock.UtcNow,
+PitCrew.Core/SharedMemory/Lmu/LmuSharedMemoryLock.cs:85
+  - var deadline = Environment.TickCount64 + timeoutMs;
+  + var deadline = VirtualClock.TickCount64 + timeoutMs;
+PitCrew.Core/SharedMemory/Lmu/LmuSharedMemoryLock.cs:90
+  - var remaining = deadline - Environment.TickCount64;
+  + var remaining = deadline - VirtualClock.TickCount64;
+PitCrew.Core/SharedMemory/RaceRoom/RaceRoomNames.cs:86
+  - var programs = Environment.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86);
+  + var programs = VirtualClock.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86);
+PitCrew.Services/AiChatService.Codex.cs:130
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] {label}: {persona}: exit {outcome.ExitCode}, {outcome.Seconds:0.0} s, "
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] {label}: {persona}: exit {outcome.ExitCode}, {outcome.Seconds:0.0} s, "
+PitCrew.Services/AiChatService.Tools.cs:456
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] NumberGuard: {persona}: {text}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] NumberGuard: {persona}: {text}{Environment.NewLine}");
+PitCrew.Services/AiChatService.Tools.cs:466
+  - var watch = Stopwatch.StartNew();
+  + var watch = VirtualStopwatch.StartNew();
+PitCrew.Services/AiChatService.Tools.cs:502
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] AiTool: {request.Name}({Clip(request.Arguments, 80)}) "
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] AiTool: {request.Name}({Clip(request.Arguments, 80)}) "
+PitCrew.Services/Ams2DedicatedServer.cs:510
+  - Environment.GetFolderPath(Environment.SpecialFolder.CommonApplicationData), "PitCrew", "ds-agent", "config.json");
+  + VirtualClock.GetFolderPath(Environment.SpecialFolder.CommonApplicationData), "PitCrew", "ds-agent", "config.json");
+PitCrew.Services/Ams2ServerFeed.cs:80
+  - AppLog.Coaching.Append($"{DateTime.Now:HH:mm:ss} ams2-feed: {ex.Message}{Environment.NewLine}");
+  + AppLog.Coaching.Append($"{VirtualClock.Now:HH:mm:ss} ams2-feed: {ex.Message}{Environment.NewLine}");
+PitCrew.Services/Ams2ServerFeed.cs:206
+  - var now = DateTime.UtcNow;
+  + var now = VirtualClock.UtcNow;
+PitCrew.Services/Ams2ServerFeed.cs:237
+  - if (DateTime.UtcNow - _thresholdsReadAt < ThresholdsEvery) return;
+  + if (VirtualClock.UtcNow - _thresholdsReadAt < ThresholdsEvery) return;
+PitCrew.Services/Ams2ServerFeed.cs:238
+  - _thresholdsReadAt = DateTime.UtcNow;
+  + _thresholdsReadAt = VirtualClock.UtcNow;
+PitCrew.Services/ApiKeyProtector.cs:68
+  - Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "api-keys.key");
+  + VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "api-keys.key");
+PitCrew.Services/ApiRateLimiter.cs:76
+  - var cutoff = DateTime.UtcNow.AddMinutes(-1);
+  + var cutoff = VirtualClock.UtcNow.AddMinutes(-1);
+PitCrew.Services/ApiRateLimiter.cs:85
+  - delay = waitUntil - DateTime.UtcNow;
+  + delay = waitUntil - VirtualClock.UtcNow;
+PitCrew.Services/ApiRateLimiter.cs:101
+  - _requestLog[provider].Enqueue(DateTime.UtcNow);
+  + _requestLog[provider].Enqueue(VirtualClock.UtcNow);
+PitCrew.Services/AppLog.cs:56
+  - return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew");
+  + return Path.Combine(VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew");
+PitCrew.Services/AudioCaptureService.cs:100
+  - input = AudioDevices.CreateInput(device, CaptureFormat,
+  + input = VirtualAudio.NoAudioInput(device, CaptureFormat,
+PitCrew.Services/AudioPlaybackService.cs:103
+  - _player = AudioDevices.CreateOutput(_deviceIndex,
+  + _player = VirtualAudio.NoAudioOutput(_deviceIndex,
+PitCrew.Services/AudioPlaybackService.cs:198
+  - _testPlayer = AudioDevices.CreateOutput(_deviceIndex, desiredLatency: 200, numberOfBuffers: 3);
+  + _testPlayer = VirtualAudio.NoAudioOutput(_deviceIndex, desiredLatency: 200, numberOfBuffers: 3);
+PitCrew.Services/BugReport.cs:414
+  - At = DateTime.Now.ToString("yyyy-MM-ddTHH:mm:ss"),
+  + At = VirtualClock.Now.ToString("yyyy-MM-ddTHH:mm:ss"),
+PitCrew.Services/BugReport.cs:439
+  - if (DateTime.TryParse(saved.At, out var when) && (now ?? DateTime.Now) - when > MaxAge) return null;
+  + if (DateTime.TryParse(saved.At, out var when) && (now ?? VirtualClock.Now) - when > MaxAge) return null;
+PitCrew.Services/CoachingEngine.Carlo.cs:31
+  - private readonly Stopwatch _engineerClock = Stopwatch.StartNew();
+  + private readonly VirtualStopwatch _engineerClock = VirtualStopwatch.StartNew();
+PitCrew.Services/CoachingEngine.Carlo.cs:50
+  - Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "carlo_setup_overrides.json");
+  + VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "carlo_setup_overrides.json");
+PitCrew.Services/CoachingEngine.Carlo.cs:57
+  - Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "carlo_setup_screens.json");
+  + VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "carlo_setup_screens.json");
+PitCrew.Services/CoachingEngine.Carlo.cs:59
+  - Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "SetupScreens");
+  + VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "SetupScreens");
+PitCrew.Services/CoachingEngine.Carlo.cs:410
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] Carlo: ce_rival_ahead_pitted not said, {rival.Value} already called{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] Carlo: ce_rival_ahead_pitted not said, {rival.Value} already called{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.Carlo.cs:442
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] Carlo: {text}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] Carlo: {text}{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.Chat.cs:28
+  - var now = DateTime.UtcNow;
+  + var now = VirtualClock.UtcNow;
+PitCrew.Services/CoachingEngine.Chat.cs:74
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] TalkBack: mute {(last.Key ?? "nothing")} ({coach}) -> {answer}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] TalkBack: mute {(last.Key ?? "nothing")} ({coach}) -> {answer}{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.Chat.cs:91
+  - var now = DateTime.UtcNow;
+  + var now = VirtualClock.UtcNow;
+PitCrew.Services/CoachingEngine.Chat.cs:121
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] TalkBack: Jack {r.Ask} -> {(m == null ? "corner work started" : string.Join("+", m.Phrases.Select(p => p.Key)))}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] TalkBack: Jack {r.Ask} -> {(m == null ? "corner work started" : string.Join("+", m.Phrases.Select(p => p.Key)))}{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.Chat.cs:163
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] TalkBack: {r.Ask} -> {coach} {key}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] TalkBack: {r.Ask} -> {coach} {key}{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.Chat.cs:194
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] TalkBack: Fred {r.Ask} -> {(text.Length > 0 ? "answered" : "nothing")}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] TalkBack: Fred {r.Ask} -> {(text.Length > 0 ? "answered" : "nothing")}{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.CornerCoach.cs:23
+  - private readonly Stopwatch _cornerClock = Stopwatch.StartNew();
+  + private readonly VirtualStopwatch _cornerClock = VirtualStopwatch.StartNew();
+PitCrew.Services/CoachingEngine.CornerCoach.cs:413
+  - catch (Exception ex) { AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] RaceTactics: lap {lapTime:F3} failed: {ex}{Environment.NewLine}"); }
+  + catch (Exception ex) { AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] RaceTactics: lap {lapTime:F3} failed: {ex}{Environment.NewLine}"); }
+PitCrew.Services/CoachingEngine.Experiment.cs:60
+  - if (!week.IsOn(DateTime.UtcNow)) return;
+  + if (!week.IsOn(VirtualClock.UtcNow)) return;
+PitCrew.Services/CoachingEngine.Experiment.cs:61
+  - _experiment = new ExperimentRunner(week.Experiment, _experimentStartWithB, DateTime.UtcNow);
+  + _experiment = new ExperimentRunner(week.Experiment, _experimentStartWithB, VirtualClock.UtcNow);
+PitCrew.Services/CoachingEngine.Experiment.cs:62
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] Experiment: {week.Experiment.Slug} started, first {_experiment.StartVariant}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] Experiment: {week.Experiment.Slug} started, first {_experiment.StartVariant}{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.Experiment.cs:78
+  - try { events = runner.OnRun(run, counted, map, DateTime.UtcNow); }
+  + try { events = runner.OnRun(run, counted, map, VirtualClock.UtcNow); }
+PitCrew.Services/CoachingEngine.Experiment.cs:81
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] Experiment: pass failed: {ex}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] Experiment: pass failed: {ex}{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.Experiment.cs:86
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] Experiment: {e.Kind} T{run.TurnNumber} lap {run.Lap} {e.Variant} -> {e.Next} ({e.CountA}/{e.CountB}) {e.Value:F2}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] Experiment: {e.Kind} T{run.TurnNumber} lap {run.Lap} {e.Variant} -> {e.Next} ({e.CountA}/{e.CountB}) {e.Value:F2}{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.Experiment.cs:159
+  - _ = Task.Run(async () =>
+  + _ = VirtualClock.Run(async () =>
+PitCrew.Services/CoachingEngine.Experiment.cs:168
+  - await Task.Delay(1000);
+  + await VirtualClock.Delay(1000);
+PitCrew.Services/CoachingEngine.Heat.cs:49
+  - if (_axleHotSince == DateTime.MinValue) _axleHotSince = DateTime.Now;
+  + if (_axleHotSince == DateTime.MinValue) _axleHotSince = VirtualClock.Now;
+PitCrew.Services/CoachingEngine.Heat.cs:63
+  - if ((DateTime.Now - _axleHotSince).TotalSeconds < AxleHotSeconds || !AxleHot(out bool rear)) return false;
+  + if ((VirtualClock.Now - _axleHotSince).TotalSeconds < AxleHotSeconds || !AxleHot(out bool rear)) return false;
+PitCrew.Services/CoachingEngine.Heat.cs:80
+  - _lastTyreWarning = DateTime.Now;
+  + _lastTyreWarning = VirtualClock.Now;
+PitCrew.Services/CoachingEngine.Heat.cs:102
+  - _lastOwnMoment = DateTime.Now;
+  + _lastOwnMoment = VirtualClock.Now;
+PitCrew.Services/CoachingEngine.Heat.cs:108
+  - if ((DateTime.Now - _lastOwnMoment).TotalSeconds < 20) return;
+  + if ((VirtualClock.Now - _lastOwnMoment).TotalSeconds < 20) return;
+PitCrew.Services/CoachingEngine.Heat.cs:111
+  - if ((DateTime.Now - _lastTrafficPraise).TotalSeconds < wait || !CanSpeak("traffic_passed")) return;
+  + if ((VirtualClock.Now - _lastTrafficPraise).TotalSeconds < wait || !CanSpeak("traffic_passed")) return;
+PitCrew.Services/CoachingEngine.Heat.cs:118
+  - _lastTrafficPraise = DateTime.Now;
+  + _lastTrafficPraise = VirtualClock.Now;
+PitCrew.Services/CoachingEngine.JackTalk.cs:32
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] TalkBack: traffic, {passes} corner passes not counted{(focus != null ? $", focus T{focus.Label} among them" : "")}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] TalkBack: traffic, {passes} corner passes not counted{(focus != null ? $", focus T{focus.Label} among them" : "")}{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.JackTalk.cs:42
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] TalkBack: no traffic, {passes} corner passes counted again{(focus != null ? $", focus T{focus.Label} among them" : "")}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] TalkBack: no traffic, {passes} corner passes counted again{(focus != null ? $", focus T{focus.Label} among them" : "")}{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.JackTalk.cs:55
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] TalkBack: gear, {(now is var (t, b, l) ? $"T{t.Label} best {b} last {l}" : "no corner")}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] TalkBack: gear, {(now is var (t, b, l) ? $"T{t.Label} best {b} last {l}" : "no corner")}{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.JackTalk.cs:76
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] TalkBack: corner {ask.Kind}{(wanted != null ? $" T{wanted.Label}" : "")} -> {result}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] TalkBack: corner {ask.Kind}{(wanted != null ? $" T{wanted.Label}" : "")} -> {result}{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.Replay.cs:77
+  - && (DateTime.UtcNow - engine._lastReplaySpeech).TotalSeconds >= (engine._ttsService.SpeechAvailable ? 1 : 8);
+  + && (VirtualClock.UtcNow - engine._lastReplaySpeech).TotalSeconds >= (engine._ttsService.SpeechAvailable ? 1 : 8);
+PitCrew.Services/CoachingEngine.Replay.cs:93
+  - engine._lastReplaySpeech = DateTime.UtcNow;
+  + engine._lastReplaySpeech = VirtualClock.UtcNow;
+PitCrew.Services/CoachingEngine.SetupTalk.cs:36
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] TalkBack: setup {fact.Kind}, but {(carName.Length == 0 ? "no car" : "no setting named and none advised")}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] TalkBack: setup {fact.Kind}, but {(carName.Length == 0 ? "no car" : "no setting named and none advised")}{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.SetupTalk.cs:61
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] TalkBack: setup of {carName}: {string.Join(", ", settings.Select(s => $"{s.P} {s.A}"))} {fact.Kind}{(fact.Params.Count == 0 ? " (the change advised last)" : "")}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] TalkBack: setup of {carName}: {string.Join(", ", settings.Select(s => $"{s.P} {s.A}"))} {fact.Kind}{(fact.Params.Count == 0 ? " (the change advised last)" : "")}{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.SetupTest.cs:151
+  - _setupTestLine = (trigger, args, DateTime.UtcNow.AddSeconds(60));
+  + _setupTestLine = (trigger, args, VirtualClock.UtcNow.AddSeconds(60));
+PitCrew.Services/CoachingEngine.SetupTest.cs:156
+  - if (DateTime.UtcNow > line.Until) { _setupTestLine = null; return; }
+  + if (VirtualClock.UtcNow > line.Until) { _setupTestLine = null; return; }
+PitCrew.Services/CoachingEngine.Spotter.cs:150
+  - _ = Task.Run(async () =>
+  + _ = VirtualClock.Run(async () =>
+PitCrew.Services/CoachingEngine.Spotter.cs:184
+  - double audioNow = Environment.TickCount64 / 1000.0;
+  + double audioNow = VirtualClock.TickCount64 / 1000.0;
+PitCrew.Services/CoachingEngine.TalkBack.cs:30
+  - _talkBackTickAt = DateTime.UtcNow;
+  + _talkBackTickAt = VirtualClock.UtcNow;
+PitCrew.Services/CoachingEngine.TalkBack.cs:44
+  - if (t == null || t.TrackLength <= 0 || (DateTime.UtcNow - _talkBackTickAt).TotalSeconds > 5) return -1f;
+  + if (t == null || t.TrackLength <= 0 || (VirtualClock.UtcNow - _talkBackTickAt).TotalSeconds > 5) return -1f;
+PitCrew.Services/CoachingEngine.TalkBack.cs:56
+  - double age = (DateTime.UtcNow - q.Since).TotalSeconds;
+  + double age = (VirtualClock.UtcNow - q.Since).TotalSeconds;
+PitCrew.Services/CoachingEngine.TalkBack.cs:62
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] TalkBack: {key} may talk again{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] TalkBack: {key} may talk again{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.TalkBack.cs:87
+  - if (quiet) _quiet[c] = (progress, DateTime.UtcNow);
+  + if (quiet) _quiet[c] = (progress, VirtualClock.UtcNow);
+PitCrew.Services/CoachingEngine.TalkBack.cs:89
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] TalkBack: {string.Join(", ", on)} {(quiet ? $"quiet for a lap (from {progress:0.00})" : "may talk again")}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] TalkBack: {string.Join(", ", on)} {(quiet ? $"quiet for a lap (from {progress:0.00})" : "may talk again")}{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.TalkBack.cs:106
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] TalkBack: {ask} -> {string.Join("+", message.Phrases.Select(p => p.Key))}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] TalkBack: {ask} -> {string.Join("+", message.Phrases.Select(p => p.Key))}{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.TalkBack.cs:120
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] TalkBack: race info -> {string.Join("+", message.Phrases.Select(p => p.Key))}; plan now {_engineer!.Plan.Describe()}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] TalkBack: race info -> {string.Join("+", message.Phrases.Select(p => p.Key))}; plan now {_engineer!.Plan.Describe()}{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.TalkBack.cs:148
+  - if (t == null || (DateTime.UtcNow - _talkBackTickAt).TotalSeconds > 5
+  + if (t == null || (VirtualClock.UtcNow - _talkBackTickAt).TotalSeconds > 5
+PitCrew.Services/CoachingEngine.cs:64
+  - private DateTime SpeechNow => SpeechClock?.Invoke() ?? DateTime.Now;
+  + private DateTime SpeechNow => SpeechClock?.Invoke() ?? VirtualClock.Now;
+PitCrew.Services/CoachingEngine.cs:363
+  - foreach (var line in WelcomeBack.Lines(facts, DateTime.UtcNow))
+  + foreach (var line in WelcomeBack.Lines(facts, VirtualClock.UtcNow))
+PitCrew.Services/CoachingEngine.cs:370
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] Welcome: {(facts == null ? "first time" : $"{facts.Sessions} sessions, last at {facts.Track}, {string.Join("+", WelcomeBack.Lines(facts, DateTime.UtcNow).Select(l => l.Trigger))}")}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] Welcome: {(facts == null ? "first time" : $"{facts.Sessions} sessions, last at {facts.Track}, {string.Join("+", WelcomeBack.Lines(facts, VirtualClock.UtcNow).Select(l => l.Trigger))}")}{Environment.NewLine}");
+PitCrew.Services/CoachingEngine.cs:413
+  - _sessionStartTime = DateTime.Now;
+  + _sessionStartTime = VirtualClock.Now;
+PitCrew.Services/CoachingEngine.cs:421
+  - bool repeatIntro = introKey == _lastIntroKey && DateTime.UtcNow - _lastIntroAt < TimeSpan.FromSeconds(90);
+  + bool repeatIntro = introKey == _lastIntroKey && VirtualClock.UtcNow - _lastIntroAt < TimeSpan.FromSeconds(90);
+PitCrew.Services/CoachingEngine.cs:423
+  - _lastIntroAt = DateTime.UtcNow;
+  + _lastIntroAt = VirtualClock.UtcNow;
+PitCrew.Services/CoachingEngine.cs:441
+  - Task.Delay(4500).ContinueWith(_ =>
+  + VirtualClock.Delay(4500).ContinueWith(_ =>
+PitCrew.Services/CoachingEngine.cs:463
+  - Task.Delay(7500).ContinueWith(_ =>
+  + VirtualClock.Delay(7500).ContinueWith(_ =>
+PitCrew.Services/CoachingEngine.cs:969
+  - var now = DateTime.Now;
+  + var now = VirtualClock.Now;
+PitCrew.Services/CoachingEngine.cs:1048
+  - Task.Delay(10000).ContinueWith(_ => GeneratePitSetupAdvice());
+  + VirtualClock.Delay(10000).ContinueWith(_ => GeneratePitSetupAdvice());
+PitCrew.Services/CoachingEngine.cs:1321
+  - Task.Delay(delayMs).ContinueWith(_ =>
+  + VirtualClock.Delay(delayMs).ContinueWith(_ =>
+PitCrew.Services/CoachingEngine.cs:1368
+  - if ((DateTime.Now - _lastCollisionTime).TotalSeconds < 10) return false;
+  + if ((VirtualClock.Now - _lastCollisionTime).TotalSeconds < 10) return false;
+PitCrew.Services/CoachingEngine.cs:1371
+  - _lastCollisionTime = DateTime.Now;
+  + _lastCollisionTime = VirtualClock.Now;
+PitCrew.Services/CoachingEngine.cs:1394
+  - Task.Delay(3000).ContinueWith(_ =>
+  + VirtualClock.Delay(3000).ContinueWith(_ =>
+PitCrew.Services/CoachingEngine.cs:1586
+  - if ((DateTime.Now - _lastBrakeTempWarning).TotalSeconds < 60) return false;
+  + if ((VirtualClock.Now - _lastBrakeTempWarning).TotalSeconds < 60) return false;
+PitCrew.Services/CoachingEngine.cs:1596
+  - _lastBrakeTempWarning = DateTime.Now;
+  + _lastBrakeTempWarning = VirtualClock.Now;
+PitCrew.Services/CoachingEngine.cs:1616
+  - _lastBrakeTempWarning = DateTime.Now;
+  + _lastBrakeTempWarning = VirtualClock.Now;
+PitCrew.Services/CoachingEngine.cs:1632
+  - _lastBrakeTempWarning = DateTime.Now;
+  + _lastBrakeTempWarning = VirtualClock.Now;
+PitCrew.Services/CoachingEngine.cs:1910
+  - if ((DateTime.Now - _lastTyreWarning).TotalSeconds < 60) return false;
+  + if ((VirtualClock.Now - _lastTyreWarning).TotalSeconds < 60) return false;
+PitCrew.Services/CoachingEngine.cs:1923
+  - _lastTyreWarning = DateTime.Now;
+  + _lastTyreWarning = VirtualClock.Now;
+PitCrew.Services/CoachingEngine.cs:1937
+  - _lastTyreWarning = DateTime.Now;
+  + _lastTyreWarning = VirtualClock.Now;
+PitCrew.Services/CoachingEngine.cs:1990
+  - if (_consecutiveLockups > 20 && !RacingNow && !CornerCoachTeaching && (DateTime.Now - _lastLockupWarning).TotalSeconds > 30)
+  + if (_consecutiveLockups > 20 && !RacingNow && !CornerCoachTeaching && (VirtualClock.Now - _lastLockupWarning).TotalSeconds > 30)
+PitCrew.Services/CoachingEngine.cs:1996
+  - _lastLockupWarning = DateTime.Now;
+  + _lastLockupWarning = VirtualClock.Now;
+PitCrew.Services/CoachingEngine.cs:2003
+  - _lastLockupDetection = DateTime.Now;
+  + _lastLockupDetection = VirtualClock.Now;
+PitCrew.Services/CoachingEngine.cs:2026
+  - if ((DateTime.Now - _lastLockupDetection).TotalSeconds < 10) return false;
+  + if ((VirtualClock.Now - _lastLockupDetection).TotalSeconds < 10) return false;
+PitCrew.Services/CoachingEngine.cs:2223
+  - _ = Task.Run(async () =>
+  + _ = VirtualClock.Run(async () =>
+PitCrew.Services/CoachingEngine.cs:2233
+  - await Task.Delay(2000);
+  + await VirtualClock.Delay(2000);
+PitCrew.Services/CornerCoachVoice.cs:69
+  - _ = Task.Run(async () =>
+  + _ = VirtualClock.Run(async () =>
+PitCrew.Services/CornerCoachVoice.cs:98
+  - _ = Task.Run(async () =>
+  + _ = VirtualClock.Run(async () =>
+PitCrew.Services/CornerCoachVoice.cs:114
+  - public Func<DateTime> Clock { get; set; } = () => DateTime.Now;
+  + public Func<DateTime> Clock { get; set; } = () => VirtualClock.Now;
+PitCrew.Services/CornerCoachVoice.cs:237
+  - _ = Task.Delay(15000, cts.Token).ContinueWith(t =>
+  + _ = VirtualClock.Delay(15000, cts.Token).ContinueWith(t =>
+PitCrew.Services/CornerCoachVoice.cs:252
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] Jack: {text}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] Jack: {text}{Environment.NewLine}");
+PitCrew.Services/CornerDetectionService.cs:93
+  - LastUpdated = DateTime.UtcNow
+  + LastUpdated = VirtualClock.UtcNow
+PitCrew.Services/CornerDetectionService.cs:242
+  - Timestamp = DateTime.UtcNow
+  + Timestamp = VirtualClock.UtcNow
+PitCrew.Services/CornerDetectionService.cs:321
+  - _currentTrack.LastUpdated = DateTime.UtcNow;
+  + _currentTrack.LastUpdated = VirtualClock.UtcNow;
+PitCrew.Services/CuePlayer.cs:53
+  - _output = AudioDevices.CreateOutput(deviceNumber, desiredLatency: 80, numberOfBuffers: 2);
+  + _output = VirtualAudio.NoAudioOutput(deviceNumber, desiredLatency: 80, numberOfBuffers: 2);
+PitCrew.Services/CuePlayer.cs:87
+  - public static bool AnyAudible => Environment.TickCount64 < Interlocked.Read(ref _audibleUntil);
+  + public static bool AnyAudible => VirtualClock.TickCount64 < Interlocked.Read(ref _audibleUntil);
+PitCrew.Services/CuePlayer.cs:97
+  - long until = Environment.TickCount64 + (long)(clip.Duration * 1000) + 50;
+  + long until = VirtualClock.TickCount64 + (long)(clip.Duration * 1000) + 50;
+PitCrew.Services/CustomApiTtsService.cs:102
+  - Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+  + VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+PitCrew.Services/CustomApiTtsService.cs:464
+  - _waveOut = AudioDevices.CreateOutput(DeviceNumber);
+  + _waveOut = VirtualAudio.NoAudioOutput(DeviceNumber);
+PitCrew.Services/DebugRecorder.cs:53
+  - Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "DebugLogs");
+  + VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "DebugLogs");
+PitCrew.Services/DebugRecorder.cs:70
+  - Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments),
+  + VirtualClock.GetFolderPath(Environment.SpecialFolder.MyDocuments),
+PitCrew.Services/DebugRecorder.cs:85
+  - var timestamp = DateTime.Now.ToString("yyyy-MM-dd_HH-mm-ss");
+  + var timestamp = VirtualClock.Now.ToString("yyyy-MM-dd_HH-mm-ss");
+PitCrew.Services/DebugRecorder.cs:96
+  - _recordingStartTime = DateTime.Now;
+  + _recordingStartTime = VirtualClock.Now;
+PitCrew.Services/DebugRecorder.cs:104
+  - WallClock = DateTime.Now.ToString("o"),
+  + WallClock = VirtualClock.Now.ToString("o"),
+PitCrew.Services/DebugRecorder.cs:151
+  - var now = DateTime.Now;
+  + var now = VirtualClock.Now;
+PitCrew.Services/DebugRecorder.cs:216
+  - WallClock = DateTime.Now.ToString("o"),
+  + WallClock = VirtualClock.Now.ToString("o"),
+PitCrew.Services/DebugRecorder.cs:217
+  - ElapsedSeconds = (DateTime.Now - _recordingStartTime).TotalSeconds,
+  + ElapsedSeconds = (VirtualClock.Now - _recordingStartTime).TotalSeconds,
+PitCrew.Services/DebugRecorder.cs:237
+  - WallClock = DateTime.Now.ToString("o"),
+  + WallClock = VirtualClock.Now.ToString("o"),
+PitCrew.Services/DebugRecorder.cs:238
+  - ElapsedSeconds = (DateTime.Now - _recordingStartTime).TotalSeconds,
+  + ElapsedSeconds = (VirtualClock.Now - _recordingStartTime).TotalSeconds,
+PitCrew.Services/DebugRecorder.cs:268
+  - WallClock = DateTime.Now.ToString("o"),
+  + WallClock = VirtualClock.Now.ToString("o"),
+PitCrew.Services/DebugRecorder.cs:269
+  - ElapsedSeconds = (DateTime.Now - _recordingStartTime).TotalSeconds,
+  + ElapsedSeconds = (VirtualClock.Now - _recordingStartTime).TotalSeconds,
+PitCrew.Services/ElevenLabsTtsService.cs:57
+  - Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+  + VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+PitCrew.Services/ElevenLabsTtsService.cs:237
+  - _waveOut = AudioDevices.CreateOutput(DeviceNumber);
+  + _waveOut = VirtualAudio.NoAudioOutput(DeviceNumber);
+PitCrew.Services/GameAudioDucker.Linux.cs:36
+  - var clock = System.Diagnostics.Stopwatch.StartNew();
+  + var clock = VirtualStopwatch.StartNew();
+PitCrew.Services/GameAudioDucker.cs:71
+  - var clock = Stopwatch.StartNew();
+  + var clock = VirtualStopwatch.StartNew();
+PitCrew.Services/LocalTelemetryStore.Coach.cs:98
+  - cmd.Parameters.AddWithValue("@u", DateTime.UtcNow.ToString("o"));
+  + cmd.Parameters.AddWithValue("@u", VirtualClock.UtcNow.ToString("o"));
+PitCrew.Services/LocalTelemetryStore.CoachAtomic.cs:29
+  - command.Parameters.AddWithValue("@now", DateTime.UtcNow.ToString("o")); command.ExecuteNonQuery();
+  + command.Parameters.AddWithValue("@now", VirtualClock.UtcNow.ToString("o")); command.ExecuteNonQuery();
+PitCrew.Services/LocalTelemetryStore.Drift.cs:134
+  - System.Globalization.DateTimeStyles.RoundtripKind, out var started) ? started : DateTime.UtcNow,
+  + System.Globalization.DateTimeStyles.RoundtripKind, out var started) ? started : VirtualClock.UtcNow,
+PitCrew.Services/LocalTelemetryStore.Drift.cs:186
+  - public DateTime StartedAtUtc { get; set; } = DateTime.UtcNow;
+  + public DateTime StartedAtUtc { get; set; } = VirtualClock.UtcNow;
+PitCrew.Services/LocalTelemetryStore.ExperimentSettings.cs:20
+  - cmd.Parameters.AddWithValue("@now", DateTime.UtcNow.ToString("o")); cmd.ExecuteNonQuery();
+  + cmd.Parameters.AddWithValue("@now", VirtualClock.UtcNow.ToString("o")); cmd.ExecuteNonQuery();
+PitCrew.Services/LocalTelemetryStore.Memory.cs:51
+  - cmd.Parameters.AddWithValue("@t", DateTime.UtcNow.ToString("o"));
+  + cmd.Parameters.AddWithValue("@t", VirtualClock.UtcNow.ToString("o"));
+PitCrew.Services/LocalTelemetryStore.Modes.cs:219
+  - DateTime.TryParse(value, null, DateTimeStyles.RoundtripKind, out var at) ? at : DateTime.UtcNow;
+  + DateTime.TryParse(value, null, DateTimeStyles.RoundtripKind, out var at) ? at : VirtualClock.UtcNow;
+PitCrew.Services/LocalTelemetryStore.Modes.cs:278
+  - public DateTime StartedAtUtc { get; set; } = DateTime.UtcNow;
+  + public DateTime StartedAtUtc { get; set; } = VirtualClock.UtcNow;
+PitCrew.Services/LocalTelemetryStore.Modes.cs:319
+  - public DateTime StartedAtUtc { get; set; } = DateTime.UtcNow;
+  + public DateTime StartedAtUtc { get; set; } = VirtualClock.UtcNow;
+PitCrew.Services/LocalTelemetryStore.Practice.cs:97
+  - cmd.Parameters.AddWithValue("@u", DateTime.UtcNow.ToString("o"));
+  + cmd.Parameters.AddWithValue("@u", VirtualClock.UtcNow.ToString("o"));
+PitCrew.Services/LocalTelemetryStore.Practice.cs:163
+  - cmd.Parameters.AddWithValue("@u", DateTime.UtcNow.ToString("o"));
+  + cmd.Parameters.AddWithValue("@u", VirtualClock.UtcNow.ToString("o"));
+PitCrew.Services/LocalTelemetryStore.cs:47
+  - Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+  + VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+PitCrew.Services/LocalTelemetryStore.cs:530
+  - cmd.Parameters.AddWithValue("@time", DateTime.UtcNow.ToString("o"));
+  + cmd.Parameters.AddWithValue("@time", VirtualClock.UtcNow.ToString("o"));
+PitCrew.Services/LocalTelemetryStore.cs:610
+  - cmd.Parameters.AddWithValue("@time", DateTime.UtcNow.ToString("o"));
+  + cmd.Parameters.AddWithValue("@time", VirtualClock.UtcNow.ToString("o"));
+PitCrew.Services/LocalTelemetryStore.cs:688
+  - string time = DateTime.UtcNow.ToString("o");
+  + string time = VirtualClock.UtcNow.ToString("o");
+PitCrew.Services/LocalTelemetryStore.cs:689
+  - var now = DateTime.UtcNow;
+  + var now = VirtualClock.UtcNow;
+PitCrew.Services/LocalTelemetryStore.cs:742
+  - catch (SQLiteException ex) when (IsBusy(ex)) { _writerBusyUntil = DateTime.UtcNow + BusyBackOff; }
+  + catch (SQLiteException ex) when (IsBusy(ex)) { _writerBusyUntil = VirtualClock.UtcNow + BusyBackOff; }
+PitCrew.Services/LocalTelemetryStore.cs:1018
+  - cmd.Parameters.AddWithValue("@ts", DateTime.UtcNow.ToString("o"));
+  + cmd.Parameters.AddWithValue("@ts", VirtualClock.UtcNow.ToString("o"));
+PitCrew.Services/LocalTelemetryStore.cs:2172
+  - cmd.Parameters.AddWithValue("@updated", DateTime.UtcNow.ToString("o"));
+  + cmd.Parameters.AddWithValue("@updated", VirtualClock.UtcNow.ToString("o"));
+PitCrew.Services/LocalTelemetryStore.cs:2215
+  - cmd.Parameters.AddWithValue("@ts", DateTime.UtcNow.ToString("o"));
+  + cmd.Parameters.AddWithValue("@ts", VirtualClock.UtcNow.ToString("o"));
+PitCrew.Services/LocalTelemetryStore.cs:2329
+  - cmd.Parameters.AddWithValue("@now", DateTime.UtcNow.ToString("o"));
+  + cmd.Parameters.AddWithValue("@now", VirtualClock.UtcNow.ToString("o"));
+PitCrew.Services/LocalTelemetryStore.cs:2505
+  - cmd.Parameters.AddWithValue("@dt", DateTime.UtcNow.ToString("o"));
+  + cmd.Parameters.AddWithValue("@dt", VirtualClock.UtcNow.ToString("o"));
+PitCrew.Services/NightProposals.cs:16
+  - Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "Night");
+  + Path.Combine(VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "Night");
+PitCrew.Services/ParticipantTracker.cs:140
+  - public Func<DateTime> Clock { get; set; } = () => DateTime.Now;
+  + public Func<DateTime> Clock { get; set; } = () => VirtualClock.Now;
+PitCrew.Services/PitCrewApiClient.cs:593
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] {message}" + Environment.NewLine);
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] {message}" + Environment.NewLine);
+PitCrew.Services/PitCrewApiClient.cs:1035
+  - var wait = TimeSpan.FromMilliseconds(350) - System.Diagnostics.Stopwatch.GetElapsedTime(_lastSyncRead);
+  + var wait = TimeSpan.FromMilliseconds(350) - VirtualStopwatch.GetElapsedTime(_lastSyncRead);
+PitCrew.Services/PitCrewApiClient.cs:1038
+  - _lastSyncRead = System.Diagnostics.Stopwatch.GetTimestamp();
+  + _lastSyncRead = VirtualStopwatch.GetTimestamp();
+PitCrew.Services/PitCrewApiClient.cs:1044
+  - var delay = retry?.Delta ?? (retry?.Date is { } date ? date - DateTimeOffset.UtcNow : TimeSpan.FromSeconds(65));
+  + var delay = retry?.Delta ?? (retry?.Date is { } date ? date - VirtualClock.OffsetUtcNow : TimeSpan.FromSeconds(65));
+PitCrew.Services/PulseMixer.cs:77
+  - if (Environment.TickCount64 < _retryAt) return false;
+  + if (VirtualClock.TickCount64 < _retryAt) return false;
+PitCrew.Services/PulseMixer.cs:78
+  - _retryAt = Environment.TickCount64 + 5000;
+  + _retryAt = VirtualClock.TickCount64 + 5000;
+PitCrew.Services/PushToTalkService.cs:82
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] PushToTalk: {text}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] PushToTalk: {text}{Environment.NewLine}");
+PitCrew.Services/PushToTalkService.cs:370
+  - var sw = Stopwatch.StartNew();
+  + var sw = VirtualStopwatch.StartNew();
+PitCrew.Services/PushToTalkService.cs:429
+  - if (_joystick == null && DateTime.UtcNow >= nextOpen)
+  + if (_joystick == null && VirtualClock.UtcNow >= nextOpen)
+PitCrew.Services/PushToTalkService.cs:431
+  - if (!OpenJoystick()) nextOpen = DateTime.UtcNow.AddSeconds(5);
+  + if (!OpenJoystick()) nextOpen = VirtualClock.UtcNow.AddSeconds(5);
+PitCrew.Services/RaceCommentary.cs:58
+  - public Func<DateTime> Clock { get; set; } = () => DateTime.Now;
+  + public Func<DateTime> Clock { get; set; } = () => VirtualClock.Now;
+PitCrew.Services/RaceDetectionService.cs:42
+  - public Func<DateTime> Now { get; set; } = () => DateTime.Now;
+  + public Func<DateTime> Now { get; set; } = () => VirtualClock.Now;
+PitCrew.Services/ReferenceLap.cs:20
+  - Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "Reference");
+  + Path.Combine(VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "Reference");
+PitCrew.Services/ReferenceLap.cs:123
+  - var now = DateTime.UtcNow;
+  + var now = VirtualClock.UtcNow;
+PitCrew.Services/ReferenceLap.cs:142
+  - var now = DateTime.UtcNow;
+  + var now = VirtualClock.UtcNow;
+PitCrew.Services/ReferenceLap.cs:160
+  - var now = DateTime.UtcNow;
+  + var now = VirtualClock.UtcNow;
+PitCrew.Services/ScreenshotService.cs:40
+  - var appData = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
+  + var appData = VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
+PitCrew.Services/ScreenshotService.cs:63
+  - _lastCapture = DateTime.Now;
+  + _lastCapture = VirtualClock.Now;
+PitCrew.Services/ScreenshotService.cs:81
+  - _lastCapture = DateTime.Now;
+  + _lastCapture = VirtualClock.Now;
+PitCrew.Services/ScreenshotService.cs:102
+  - if ((DateTime.Now - _lastCapture).TotalMilliseconds < MinCaptureIntervalMs)
+  + if ((VirtualClock.Now - _lastCapture).TotalMilliseconds < MinCaptureIntervalMs)
+PitCrew.Services/ScreenshotService.cs:171
+  - var cutoff = DateTime.UtcNow - age;
+  + var cutoff = VirtualClock.UtcNow - age;
+PitCrew.Services/SessionHost.cs:149
+  - if ((DateTime.Now - _lastDebugOutput).TotalSeconds >= 3)
+  + if ((VirtualClock.Now - _lastDebugOutput).TotalSeconds >= 3)
+PitCrew.Services/SessionHost.cs:154
+  - _lastDebugOutput = DateTime.Now;
+  + _lastDebugOutput = VirtualClock.Now;
+PitCrew.Services/SessionRecorder.cs:85
+  - public Func<DateTime> UtcNow { get; set; } = () => DateTime.UtcNow;
+  + public Func<DateTime> UtcNow { get; set; } = () => VirtualClock.UtcNow;
+PitCrew.Services/SessionRecorder.cs:86
+  - public Func<DateTime> Now { get; set; } = () => DateTime.Now;
+  + public Func<DateTime> Now { get; set; } = () => VirtualClock.Now;
+PitCrew.Services/SetupCapabilityService.cs:42
+  - _directory = directory ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+  + _directory = directory ?? Path.Combine(VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+PitCrew.Services/SetupCapabilityService.cs:134
+  - || _checkedAt.TryGetValue(car, out var last) && DateTime.UtcNow - last < TimeSpan.FromMinutes(1))
+  + || _checkedAt.TryGetValue(car, out var last) && VirtualClock.UtcNow - last < TimeSpan.FromMinutes(1))
+PitCrew.Services/SetupCapabilityService.cs:136
+  - _checkedAt[car] = DateTime.UtcNow;
+  + _checkedAt[car] = VirtualClock.UtcNow;
+PitCrew.Services/SignalingService.cs:80
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] Voice: {text}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] Voice: {text}{Environment.NewLine}");
+PitCrew.Services/SignalingService.cs:134
+  - var until = DateTime.UtcNow + timeout;
+  + var until = VirtualClock.UtcNow + timeout;
+PitCrew.Services/SignalingService.cs:135
+  - while (DateTime.UtcNow < until)
+  + while (VirtualClock.UtcNow < until)
+PitCrew.Services/SpeechEngine.cs:143
+  - _supertonicUsedAt = Environment.TickCount64;
+  + _supertonicUsedAt = VirtualClock.TickCount64;
+PitCrew.Services/SpeechEngine.cs:178
+  - long now = Environment.TickCount64, idle = (long)IdleRelease.TotalMilliseconds;
+  + long now = VirtualClock.TickCount64, idle = (long)IdleRelease.TotalMilliseconds;
+PitCrew.Services/SpeechEngine.cs:231
+  - _supertonicUsedAt = Environment.TickCount64;
+  + _supertonicUsedAt = VirtualClock.TickCount64;
+PitCrew.Services/SpeechEngine.cs:250
+  - var sw = Stopwatch.StartNew();
+  + var sw = VirtualStopwatch.StartNew();
+PitCrew.Services/SpeechEngine.cs:280
+  - var sw = Stopwatch.StartNew();
+  + var sw = VirtualStopwatch.StartNew();
+PitCrew.Services/SpeechEngine.cs:307
+  - _piperUsedAt[modelPath] = Environment.TickCount64;
+  + _piperUsedAt[modelPath] = VirtualClock.TickCount64;
+PitCrew.Services/SpeechEngine.cs:324
+  - var sw = Stopwatch.StartNew();
+  + var sw = VirtualStopwatch.StartNew();
+PitCrew.Services/SpeechEngine.cs:333
+  - _piperUsedAt[modelPath] = Environment.TickCount64;
+  + _piperUsedAt[modelPath] = VirtualClock.TickCount64;
+PitCrew.Services/SpeechRecognizer.cs:26
+  - Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "Speech", "whisper-" + Name);
+  + VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "Speech", "whisper-" + Name);
+PitCrew.Services/SpeechRecognizer.cs:149
+  - var sw = Stopwatch.StartNew();
+  + var sw = VirtualStopwatch.StartNew();
+PitCrew.Services/SpeechRecognizer.cs:191
+  - _usedAt = Environment.TickCount64;
+  + _usedAt = VirtualClock.TickCount64;
+PitCrew.Services/SpeechRecognizer.cs:197
+  - var sw = Stopwatch.StartNew();
+  + var sw = VirtualStopwatch.StartNew();
+PitCrew.Services/SpeechRecognizer.cs:280
+  - if (_recognizer != null && Environment.TickCount64 - _usedAt >= IdleRelease.TotalMilliseconds)
+  + if (_recognizer != null && VirtualClock.TickCount64 - _usedAt >= IdleRelease.TotalMilliseconds)
+PitCrew.Services/TelemetryRetention.cs:49
+  - string cutoff = DateTime.UtcNow.AddDays(-keepDays).ToString("yyyy-MM-ddTHH:mm:ss");
+  + string cutoff = VirtualClock.UtcNow.AddDays(-keepDays).ToString("yyyy-MM-ddTHH:mm:ss");
+PitCrew.Services/TelemetryRetention.cs:90
+  - mark.Parameters.AddWithValue("@now", DateTime.UtcNow.ToString("o"));
+  + mark.Parameters.AddWithValue("@now", VirtualClock.UtcNow.ToString("o"));
+PitCrew.Services/TelemetryRetention.cs:129
+  - var watch = System.Diagnostics.Stopwatch.StartNew();
+  + var watch = VirtualStopwatch.StartNew();
+PitCrew.Services/TtsService.cs:84
+  - _lastSpeechEnd == DateTime.MinValue ? 9999 : (DateTime.Now - _lastSpeechEnd).TotalSeconds;
+  + _lastSpeechEnd == DateTime.MinValue ? 9999 : (VirtualClock.Now - _lastSpeechEnd).TotalSeconds;
+PitCrew.Services/TtsService.cs:222
+  - Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "Voices");
+  + VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "Voices");
+PitCrew.Services/TtsService.cs:274
+  - var sw = Stopwatch.StartNew();
+  + var sw = VirtualStopwatch.StartNew();
+PitCrew.Services/TtsService.cs:412
+  - var until = DateTime.Now + duration;
+  + var until = VirtualClock.Now + duration;
+PitCrew.Services/TtsService.cs:656
+  - else if (DateTime.Now >= _holdUntil && (first.Spotter || !QueueHeld || first.Urgent))
+  + else if (VirtualClock.Now >= _holdUntil && (first.Spotter || !QueueHeld || first.Urgent))
+PitCrew.Services/TtsService.cs:666
+  - double waited = (DateTime.Now - request.Queued).TotalSeconds - request.HeldSeconds;
+  + double waited = (VirtualClock.Now - request.Queued).TotalSeconds - request.HeldSeconds;
+PitCrew.Services/TtsService.cs:704
+  - _lastSpeechEnd = DateTime.Now;
+  + _lastSpeechEnd = VirtualClock.Now;
+PitCrew.Services/TtsService.cs:737
+  - _lastSpeechStart = DateTime.Now;
+  + _lastSpeechStart = VirtualClock.Now;
+PitCrew.Services/TtsService.cs:911
+  - if (ExternalVoice is { } external && external.Key(coach).Length > 0 && DateTime.Now >= _externalDownUntil)
+  + if (ExternalVoice is { } external && external.Key(coach).Length > 0 && VirtualClock.Now >= _externalDownUntil)
+PitCrew.Services/TtsService.cs:916
+  - _externalDownUntil = DateTime.Now.AddSeconds(ExternalRetrySeconds);
+  + _externalDownUntil = VirtualClock.Now.AddSeconds(ExternalRetrySeconds);
+PitCrew.Services/TtsService.cs:966
+  - var player = AudioDevices.CreateOutput(DeviceNumber,  // Configurable output device
+  + var player = VirtualAudio.NoAudioOutput(DeviceNumber,  // Configurable output device
+PitCrew.Services/TtsService.cs:1088
+  - public DateTime Queued { get; } = DateTime.Now;
+  + public DateTime Queued { get; } = VirtualClock.Now;
+PitCrew.Services/VoiceChatManager.cs:203
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] Voice: {text}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] Voice: {text}{Environment.NewLine}");
+PitCrew.Services/VoiceChatManager.cs:352
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] Voice: {(iceConfig is { Count: > 0 } ? "" : "no ICE config from the server, ")}"
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] Voice: {(iceConfig is { Count: > 0 } ? "" : "no ICE config from the server, ")}"
+PitCrew.Services/VoiceNoteService.cs:118
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] VoiceNote: {text}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] VoiceNote: {text}{Environment.NewLine}");
+PitCrew.Services/VoiceNoteService.cs:133
+  - if (DateTime.Now - f.LastWriteTime > TimeSpan.FromMinutes(10)) DeleteQuietly(f.FullName);
+  + if (VirtualClock.Now - f.LastWriteTime > TimeSpan.FromMinutes(10)) DeleteQuietly(f.FullName);
+PitCrew.Services/VoiceNoteService.cs:187
+  - _startedAt = DateTime.Now;
+  + _startedAt = VirtualClock.Now;
+PitCrew.Services/VoiceNoteService.cs:203
+  - _waveIn = AudioDevices.CreateInput(device, Format, bufferMilliseconds: 50);
+  + _waveIn = VirtualAudio.NoAudioInput(device, Format, bufferMilliseconds: 50);
+PitCrew.Services/VoiceNoteService.cs:260
+  - return DateTime.Now - _startedAt > MaxLength;
+  + return VirtualClock.Now - _startedAt > MaxLength;
+PitCrew.Services/VoiceNoteService.cs:405
+  - using var output = AudioDevices.CreateOutput(BeepDevice);
+  + using var output = VirtualAudio.NoAudioOutput(BeepDevice);
+PitCrew.Services/VrDetectionService.cs:27
+  - var line = $"[{DateTime.Now:HH:mm:ss.fff}] VrDetection: {msg}";
+  + var line = $"[{VirtualClock.Now:HH:mm:ss.fff}] VrDetection: {msg}";
+PitCrew.Services/VrOverlayService.cs:48
+  - Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "vr_temp"), _overlayKeyPrefix);
+  + VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "vr_temp"), _overlayKeyPrefix);
+PitCrew.Services/VrOverlayService.cs:84
+  - var line = $"[{DateTime.Now:HH:mm:ss.fff}] VrOverlay: {msg}";
+  + var line = $"[{VirtualClock.Now:HH:mm:ss.fff}] VrOverlay: {msg}";
+PitCrew.Services/VrOverlayService.cs:515
+  - if (DateTime.UtcNow - _lastHudRecreate < TimeSpan.FromSeconds(3)) return;
+  + if (VirtualClock.UtcNow - _lastHudRecreate < TimeSpan.FromSeconds(3)) return;
+PitCrew.Services/VrOverlayService.cs:516
+  - _lastHudRecreate = DateTime.UtcNow;
+  + _lastHudRecreate = VirtualClock.UtcNow;
+PitCrew.Services/VrSettings.cs:31
+  - Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew");
+  + VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew");
+PitCrew.Services/WakeWordService.cs:239
+  - var sw = Stopwatch.StartNew();
+  + var sw = VirtualStopwatch.StartNew();
+PitCrew.Services/WakeWordService.cs:298
+  - _waveIn = AudioDevices.CreateInput(device, Format, bufferMilliseconds: 50);
+  + _waveIn = VirtualAudio.NoAudioInput(device, Format, bufferMilliseconds: 50);
+PitCrew.Services/WakeWordService.cs:340
+  - Hear(e.Buffer, e.BytesRecorded, Stopwatch.GetTimestamp());
+  + Hear(e.Buffer, e.BytesRecorded, VirtualStopwatch.GetTimestamp());
+PitCrew.Services/WakeWordService.cs:357
+  - /// A piece of the microphone's sound (16 kHz mono 16-bit) at <paramref name="now"/> (Stopwatch ticks): listened to for a
+  + /// A piece of the microphone's sound (16 kHz mono 16-bit) at <paramref name="now"/> (VirtualStopwatch ticks): listened to for a
+PitCrew.Services/WakeWordService.cs:401
+  - if (keyword.EndsWith("-start") && Stopwatch.GetElapsedTime(_talkingSince, now).TotalSeconds > StartWindowSeconds)
+  + if (keyword.EndsWith("-start") && VirtualStopwatch.GetElapsedTime(_talkingSince, now).TotalSeconds > StartWindowSeconds)
+PitCrew.Services/WakeWordService.cs:442
+  - double since = Stopwatch.GetElapsedTime(_wokenAt, now).TotalSeconds;
+  + double since = VirtualStopwatch.GetElapsedTime(_wokenAt, now).TotalSeconds;
+PitCrew.Services/WakeWordService.cs:451
+  - if (_spoke && !speech && Stopwatch.GetElapsedTime(_lastSpeechAt, now).TotalSeconds > EndSilenceSeconds
+  + if (_spoke && !speech && VirtualStopwatch.GetElapsedTime(_lastSpeechAt, now).TotalSeconds > EndSilenceSeconds
+PitCrew.Services/WakeWordService.cs:490
+  - AppLog.Sync.Append($"[{DateTime.Now:HH:mm:ss.fff}] WakeWord: {text}{Environment.NewLine}");
+  + AppLog.Sync.Append($"[{VirtualClock.Now:HH:mm:ss.fff}] WakeWord: {text}{Environment.NewLine}");
+PitCrew.Services/Ai/AntigravityCli.cs:34
+  - Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "agy", "bin"),
+  + Path.Combine(VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "agy", "bin"),
+PitCrew.Services/Ai/AntigravityCli.cs:35
+  - Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".local", "bin"),
+  + Path.Combine(VirtualClock.GetFolderPath(Environment.SpecialFolder.UserProfile), ".local", "bin"),
+PitCrew.Services/Ai/AntigravityCli.cs:167
+  - var watch = Stopwatch.StartNew();
+  + var watch = VirtualStopwatch.StartNew();
+PitCrew.Services/Ai/CalmMoments.cs:111
+  - _clock = clock ?? (() => DateTime.Now);
+  + _clock = clock ?? (() => VirtualClock.Now);
+PitCrew.Services/Ai/CoachTools.cs:59
+  - _clock = clock ?? (() => DateTime.Now);
+  + _clock = clock ?? (() => VirtualClock.Now);
+PitCrew.Services/Ai/CodexCli.cs:69
+  - yield return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "npm");
+  + yield return Path.Combine(VirtualClock.GetFolderPath(Environment.SpecialFolder.ApplicationData), "npm");
+PitCrew.Services/Ai/CodexCli.cs:175
+  - var watch = Stopwatch.StartNew();
+  + var watch = VirtualStopwatch.StartNew();
+PitCrew.Services/Desktop/DesktopChampionshipController.cs:235
+  - foreach (var lap in _laps.Frame(frame, DateTime.UtcNow)) { _store.SaveAiLap(lap); _savedLaps++; }
+  + foreach (var lap in _laps.Frame(frame, VirtualClock.UtcNow)) { _store.SaveAiLap(lap); _savedLaps++; }
+PitCrew.Services/Desktop/DesktopChampionshipStartObservation.cs:54
+  - PlayerName = frame.PlayerName ?? "", ObservedUtc = DateTime.UtcNow, BeforeReportedCount = frame.NumParticipants,
+  + PlayerName = frame.PlayerName ?? "", ObservedUtc = VirtualClock.UtcNow, BeforeReportedCount = frame.NumParticipants,
+PitCrew.Services/Desktop/DesktopCrashLog.cs:37
+  - File.AppendAllText(Path.Combine(folder, "crash.log"), $"\n\n=== {DateTime.Now:yyyy-MM-dd HH:mm:ss} ===\n{LogRedactor.RedactSecrets(message)}\n");
+  + File.AppendAllText(Path.Combine(folder, "crash.log"), $"\n\n=== {VirtualClock.Now:yyyy-MM-dd HH:mm:ss} ===\n{LogRedactor.RedactSecrets(message)}\n");
+PitCrew.Services/Desktop/DesktopRealRaceContext.cs:30
+  - && DateTime.UtcNow - cached.At < TimeSpan.FromMinutes(30)) return cached.Text;
+  + && VirtualClock.UtcNow - cached.At < TimeSpan.FromMinutes(30)) return cached.Text;
+PitCrew.Services/Desktop/DesktopRealRaceContext.cs:31
+  - var text = await BuildAsync(api, language, DateTime.UtcNow.Year, token);
+  + var text = await BuildAsync(api, language, VirtualClock.UtcNow.Year, token);
+PitCrew.Services/Desktop/DesktopRealRaceContext.cs:34
+  - if (text != null) _cache = (api, profile, language, DateTime.UtcNow, text);
+  + if (text != null) _cache = (api, profile, language, VirtualClock.UtcNow, text);
+PitCrew.Services/Desktop/DesktopTrackLimits.cs:24
+  - _ac = ac; _log = log; _geometry = new Ams2TrackGeometryService(findInstall); _now = now ?? (() => Environment.TickCount64);
+  + _ac = ac; _log = log; _geometry = new Ams2TrackGeometryService(findInstall); _now = now ?? (() => VirtualClock.TickCount64);
+PitCrew.Services/Desktop/DesktopTrackLimits.cs:68
+  - if (DateTime.UtcNow - _errorAt <= TimeSpan.FromSeconds(30)) return;
+  + if (VirtualClock.UtcNow - _errorAt <= TimeSpan.FromSeconds(30)) return;
+PitCrew.Services/Desktop/DesktopTrackLimits.cs:69
+  - _errorAt = DateTime.UtcNow;
+  + _errorAt = VirtualClock.UtcNow;
+PitCrew.Services/Desktop/GameWaitHints.cs:20
+  - public GameWaitHints(Action<string> log, Func<DateTime>? now = null) { _log = log; _now = now ?? (() => DateTime.UtcNow); }
+  + public GameWaitHints(Action<string> log, Func<DateTime>? now = null) { _log = log; _now = now ?? (() => VirtualClock.UtcNow); }
+PitCrew.Services/Desktop/LinuxDesktopHost.BugReport.cs:18
+  - try { uptime = (long)(DateTime.Now - System.Diagnostics.Process.GetCurrentProcess().StartTime).TotalMinutes; }
+  + try { uptime = (long)(VirtualClock.Now - System.Diagnostics.Process.GetCurrentProcess().StartTime).TotalMinutes; }
+PitCrew.Services/Desktop/LinuxDesktopHost.CoachReview.cs:26
+  - var until = DateTime.UtcNow.AddSeconds(3);
+  + var until = VirtualClock.UtcNow.AddSeconds(3);
+PitCrew.Services/Desktop/LinuxDesktopHost.CoachReview.cs:30
+  - catch (IOException) when (DateTime.UtcNow < until) { Thread.Sleep(25); }
+  + catch (IOException) when (VirtualClock.UtcNow < until) { Thread.Sleep(25); }
+PitCrew.Services/Desktop/LinuxDesktopHost.Coaching.cs:76
+  - Store.SaveCoachSetting(CarloKey(f), JsonSerializer.Serialize(new StoredMeasurement { History = history, SavedAt = DateTime.UtcNow })); };
+  + Store.SaveCoachSetting(CarloKey(f), JsonSerializer.Serialize(new StoredMeasurement { History = history, SavedAt = VirtualClock.UtcNow })); };
+PitCrew.Services/Desktop/LinuxDesktopHost.Coaching.cs:116
+  - _racePlan.MadeAt = DateTime.UtcNow;
+  + _racePlan.MadeAt = VirtualClock.UtcNow;
+PitCrew.Services/Desktop/LinuxDesktopHost.Coaching.cs:207
+  - && DateTime.UtcNow - saved.SavedAt < TimeSpan.FromDays(3)) weekend = saved.History;
+  + && VirtualClock.UtcNow - saved.SavedAt < TimeSpan.FromDays(3)) weekend = saved.History;
+PitCrew.Services/Desktop/LinuxDesktopHost.Debug.cs:43
+  - folder ??= Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments, Environment.SpecialFolderOption.DoNotVerify), "PitCrew", "DebugLogs");
+  + folder ??= Path.Combine(VirtualClock.GetFolderPath(Environment.SpecialFolder.MyDocuments, Environment.SpecialFolderOption.DoNotVerify), "PitCrew", "DebugLogs");
+PitCrew.Services/Desktop/LinuxDesktopHost.Experiment.cs:83
+  - if (week is { Experiment.CanRun: true } && week.IsOn(DateTime.UtcNow)) { _experimentWeek = week; _experimentSummary = week.Summary; }
+  + if (week is { Experiment.CanRun: true } && week.IsOn(VirtualClock.UtcNow)) { _experimentWeek = week; _experimentSummary = week.Summary; }
+PitCrew.Services/Desktop/LinuxDesktopHost.Experiment.cs:111
+  - if (!_experimentStorageAvailable || week == null || !week.IsOn(DateTime.UtcNow) || !week.Experiment.CanRun) week = null;
+  + if (!_experimentStorageAvailable || week == null || !week.IsOn(VirtualClock.UtcNow) || !week.Experiment.CanRun) week = null;
+PitCrew.Services/Desktop/LinuxDesktopHost.Experiment.cs:165
+  - _experimentWeek = week is { Experiment.CanRun: true } && week.IsOn(DateTime.UtcNow) ? week : null;
+  + _experimentWeek = week is { Experiment.CanRun: true } && week.IsOn(VirtualClock.UtcNow) ? week : null;
+PitCrew.Services/Desktop/LinuxDesktopHost.Experiment.cs:169
+  - else if (_experimentWeek != null && !_experimentWeek.IsOn(DateTime.UtcNow)) _experimentWeek = null;
+  + else if (_experimentWeek != null && !_experimentWeek.IsOn(VirtualClock.UtcNow)) _experimentWeek = null;
+PitCrew.Services/Desktop/LinuxDesktopHost.Integrations.cs:20
+  - if (OfflineMode || DateTime.UtcNow < _nextLinkCheck || IsRecording) return;
+  + if (OfflineMode || VirtualClock.UtcNow < _nextLinkCheck || IsRecording) return;
+PitCrew.Services/Desktop/LinuxDesktopHost.Integrations.cs:21
+  - _nextLinkCheck = DateTime.UtcNow + LinkCheckEvery;
+  + _nextLinkCheck = VirtualClock.UtcNow + LinkCheckEvery;
+PitCrew.Services/Desktop/LinuxDesktopHost.Radio.cs:51
+  - { At = m.At, Coach = m.Coach, Text = m.Text, SecondsBefore = (DateTime.Now - m.At).TotalSeconds }).ToList(),
+  + { At = m.At, Coach = m.Coach, Text = m.Text, SecondsBefore = (VirtualClock.Now - m.At).TotalSeconds }).ToList(),
+PitCrew.Services/Desktop/LinuxDesktopHost.Telemetry.cs:39
+  - if (_selectedGame != Settings.Game || (DateTime.UtcNow - _lastDetection).TotalSeconds >= 2)
+  + if (_selectedGame != Settings.Game || (VirtualClock.UtcNow - _lastDetection).TotalSeconds >= 2)
+PitCrew.Services/Desktop/LinuxDesktopHost.Telemetry.cs:42
+  - _lastDetection = DateTime.UtcNow;
+  + _lastDetection = VirtualClock.UtcNow;
+PitCrew.Services/Desktop/LinuxDesktopHost.Telemetry.cs:51
+  - if (frame != null) { _lastLiveFrameAt = DateTime.UtcNow; TickFrame(frame); }
+  + if (frame != null) { _lastLiveFrameAt = VirtualClock.UtcNow; TickFrame(frame); }
+PitCrew.Services/Desktop/LinuxDesktopHost.Telemetry.cs:58
+  - if (frame == null && _frame != null && (DateTime.UtcNow - _lastLiveFrameAt).TotalSeconds >= 2)
+  + if (frame == null && _frame != null && (VirtualClock.UtcNow - _lastLiveFrameAt).TotalSeconds >= 2)
+PitCrew.Services/Desktop/LinuxDesktopHost.Telemetry.cs:66
+  - if ((DateTime.UtcNow - lastDiagnostic).TotalSeconds >= 5) { Log(error.Message); lastDiagnostic = DateTime.UtcNow; }
+  + if ((VirtualClock.UtcNow - lastDiagnostic).TotalSeconds >= 5) { Log(error.Message); lastDiagnostic = VirtualClock.UtcNow; }
+PitCrew.Services/Desktop/LinuxDesktopHost.Telemetry.cs:115
+  - _lastLiveFrameAt = DateTime.UtcNow;
+  + _lastLiveFrameAt = VirtualClock.UtcNow;
+PitCrew.Services/Desktop/LinuxDesktopHost.Telemetry.cs:228
+  - if (Settings.AutoSync && _api.IsLoggedIn && !OfflineMode && (DateTime.UtcNow - _lastAutoSync).TotalMinutes >= 5)
+  + if (Settings.AutoSync && _api.IsLoggedIn && !OfflineMode && (VirtualClock.UtcNow - _lastAutoSync).TotalMinutes >= 5)
+PitCrew.Services/Desktop/LinuxDesktopHost.Telemetry.cs:229
+  - { _lastAutoSync = DateTime.UtcNow; QueueWork(async () => { await SynchronizeAsync(_lifetime.Token); }); }
+  + { _lastAutoSync = VirtualClock.UtcNow; QueueWork(async () => { await SynchronizeAsync(_lifetime.Token); }); }
+PitCrew.Services/Desktop/LinuxDesktopHost.cs:92
+  - Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew"));
+  + VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew"));
+PitCrew.Services/Desktop/LinuxDesktopHost.cs:585
+  - var entry = new DesktopCoachLine(DateTime.Now, coach, message);
+  + var entry = new DesktopCoachLine(VirtualClock.Now, coach, message);
+PitCrew.Services/Desktop/LinuxFolders.cs:10
+  - Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData, Environment.SpecialFolderOption.DoNotVerify));
+  + VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData, Environment.SpecialFolderOption.DoNotVerify));
+PitCrew.Services/Desktop/LinuxNightProposals.cs:31
+  - decisions[proposal.Id] = new Decision { Status = "left", When = DateTime.UtcNow };
+  + decisions[proposal.Id] = new Decision { Status = "left", When = VirtualClock.UtcNow };
+PitCrew.Services/Desktop/LinuxNightProposals.cs:53
+  - var decision = new Decision { Status = "taken", When = DateTime.UtcNow, PreviousOwn = own, AppliedOwn = applied.ToList(), AppliedOwnRecorded = true };
+  + var decision = new Decision { Status = "taken", When = VirtualClock.UtcNow, PreviousOwn = own, AppliedOwn = applied.ToList(), AppliedOwnRecorded = true };
+PitCrew.Services/Desktop/LinuxNightProposals.cs:60
+  - decisions[proposal.Id] = new Decision { Status = state, When = DateTime.UtcNow };
+  + decisions[proposal.Id] = new Decision { Status = state, When = VirtualClock.UtcNow };
+PitCrew.Services/Integrations/BeamNG/BeamNGIntegration.cs:56
+  - var localFolders = new List<string> { Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData) };
+  + var localFolders = new List<string> { VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData) };
+PitCrew.Services/Integrations/Rally/RallyTelemetrySetup.cs:28
+  - var documents = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments);
+  + var documents = VirtualClock.GetFolderPath(Environment.SpecialFolder.MyDocuments);
+PitCrew.Services/Integrations/Rally/RallyTelemetrySetup.cs:29
+  - if (string.IsNullOrEmpty(documents)) documents = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), "Documents");
+  + if (string.IsNullOrEmpty(documents)) documents = Path.Combine(VirtualClock.GetFolderPath(Environment.SpecialFolder.UserProfile), "Documents");
+PitCrew.Services/Integrations/Rally/RallyTelemetrySetup.cs:134
+  - if (DateTime.UtcNow - _rbrScannedUtc < RbrRescanAfter) return null;
+  + if (VirtualClock.UtcNow - _rbrScannedUtc < RbrRescanAfter) return null;
+PitCrew.Services/Integrations/Rally/RallyTelemetrySetup.cs:135
+  - _rbrScannedUtc = DateTime.UtcNow;
+  + _rbrScannedUtc = VirtualClock.UtcNow;
+PitCrew.Services/Integrations/Rally/RallyTelemetrySetup.cs:171
+  - candidates.Add(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86),
+  + candidates.Add(Path.Combine(VirtualClock.GetFolderPath(Environment.SpecialFolder.ProgramFilesX86),
+PitCrew.Services/Ocr/SetupScreenWatcher.cs:42
+  - AppLog.Coaching.Append($"{DateTime.Now:HH:mm:ss} setup-screen: {line}{Environment.NewLine}");
+  + AppLog.Coaching.Append($"{VirtualClock.Now:HH:mm:ss} setup-screen: {line}{Environment.NewLine}");
+PitCrew.Services/Ocr/SetupScreenWatcher.cs:72
+  - var now = DateTime.UtcNow;
+  + var now = VirtualClock.UtcNow;
+PitCrew.Services/Ocr/SetupScreenWatcher.cs:80
+  - catch (Exception e) { AppLog.Coaching.Append($"{DateTime.Now:HH:mm:ss} setup-screen: {e.GetType().Name}: {e.Message}{Environment.NewLine}"); }
+  + catch (Exception e) { AppLog.Coaching.Append($"{VirtualClock.Now:HH:mm:ss} setup-screen: {e.GetType().Name}: {e.Message}{Environment.NewLine}"); }
+PitCrew.Services/Ocr/SetupScreenWatcher.cs:118
+  - var now = DateTime.UtcNow;
+  + var now = VirtualClock.UtcNow;
+PitCrew.Services/Ocr/SetupScreenWatcher.cs:135
+  - if (Memory.Merge(game, car, reading, DateTime.Now, carClass))
+  + if (Memory.Merge(game, car, reading, VirtualClock.Now, carClass))
+PitCrew.Services/Ocr/SetupScreenWatcher.cs:137
+  - AppLog.Coaching.Append($"{DateTime.Now:HH:mm:ss} setup-screen {game} {car}: {string.Join(", ", reading.Items.Select(i => $"{i.Param}/{i.Axle}={i.Value}{(i.Fixed ? " (fixed)" : "")}"))}{Environment.NewLine}");
+  + AppLog.Coaching.Append($"{VirtualClock.Now:HH:mm:ss} setup-screen {game} {car}: {string.Join(", ", reading.Items.Select(i => $"{i.Param}/{i.Axle}={i.Value}{(i.Fixed ? " (fixed)" : "")}"))}{Environment.NewLine}");
+PitCrew.Services/Ocr/SetupScreenWatcher.cs:256
+  - var name = $"{DateTime.Now:yyyyMMdd-HHmmss}-{(SetupCatalog.IsAms2(game) ? "AMS2" : "R3E")}-{safeCar}";
+  + var name = $"{VirtualClock.Now:yyyyMMdd-HHmmss}-{(SetupCatalog.IsAms2(game) ? "AMS2" : "R3E")}-{safeCar}";
+PitCrew.Services/Ocr/WindowsOcr.cs:153
+  - var until = DateTime.UtcNow + timeout;
+  + var until = VirtualClock.UtcNow + timeout;
+PitCrew.Services/Ocr/WindowsOcr.cs:159
+  - if (DateTime.UtcNow > until) throw new TimeoutException("Windows OCR took too long.");
+  + if (VirtualClock.UtcNow > until) throw new TimeoutException("Windows OCR took too long.");
+PitCrew.Services/PaintBooth/Ams2Pak.cs:66
+  - : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "PaintBooth");
+  + : Path.Combine(VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "PaintBooth");
+PitCrew.Services/Platforms/Linux/LinuxPushToTalk.cs:71
+  - _captureUntil = Environment.TickCount64 + (long)CaptureTimeout.TotalMilliseconds;
+  + _captureUntil = VirtualClock.TickCount64 + (long)CaptureTimeout.TotalMilliseconds;
+PitCrew.Services/Platforms/Linux/LinuxPushToTalk.cs:81
+  - _captureUntil = Environment.TickCount64 + (long)CaptureTimeout.TotalMilliseconds;
+  + _captureUntil = VirtualClock.TickCount64 + (long)CaptureTimeout.TotalMilliseconds;
+PitCrew.Services/Platforms/Linux/LinuxPushToTalk.cs:91
+  - long lastDiscovery = Environment.TickCount64 - 1001;
+  + long lastDiscovery = VirtualClock.TickCount64 - 1001;
+PitCrew.Services/Platforms/Linux/LinuxPushToTalk.cs:111
+  - reopen = _reopen || Environment.TickCount64 - lastDiscovery > 1000;
+  + reopen = _reopen || VirtualClock.TickCount64 - lastDiscovery > 1000;
+PitCrew.Services/Platforms/Linux/LinuxPushToTalk.cs:130
+  - lastDiscovery = Environment.TickCount64;
+  + lastDiscovery = VirtualClock.TickCount64;
+PitCrew.Services/Platforms/Linux/LinuxPushToTalk.cs:175
+  - bool timedOut = Environment.TickCount64 >= _captureUntil;
+  + bool timedOut = VirtualClock.TickCount64 >= _captureUntil;
+PitCrew.Services/Platforms/Linux/VR/LinuxVrOverlayService.cs:67
+  - if (_quit && Environment.TickCount64 < Interlocked.Read(ref _quitUntil)) return false;
+  + if (_quit && VirtualClock.TickCount64 < Interlocked.Read(ref _quitUntil)) return false;
+PitCrew.Services/Platforms/Linux/VR/LinuxVrOverlayService.cs:241
+  - if (events.QuitRequested) { _quit = true; Interlocked.Exchange(ref _quitUntil, Environment.TickCount64 + 15000); break; }
+  + if (events.QuitRequested) { _quit = true; Interlocked.Exchange(ref _quitUntil, VirtualClock.TickCount64 + 15000); break; }
+PitCrew.Services/Replay/RecordedSessionReader.cs:109
+  - t.Timestamp = DateTime.UtcNow;
+  + t.Timestamp = VirtualClock.UtcNow;
+PitCrew.Services/Replay/ReplayCoachSession.cs:44
+  - public Func<DateTime> WallClock { get; set; } = () => DateTime.UtcNow;
+  + public Func<DateTime> WallClock { get; set; } = () => VirtualClock.UtcNow;
+PitCrew.Services/TrackLimits/TrackResearchRecorder.cs:14
+  - private readonly Stopwatch _clock = Stopwatch.StartNew();
+  + private readonly VirtualStopwatch _clock = VirtualStopwatch.StartNew();
+PitCrew.Services/TrackLimits/TrackResearchRecorder.cs:25
+  - Path = System.IO.Path.Combine(directory, $"track-research-{DateTime.UtcNow:yyyyMMdd-HHmmss}-{Guid.NewGuid():N}.jsonl");
+  + Path = System.IO.Path.Combine(directory, $"track-research-{VirtualClock.UtcNow:yyyyMMdd-HHmmss}-{Guid.NewGuid():N}.jsonl");
+PitCrew.Services/TrackLimits/TrackResearchRecorder.cs:28
+  - Enqueue(JsonSerializer.Serialize(new { kind = "header", schema = 1, utc = DateTime.UtcNow,
+  + Enqueue(JsonSerializer.Serialize(new { kind = "header", schema = 1, utc = VirtualClock.UtcNow,
+PitCrew.Services/TrackLimits/TrackResearchRecorder.cs:50
+  - kind = "frame", utc = DateTime.UtcNow, elapsed_seconds = _clock.Elapsed.TotalSeconds,
+  + kind = "frame", utc = VirtualClock.UtcNow, elapsed_seconds = _clock.Elapsed.TotalSeconds,
+PitCrew.Services/TrackLimits/TrackResearchRecorder.cs:80
+  - var lastFlush = Stopwatch.StartNew();
+  + var lastFlush = VirtualStopwatch.StartNew();
+PitCrew.Services/VoiceLab/VoiceLabService.cs:75
+  - Root = root ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "VoiceLab");
+  + Root = root ?? Path.Combine(VirtualClock.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "PitCrew", "VoiceLab");
